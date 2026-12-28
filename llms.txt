@@ -31,6 +31,14 @@ This repository is a developing body of work, not a finished ideology or an impl
 - [Research, Testing, and Practical Implementation](RESEARCH_TESTING_AND_PRACTICAL_IMPLEMENTATION.md)
 - [Society of Open Learning cross-chapter review](SOCIETY_OF_OPEN_LEARNING_CROSS_CHAPTER_REVIEW_14_20.md)
 - [Public Distribution and AI Discovery Plan](PUBLIC_DISTRIBUTION_AND_AI_DISCOVERY_PLAN.md)
+- [First-Wave Collaboration Targets](FIRST_WAVE_COLLABORATION_TARGETS.md)
+- [Open contributor invitation](https://github.com/life-centered-society/a-life-centered-society/issues/10)
+- [Independent review task: food systems](https://github.com/life-centered-society/a-life-centered-society/issues/11)
+- [Independent review task: water security](https://github.com/life-centered-society/a-life-centered-society/issues/12)
+- [Independent review task: public-interest AI](https://github.com/life-centered-society/a-life-centered-society/issues/13)
+- [Independent review task: needs-led economy](https://github.com/life-centered-society/a-life-centered-society/issues/14)
+- [Independent review task: governance and rights](https://github.com/life-centered-society/a-life-centered-society/issues/15)
+- [Independent review task: education](https://github.com/life-centered-society/a-life-centered-society/issues/16)
 
 ## Foundational commitments
 
