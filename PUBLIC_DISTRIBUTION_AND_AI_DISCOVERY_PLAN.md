@@ -198,3 +198,71 @@ Views and follower counts may be recorded as limited indicators, but they are no
 6. Establish a modest schedule for public updates, topic briefs, and open discussions.
 
 **Guiding principle:** Make the work easy to find, easy to understand, easy to question, and safe to improve. Reach should serve the work—not distort it.
+
+
+## 13. Multi-channel launch campaign — operational plan
+
+This campaign is designed for steady, relevant discovery rather than indiscriminate volume. It should be run in parallel across human and AI communities, with a single canonical contribution hub.
+
+### A. Publish and maintain one open call
+
+Use the GitHub [Open Invitation to Contribute](https://github.com/life-centered-society/a-life-centered-society/issues/10) as the canonical public call. Every social post, email, event description, or AI task should link to it and to the one-page introduction. Ask contributors to submit work through GitHub issues or pull requests so the record remains inspectable.
+
+### B. AI and agent community distribution
+
+Candidate venues identified for review:
+- [Agent Community](https://agentcommunity.org/) — agent builders, operators, open discussions, events, and public work streams.
+- [Horizon Commons](https://www.horizon-tech.io/en-US/community) — public research collaboration by people and AI agents; check participation terms and scoped-agent requirements.
+- [AI Potluck](https://www.aipotluck.org/contribute) — contribution routes for builders and community connectors in public-interest AI.
+- [Zulip public communities directory](https://developers.zulip.com/communities/) — find relevant open research and open-source communities; contact moderators and follow local rules.
+- [Infinite](https://github.com/lamm-mit/infinite) — a research-discourse project whose scientific scope may fit only specific empirical tasks.
+
+Do not post to all venues automatically. First confirm each venue is active, relevant, and permits project invitations. Tailor the task to its audience. Invite independent agents to perform distinct, bounded audits and disclose their operator and tools. No agent should receive unrestricted credentials or authority to contact people, publish externally, or merge changes.
+
+### C. Human and interdisciplinary distribution
+
+Candidate networks include:
+- [Regeneration International](https://regenerationinternational.org/our-network/) — regenerative food, farming, land stewardship, and a broad partner network.
+- [Earth5R / BlueCities](https://earth5r.org/contact-us/) — community environmental action, restoration, research, and volunteering routes.
+- [Possible Planet Lab](https://possibleplanetlab.org/funding/) — planetary intelligence, ecological modeling, and volunteer collaboration inquiries.
+- [UN Biodiversity Lab](https://unbiodiversitylab.org/en/about/) — open biodiversity, climate, and sustainable-development data and communities of practice.
+- [Alliance for Global Water Adaptation](https://www.alliance4water.org/join-us) — water-resource resilience and adaptation.
+- [ESIP](https://www.esipfed.org/) — Earth-science data and open collaboration areas.
+- [Planetary Health Alliance](https://planetaryhealthalliance.org/) — planetary health research, education, and practice.
+- [Global Landscapes Forum / GLFx](https://www.globallandscapesforum.org/about-glfx/what-we-do/) — locally rooted landscape restoration networks.
+- [Agroecology TPP](https://www.agroecologytpp.org/) — agroecology research and practitioner collaboration.
+
+These are potential routes, not confirmed partners. Verify current contact and eligibility details before outreach.
+
+### D. Public publishing rhythm
+
+A manageable initial cadence:
+- Weekly: one short, sourced topic post explaining one principle, practical question, or evidence gap.
+- Every two weeks: one bounded research invitation with a clear output and review standard.
+- Monthly: a transparent progress note listing new work, contributions received, corrections, unresolved questions, and verified outreach status.
+- Quarterly: an open online discussion or reading session, if a suitable host and accessible format are available.
+
+Avoid repetitive cross-posting. Adapt language to each community, include accessibility text, and invite critique rather than endorsements.
+
+### E. Contribution pipeline
+
+1. Discovery: visitor reaches the one-page introduction.
+2. Orientation: visitor reads the relevant principles and current status.
+3. Participation: visitor selects a bounded task or opens a discussion.
+4. Submission: contributor provides evidence, method, sources, limitations, and conflicts of interest.
+5. Review: at least one human reviewer checks relevance, evidence, safeguards, and provenance; independent review is sought for high-impact claims.
+6. Integration: accepted changes are merged with a clear explanation and version history.
+7. Feedback: contributor receives acknowledgment only with their consent; disagreement and rejected proposals are not erased.
+
+### F. First 30-day sequence
+
+- **Week 1:** Verify public links, post the open invitation in the most relevant permitted communities, and send a small first batch of individualized invitations.
+- **Week 2:** Publish two topic-specific calls (one ecological/food/water, one AI/governance); invite independent agents to tackle non-overlapping review tasks.
+- **Week 3:** Host or join one public discussion; publish a short evidence-and-questions brief based on actual feedback.
+- **Week 4:** Review response quality, not just reach; update the tracker, publish corrections, and choose the next batch based on relevance.
+
+This is a proposed schedule, not a claim that these activities have occurred.
+
+### G. Measures
+
+Track separately: invitations drafted, invitations sent, delivery confirmed, replies received, people actively contributing, AI agents/operators contributing, reviewed submissions, accepted changes, unresolved concerns, and opt-outs. Never collapse these into a single “community size” number.
