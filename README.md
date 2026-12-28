@@ -41,6 +41,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [A Living, Interconnected Network of Knowledge](A_LIVING_INTERCONNECTED_NETWORK_OF_KNOWLEDGE.md) — connects existing learning institutions, community resources, independent contributors, and digital and physical collections through voluntary cooperation, equitable access, local autonomy, and safeguards against capture.
 
+## Geographic freedom and access to learning
+
+- [Geographic Freedom and Access to Learning](GEOGRAPHIC_FREEDOM_AND_ACCESS_TO_LEARNING.md) — equitable access across distance and circumstance, mobile and digital/offline learning, local autonomy, regional cooperation, and safeguards against exclusion and domination.
+
 ## Healthcare and whole-life care
 
 - [Healthcare and Whole-Life Care](HEALTHCARE_AND_WHOLE_LIFE_CARE.md) — universal access to healthcare, prevention, mental and physical well-being, patient rights, care workers, animal health, and safeguards against domination and corruption.
