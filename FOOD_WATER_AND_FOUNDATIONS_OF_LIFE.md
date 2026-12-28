@@ -204,6 +204,43 @@ Apply the following safeguards in ways suited to local conditions:
 
 Transparency and oversight must themselves be accountable. Independent reviewers must disclose their own conflicts, remain subject to review, and have no unchecked authority. These safeguards cannot guarantee that corruption or abuse will never occur; they are intended to reduce the conditions that enable it, make wrongdoing harder to conceal, and ensure that people can safely challenge decisions and obtain remedies.
 
+### 11B. Seed sovereignty and access to food-production materials
+
+**No individual, corporation, institution, or government may monopolize seeds or essential materials and knowledge needed to grow, harvest, preserve, or share food.** No one should be able to use control over seeds, plant varieties, breeding stock, soil amendments, growing media, water, tools, equipment, storage, or other essential inputs to create dependency, extract unfair advantage, or threaten a community's ability to feed itself.
+
+This commitment requires practical safeguards:
+
+- **Keep seeds accessible:** Support diverse, locally adapted, open-pollinated, traditional, and other suitable seed varieties, while respecting legitimate rights, safety requirements, and the authority of the communities that steward particular varieties and knowledge.
+- **Protect seed diversity:** Maintain multiple community, regional, and independent seed-saving and conservation capacities. Use well-governed seed banks and living collections, with appropriate biosecurity, ecological safeguards, and community participation.
+- **Prevent monopoly and dependency:** Monitor concentration and restrictive practices involving seeds, breeding material, propagation methods, fertilizers, soil amendments, growing media, tools, machinery, irrigation, storage, and other essential production inputs. Prevent any supplier or institution from becoming an unavoidable gatekeeper.
+- **Protect farmer and community choice:** People and communities should be able to save, exchange, develop, and use seeds where lawful and appropriate, without unjust restrictions or retaliation. Respect Indigenous peoples' rights, sovereignty, knowledge, protocols, and authority over their seeds and genetic resources.
+- **Keep knowledge usable:** Support accessible education and research on seed saving, plant breeding, soil care, propagation, food preservation, and locally suitable growing methods. Open access must not override consent or cultural restrictions on collectively held knowledge.
+- **Build distributed capacity:** Encourage community seed libraries, local nurseries, public-interest breeding, cooperative and independent suppliers, and regional backup arrangements. Do not rely on one source, platform, or organization where alternatives can reasonably be maintained.
+- **Use fair stewardship:** Seed conservation and distribution must protect genetic integrity, prevent contamination and avoidable ecological harm, and make decisions transparent and reviewable. Commercial or institutional arrangements must not quietly transfer control away from growers and communities.
+- **Make access resilient:** Plan for crop failure, climate shifts, pests, disease, disasters, and supply interruptions. Preserve a broad range of suitable varieties and practical skills rather than treating seed reserves as a substitute for living, locally adapted diversity.
+
+This is not a claim that every seed or input must be identical, unrestricted in every circumstance, or free of legitimate safety and ecological safeguards. It is a commitment that safeguards must be evidence-based, proportionate, transparent, and accountable—not used as pretexts for domination, exclusion, or extraction.
+
+### 11C. Sustainability and prevention of harm throughout food systems
+
+**Every stage of food production must be designed to sustain life and prevent avoidable harm—to people, animals, and the Earth.** Sustainability cannot be judged only by crop yield, carbon emissions, a product label, or the condition of one farm. It must be assessed across the full system and over time.
+
+Assess and continually improve:
+
+- **Soil:** Prevent erosion, contamination, compaction, and depletion; protect soil organisms and fertility; restore damaged soils and maintain living ground cover where suitable.
+- **Water:** Protect rivers, wetlands, aquifers, watersheds, and coastal systems; use water within locally appropriate ecological limits; prevent pollution rather than relying on cleanup alone.
+- **Air and climate:** Reduce harmful emissions, dust, smoke, and air pollution; consider energy use and climate effects across production, processing, refrigeration, and transport.
+- **Biodiversity and habitat:** Protect pollinators, beneficial organisms, native species, habitat connectivity, and ecological functions. Avoid practices that cause unnecessary habitat destruction or species decline.
+- **Animals:** Prevent avoidable pain, fear, injury, disease, confinement, and other suffering. Where animals are part of food systems, their welfare must be treated as a real obligation, not merely a production variable.
+- **People and work:** Protect the health, safety, dignity, rights, and fair treatment of farmers, farmworkers, fishers, processors, transport workers, caregivers, and communities. No stage may depend on forced labor, deception, abusive dependency, unsafe conditions, or hidden burdens.
+- **Inputs and materials:** Assess fertilizers, pesticides, medicines, plastics, packaging, machinery, energy, and other inputs for toxicity, persistence, resource use, and effects on workers and ecosystems. Prefer the least harmful effective approaches, guided by evidence and local conditions.
+- **Food quality and access:** Protect food safety, nutritional quality, cultural suitability, and dependable access. Ecological improvements must not be achieved by shifting serious costs or food insecurity onto vulnerable people.
+- **Waste and circularity:** Prevent avoidable food loss; safely recover edible surplus; return suitable organic materials to productive use; and manage unavoidable waste without contaminating soil, water, or air.
+
+No agricultural technique, technology, input, or label should be presumed harmless or sustainable. Evaluate actual outcomes independently, disclose uncertainty and trade-offs, monitor effects beyond the immediate production site, and revise or stop practices when evidence shows unacceptable harm. When harm cannot be fully avoided, minimize it, protect those affected, restore damaged systems where feasible, and ensure fair accountability.
+
+Sustainability also means respecting ecological limits. A practice is not sustainable if it depletes the soil, exhausts water, destroys habitat, undermines future food production, or transfers pollution and damage to another community or generation. The goal is not simply to produce more, but to nourish people while maintaining and regenerating the living systems on which all life depends.
+
 ## 12. Research foundations
 
 The following sources provide starting points, not blanket endorsements of every proposal in this chapter:
