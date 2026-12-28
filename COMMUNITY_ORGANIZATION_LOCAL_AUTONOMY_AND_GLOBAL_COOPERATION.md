@@ -129,6 +129,8 @@ The prohibition on consolidated power is absolute and applies at every scale. It
 
 Community organizations and coordinating institutions can also make mistakes or become abusive. Good intentions are not a substitute for safeguards.
 
+The goal is not merely to punish corruption after it occurs. Community systems should prevent the conditions and temptations that enable it: hidden decision-making, unchecked discretion, conflicts of interest, personal dependence on gatekeepers, favoritism, opaque resource allocation, and control over essential services. Make criteria and consequential decisions understandable and reviewable; separate duties where appropriate; require disclosure and recusal for conflicts; and ensure independent review that cannot be controlled by the people being reviewed. Provide protected reporting channels, prohibit retaliation, investigate fairly, protect due process, and remedy harm. Apply the same standards to oversight bodies and investigators. Protect personal privacy and legitimate confidentiality; anti-corruption must not become mass surveillance or a pretext for exposing people.
+
 Important safeguards include:
 - Distributing decision-making, ownership, information, and operational capacity so no single center can dominate.
 - Clear, publicly available responsibilities and decision rules.
