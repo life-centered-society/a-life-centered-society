@@ -253,3 +253,36 @@ Conversation-context retrieval on 28 December 2026 returned further user decisio
 See [Recovered Decisions: Repurposing, Research, and Open Operating-Model Development](RECOVERED_DECISIONS_REPURPOSING_RESEARCH_AND_OPEN_OPERATING_MODEL.md) for the dated context, implications, and remaining questions.
 
 The source available for this recovery consists of conversation-context summaries, not complete transcripts. Explanatory implications in that document are synthesis, not verbatim quotations.
+
+
+## Additional recovery: explicit foundational commitments and cross-project application audit
+
+A further review of available project context on 28 December 2026 identified additional explicit user-stated commitments that should be treated as cross-project requirements, not optional themes. The full cross-reference and coverage audit is in [Original Conversation Recovery Audit](ORIGINAL_CONVERSATION_RECOVERY_AUDIT.md).
+
+### Additional commitments to preserve
+
+- **Harm to none:** prevent avoidable harm to people, animals, ecosystems, and future generations; reduce unavoidable harm and suffering; respect rights, consent, dignity, and ecological limits; monitor, correct, and repair harm. This is an ethical direction, not a false guarantee that all harm can be eliminated.
+- **No exploitation in any way:** prevent coercion, manipulation, dependency abuse, deception, unfair extraction, forced or hidden labor, discrimination, and treating any living being as disposable. Essentials, dignity, safety, rights, and belonging must not depend on labor, money, obedience, or personal favors.
+- **A life people are happy living:** society should enable fulfilling lives, not merely survival. A person's worth is not measured by productivity.
+- **No money and no profit as the purpose:** preserve the user's recorded direction of shared production and distribution and a society where people freely contribute and freely receive. Earlier assistant suggestions involving markets, money, or plural ownership must not be misrepresented as user-approved decisions or allowed to override this later direction.
+- **Work as free and meaningful contribution:** secure everyone’s needs unconditionally. The user's belief that many people may choose meaningful contribution when they and their loved ones are secure is a design hypothesis, not a guarantee that every essential role will be staffed without further planning.
+- **Humanity belongs to the living world:** ecological understanding should be part of lifelong learning. Humans are neither separate from nor above ecosystems; human needs and resource use must be considered within ecological limits.
+- **Protect seeds and the means of growing food:** no one may monopolize seeds, plant varieties, breeding knowledge, soil-building materials, water, tools, or other essential food-production inputs. Protect seed diversity, saving, exchange, and community and Indigenous seed sovereignty.
+- **Sustainable food systems throughout their lifecycle:** protect soil, water, air, biodiversity, animal welfare, and human well-being through growing, processing, transport, storage, packaging, and waste.
+- **Water protection:** prevent pollution and restore safe, clean water access for every community, with independent monitoring and public results.
+- **Housing and freedom of residence:** ensure safe, comfortable, sustainable housing and protect privacy, consent, autonomy, diverse household arrangements, freedom of movement and residence, and safeguards against unjust displacement.
+- **Food-growing land access:** ensure fair and secure access to land and growing resources; prevent domination and concentration; respect Indigenous sovereignty and existing rights; do not impose forced farming or sudden dispossession.
+- **Transition without collapse or deprivation:** repurpose existing systems, protect continuity, and do not withdraw essentials or freedoms during transition. Expand new systems only when reliability is demonstrated.
+- **Research for the quality of life:** research priorities should improve quality of life for all life rather than being dominated by marketability or commercial return.
+- **Technology and AI serve life:** use automation to remove people from danger and drudgery, not remove people from society. AI must remain challengeable and independently verifiable and must never become an unaccountable authority or gatekeeper to essentials.
+- **Local autonomy with global cooperation:** begin with local self-organization and cooperate across communities and globally when needed, without creating consolidated central authority.
+
+These are summaries of recovered directions. Only the short formulations explicitly shown in quotation marks elsewhere in the register should be treated as exact quotations; this addendum does not claim verbatim transcript recovery.
+
+### Application rule
+
+Every relevant chapter must be checked against these commitments. Where an existing paper omits one, record the omission and propose a transparent update or companion document. Where a draft conflicts with a later user-stated direction, preserve the history and identify the earlier material as an assistant proposal or superseded direction rather than silently treating it as approved.
+
+### Recovery limit
+
+The available source remains conversation-context summaries and selected records, not complete transcripts of every prior chat. The recovery gaps listed above remain open. Do not claim that all original conversations or exact approved wording have been recovered.
