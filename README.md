@@ -82,6 +82,7 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 ## Food, water, and ecological foundations
 - [Energy, Essential Infrastructure, and Community Resilience](ENERGY_INFRASTRUCTURE_AND_COMMUNITY_RESILIENCE.md) — universal access, responsible energy, connected grids, transport, communications, repair, accountability, and emergency continuity.
+- [Energy Choices, Lifecycle Responsibility, and Community Energy Autonomy](ENERGY_CHOICES_LIFECYCLE_RESPONSIBILITY_AND_COMMUNITY_AUTONOMY.md) — a practical companion examining energy-source trade-offs, full lifecycle impacts, storage and reliability, community influence, supply-chain responsibility, and a fair transition without energy domination.
 
 
 - [Land Stewardship and Equitable Access to Food-Growing Land](LAND_STEWARDSHIP_AND_FOOD_GROWING_ACCESS.md) — land as a living foundation; secure, fair access to grow food; prevention of land concentration and exploitation; Indigenous sovereignty; ecological protection; plural stewardship models; and safeguards against displacement and unaccountable control.
