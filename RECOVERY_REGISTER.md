@@ -239,3 +239,17 @@ These safeguards are recorded in more detail in [Identity, Governance, and Life-
 ## Integrity rule
 
 When original text cannot be retrieved, say so. Do not invent quotations, claim exact recovery from summaries, or convert assistant-generated proposals into user decisions. Preserve disagreements, corrections, and changes over time. The framework must remain transparent, revisable, and open to evidence and criticism.
+
+
+## Additional recovery: repurposing, research, and open operating-model development
+
+Conversation-context retrieval on 28 December 2026 returned further user decisions from conversations dated 27–28 December:
+
+- **Repurpose existing resources first.** The recovered direction is to preserve, repair, share, restore, and maintain continuity before building replacement systems unnecessarily. This includes recognizing and connecting useful work already being done, even when its original motivation differs from the project's.
+- **Direct research toward quality of life.** The user expressed that research should improve quality of life rather than allowing the pursuit of marketable drugs or commercial marketability to dominate priorities. The user also accepted science and AI being directed toward life-centered goals and described the potential of people working with AI as “incredible.”
+- **Open unresolved coordination questions to human and AI collaboration.** The user accepted making unresolved questions available for broader scrutiny, while retaining learning, curiosity, freedom, and consideration of all relevant factors.
+- **Proceed with the open operating model.** The user approved developing the operating model. This approval means continue the design work; it does not mean every operational mechanism is already settled or proven.
+
+See [Recovered Decisions: Repurposing, Research, and Open Operating-Model Development](RECOVERED_DECISIONS_REPURPOSING_RESEARCH_AND_OPEN_OPERATING_MODEL.md) for the dated context, implications, and remaining questions.
+
+The source available for this recovery consists of conversation-context summaries, not complete transcripts. Explanatory implications in that document are synthesis, not verbatim quotations.
