@@ -1,0 +1,224 @@
+# A Life-Centered Society — Recovery Register
+
+## Purpose
+
+This register tracks material recovered from earlier project conversations so that existing work is preserved rather than silently replaced by summaries or newly written interpretations.
+
+The project is an open, developing framework. This register is not a claim that every prior conversation or draft has been recovered. Conversation retrieval is incomplete, and some records identify a draft or decision without exposing its full original wording.
+
+## Recovery labels
+
+- **User-stated decision or constraint:** a position recorded as explicitly expressed by the project originator.
+- **Approved chapter or principle:** a draft or principle recorded as explicitly approved.
+- **Confirmed draft structure:** the existence, title, or structure of earlier material is known, but complete original text is not presently available.
+- **Assistant proposal:** an idea previously suggested by the assistant; it is not a user decision unless separately accepted.
+- **Open / unresolved:** a question that must remain open pending evidence, deliberation, or an explicit decision.
+- **Reconstruction:** newly assembled explanatory wording. It must never be presented as verbatim original text.
+
+## Project-wide commitments recovered
+
+### User-stated and approved guiding principles
+
+1. **Universal improvement:** “In all aspects of life, from macro to micro, leave it better than you found it.” Apply this to individual actions, relationships, households, communities, institutions, infrastructure, economies, technologies, cultures, ecosystems, and the planet. Improve or restore where reasonably possible, protect what is already healthy, prevent avoidable harm, and pass on better conditions. Improvements must be evidence-based, context-sensitive, rights-respecting, and must not create new harm.
+2. **Freedom of residence and movement:** people should be free to go, explore, settle, move, and live where they choose, provided habitation is ecologically sustainable and does not cause preventable harm to others, animals, ecosystems, or existing communities. Protect against arbitrary centralized permission, discrimination, land/resource monopolies, and unjust displacement. Respect Indigenous sovereignty and rights.
+3. **Learning and inquiry:** learning, curiosity, exploration, and open discussion are valuable in themselves, not merely as instruments of productivity. Inquiry should be welcoming and rigorous; disagreement and changing one's mind in light of evidence are productive.
+4. **Repurpose existing systems:** identify, connect, improve, and repurpose existing institutions, programs, expertise, infrastructure, and solutions wherever practical. People are already doing valuable work; different motivations do not negate the value of that work.
+5. **No compulsory labor or coercion:** essential services must not make necessities conditional on employment. Safeguards should protect people from forced or compulsory work.
+6. **Open and revisable framework:** no person, institution, ideology, or organization should control the framework. It must remain open to independent review, criticism, correction, and public improvement.
+7. **Truth and evidence:** distinguish principles and values, proposals, evidence of effectiveness, interpretation, and speculation. Do not present unresolved questions as solved.
+8. **Proactive safeguards:** identify risks, unintended consequences, power imbalances, and safeguards throughout the project, rather than waiting for problems to be raised.
+
+## Society of Open Learning
+
+**Foundational commitment:** “Learning is a lifelong freedom, not a privilege reserved for a few.”
+
+The project record confirms a twelve-part Society of Open Learning, plus a consolidated Foundational Edition. The consolidated edition is recorded as containing fourteen sections and thirteen foundational principles. Do not conflate the consolidated edition with the twelve individual parts.
+
+### Recovered parts and status
+
+- **Part I — Society of Open Learning:** original draft and seven-section structure identified. Themes include learning everywhere; learning at every age; freely shared knowledge; freedom to explore; evidence and intellectual freedom; genuine accessibility; and protecting educators and fairly compensating their work.
+- **Part II — Building a Living Network of Knowledge:** original draft and structure identified. Themes include connecting schools, libraries, universities, museums, community resources, workshops, cultural institutions, and other learning environments; flexible learning pathways; reciprocal learning; shared resources; sustainable funding; and evaluation.
+- **Part III — Learning Without Geographic Boundaries:** detailed draft structure identified. Themes include universal geographic access, mobile libraries and workshops, regional resources, digital and offline access, transport and infrastructure, and local learning opportunities.
+- **Part IV — A Culture of Shared Knowledge and Discovery:** title confirmed; complete draft not recovered.
+- **Parts V–IX:** part titles and full drafts not yet recovered in available records.
+- **Part X — The Freedom to Think, Question, and Discover:** explicitly approved. Eleven sections, safeguards, and seven foundational principles are recorded. Themes include independent thought, questioning established knowledge, distinguishing evidence from interpretation and speculation, open discussion, research independence, responsible AI, age-appropriate intellectual freedom, and protection against censorship, retaliation, manipulation, and institutional capture.
+- **Part XI — A Society That Values Curiosity, Imagination, and Creativity:** explicitly approved. Eleven sections, safeguards, and seven foundational principles are recorded. Curiosity, imagination, and creativity are valued in themselves, not merely for productivity.
+- **Part XII — The Freedom to Play, Explore, and Experience Life:** explicitly approved. Eleven sections, safeguards, and seven foundational principles are recorded. Its central idea is that society should enable people not merely to survive, but to enjoy living.
+
+### Consolidated Foundational Edition
+
+A consolidated **Society of Open Learning — Foundational Edition** was developed and approved. Available records describe fourteen sections and thirteen foundational principles, including:
+
+1. Freedom and universality of learning.
+2. A living, interconnected network of knowledge.
+3. Universal geographic freedom to learn.
+4. Freedom to contribute to knowledge.
+5. Knowledge as shared human inheritance.
+6. Understanding our place in the living world.
+7. Living responsibly with all life.
+8. Ecological stewardship and restoration.
+9. Learning through participation and experience.
+10. Freedom of thought, inquiry, and discovery.
+11. Protection of curiosity, imagination, and creativity.
+12. Freedom to play, explore, and experience life.
+13. Responsible, equitable, independent access to knowledge and technology.
+
+The full original text is not present in the currently accessible recovery record. The above is a structural record, not a verbatim reproduction.
+
+## Essential Work and Shared Responsibility
+
+Earlier material is recorded under both **Essential Work and Shared Responsibility** and **Work, Contribution, Care, and Shared Responsibility**. The complete original wording has not yet been recovered.
+
+Recorded commitments and themes include:
+- Secure essential services and necessities independently of employment.
+- Improve and connect existing systems rather than unnecessarily replacing them.
+- Protect safe conditions, fair compensation, autonomy, staffing, training, and resilience.
+- Recognize paid and unpaid caregiving and community contributions without exploiting unpaid goodwill.
+- Reduce unnecessary work before seeking additional labor.
+- Use automation responsibly where it improves safety and well-being.
+- Distribute difficult work fairly without compulsory labor.
+- Protect workload limits, worker rights, retraining, transparent coordination, and independent review.
+
+**Open question:** how to reliably staff essential services and fairly share undesirable work without coercion.
+
+## Economic model — important correction to earlier summaries
+
+Earlier assistant-generated repository summaries described plural ownership, markets, and money-based coordination as possible components. Those summaries must not override the user's subsequently recorded direction.
+
+The following user-stated direction is recorded in prior conversation retrieval:
+
+- “Make nothing profitable. No money. Our only goal is thriving for everyone and everything.”
+- The user accepted the formulation: “A society where people freely contribute and freely receive.”
+- The user wants technology retained and responsibly used; many tasks can be automated or controlled by technology.
+- The user stated that unpleasant essential work is already being done and that relevant expertise and existing work should be recognized and built upon.
+- The user specified no ownership of resource production or distribution, while personal belongings and private spaces remain.
+- Production and distribution are to be shared.
+- Communities should be able to self-organize through open communication, sharing, and trading.
+
+These are project directions to preserve. They should not be diluted into a conventional market economy or a model where access to necessities depends on money, employment, or purchasing power.
+
+### Questions still requiring design and evidence
+
+- How to coordinate production and distribution across local, regional, and global scales without money.
+- How to identify needs, capacities, stocks, flows, and shortages accurately while protecting privacy.
+- How to allocate genuinely scarce goods fairly, transparently, and with appeal and review.
+- How to maintain quality, repair, safety, innovation, and resilience without profit incentives.
+- How to prevent informal elites, gatekeepers, or technical systems from capturing control.
+- How to ensure that voluntary contribution and automation reliably support essential services without coercion.
+- How to coordinate cross-community and emergency assistance.
+
+## Global coordination and power safeguards
+
+Recorded project direction and earlier discussion include:
+- Community self-organization and autonomy.
+- Open communication and shared information.
+- Wider coordination when needs exceed local capacity.
+- Global cooperation and assistance during emergencies.
+- Rotating community representatives.
+- Open records and independent oversight.
+- No permanent unchecked leadership.
+- Emergency authority, if ever needed, should be specific, time-limited, publicly recorded, independently reviewed, and unable to become permanent.
+- Decisions should be understandable, documented, correctable, and open to challenge.
+- No concentrated power over essential resources, production, or distribution.
+
+Some operational mechanisms in earlier conversations were assistant proposals rather than confirmed user decisions. They require public scrutiny and explicit adoption before being treated as settled design.
+
+## Life-Centered Economy
+
+The chapter is confirmed as having been developed, with a recorded structure of thirteen proposed commitments, safeguards, and an unresolved-questions table. Its full original text is not yet recovered.
+
+Its core themes include:
+- Economy serves life; life does not serve the economy.
+- Guaranteed access to necessities.
+- Responsible production, durability, repair, reuse, and restoration.
+- Avoiding monopolies and concentrated power.
+- Measuring prosperity beyond GDP.
+- Economic arrangements must support human and ecological flourishing.
+
+**Important:** the user's later no-money/no-profit and shared-production/shared-distribution direction must be reflected in any revised chapter. Earlier assistant suggestions involving markets, money, or plural ownership must be labeled as superseded proposals, not silently retained as user-approved policy.
+
+## Land, Housing, and Freedom of Residence
+
+The chapter is confirmed as developed, with thirteen proposed commitments. Full original wording is not yet recovered.
+
+Recorded themes:
+- Secure adequate housing for everyone.
+- Support diverse living arrangements and forms of tenure.
+- Protect against land monopolies, exploitation, artificial scarcity, and unjust displacement.
+- Reuse vacant and underused buildings and adapt existing infrastructure.
+- Protect renters and responsible owners through fair rights and due process.
+- Respect Indigenous sovereignty, treaties, consent, cultural sites, and traditional ecological knowledge.
+- Protect freedom of movement and residence within ecological and rights-respecting limits.
+- Promote durable, low-toxicity, efficient, adaptable, resilient housing.
+
+## Wider framework inventory
+
+The 48-chapter framework is an organizational map, not a claim that all chapters are complete:
+
+### I. Foundational Philosophy
+1. Purpose and Philosophy
+2. Universal Principles and Responsibilities
+
+### II. Human Flourishing
+3. Human Dignity, Rights, and Freedom
+4. Healthcare and Well-being
+5. Food Security and Nutrition
+6. Land, Housing, and Freedom of Residence
+7. Relationships, Family, and Community
+8. Safety, Justice, and Conflict Resolution
+
+### III. Society of Open Learning
+9–20. Education and Knowledge; Network of Knowledge; Geographic Learning; Shared Knowledge; Knowledge Commons; Learning from the Living World; Ethics of Living Together; Ecological Stewardship; Learning through Participation; Freedom to Think, Question, and Discover; Curiosity, Imagination, and Creativity; Freedom to Play, Explore, and Experience Life.
+
+### IV. Life-Centered Economy
+21. Economy
+22. Essential Work
+23. Economic Security and Universal Access
+24. Ownership, Enterprise, and Economic Freedom
+25. Production, Resources, and Consumption
+26. Fair Distribution and Economic Accountability
+
+### V. Living World and Ecological Responsibility
+27. Understanding Our Place in the Living World
+28. Living Responsibly with All Life
+29. Ecological Stewardship and Restoration
+30. Sustainable Agriculture and Food Systems
+31. Water, Oceans, Forests, and Biodiversity
+32. Climate, Resilience, and Future Generations
+
+### VI. Human Systems and Infrastructure
+33. Energy and Essential Infrastructure
+34. Transportation and Mobility
+35. Science, Research, and Discovery
+36. Technology and AI
+37. Communications and Information
+38. Resilient Communities and Public Services
+
+### VII. Governance and Shared Responsibility
+39. Democratic Participation and Local Autonomy
+40. Transparent and Accountable Institutions
+41. Preventing Concentrated Power and Corruption
+42. Cooperation Across Communities and Nations
+43. Indigenous Sovereignty and Cultural Rights
+
+### VIII. Implementation and Evolution
+44. Repurposing and Improving Existing Systems
+45. Practical Transition and Implementation
+46. Funding and Resources
+47. Evaluation, Accountability, and Independent Review
+48. Public Participation and Continuous Improvement
+
+## Recovery gaps and next steps
+
+1. Recover the original full text of Parts I–XII of Society of Open Learning, especially Parts IV–IX and the exact wording of the consolidated edition.
+2. Recover the full original chapters on Essential Work, Life-Centered Economy, and Land/Housing.
+3. Recover the user's decisions and discussions on all other framework chapters.
+4. Locate any original diagrams, lists, tables, examples, and implementation plans.
+5. Record source conversation title/date and confidence for every recovered item where available.
+6. Preserve exact text separately from edited or consolidated editions.
+7. Publish recovered chapters in the repository with clear status labels.
+8. Invite independent review and contributions without implying that a public repository has already achieved broad public participation.
+
+## Integrity rule
+
+When original text cannot be retrieved, say so. Do not invent quotations, claim exact recovery from summaries, or convert assistant-generated proposals into user decisions. Preserve disagreements, corrections, and changes over time. The framework must remain transparent, revisable, and open to evidence and criticism.
