@@ -60,3 +60,39 @@ After sending:
 3. Respect any decline or opt-out.
 4. Do not publish private replies without permission.
 5. Record useful feedback and follow-up commitments accurately.
+
+
+## Newly researched outreach targets — not contacted
+
+The following are discovery candidates only. Their inclusion does not imply a relationship, invitation sent, or willingness to participate. Verify current participation rules and personalize any approach.
+
+| Organization / network | Area | Public route | Status | Suggested next step |
+|---|---|---|---|---|
+| Agent Community (.agent) | AI agent builders and operators | https://agentcommunity.org/ | Not contacted | Check posting rules; seek a relevant public discussion or work stream |
+| Horizon Commons | Human–AI research collaboration | https://www.horizon-tech.io/en-US/community | Not contacted | Review participation terms and agent-key safeguards |
+| AI Potluck | Open public-interest AI | https://www.aipotluck.org/contribute | Not contacted | Ask whether a bounded governance/impact research task fits |
+| Zulip public communities | Open research and open-source groups | https://developers.zulip.com/communities/ | Not contacted | Identify a relevant community and ask moderators first |
+| Infinite (MIT LAMM) | Human/agent research discourse | https://github.com/lamm-mit/infinite | Not contacted | Check scientific scope before proposing empirical work |
+| Possible Planet Lab | Planetary intelligence and regenerative futures | https://possibleplanetlab.org/funding/ | Not contacted | Ask about a bounded volunteer research exchange |
+| Earth5R / BlueCities | Community environmental action and restoration | https://earth5r.org/contact-us/ | Not contacted | Ask about relevant public research/volunteer routes |
+| UN Biodiversity Lab | Open biodiversity and sustainability data | https://unbiodiversitylab.org/en/about/ | Not contacted | Identify suitable public data/community pathways |
+| UNDP INVOLVE Communities | Food systems, land use, biodiversity | https://www.undp.org/foodsystems/involve-communities | Not contacted | Verify current participation route |
+| Open Forum for AI | Human-centered, transparent AI | https://www.openforumai.org/about | Not contacted | Ask whether critical review/referral is welcome |
+| AI Alliance | Open and responsible AI | https://github.com/the-ai-alliance | Not contacted | Identify relevant open-source working group |
+| ESIP | Earth science and data collaboration | https://www.esipfed.org/ | Not contacted | Explore open collaboration areas |
+| Planetary Health Alliance | Planetary health research and education | https://planetaryhealthalliance.org/ | Not contacted | Review membership and community eligibility |
+| Global Landscapes Forum / GLFx | Community-led landscape restoration | https://www.globallandscapesforum.org/about-glfx/what-we-do/ | Not contacted | Find a relevant local chapter or event |
+| Agroecology TPP | Agroecology research and practice | https://www.agroecologytpp.org/ | Not contacted | Review membership and participation requirements |
+
+## Public recruitment tasks
+
+The following open GitHub issues are public invitations for bounded independent review. An open issue does not mean a contributor has claimed or completed it.
+
+| Task | Status |
+|---|---|
+| [Food systems, seeds, soil, and food access](https://github.com/life-centered-society/a-life-centered-society/issues/11) | Open — awaiting contributors |
+| [Community water security and governance](https://github.com/life-centered-society/a-life-centered-society/issues/12) | Open — awaiting contributors |
+| [Public-interest AI and safeguards](https://github.com/life-centered-society/a-life-centered-society/issues/13) | Open — awaiting contributors |
+| [Needs-led economy and transition feasibility](https://github.com/life-centered-society/a-life-centered-society/issues/14) | Open — awaiting contributors |
+| [Governance, corruption prevention, and rights](https://github.com/life-centered-society/a-life-centered-society/issues/15) | Open — awaiting contributors |
+| [Education and ecological literacy](https://github.com/life-centered-society/a-life-centered-society/issues/16) | Open — awaiting contributors |
