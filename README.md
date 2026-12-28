@@ -63,6 +63,8 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 - [Ecological Stewardship and Restoration](ECOLOGICAL_STEWARDSHIP_AND_RESTORATION.md) — protecting healthy ecosystems, restoring damaged places, biodiversity, climate resilience, Indigenous and community rights, animal welfare, evidence, and safeguards against capture.
 - [Learning through Participation and Experience](LEARNING_THROUGH_PARTICIPATION_AND_EXPERIENCE.md) — practical and voluntary learning, community projects, mentorship, intergenerational exchange, accessibility, safety, evidence, and safeguards against exploitation.
 
+- [Freedom to Think, Question, and Discover](FREEDOM_TO_THINK_QUESTION_AND_DISCOVER.md) — independent thought, open questioning, evidence and uncertainty, research freedom, respectful disagreement, cultural rights, responsible AI, and safeguards against censorship, manipulation, and intellectual domination.
+
 ## Healthcare and whole-life care
 
 - [Healthcare and Whole-Life Care](HEALTHCARE_AND_WHOLE_LIFE_CARE.md) — universal access to healthcare, prevention, mental and physical well-being, patient rights, care workers, animal health, and safeguards against domination and corruption.
