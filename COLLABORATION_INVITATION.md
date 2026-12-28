@@ -16,6 +16,7 @@ The project brings together commitments including:
 
 - Human dignity, rights, freedom, and meaningful participation.
 - Reliable access to essential conditions of life, without making survival conditional on employment.
+- Prevention of corruption by design, including removing the incentives and opportunities created by dependency, scarcity, favoritism, opaque allocation, conflicts of interest, and unchecked control.
 - Freedom of movement, residence, learning, inquiry, creativity, and exploration.
 - Shared responsibility without compulsory labor or coercion.
 - An economy that serves life and recognizes ecological limits.
@@ -30,6 +31,14 @@ A guiding principle runs across every scale:
 > **In all aspects of life, from macro to micro, leave it better than you found it.**
 
 This means improving or restoring where reasonably possible, protecting what is already healthy, preventing avoidable harm, and passing on systems and environments in better condition. It must be applied with evidence, humility, attention to context, and respect for rights.
+
+## Essentials, freedom, and corruption prevention
+
+Reliable access to food, clean water, safe housing, healthcare, education, energy, and other essentials should not depend on employment, wealth, competition, obedience, or securing someone's favor. When people are not forced to compete for the conditions that make life possible, systems reduce structural dependency, coercion, exploitation of scarcity, patronage, favoritism, bribery, and desperation-driven vulnerability.
+
+This is a safeguard against corruption and domination, not a guarantee that corruption disappears. Production, allocation, oversight, and decision-making must also be transparent, participatory, reviewable, independently accountable, and resistant to capture. Those responsible for safeguards must be subject to safeguards themselves. Privacy, due process, and protection for people who raise concerns in good faith must be preserved.
+
+**Survival must never be used as leverage over another living being.** People should be free to contribute, cooperate, learn, create, and pursue meaningful lives without having to earn the right to exist or compete for life's necessities.
 
 ## Who is invited
 
