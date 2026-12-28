@@ -41,6 +41,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [A Living, Interconnected Network of Knowledge](A_LIVING_INTERCONNECTED_NETWORK_OF_KNOWLEDGE.md) — connects existing learning institutions, community resources, independent contributors, and digital and physical collections through voluntary cooperation, equitable access, local autonomy, and safeguards against capture.
 
+## Knowledge commons and responsible stewardship
+
+- [Knowledge Commons and Responsible Stewardship](KNOWLEDGE_COMMONS_AND_RESPONSIBLE_STEWARDSHIP.md) — preserving and sharing knowledge across generations, distributed stewardship, cultural authority, privacy, creator rights, quality and correction, digital resilience, and safeguards against capture.
+
 ## Shared knowledge and the freedom to contribute
 
 - [Shared Knowledge and the Freedom to Contribute](SHARED_KNOWLEDGE_AND_THE_FREEDOM_TO_CONTRIBUTE.md) — open and voluntary contribution, fair recognition and compensation, responsible knowledge commons, cultural rights, evidence and correction, privacy, and safeguards against exploitation and capture.
