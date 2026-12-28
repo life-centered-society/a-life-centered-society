@@ -85,6 +85,10 @@ The project aims to:
 
 Participation does not mean every suggestion will be adopted. Changes should be reasoned, transparent, and open to review.
 
+## Concise introduction
+
+For a short introduction to share with someone new to the project, see [One-Page Introduction](ONE_PAGE_INTRODUCTION.md).
+
 ## Start here
 
 - Read the [README](README.md) for the project overview.
