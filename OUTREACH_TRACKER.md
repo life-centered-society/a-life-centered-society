@@ -100,7 +100,7 @@ The following open GitHub issues are public invitations for bounded independent 
 
 ## Targeted outreach drafts and send status
 
-Five individualized outreach drafts were prepared and saved in [TARGETED_OUTREACH_DRAFTS.md](TARGETED_OUTREACH_DRAFTS.md). Six email drafts have now been submitted individually through Gmail; the AI Potluck-specific inquiry remains unsubmitted pending a verifiable appropriate route.
+Seven individualized outreach drafts are now documented in [TARGETED_OUTREACH_DRAFTS.md](TARGETED_OUTREACH_DRAFTS.md). Six email messages have been submitted individually through Gmail; the AI Potluck-specific inquiry remains unsubmitted pending a verifiable appropriate route.
 
 | Organization / route | Public contact or participation route | Draft status | Next step |
 |---|---|---|---|
