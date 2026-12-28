@@ -288,3 +288,8 @@ Part II is an integrated working synthesis grounded in existing subject chapters
 - [Part V — Education, Knowledge, Science, Research, and Technology](MASTER_BLUEPRINT_PART_V_EDUCATION_KNOWLEDGE_SCIENCE_RESEARCH_TECHNOLOGY.md)
 
 Part V is a working synthesis grounded in the existing Society of Open Learning and related research and knowledge-commons documents. It does not replace those companion documents or claim to recover missing original wording.
+
+
+- [Part VI — Living-World Stewardship and the Foundations of Ecological Flourishing](MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md)
+
+Part VI integrates the existing ecological, food, water, land, animal-welfare, pollution, and restoration work. It is a working synthesis, not a replacement for detailed companion documents.
