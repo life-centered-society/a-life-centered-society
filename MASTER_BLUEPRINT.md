@@ -271,6 +271,8 @@ It should be grounded in the existing chapters on human relationships, healthcar
 
 ## 12. Part II: Everyday Life and Universal Essentials
 
+The next developed part is [Part III: The Life-Centered Economy and How Society Provides for Everyone](MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md). It develops needs-led production, distribution without purchasing power, scarcity, reserves, voluntary contribution, essential-service reliability, automation, distributed coordination, innovation, transition, and unresolved feasibility questions.
+
 The next developed part is [Part II: Everyday Life and Universal Essentials](MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md). It translates the foundational commitments into the lived experience of individuals, households, and communities: food, water, housing, healthcare, learning, relationships, privacy, mobility, everyday goods, contribution, community services, scarcity, and measures of success.
 
 Part II is an integrated working synthesis grounded in existing subject chapters. It does not replace those detailed papers or claim that every proposed operating arrangement has been proven. Its unresolved questions and safeguards must feed into later blueprint parts and practical research.
