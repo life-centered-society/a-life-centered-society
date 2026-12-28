@@ -7,7 +7,7 @@
 
 ## Status and use
 
-These are individualized drafts prepared for possible outreach. **None of these messages is recorded as sent.** Public contact details and participation routes were checked during preparation on 2026-12-28, but should be rechecked immediately before sending. No organization has endorsed, joined, or agreed to partner with this project.
+These are individualized outreach messages and drafts. Seven email messages have been submitted individually through Gmail; one generic Partnership on AI address was confirmed undeliverable, and a separate message was sent to the direct contact published for its current AI guidance consultation. The AI Potluck web-route inquiry remains unsubmitted. Gmail submission does not establish delivery, reading, or response. No organization has endorsed, joined, or agreed to partner with this project. Public contact details and participation routes should be rechecked before any further contact.
 
 The request in every case is modest: consider reviewing, referring, or pointing us to an appropriate public participation route. A decline or no response must be respected.
 
@@ -214,7 +214,7 @@ a_life_centered_society@yahoo.com
 
 **To:** contact@partnershiponai.org  
 **Subject:** Request for a suitable public review pathway: life-centered systems and responsible AI governance  
-**Status:** Sent individually through Gmail on 2026-12-28. Gmail returned message ID `1a2bf01a870668f5`; delivery and reading unverified.
+**Status:** Sent individually through Gmail on 2026-12-28; Gmail returned message ID `1a2bf01a870668f5`. A delivery failure followed: 550 5.1.1, address not found. This message was not delivered. Do not retry this address.
 
 Hello Partnership on AI team,
 
@@ -236,4 +236,36 @@ Thank you for your time,
 A Life-Centered Society  
 a_life_centered_society@yahoo.com
 
-**Public route checked:** Partnership on AI's official site provides contact@partnershiponai.org as a contact route for inquiries about getting involved; its work covers responsible AI, multi-stakeholder collaboration, and societal impact.
+**Public route checked at send time:** A prior official page referenced contact@partnershiponai.org, but Gmail returned a definitive 550 5.1.1 failure. The current official contact page provides a web form for general inquiries and specific media, speaker, and career routes. Do not retry the failed address.
+
+
+---
+
+## 8. Partnership on AI — direct contact about public guidance consultation
+
+**To:** sarah.v@partnershiponai.org  
+**Subject:** Public input on PAI’s chatbot guidance — a systems-level perspective  
+**Status:** Sent individually through Gmail on 2026-12-28. Gmail returned message ID `1a2bf0381498135d`; delivery and reading unverified.
+
+Hello Sarah,
+
+I’m writing about Partnership on AI’s public preview of its Guidance on AI Chatbots and Suicide, Self-Harm, and Crisis Prevention.
+
+A Life-Centered Society is an open, evolving framework examining how human systems can secure essential needs, protect human agency, prevent concentrated and unaccountable power, and support the ecological foundations of life. It is not presented as a validated model or as clinical expertise; we are seeking independent criticism and practical input.
+
+We read the preview with particular interest in its identified tensions around user control over memory, autonomy and escalation, continuing engagement, and the role of human support. These questions overlap with the framework’s work on individual agency, transparent and accountable governance, and preventing dependency from becoming a source of control.
+
+Would the public survey and Polis process be the most appropriate way for an independent project to contribute a systems-level perspective? If there is an appropriate route to request access to the full draft or offer focused written feedback, we would appreciate your guidance.
+
+Project overview:
+https://github.com/life-centered-society/a-life-centered-society
+
+AI governance review invitation:
+https://github.com/life-centered-society/a-life-centered-society/issues/13
+
+Thank you for making space for public input.
+
+A Life-Centered Society
+a_life_centered_society@yahoo.com
+
+**Public route checked:** Partnership on AI's December 2026 guidance article names Sarah Villeneuve and publishes sarah.v@partnershiponai.org for questions about the consultation. The public feedback window runs through 2027-02-17. See https://partnershiponai.org/a-preview-of-pais-guidance-on-ai-chatbots-and-suicide-self-harm-and-mental-health-crisis-prevention/.
