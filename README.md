@@ -108,6 +108,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [A Practical Transition to a Life-Centered Society](PRACTICAL_TRANSITION_TO_A_LIFE_CENTERED_SOCIETY.md) — a staged, rights-respecting approach that protects essential access, builds on existing systems, repurposes and repairs useful assets, reuses and recycles materials, tests improvements, and prevents new concentrations of power.
 
+## Human relationships, family, community, and everyday life
+
+- [Human Relationships, Family, Community, and the Quality of Everyday Life](HUMAN_RELATIONSHIPS_FAMILY_COMMUNITY_AND_EVERYDAY_LIFE.md) — practical support for healthy relationships, diverse families, caregiving, children, safety, privacy, belonging, community connection, solitude, joy, and everyday well-being without coercion or conformity.
+
 ## Communications, information, and the freedom to connect
 
 - [Communications, Information, and the Freedom to Connect](COMMUNICATIONS_INFORMATION_AND_THE_FREEDOM_TO_CONNECT.md) — open communication, reliable information, privacy, accessible connectivity, community networks, and safeguards against manipulation and concentrated control.
