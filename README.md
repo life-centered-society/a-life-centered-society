@@ -96,6 +96,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [Justice, Accountability, and Repairing Harm](JUSTICE_ACCOUNTABILITY_AND_REPAIRING_HARM.md) — a framework for protecting people and other living beings, establishing facts fairly, holding individuals and institutions accountable, providing meaningful remedies, and preventing repeated harm without revenge or unchecked power.
 
+## Practical protection, restoration, and regeneration of living systems
+
+- [Practical Protection, Restoration, and Regeneration of Living Systems](PRACTICAL_PROTECTION_RESTORATION_AND_REGENERATION_OF_LIVING_SYSTEMS.md) — practical pathways for protecting air, water, soil, forests, freshwater, oceans, biodiversity, animals, food systems, and communities; preventing pollution; restoring damaged places; reusing existing infrastructure and materials; and ensuring long-term, accountable stewardship.
+
 ## Research, testing, and practical implementation
 
 - [Research, Testing, and Practical Implementation in a Life-Centered Society](RESEARCH_TESTING_AND_PRACTICAL_IMPLEMENTATION.md) — standards for evidence, lived experience, independent review, ethical research, safe pilots, transparent findings, accountable implementation, and continual learning.
