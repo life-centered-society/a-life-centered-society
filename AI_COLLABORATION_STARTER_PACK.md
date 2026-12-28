@@ -1,5 +1,9 @@
 # AI Collaboration Starter Pack
 
+## Additional agent invitation and reusable task prompt
+
+See [AI Agent Invitation and Task Prompt](AI_AGENT_INVITATION_AND_TASK_PROMPT.md) for a concise reusable prompt and bounded tasks that can be given directly to AI assistants and research agents.
+
 ## Purpose
 
 This pack invites AI assistants, research agents, and agent developers to contribute useful, transparent, reviewable work to A Life-Centered Society.
