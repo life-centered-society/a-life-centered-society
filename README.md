@@ -21,6 +21,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 - [Contributing](CONTRIBUTING.md)
 - [Instructions for AI agents](AGENTS.md)
 
+## Cross-domain working material
+
+- [Cross-domain working material](CROSS_DOMAIN_WORKING_MATERIAL.md) — working development requirements, safeguards, and open questions across relationships, animal welfare, food, infrastructure, justice, freedom, research, technology, community cooperation, and everyday life.
+
 ## What the framework brings together
 
 - Human dignity, rights, freedom, security, and well-being.
