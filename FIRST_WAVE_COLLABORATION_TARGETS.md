@@ -138,10 +138,10 @@ Thank you for considering the request.
 
 | Organization | Date contacted | Route | Status | Next action |
 |---|---|---|---|---|
-| Regeneration International | Not yet sent | Public partner route / email | Not contacted | Review eligibility; personalize |
-| AGWA | Not yet sent | Membership route / email | Not contacted | Review membership; personalize |
+| Regeneration International | 2026-12-28 | Email | Email reported sent; receipt not verified | Await reply; no follow-up unless appropriate |
+| AGWA | 2026-12-28 | Email | Email reported sent; receipt not verified | Await reply; no follow-up unless appropriate |
 | UNDP INVOLVE | Not yet sent | Public program contact | Not contacted | Ask about appropriate participation route |
-| Public AI Network | Not yet sent | Contribution page / email | Not contacted | Review contribution instructions |
+| Public AI Network | 2026-12-28 | Email | Email reported sent; receipt not verified | Await reply; no follow-up unless appropriate |
 | Open Forum for AI | Not yet sent | Public contact email | Not contacted | Send bounded inquiry |
 | AI Alliance | Not yet sent | GitHub / official contact | Not contacted | Identify relevant open-source channel |
 | ESIP | Not yet sent | Collaboration areas / events | Not contacted | Explore public participation |
