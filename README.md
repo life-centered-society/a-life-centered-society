@@ -39,6 +39,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [Transportation, Mobility, and Freedom of Movement](TRANSPORTATION_MOBILITY_AND_FREEDOM_OF_MOVEMENT.md) — freedom to travel and relocate, accessible mobility, safety, ecological responsibility, resilience, and accountable transportation systems.
 
+## Communications, information, and the freedom to connect
+
+- [Communications, Information, and the Freedom to Connect](COMMUNICATIONS_INFORMATION_AND_THE_FREEDOM_TO_CONNECT.md) — open communication, reliable information, privacy, accessible connectivity, community networks, and safeguards against manipulation and concentrated control.
+
 ## Science, research, technology, and AI
 
 - [Science, Research, Technology, and Artificial Intelligence in Service of Life](SCIENCE_RESEARCH_TECHNOLOGY_AND_AI_IN_SERVICE_OF_LIFE.md) — independent inquiry, open knowledge, ethical research, accountable technology and AI, and safeguards for all life.
