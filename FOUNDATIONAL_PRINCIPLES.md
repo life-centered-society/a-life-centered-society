@@ -48,5 +48,13 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 ## 14. Pluralism, humility, and openness
 This framework must remain open to disagreement, cultural difference, new evidence, and revision. It must not become an untouchable doctrine or a vehicle for ideological, institutional, commercial, or personal control.
 
+## Preventing corruption by design
+
+Prevent corruption of every kind—not only by responding after wrongdoing, but by removing the conditions that enable it and the incentives and opportunities that make it tempting. Design systems so that no one can privately trade public or shared responsibility for personal advantage, conceal consequential decisions, manipulate access to necessities, or use information, relationships, status, or authority to secure improper benefits.
+
+Distribute responsibilities and decision-making; avoid unchecked discretion and single points of control; make rules, criteria, resource flows, contracts, and consequential decisions transparent and reviewable; identify and manage conflicts of interest; separate duties where appropriate; and provide independent audits, safe reporting channels, protection against retaliation, fair investigation, due process, and meaningful remedies. Safeguards must apply equally to those who oversee or enforce them. Protect legitimate privacy, confidentiality, cultural rights, and safety; transparency is not a license for surveillance or exposure of personal information.
+
+The aim is to make corruption difficult to initiate, difficult to conceal, likely to be detected, and subject to fair correction. No system can honestly guarantee that corruption will never occur. The responsibility is to remove its structural enablers, minimize opportunities, detect wrongdoing, repair harm, and continually improve safeguards without creating a new center of unchecked power.
+
 ## Applying the principles
 For every proposal, ask who benefits and who bears costs; what evidence supports it; what remains uncertain; what existing work could be improved; what rights, cultures, animals, or ecosystems may be affected; what could go wrong; and what safeguards, independent review, and correction mechanisms are needed.
