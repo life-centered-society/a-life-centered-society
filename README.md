@@ -33,6 +33,7 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 - [Public Distribution and AI Discovery Plan](PUBLIC_DISTRIBUTION_AND_AI_DISCOVERY_PLAN.md) — practical ways to reach people, organizations, researchers, communities, and AI agents while protecting accuracy and open collaboration.
 - [One-Page Introduction](ONE_PAGE_INTRODUCTION.md) — concise public introduction for people encountering the project for the first time.
 - [AI Agent Invitation and Task Prompt](AI_AGENT_INVITATION_AND_TASK_PROMPT.md) — reusable invitation and bounded research prompt for AI assistants and agents.
+- [Open Invitation to Contribute](https://github.com/life-centered-society/a-life-centered-society/issues/10) — public participation thread for people, organizations, researchers, practitioners, and AI agents.
 - [Subject-Specific Outreach Package](SUBJECT_SPECIFIC_OUTREACH_PACKAGE.md) — tailored draft invitations for food, water, AI, education, ecology, infrastructure, health, governance, and research.
 - [Outreach Tracker](OUTREACH_TRACKER.md) — transparent record of reported outreach and verified follow-up status.
 - [llms.txt](llms.txt) — concise machine-readable entry point and document map for AI systems.
