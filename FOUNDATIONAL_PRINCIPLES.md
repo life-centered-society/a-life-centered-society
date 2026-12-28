@@ -32,8 +32,10 @@ Distinguish evidence, interpretation, values, proposals, and speculation. Make u
 ## 10. Responsible technology and AI
 Technology should support human agency and the flourishing of life. Design for safety, accessibility, privacy, transparency, accountability, resilience, and meaningful human oversight. AI should assist inquiry, not become an unquestionable authority.
 
-## 11. Democratic participation and accountable power
-People affected by decisions should have meaningful opportunities to understand, influence, challenge, and review them. Prevent undue concentration of political, economic, informational, and technological power. Respect local autonomy while protecting fundamental rights.
+## 11. No consolidated power; everyone affected has a say
+There must never be consolidated power of any kind—political, economic, financial, technological, informational, institutional, or social. No person, group, organization, corporation, government, platform, or AI system should accumulate controlling authority over others or over essential resources and systems. Power, ownership, knowledge, and decision-making should remain distributed, with safeguards against domination, dependency, capture, and coercion.
+
+Everyone affected by a decision must have a meaningful opportunity to have a say, and their rights, interests, circumstances, knowledge, and perspectives must be genuinely considered. Participation must be accessible and possible through different means. Decision-makers should explain how affected people's input was considered and why a proposal proceeds when significant concerns remain. Where people cannot participate directly—including future generations and other living beings—use appropriate independent representation, evidence, and stewardship safeguards. Having a say means meaningful voice and consideration, not an automatic individual veto over every shared decision. Fundamental rights, consent, and protections against serious harm remain binding limits.
 
 ## 12. Improve and repurpose what already exists
 Before proposing replacement, identify existing people, institutions, programs, infrastructure, knowledge, and practices doing valuable work. Connect, repurpose, repair, and improve them where appropriate. Different original motivations do not erase the value of work already being done.
