@@ -30,6 +30,8 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 ## Start here
 
 - [Public Edition Guide and Publication Roadmap](PUBLIC_EDITION_GUIDE.md) — a reader's path through the project, an honest publication audit, and the next steps for producing a coherent public edition.
+- [Public Distribution and AI Discovery Plan](PUBLIC_DISTRIBUTION_AND_AI_DISCOVERY_PLAN.md) — practical ways to reach people, organizations, researchers, communities, and AI agents while protecting accuracy and open collaboration.
+- [llms.txt](llms.txt) — concise machine-readable entry point and document map for AI systems.
 
 - [Foundational principles](FOUNDATIONAL_PRINCIPLES.md)
 - [Master framework and chapter map](MASTER_FRAMEWORK.md)
@@ -37,6 +39,7 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 - [Master Blueprint Part II — Everyday Life and Universal Essentials](MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md) — how universal access, personal freedom, care, learning, community services, and everyday needs should work in practice.
 - [Master Blueprint Part III — The Life-Centered Economy and How Society Provides for Everyone](MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md) — needs-led production, shared distribution, scarcity, voluntary contribution, service reliability, and economic coordination without concentrated power.
 - [Master Blueprint Part IV — Community Organization, Governance, and Shared Decision-Making](MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md) — meaningful participation, limited authority, representation, accountability, anti-corruption, rights, conflict resolution, and cooperation across communities.
+- [Master Blueprint Part V — Education, Knowledge, Science, Research, and Technology](MASTER_BLUEPRINT_PART_V_EDUCATION_KNOWLEDGE_SCIENCE_RESEARCH_TECHNOLOGY.md) — lifelong learning, independent thought, public-interest research, knowledge commons, responsible technology and AI, and safeguards against informational domination.
 - [Project status](PROJECT_STATUS.md)
 - [Open questions](OPEN_QUESTIONS.md)
 - [Contributing](CONTRIBUTING.md)
