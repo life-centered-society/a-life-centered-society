@@ -22,7 +22,8 @@ The project brings together commitments including:
 - Care for animals, biodiversity, ecosystems, and future generations.
 - Independent science, open knowledge, responsible technology, and accountable institutions.
 - Practical improvement of existing systems, recognizing the valuable work already being done.
-- Safeguards against concentrated power, exploitation, exclusion, and preventable harm.
+- No consolidated power of any kind, and meaningful participation and genuine consideration for everyone affected by decisions.
+- Safeguards against domination, exploitation, exclusion, and preventable harm.
 
 A guiding principle runs across every scale:
 
