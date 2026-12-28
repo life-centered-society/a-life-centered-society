@@ -20,7 +20,7 @@ People should be free to form associations, cooperatives, neighborhood groups, c
 
 Communities should be able to identify their priorities and develop solutions without unnecessary interference. Participation should be meaningful and voluntary. People must also be free to disagree, organize independently, leave an organization, or decline activities without losing access to essential necessities or basic rights.
 
-Community participation must not become a condition for receiving food, water, housing, healthcare, education, safety, or other essential support.
+Community participation must not become a condition for receiving food, water, housing, healthcare, education, safety, or other essential support. Reliable access to essentials without employment, wealth, competition, or having to secure a gatekeeper's favor reduces the dependency and desperation that can be exploited through coercion, patronage, favoritism, or bribery. Survival must never be used as leverage over another living being. Communities must still make production, allocation, and oversight transparent and reviewable, protect fair access during scarcity, and prevent those coordinating essential services from capturing or monopolizing them.
 
 ## 2. Local autonomy and subsidiarity
 
