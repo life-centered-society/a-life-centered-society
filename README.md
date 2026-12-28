@@ -39,6 +39,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [Transportation, Mobility, and Freedom of Movement](TRANSPORTATION_MOBILITY_AND_FREEDOM_OF_MOVEMENT.md) — freedom to travel and relocate, accessible mobility, safety, ecological responsibility, resilience, and accountable transportation systems.
 
+## Community organization, local autonomy, and global cooperation
+
+- [Community Organization, Local Autonomy, and Global Cooperation](COMMUNITY_ORGANIZATION_LOCAL_AUTONOMY_AND_GLOBAL_COOPERATION.md) — voluntary community self-organization, mutual aid, local decision-making, cooperation across communities, and accountable global coordination without domination.
+
 ## Communications, information, and the freedom to connect
 
 - [Communications, Information, and the Freedom to Connect](COMMUNICATIONS_INFORMATION_AND_THE_FREEDOM_TO_CONNECT.md) — open communication, reliable information, privacy, accessible connectivity, community networks, and safeguards against manipulation and concentrated control.
