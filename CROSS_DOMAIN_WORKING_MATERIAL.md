@@ -188,21 +188,31 @@ Working questions include:
 - Are animals treated humanely and ecosystems protected in everyday decisions?
 - Do people have more time, safety, autonomy, connection, and opportunity—not merely more material output?
 
-## 11. Cross-cutting safeguards
+## 11. Cross-cutting safeguards and the anti-domination test
+
+Every proposal, institution, service, technology, allocation process, and major decision should be examined before adoption and periodically after implementation. The test applies to the project and its own collaboration practices as well as to society-wide proposals.
+
+**The central question is: Could someone use control over this system to gain power over another person's ability to live well? If so, how will that possibility be prevented, detected, challenged, and remedied?**
 
 Every proposal should be tested against the following:
-1. **Rights:** Does it protect dignity, freedom, privacy, equality, and due process?
-2. **Consent:** Does it avoid coercion and respect legitimate consent and self-determination?
-3. **Life:** What are its effects on people, animals, ecosystems, and future generations?
-4. **Evidence:** What supports it, what is uncertain, and what could falsify the claim?
-5. **Existing work:** Who is already doing useful work, and can their efforts be supported or connected?
-6. **Power:** Who decides, who benefits, who can challenge decisions, and how is capture prevented?
-7. **Resilience:** What happens under failure, scarcity, disaster, conflict, or disruption?
-8. **Fairness:** Who bears costs, risks, and difficult work?
-9. **Privacy:** What information is collected, why, by whom, and for how long?
-10. **Reversibility:** Can a harmful change be corrected or stopped?
-11. **Local variation:** Can communities adapt implementation without violating fundamental rights?
-12. **Learning:** How will outcomes be evaluated independently and improved?
+
+1. **Rights and dignity:** Does it protect fundamental rights, freedom, equality, privacy, safety, and due process?
+2. **Essentials without leverage:** Can people access food, clean water, housing, healthcare, education, energy, sanitation, and other essential support without having to earn it, compete for it, obey a gatekeeper, disclose unnecessary personal information, or secure someone's favor?
+3. **Consent and freedom:** Does it avoid coercion, retaliation, forced labor, and conditions that make nominally voluntary participation unavoidable?
+4. **Affected participation:** Has everyone materially affected been identified and given accessible, meaningful ways to participate? Are their circumstances, knowledge, rights, and concerns genuinely considered, including where direct participation is not possible?
+5. **Distributed power:** Does it avoid monopolies and concentrated control over decisions, ownership, resources, infrastructure, information, expertise, or access? Are there alternatives and ways to leave or challenge an arrangement?
+6. **Corruption resistance:** Does it remove or constrain secrecy, conflicts of interest, dependency, favoritism, opaque allocation, unchecked discretion, gatekeeping, and incentives or opportunities for private gain from shared responsibilities?
+7. **Transparent and fair allocation:** Are eligibility rules, priorities, resource flows, and decisions understandable, consistent, reviewable, and appealable—especially during genuine scarcity?
+8. **Independent accountability:** Can people report concerns safely and obtain impartial review, due process, correction, and remedy? Are oversight bodies and investigators themselves accountable and protected from capture?
+9. **Life and ecological effects:** What are the effects on people, animals, ecosystems, and future generations? Who benefits, who bears risks, and what harms may be displaced elsewhere?
+10. **Evidence and uncertainty:** What supports the proposal, what remains unknown, what evidence could challenge it, and how will claims be verified?
+11. **Existing work and local knowledge:** Who is already doing useful work, and can their efforts, expertise, and infrastructure be supported or connected with proper consent and credit?
+12. **Resilience and continuity:** What happens under failure, scarcity, disaster, conflict, or disruption? Can essential services continue without creating a single point of control?
+13. **Privacy and confidentiality:** Is information collection necessary and proportionate? Are personal, confidential, sacred, and community-controlled knowledge protected?
+14. **Reversibility and repair:** Can a harmful change be challenged, corrected, stopped, or reversed, and can affected people obtain remedy?
+15. **Local variation and learning:** Can communities adapt implementation while protecting fundamental rights, and will outcomes be independently evaluated and improved?
+
+A proposal should not pass merely because it promises good outcomes. It should explain how the safeguards work in practice, identify who is responsible, disclose limitations and unresolved risks, and show how affected people can challenge failures. Transparency must not become mass surveillance; accountability must not create a new unaccountable authority; participation must not become a condition for receiving essentials. No system can guarantee that corruption or abuse will never occur, so safeguards must be tested and improved continuously.
 
 ## 12. Suggested contribution format
 
