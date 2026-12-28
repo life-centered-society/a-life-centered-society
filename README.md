@@ -57,6 +57,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [Learning from the Living World](LEARNING_FROM_THE_LIVING_WORLD.md) — ecological understanding, direct experience, animal welfare, Indigenous and local knowledge, responsible research, equitable access, and stewardship of all life.
 
+## Ethics of living together
+
+- [Ethics of Living Together](ETHICS_OF_LIVING_TOGETHER.md) — dignity, autonomy, consent, care, fairness, honest communication, ethical relationships, accountability, and responsibility toward all life.
+
 ## Healthcare and whole-life care
 
 - [Healthcare and Whole-Life Care](HEALTHCARE_AND_WHOLE_LIFE_CARE.md) — universal access to healthcare, prevention, mental and physical well-being, patient rights, care workers, animal health, and safeguards against domination and corruption.
