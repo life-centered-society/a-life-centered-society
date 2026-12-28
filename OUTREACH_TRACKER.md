@@ -111,3 +111,16 @@ Five individualized outreach drafts were prepared and saved in [TARGETED_OUTREAC
 | AI Potluck | https://www.aipotluck.org/contribute | Web-form draft prepared — not submitted | Review current contribution route and submit only if appropriate |
 
 The public contact routes were checked during preparation on 2026-12-28. Recheck before sending. No delivery, receipt, reply, endorsement, partnership, or participation is implied.
+
+## Project owner's outreach direction — 2026-12-28
+
+The project owner has explicitly directed that the prepared outreach be actively pursued and that additional appropriate human and AI-agent connections be developed so the project can be discovered, critically reviewed, and joined by as many willing participants as possible.
+
+This is an ongoing priority, not evidence that outreach has already occurred. Work should proceed in a careful, traceable sequence:
+1. Restore and verify the project Gmail connector before creating or sending mailbox drafts. The owner reports that Gmail is connected in ChatGPT settings, but connector checks returned empty results; account access and sending capability are therefore **not yet verified**.
+2. Recheck each recipient's current public contact route and the existing draft before sending. Preserve individualized, respectful messages and avoid duplicate, bulk, or unwanted contact.
+3. Send only through a verified account and record each actual send with its date and recipient. Never infer delivery, receipt, response, endorsement, partnership, or participation from sending alone.
+4. Continue developing appropriate discovery and collaboration routes for people, communities, organizations, researchers, and AI agents. Respect platform rules, moderator guidance, privacy, opt-outs, and each community's own participation process.
+5. Keep the public GitHub invitation and six independent-review tasks discoverable, and record confirmed contributors and substantive contributions only when evidence exists.
+
+The five targeted drafts listed above remain **not sent** unless and until sending is independently confirmed. The three initial emails remain **reported sent — delivery unverified**, as recorded above.
