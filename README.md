@@ -14,6 +14,8 @@ This is a developing framework—not a finished ideology or an implementation-re
 
 ## Our guiding principle
 
+> **Harm to none.** Prevent avoidable harm to people, animals, ecosystems, and future generations; reduce unavoidable risks and suffering; respect rights, consent, dignity, and ecological limits; and take responsibility for correcting and repairing harm.
+>
 > **In all aspects of life, from macro to micro, leave it better than you found it.**
 
 Improve or restore where reasonably possible, protect what is already healthy, prevent avoidable harm, and pass on better conditions. Improvements should be evidence-informed, context-sensitive, and must not create new harm or override rights.
@@ -32,6 +34,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 
 - [Food, Water, and the Foundations of Life](FOOD_WATER_AND_FOUNDATIONS_OF_LIFE.md) — food security, community growing, safe water, sanitation, ecological responsibility, resilience, and fair access.
+
+## Transportation, mobility, and freedom of movement
+
+- [Transportation, Mobility, and Freedom of Movement](TRANSPORTATION_MOBILITY_AND_FREEDOM_OF_MOVEMENT.md) — freedom to travel and relocate, accessible mobility, safety, ecological responsibility, resilience, and accountable transportation systems.
 
 ## Science, research, technology, and AI
 
