@@ -1,0 +1,154 @@
+# First-Wave Collaboration Targets and Outreach Plan
+
+**Project contact:** a_life_centered_society@yahoo.com  
+**Repository:** https://github.com/life-centered-society/a-life-centered-society  
+**Prepared:** 2026-12-28
+
+## Purpose and boundaries
+
+This is a research-based shortlist of organizations and networks whose publicly described work overlaps with parts of A Life-Centered Society. Inclusion means only that a potential subject-matter connection was identified from public information. It does **not** mean an organization has been contacted, has endorsed the project, or has agreed to collaborate.
+
+The first request should be modest: ask whether they would be willing to point us to relevant work, identify a suitable public forum, or review one narrowly defined question. Do not ask an organization to endorse the whole framework.
+
+Do not send bulk messages. Personalize every approach, use the organization's stated joining or contact route, respect opt-outs, and log only public organizational contact details and the date/status of outreach. Do not publish private correspondence or personal contact details without permission.
+
+## Priority A — strongest practical starting points
+
+### 1. Regeneration International — regenerative food, farming, and land stewardship
+- **Why it is relevant:** Its partner network explicitly brings together organizations, educational institutions, research organizations, businesses, and community groups working on regenerative food systems, soil health, land stewardship, and ecological resilience.
+- **Best first step:** Review its partner criteria and consider whether the project qualifies as an aligned initiative. Ask how to learn from partner organizations' practical experience; do not imply eligibility or acceptance.
+- **Public route:** https://regenerationinternational.org/join-us
+- **Published contact:** partners@regenerationinternational.org
+- **Suggested bounded request:** Which community-led food and land-stewardship approaches have the strongest documented results, and what common implementation failures should we understand?
+
+### 2. Alliance for Global Water Adaptation (AGWA) — water and climate resilience
+- **Why it is relevant:** AGWA describes itself as a member-driven global network spanning disciplines and sectors, with members collaborating on water-resource resilience, methods, technical assistance, and knowledge exchange.
+- **Best first step:** Explore the membership route and ask where an independent framework review or knowledge-sharing contribution would be useful.
+- **Public route:** https://www.alliance4water.org/join-us
+- **Published contact:** gmkeane@alliance4water.org
+- **Suggested bounded request:** What principles and practical safeguards are most important for equitable, climate-resilient water governance?
+
+### 3. UNDP INVOLVE Communities — food systems, land use, restoration, and biodiversity
+- **Why it is relevant:** UNDP describes this platform as connecting communities of practice and practitioners working across biodiversity, land use, climate, forests, resilient ecosystems, and food systems.
+- **Best first step:** Ask whether there is an appropriate public community or participation pathway for an independent project seeking to learn from existing initiatives.
+- **Public route:** https://www.undp.org/foodsystems/involve-communities
+- **Published contact:** involve.communities@undp.org
+- **Suggested bounded request:** Which existing community-led programs and implementation lessons should inform a framework connecting human well-being with ecological health?
+
+### 4. Public AI Network — public-interest AI
+- **Why it is relevant:** The network describes itself as a coalition of researchers, practitioners, policymakers, and organizations advancing public AI; its contribution page invites people to contribute through its public channels.
+- **Best first step:** Read the contribution instructions and use the network's stated public participation route rather than assuming an institutional partnership.
+- **Public route:** https://publicai.network/contributing/
+- **Published contact:** hello@publicai.network
+- **Suggested bounded request:** Would the network welcome a critical review of the project's AI principles and a discussion of how AI agents can contribute transparently without becoming decision-makers?
+
+### 5. Open Forum for AI (OFAI) — human-centered, transparent, open AI
+- **Why it is relevant:** OFAI describes a collaborative initiative spanning academia, nonprofits, civil society, open tools, infrastructure, policy, and knowledge-sharing.
+- **Best first step:** Send a concise inquiry asking whether a bounded review or referral to relevant research/community resources would be appropriate.
+- **Public route:** https://www.openforumai.org/about
+- **Published contact:** info@openforumai.org
+- **Suggested bounded request:** What practical governance and technical safeguards best preserve human agency, transparency, and accountability in AI-assisted public-interest work?
+
+## Priority B — valuable networks and research communities
+
+### 6. The AI Alliance — open and responsible AI
+- **Why it is relevant:** Its public GitHub organization describes a global network advancing open, safe, and responsible AI through open innovation and collaboration.
+- **Best first step:** Explore its open-source projects and contribution pathways; identify one concrete repository or community channel that fits the project rather than sending a generic partnership request.
+- **Public route:** https://github.com/the-ai-alliance
+- **Published contact:** contact@the-ai-alliance (listed on its GitHub organization profile; verify on the current official site before use).
+- **Suggested bounded request:** Is there an appropriate open-source community or working group for sharing a structured, critical research task on AI supporting public-interest and ecological goals?
+
+### 7. Earth Science Information Partners (ESIP) — open environmental science and data collaboration
+- **Why it is relevant:** ESIP says people can participate in collaboration areas without belonging to a partner organization and welcomes people using Earth science data to address challenges.
+- **Best first step:** Explore its collaboration areas and attend an open activity or meeting before requesting a partnership.
+- **Public route:** https://www.esipfed.org/
+- **Published participation route:** Join a Collaboration Area, attend a meeting, or join its community channels via the website.
+- **Suggested bounded request:** Which open environmental data resources, standards, or collaboration areas could help evaluate ecological and community resilience proposals?
+
+### 8. Planetary Health Alliance — planetary health research, education, and practice
+- **Why it is relevant:** It describes regional hubs and an online community connecting members around planetary health research, education, policy, and outreach.
+- **Best first step:** Review membership and online community eligibility and identify a relevant interest group.
+- **Public route:** https://planetaryhealthalliance.org/
+- **Suggested bounded request:** Which evidence-based approaches best connect human health, ecosystem integrity, education, and local action?
+
+### 9. Global Landscapes Forum / GLFx — community-led landscape restoration
+- **Why it is relevant:** GLFx connects locally rooted organizations working on landscape restoration, knowledge exchange, partnerships, and local action.
+- **Best first step:** Identify a relevant local chapter or public event and learn from its work before asking for collaboration.
+- **Public route:** https://www.globallandscapesforum.org/about-glfx/what-we-do/
+- **Suggested bounded request:** What enables locally led restoration networks to share knowledge and scale support without displacing local leadership?
+
+### 10. Agroecology TPP — agroecology research and practice
+- **Why it is relevant:** It describes membership and communities where participants can co-create science, share experience, and connect researchers and practitioners.
+- **Best first step:** Read the membership charter and identify whether a forum or community pathway fits.
+- **Public route:** https://www.agroecologytpp.org/
+- **Suggested bounded request:** Which agroecological practices and community food-system models have strong evidence, and what conditions are necessary for them to work?
+
+## Recommended outreach sequence
+
+1. Start with three highly relevant, non-overlapping themes: Regeneration International (food/land), AGWA (water), and Public AI Network (AI).
+2. Personalize each message using the organization's own mission and one specific question above.
+3. Ask for one small action: a pointer to existing work, a public community channel, or a short review of a defined section.
+4. Wait for a response before sending a follow-up. Respect non-response.
+5. Record the date, public route used, and status in a simple outreach log. Do not infer support from silence or from an automated acknowledgement.
+6. Expand to the other targets only after the first messages have been reviewed for relevance and tone.
+
+## Email template — subject-matter organization
+
+**Subject:** Request for guidance on existing work in [specific field]
+
+Hello,
+
+I’m writing to introduce A Life-Centered Society, an open and evolving framework exploring how human systems can better support human well-being and the health of the living world.
+
+We are deliberately trying to learn from and connect valuable work already being done, rather than assume that new structures need to replace existing efforts. Your work on [specific topic] appears relevant to one part of this effort.
+
+Would you be willing to point us toward a few particularly useful resources, documented examples, or public communities we should learn from? We would also welcome a critical correction if our framing misses something important.
+
+The project is public here:
+https://github.com/life-centered-society/a-life-centered-society
+
+Project contact:
+a_life_centered_society@yahoo.com
+
+There is no expectation of endorsement or commitment. We would be grateful simply for guidance toward the best existing knowledge and practice.
+
+Thank you for the work you do.
+
+## Email template — AI research network
+
+**Subject:** Invitation to critically review an open public-interest AI research framework
+
+Hello,
+
+A Life-Centered Society is an open, evolving framework examining how human systems, technology, and cooperation can support the flourishing of all life.
+
+We are inviting AI researchers and practitioners to critically examine a bounded part of the work: the role of AI as a transparent assistant to human inquiry and decision-making, with safeguards for human agency, privacy, evidence quality, accountability, and ecological and social impacts.
+
+We are not seeking endorsement. We would value a pointer to relevant research, an appropriate public community, or a critical review identifying weaknesses and missing safeguards.
+
+Project repository:
+https://github.com/life-centered-society/a-life-centered-society
+
+Project contact:
+a_life_centered_society@yahoo.com
+
+Thank you for considering the request.
+
+## Outreach tracking template
+
+| Organization | Date contacted | Route | Status | Next action |
+|---|---|---|---|---|
+| Regeneration International | Not yet sent | Public partner route / email | Not contacted | Review eligibility; personalize |
+| AGWA | Not yet sent | Membership route / email | Not contacted | Review membership; personalize |
+| UNDP INVOLVE | Not yet sent | Public program contact | Not contacted | Ask about appropriate participation route |
+| Public AI Network | Not yet sent | Contribution page / email | Not contacted | Review contribution instructions |
+| Open Forum for AI | Not yet sent | Public contact email | Not contacted | Send bounded inquiry |
+| AI Alliance | Not yet sent | GitHub / official contact | Not contacted | Identify relevant open-source channel |
+| ESIP | Not yet sent | Collaboration areas / events | Not contacted | Explore public participation |
+| Planetary Health Alliance | Not yet sent | Membership / online community | Not contacted | Check community access |
+| Global Landscapes Forum / GLFx | Not yet sent | Chapter / event route | Not contacted | Identify relevant chapter |
+| Agroecology TPP | Not yet sent | Membership / community route | Not contacted | Review charter and participation route |
+
+## Verification note
+
+Public descriptions and contact routes were checked on 2026-12-28. Contact details and participation requirements can change; verify the official page immediately before sending. The presence of a public contact address or membership form is not evidence that an organization will accept this project as a partner.
