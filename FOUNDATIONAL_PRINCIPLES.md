@@ -1,0 +1,50 @@
+# Foundational Principles
+
+These principles are the ethical and conceptual foundation of A Life-Centered Society. They guide inquiry and proposals; they do not substitute for evidence, detailed design, or public deliberation.
+
+## 1. Life and well-being are the purpose
+Human systems should be evaluated by how well they support the flourishing of people and the wider living world. Economic output, institutional survival, technological advancement, and administrative convenience are means—not ultimate ends.
+
+## 2. Dignity, rights, and freedom
+Every person has inherent dignity and should enjoy equal rights, meaningful freedom, and protection from coercion, discrimination, exploitation, and arbitrary power. Freedom must be considered alongside its effects on other people, animals, communities, and ecosystems.
+
+## 3. Essentials and security
+People should have reliable access to the conditions necessary for a dignified life. Access to essential needs should not be made conditional on employment or submission to arbitrary authority. Practical systems must still address capacity, scarcity, quality, and fair allocation transparently.
+
+## 4. Freedom of movement and residence
+People should be free to explore, move, settle, and live in diverse ways, subject to fair, proportionate safeguards against preventable harm and ecological unsustainability. Protect against unjust displacement, discrimination, and monopolization of land and resources. Respect Indigenous sovereignty, rights, treaties, and consent.
+
+## 5. Learning is a lifelong freedom
+Learning is a lifelong freedom, not a privilege reserved for a few. Protect open access to knowledge, independent inquiry, freedom to question and disagree, and opportunities to learn through experience, relationships, nature, creativity, work, and community life.
+
+## 6. Shared responsibility without coercion
+Recognize essential paid and unpaid contributions, including care and community work, without exploiting goodwill or making survival dependent on compulsory labor. Improve conditions, distribute responsibilities fairly, and remove unnecessary work before imposing burdens.
+
+## 7. An economy that serves life
+Economic arrangements should support well-being, freedom, fairness, resilience, and ecological health. Markets, public institutions, cooperatives, enterprises, and commons can all have useful roles. No single ownership model or metric should be treated as universally sufficient.
+
+## 8. Care for the living world
+Humanity is part of, not separate from, the living world. Protect animal welfare, biodiversity, ecological processes, water, soil, forests, oceans, and the conditions on which present and future life depend. Restoration should be guided by ecological knowledge and local context.
+
+## 9. Knowledge, science, and truth
+Distinguish evidence, interpretation, values, proposals, and speculation. Make uncertainty visible. Welcome independent research, replication, criticism, and correction. Do not present untested proposals as proven solutions or give unsupported claims the status of established evidence.
+
+## 10. Responsible technology and AI
+Technology should support human agency and the flourishing of life. Design for safety, accessibility, privacy, transparency, accountability, resilience, and meaningful human oversight. AI should assist inquiry, not become an unquestionable authority.
+
+## 11. Democratic participation and accountable power
+People affected by decisions should have meaningful opportunities to understand, influence, challenge, and review them. Prevent undue concentration of political, economic, informational, and technological power. Respect local autonomy while protecting fundamental rights.
+
+## 12. Improve and repurpose what already exists
+Before proposing replacement, identify existing people, institutions, programs, infrastructure, knowledge, and practices doing valuable work. Connect, repurpose, repair, and improve them where appropriate. Different original motivations do not erase the value of work already being done.
+
+## 13. Continuous improvement
+> **In all aspects of life, from macro to micro, leave it better than you found it.**
+
+Improve or restore where reasonably possible, protect what is already healthy, prevent avoidable harm, and pass on better conditions. Assess unintended consequences and do not pursue an apparent improvement that creates greater harm or violates rights.
+
+## 14. Pluralism, humility, and openness
+This framework must remain open to disagreement, cultural difference, new evidence, and revision. It must not become an untouchable doctrine or a vehicle for ideological, institutional, commercial, or personal control.
+
+## Applying the principles
+For every proposal, ask who benefits and who bears costs; what evidence supports it; what remains uncertain; what existing work could be improved; what rights, cultures, animals, or ecosystems may be affected; what could go wrong; and what safeguards, independent review, and correction mechanisms are needed.
