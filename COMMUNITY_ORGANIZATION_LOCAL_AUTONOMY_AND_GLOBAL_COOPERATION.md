@@ -4,7 +4,11 @@
 
 A life-centered society depends on people being able to shape the communities and shared systems that affect their lives. Communities should have room to organize in ways that reflect their needs, cultures, environments, knowledge, and freely chosen priorities. They should also be able to cooperate with other communities when challenges, resources, or responsibilities extend beyond local boundaries.
 
-The aim is neither isolated communities nor a centralized authority directing everyone. It is capable local self-organization, voluntary cooperation, and accountable coordination across wider regions and the world.
+The aim is neither isolated communities nor a centralized authority directing everyone. It is capable local self-organization, voluntary cooperation, and distributed coordination across wider regions and the world.
+
+**There must never be consolidated power of any kind.** This applies to political, economic, financial, technological, informational, institutional, and social power. No person or group should be able to dominate others by accumulating control over decisions, resources, infrastructure, knowledge, or essential services.
+
+**Everyone affected has a say, and everyone affected must be considered.** Their perspectives, circumstances, rights, and interests must receive genuine consideration—not merely symbolic consultation. Where direct participation is not possible, appropriate independent representation and evidence-based safeguards are required.
 
 **Coordination is necessary; domination is not.**
 
@@ -34,9 +38,9 @@ Some responsibilities cannot be handled locally alone. Watersheds, ecosystems, t
 
 ## 3. Open and inclusive community participation
 
-People affected by decisions should have genuine opportunities to understand, influence, and challenge them.
+Every person and community affected by a decision must have a meaningful opportunity to understand it, express views, contribute relevant knowledge, raise objections, and challenge the outcome. Decision-makers must genuinely consider those views and explain how significant concerns influenced the decision or why they were not adopted. Consultation after the important choices have already been made is not meaningful participation.
 
-Use accessible meetings, clear public information, multiple ways to participate, translation where needed, and reasonable accommodations for disability, caregiving, work schedules, distance, and different communication needs.
+Use accessible meetings, clear public information, multiple ways to participate, translation where needed, and reasonable accommodations for disability, caregiving, work schedules, distance, and different communication needs. Identify affected groups proactively rather than expecting everyone to discover a process and attend.
 
 Do not assume that a public meeting represents everyone. Make deliberate efforts to hear from people who are often excluded, including children and young people in age-appropriate ways, older adults, disabled people, newcomers, rural residents, and people with limited time or resources.
 
@@ -95,7 +99,7 @@ Communities should retain the ability to question, renegotiate, or leave volunta
 
 Some challenges require global cooperation: climate change, biodiversity loss, ocean health, pandemics, pollution, scientific discovery, humanitarian emergencies, and risks associated with technologies that cross borders.
 
-Global cooperation should coordinate shared responsibilities and support communities without creating a world authority with unchecked power over local life.
+Global cooperation must not create consolidated power at a global level or transfer control to a permanent central authority. Coordination should be distributed, limited in scope, transparent, reviewable, and answerable to all affected communities and people. No global body, network, or coalition should gain unchecked control over essential resources, information, infrastructure, or local decisions.
 
 Possible approaches include:
 - Networks of communities and independent institutions.
@@ -107,7 +111,7 @@ Possible approaches include:
 - Shared scientific knowledge and open standards.
 - Clear limits on authority and transparent dispute processes.
 
-Representation must not become permanent elite control. No institution should be able to quietly expand its mandate, suppress criticism, or make itself unaccountable.
+Representation must not become permanent elite control. No institution should be able to quietly expand its mandate, suppress criticism, or make itself unaccountable. Rotating delegates and technical coordinators should have narrow, published mandates, remain answerable to those they represent, disclose conflicts, and be removable or replaceable through fair processes. Coordination should not create a new center of power.
 
 ## 8. Decision-making, disagreement, and minority rights
 
@@ -119,12 +123,17 @@ Voting can help resolve some questions, but majority preference cannot erase fun
 
 Provide fair ways to challenge decisions, correct errors, resolve conflicts, and seek independent review.
 
-## 9. Transparency, accountability, and prevention of concentrated power
+## 9. No consolidated power and safeguards against domination
+
+The prohibition on consolidated power is absolute and applies at every scale. It is not enough to prevent only 'undue' concentration: no institution, company, organization, network, leadership group, or individual should be allowed to accumulate controlling power over a community or system. Avoid arrangements that create a single point of control over essential resources, services, infrastructure, information, or decisions.
 
 Community organizations and coordinating institutions can also make mistakes or become abusive. Good intentions are not a substitute for safeguards.
 
 Important safeguards include:
+- Distributing decision-making, ownership, information, and operational capacity so no single center can dominate.
 - Clear, publicly available responsibilities and decision rules.
+- Meaningful participation by everyone affected, with accessible ways to contribute before decisions are settled.
+- A public record of significant concerns raised and how they were considered, while protecting personal privacy and safety.
 - Open budgets, contracts, resource allocations, and meeting records, subject to legitimate privacy and safety limits.
 - Conflict-of-interest disclosures.
 - Independent audits and review.
@@ -196,15 +205,16 @@ Publish methods and limitations. Invite criticism and independent evaluation. Do
 Before establishing or changing a community organization or cooperation agreement, ask:
 
 1. Is participation genuinely voluntary and accessible?
-2. Are the people affected meaningfully involved?
-3. Does the arrangement respect rights, cultural authority, and Indigenous sovereignty?
-4. Are responsibilities and decision-making powers clearly limited?
-5. Can people question decisions, report harm, and obtain independent review?
-6. Are resources and burdens shared fairly without coercion?
-7. Does the arrangement prevent concentrated power and conflicts of interest?
-8. Are privacy and personal autonomy protected?
-9. Can the arrangement cooperate with others without dominating them?
-10. Does it prevent avoidable harm and leave people and places better than before?
+2. Has everyone affected been identified and given a meaningful way to have a say?
+3. Have their perspectives, circumstances, rights, and interests been genuinely considered, with significant concerns answered?
+4. Does the arrangement respect cultural authority and Indigenous sovereignty?
+5. Does it prevent consolidated power of every kind, including control of resources, information, infrastructure, and decisions?
+6. Are responsibilities and decision-making powers distributed, transparent, and limited?
+7. Can people question decisions, report harm, and obtain independent review?
+8. Are resources and burdens shared fairly without coercion?
+9. Are privacy and personal autonomy protected?
+10. Can the arrangement cooperate with others without dominating them?
+11. Does it prevent avoidable harm and leave people and places better than before?
 
 ## 16. Open questions for collaborative development
 
@@ -221,6 +231,8 @@ Further work is needed on:
 ## Closing commitment
 
 People should be able to organize together, shape their communities, share what they can, and cooperate across boundaries—without surrendering their freedom or dignity to centralized control.
+
+**Never consolidate power. Everyone affected has a say, and everyone affected must be considered.**
 
 **Coordination is necessary; domination is not.**
 
