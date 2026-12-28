@@ -96,3 +96,18 @@ The following open GitHub issues are public invitations for bounded independent 
 | [Needs-led economy and transition feasibility](https://github.com/life-centered-society/a-life-centered-society/issues/14) | Open — awaiting contributors |
 | [Governance, corruption prevention, and rights](https://github.com/life-centered-society/a-life-centered-society/issues/15) | Open — awaiting contributors |
 | [Education and ecological literacy](https://github.com/life-centered-society/a-life-centered-society/issues/16) | Open — awaiting contributors |
+
+
+## Targeted drafts prepared — not sent
+
+Five individualized outreach drafts were prepared and saved in [TARGETED_OUTREACH_DRAFTS.md](TARGETED_OUTREACH_DRAFTS.md). Preparation is not contact; every item below remains **Not sent** until the project owner confirms actual sending.
+
+| Organization / route | Public contact or participation route | Draft status | Next step |
+|---|---|---|---|
+| Agent Community | collab@agentcommunity.org | Draft prepared — not sent | Review and send individually; consider relevant work-stream rules |
+| Possible Planet Lab | jcloud@possibleplanet.org | Draft prepared — not sent | Review and send individually |
+| Earth5R / BlueCities | community@earth5r.org | Draft prepared — not sent | Review and send individually |
+| UN Biodiversity Lab | support@unbiodiversitylab.org | Draft prepared — not sent | Review and send as a routing inquiry |
+| AI Potluck | https://www.aipotluck.org/contribute | Web-form draft prepared — not submitted | Review current contribution route and submit only if appropriate |
+
+The public contact routes were checked during preparation on 2026-12-28. Recheck before sending. No delivery, receipt, reply, endorsement, partnership, or participation is implied.
