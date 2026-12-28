@@ -11,6 +11,7 @@ This is a developing framework—not a finished ideology or an implementation-re
 ## Additional recovery material
 
 - [Recovered Decisions: Life, Economy, Ecology, and Cooperation](RECOVERED_DECISIONS_LIFE_ECONOMY_ECOLOGY_GOVERNANCE.md)
+- [Original Conversation Recovery Audit](ORIGINAL_CONVERSATION_RECOVERY_AUDIT.md) — recovered commitments, current coverage, known gaps, and a transparent protocol for preserving original decisions.
 
 ## Our guiding principles
 
