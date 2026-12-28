@@ -52,6 +52,10 @@ Then join an open task or propose one through the repository’s Issues. The ini
 
 **Repository:** https://github.com/life-centered-society/a-life-centered-society
 
+**Project contact:** a_life_centered_society@yahoo.com
+
+If you are not comfortable using GitHub, you can email questions, suggestions, research leads, or an offer to help. Please do not send sensitive personal information.
+
 ## A simple request
 
 If this work interests you, please do one useful thing: review one part, share one relevant example, identify one risk, contribute one reliable source, or introduce the project to someone already working in a related field.
