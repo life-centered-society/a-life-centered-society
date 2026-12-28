@@ -153,3 +153,15 @@ Contributors should distinguish:
 3. New proposals requiring discussion.
 4. Evidence about what works in practice.
 5. Questions that remain unresolved.
+
+
+## 12. Society of Open Learning — unresolved title and version discrepancy
+
+Additional prior-conversation retrieval surfaced two incompatible records for the middle parts of the Society of Open Learning:
+
+- One record identifies Part IV as **“A Culture of Shared Knowledge and Discovery”**, while stating that its full draft was not located.
+- Another earlier master-inventory record lists Part IV as **“Learning Without Geographic Boundaries,”** Part V as **“A Culture of Shared Knowledge and Discovery,”** Part VI as **“The Human Knowledge Commons,”** Part VII as **“Learning From and With the Living World,”** Part VIII as **“The Ethics of Living Together,”** and Part IX as **“Ecological Stewardship and Restoration of Life.”**
+
+The available retrieval does not establish which numbering/title sequence is the final approved original. These records must remain side by side until original drafts or fuller conversation text can resolve the discrepancy. Do not silently renumber, merge, or invent the missing Parts IV–IX.
+
+The extended blueprint also has multiple versions with differing section titles and chapter numbering. Those should likewise remain separately documented until reconciled from original material.
