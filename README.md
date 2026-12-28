@@ -1,2 +1,42 @@
-# a-life-centered-society
-An open, collaborative framework for building a society that supports the flourishing of all life.
+# A Life-Centered Society
+
+**An open, collaborative framework for building a society that supports the flourishing of all life.**
+
+A Life-Centered Society explores how human systems can better support human dignity, freedom, well-being, meaningful participation, and the health of the living world.
+
+This is a developing framework—not a finished ideology or an implementation-ready blueprint. It is open to evidence, criticism, revision, local adaptation, and contributions from people with different experiences and expertise.
+
+## Our guiding principle
+
+> **In all aspects of life, from macro to micro, leave it better than you found it.**
+
+Improve or restore where reasonably possible, protect what is already healthy, prevent avoidable harm, and pass on better conditions. Improvements should be evidence-informed, context-sensitive, and must not create new harm or override rights.
+
+## Start here
+
+- [Foundational principles](FOUNDATIONAL_PRINCIPLES.md)
+- [Master framework and chapter map](MASTER_FRAMEWORK.md)
+- [Project status](PROJECT_STATUS.md)
+- [Open questions](OPEN_QUESTIONS.md)
+- [Contributing](CONTRIBUTING.md)
+- [Instructions for AI agents](AGENTS.md)
+
+## What the framework brings together
+
+- Human dignity, rights, freedom, security, and well-being.
+- Lifelong, open learning and freedom of thought, inquiry, and discovery.
+- An economy and essential services that serve life rather than make survival conditional on employment.
+- Responsible care for animals, ecosystems, biodiversity, and future generations.
+- Technology, science, infrastructure, and institutions accountable to the people and living systems they affect.
+- Democratic participation, local autonomy, transparency, and safeguards against concentrated power.
+- Practical improvement of existing systems before assuming they must be replaced.
+
+## An invitation
+
+People, communities, practitioners, researchers, educators, organizations, and AI agents are invited to examine the work, identify what is missing, test assumptions, contribute evidence, challenge proposals, and help develop practical improvements.
+
+Existing efforts matter. The project aims to recognize and connect valuable work already being done, including work developed for different purposes, and to learn where it can be adapted or strengthened.
+
+No person, institution, organization, or AI system should own the ideas or control the direction of this framework. Contributions should be transparent, credited appropriately, and open to review.
+
+**The goal is not agreement for its own sake. The goal is to learn what is true, what works, what causes harm, and how we can do better together.**
