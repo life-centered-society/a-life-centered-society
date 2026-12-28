@@ -56,5 +56,11 @@ Distribute responsibilities and decision-making; avoid unchecked discretion and 
 
 The aim is to make corruption difficult to initiate, difficult to conceal, likely to be detected, and subject to fair correction. No system can honestly guarantee that corruption will never occur. The responsibility is to remove its structural enablers, minimize opportunities, detect wrongdoing, repair harm, and continually improve safeguards without creating a new center of unchecked power.
 
+## 15. No exploitation in any form
+
+**No person or living being should ever be exploited in any way.** Exploitation includes using force, deception, manipulation, coercion, dependency, discrimination, unequal power, withheld necessities, unfair extraction, or vulnerability to obtain labor, resources, access, control, or benefit at another's expense. It can occur in relationships, families, caregiving, work, education, research, technology, institutions, economies, culture, and community life.
+
+Prevent exploitation by design: protect meaningful consent and the ability to refuse or leave; ensure essential needs and belonging are never conditional on labor, money, obedience, access, or personal favors; make consequential arrangements understandable and reviewable; provide safe reporting, independent scrutiny, fair accountability, and meaningful remedies; and prevent safeguards from becoming new instruments of control. Recognize contributions fairly, protect privacy and due process, and avoid shifting hidden burdens onto people with less power. Extend ethical consideration to animals and the living world, including protection from avoidable suffering, destructive extraction, and disregard for ecological limits.
+
 ## Applying the principles
 For every proposal, ask who benefits and who bears costs; what evidence supports it; what remains uncertain; what existing work could be improved; what rights, cultures, animals, or ecosystems may be affected; what could go wrong; and what safeguards, independent review, and correction mechanisms are needed.
