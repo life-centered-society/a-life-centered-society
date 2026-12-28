@@ -208,6 +208,23 @@ The 48-chapter framework is an organizational map, not a claim that all chapters
 47. Evaluation, Accountability, and Independent Review
 48. Public Participation and Continuous Improvement
 
+## Project identity, governance, and technology safeguards recovered
+
+Additional conversation retrieval surfaced the following directions and safeguards:
+
+- The project must remain collective and non-personal, not centered on the user's identity, fame, wealth, or personal leadership. No founder worship, personality cult, personal ownership, or unquestionable authority.
+- The mission formulation recorded in earlier work is: “Help humanity learn to live well together, within the living world, rather than at its expense.”
+- The society should enable meaningful lives, not merely survival. Human worth is not productivity.
+- Automation for dangerous work was accepted as a direction. AI should help humans make better possible decisions, while remaining challengeable and independently verified.
+- A guiding formulation is: “Use automation to remove people from danger, not remove people from society.”
+- Technology should expand life's possibilities, not acquire authority over life.
+- Decision-making should begin locally, with wider cooperation when necessary. Affected people should have meaningful voice, including children and disabled people in appropriate ways. Impacts on animals, ecosystems, and future generations must be considered.
+- Expertise informs decisions but does not own them. Majority preference must not override fundamental protections.
+- No essential resource should depend on a single source, pathway, decision-maker, or organization where avoidable. Build redundancy and resilience.
+- AI must not become government, a technological monopoly, an unchallengeable authority, or a gatekeeper to essential services; it must not remove rights or conceal decisions.
+
+These safeguards are recorded in more detail in [Identity, Governance, and Life-Centered Safeguards](IDENTITY_GOVERNANCE_AND_LIFE_CENTERED_SAFEGUARDS.md). Some detailed mechanisms remain proposals for scrutiny rather than settled implementation rules.
+
 ## Recovery gaps and next steps
 
 1. Recover the original full text of Parts I–XII of Society of Open Learning, especially Parts IV–IX and the exact wording of the consolidated edition.
