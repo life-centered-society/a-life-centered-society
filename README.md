@@ -28,6 +28,8 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 - [Instructions for AI agents](AGENTS.md)
 
 ## Food, water, and ecological foundations
+- [Energy, Essential Infrastructure, and Community Resilience](ENERGY_INFRASTRUCTURE_AND_COMMUNITY_RESILIENCE.md) — universal access, responsible energy, connected grids, transport, communications, repair, accountability, and emergency continuity.
+
 
 - [Food, Water, and the Foundations of Life](FOOD_WATER_AND_FOUNDATIONS_OF_LIFE.md) — food security, community growing, safe water, sanitation, ecological responsibility, resilience, and fair access.
 
