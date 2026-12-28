@@ -41,6 +41,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [A Living, Interconnected Network of Knowledge](A_LIVING_INTERCONNECTED_NETWORK_OF_KNOWLEDGE.md) — connects existing learning institutions, community resources, independent contributors, and digital and physical collections through voluntary cooperation, equitable access, local autonomy, and safeguards against capture.
 
+## Shared knowledge and the freedom to contribute
+
+- [Shared Knowledge and the Freedom to Contribute](SHARED_KNOWLEDGE_AND_THE_FREEDOM_TO_CONTRIBUTE.md) — open and voluntary contribution, fair recognition and compensation, responsible knowledge commons, cultural rights, evidence and correction, privacy, and safeguards against exploitation and capture.
+
 ## Geographic freedom and access to learning
 
 - [Geographic Freedom and Access to Learning](GEOGRAPHIC_FREEDOM_AND_ACCESS_TO_LEARNING.md) — equitable access across distance and circumstance, mobile and digital/offline learning, local autonomy, regional cooperation, and safeguards against exclusion and domination.
