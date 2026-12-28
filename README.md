@@ -94,6 +94,8 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 - [A Practical Community Operating Model](PRACTICAL_COMMUNITY_OPERATING_MODEL.md)
 - [Fair Disagreement, Shared Decisions, and the Prevention of Harm](FAIR_DISAGREEMENT_SHARED_DECISIONS_AND_HARM_PREVENTION.md) — a framework for hearing and considering affected perspectives, protecting rights and dissent, resolving disagreements fairly, and preventing, minimizing, and repairing harm. — proposed day-to-day arrangements for identifying needs, coordinating voluntary contributions, maintaining shared services, making accountable decisions, resolving problems, and cooperating across communities without concentrated power. — voluntary community self-organization, mutual aid, local decision-making, cooperation across communities, and accountable global coordination without domination.
 
+- [Justice, Accountability, and Repairing Harm](JUSTICE_ACCOUNTABILITY_AND_REPAIRING_HARM.md) — a framework for protecting people and other living beings, establishing facts fairly, holding individuals and institutions accountable, providing meaningful remedies, and preventing repeated harm without revenge or unchecked power.
+
 ## Communications, information, and the freedom to connect
 
 - [Communications, Information, and the Freedom to Connect](COMMUNICATIONS_INFORMATION_AND_THE_FREEDOM_TO_CONNECT.md) — open communication, reliable information, privacy, accessible connectivity, community networks, and safeguards against manipulation and concentrated control.
