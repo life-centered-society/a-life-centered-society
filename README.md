@@ -24,6 +24,7 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 ## Cross-domain working material
 
 - [Cross-domain working material](CROSS_DOMAIN_WORKING_MATERIAL.md) — working development requirements, safeguards, and open questions across relationships, animal welfare, food, infrastructure, justice, freedom, research, technology, community cooperation, and everyday life.
+- [Development Programs and Public Collaboration Plan](DEVELOPMENT_PROGRAMS_AND_PUBLIC_COLLABORATION_PLAN.md) — five connected programs for living systems, human flourishing, shared systems, knowledge and cooperation, and practical transition, with safeguards and public contribution standards.
 
 ## What the framework brings together
 
