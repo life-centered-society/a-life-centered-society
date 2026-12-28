@@ -96,6 +96,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [Justice, Accountability, and Repairing Harm](JUSTICE_ACCOUNTABILITY_AND_REPAIRING_HARM.md) — a framework for protecting people and other living beings, establishing facts fairly, holding individuals and institutions accountable, providing meaningful remedies, and preventing repeated harm without revenge or unchecked power.
 
+## Research, testing, and practical implementation
+
+- [Research, Testing, and Practical Implementation in a Life-Centered Society](RESEARCH_TESTING_AND_PRACTICAL_IMPLEMENTATION.md) — standards for evidence, lived experience, independent review, ethical research, safe pilots, transparent findings, accountable implementation, and continual learning.
+
 ## Practical transition to a Life-Centered Society
 
 - [A Practical Transition to a Life-Centered Society](PRACTICAL_TRANSITION_TO_A_LIFE_CENTERED_SOCIETY.md) — a staged, rights-respecting approach that protects essential access, builds on existing systems, repurposes and repairs useful assets, reuses and recycles materials, tests improvements, and prevents new concentrations of power.
