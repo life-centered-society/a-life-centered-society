@@ -20,6 +20,8 @@ This is a developing framework—not a finished ideology or an implementation-re
 
 > **Harm to none.** Prevent avoidable harm to people, animals, ecosystems, and future generations; reduce unavoidable risks and suffering; respect rights, consent, dignity, and ecological limits; and take responsibility for correcting and repairing harm.
 >
+> **No exploitation in any form.** No person or living being should be used, controlled, or treated as disposable for another's benefit. Prevent exploitation through meaningful consent, unconditional access to essentials, fair recognition, protection from coercion and dependency abuse, independent accountability, and meaningful remedies.
+>
 > **In all aspects of life, from macro to micro, leave it better than you found it.**
 
 Improve or restore where reasonably possible, protect what is already healthy, prevent avoidable harm, and pass on better conditions. Improvements should be evidence-informed, context-sensitive, and must not create new harm or override rights.
@@ -107,6 +109,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 ## Practical transition to a Life-Centered Society
 
 - [A Practical Transition to a Life-Centered Society](PRACTICAL_TRANSITION_TO_A_LIFE_CENTERED_SOCIETY.md) — a staged, rights-respecting approach that protects essential access, builds on existing systems, repurposes and repairs useful assets, reuses and recycles materials, tests improvements, and prevents new concentrations of power.
+
+## Culture, arts, creativity, and shared human experience
+
+- [Culture, Arts, Creativity, and the Shared Human Experience](CULTURE_ARTS_CREATIVITY_AND_SHARED_HUMAN_EXPERIENCE.md) — practical support for cultural expression, creative freedom, heritage, fair recognition, accessible participation, responsible technology, and protection from exploitation and cultural extraction.
 
 ## Human relationships, family, community, and everyday life
 
