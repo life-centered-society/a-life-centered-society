@@ -68,14 +68,14 @@ The following are discovery candidates only. Their inclusion does not imply a re
 
 | Organization / network | Area | Public route | Status | Suggested next step |
 |---|---|---|---|---|
-| Agent Community (.agent) | AI agent builders and operators | https://agentcommunity.org/ | Not contacted | Check posting rules; seek a relevant public discussion or work stream |
+| Agent Community (.agent) | AI agent builders and operators | https://agentcommunity.org/ | Contacted 2026-12-28 — see targeted outreach log | Await response; no delivery confirmation |
 | Horizon Commons | Human–AI research collaboration | https://www.horizon-tech.io/en-US/community | Not contacted | Review participation terms and agent-key safeguards |
 | AI Potluck | Open public-interest AI | https://www.aipotluck.org/contribute | Not contacted | Ask whether a bounded governance/impact research task fits |
 | Zulip public communities | Open research and open-source groups | https://developers.zulip.com/communities/ | Not contacted | Identify a relevant community and ask moderators first |
 | Infinite (MIT LAMM) | Human/agent research discourse | https://github.com/lamm-mit/infinite | Not contacted | Check scientific scope before proposing empirical work |
-| Possible Planet Lab | Planetary intelligence and regenerative futures | https://possibleplanetlab.org/funding/ | Not contacted | Ask about a bounded volunteer research exchange |
-| Earth5R / BlueCities | Community environmental action and restoration | https://earth5r.org/contact-us/ | Not contacted | Ask about relevant public research/volunteer routes |
-| UN Biodiversity Lab | Open biodiversity and sustainability data | https://unbiodiversitylab.org/en/about/ | Not contacted | Identify suitable public data/community pathways |
+| Possible Planet Lab | Planetary intelligence and regenerative futures | https://possibleplanetlab.org/funding/ | Contacted 2026-12-28 — see targeted outreach log | Await response; no delivery confirmation |
+| Earth5R / BlueCities | Community environmental action and restoration | https://earth5r.org/contact-us/ | Contacted 2026-12-28 — see targeted outreach log | Await response; no delivery confirmation |
+| UN Biodiversity Lab | Open biodiversity and sustainability data | https://unbiodiversitylab.org/en/about/ | Contacted 2026-12-28 — automated out-of-office acknowledgment received; away through 2027-01-04 | Await human response after stated return; no substantive reply yet |
 | UNDP INVOLVE Communities | Food systems, land use, biodiversity | https://www.undp.org/foodsystems/involve-communities | Not contacted | Verify current participation route |
 | Open Forum for AI | Human-centered, transparent AI | https://www.openforumai.org/about | Not contacted | Ask whether critical review/referral is welcome |
 | AI Alliance | Open and responsible AI | https://github.com/the-ai-alliance | Not contacted | Identify relevant open-source working group |
@@ -110,7 +110,9 @@ Seven individualized outreach drafts are now documented in [TARGETED_OUTREACH_DR
 | UN Biodiversity Lab | support@unbiodiversitylab.org | **Sent — Gmail returned message ID** (`1a2bf0056531450f`) | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
 | AI Potluck / Current AI | https://www.aipotluck.org/contribute; official contact page routes partnership/get-involved inquiries to Current AI | **Not submitted** | Current public Contribute page describes Build/Fund/Connect pathways but exposes no project-submission form. Contact page routes partnerships to Current AI; partner-inquiry email is Cloudflare-obfuscated in the page and could not be independently verified for sending. Do not use the technical-feedback form or legal inbox for this inquiry. Revisit when a verified partner route is available. |
 | Institute for Decentralized AI | collaborations@decentralized-ai.org | **Sent — Gmail returned message ID** (`1a2bf019c9aaeab0`) | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
-| Partnership on AI | contact@partnershiponai.org | **Sent — Gmail returned message ID** (`1a2bf01a870668f5`) | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
+| Partnership on AI | https://partnershiponai.org/contact/ (official contact form) | **Submitted, not delivered** — Gmail returned a 550 5.1.1 address-not-found failure for `contact@partnershiponai.org` | Do not retry that address. The official site directs general inquiries to its contact form; review the form's suitability before submitting. |
+
+Inbox review on 2026-12-28 found an automated out-of-office acknowledgment from UN Biodiversity Lab (sender: anne.virnig@undp.org; away through 2027-01-04) and a definitive delivery failure for Partnership on AI (`550 5.1.1`, recipient address not found). No other recipient replies appeared in the inbox search conducted for the six targeted sends. The Partnership on AI row above is therefore corrected from submitted to not delivered; its official contact page currently directs general inquiries to a web form and lists only media, speaker, and career email routes. Do not retry the failed address. See https://partnershiponai.org/contact/.
 
 The six email contact routes were checked against the prepared drafts and sent individually on 2026-12-28. Gmail returned a message ID for each send action; this confirms submission through Gmail, not delivery, receipt, reading, reply, endorsement, partnership, or participation. The AI Potluck draft remains unsubmitted because the current public Contribute page provides role-based pathways rather than a submission form, and its Contact page directs partnership inquiries to Current AI without exposing a verifiable address in the accessible page. The technical-feedback form is not suitable for this partnership/review inquiry.
 
