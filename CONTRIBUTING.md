@@ -1,0 +1,42 @@
+# Contributing
+
+Thank you for helping develop A Life-Centered Society. Contributions from different disciplines, communities, cultures, professions, and lived experiences are welcome—including thoughtful disagreement.
+
+## Ways to contribute
+- Identify existing programs, institutions, projects, and people doing valuable work.
+- Share research, data, practical experience, and credible sources.
+- Review a chapter for gaps, contradictions, feasibility, or unintended effects.
+- Propose safeguards and ways to evaluate outcomes.
+- Improve clarity, structure, accessibility, and translations.
+- Suggest practical experiments or locally adaptable approaches.
+- Explain why a proposal may not work, or where it could cause harm.
+
+## Before submitting
+1. Read the foundational principles and relevant chapter.
+2. Explain the problem or opportunity your contribution addresses.
+3. Separate values and principles from proposed mechanisms and evidence.
+4. Cite sources and describe their limitations.
+5. Identify who could benefit and who could bear costs or risks.
+6. Include alternatives, tradeoffs, and safeguards where relevant.
+7. Note what remains uncertain and what would need testing.
+
+## Suggested contribution format
+- **Title**
+- **Area or chapter**
+- **Purpose:** What question, problem, or opportunity is addressed?
+- **Contribution:** What are you proposing or documenting?
+- **Existing work:** What is already being done that may be relevant?
+- **Evidence:** What sources or experience support the contribution?
+- **Risks and tradeoffs:** What could go wrong or be overlooked?
+- **Safeguards:** How could harms be reduced or detected?
+- **Open questions:** What needs further research or discussion?
+
+## Review and collaboration
+Use issues for questions and discussion, and pull requests for proposed document changes. Keep contributions focused and explain substantial edits. Maintainers should seek review before merging major changes.
+
+Respectful conduct does not require agreement. Criticism should address ideas and evidence, not attack people. No contributor should be pressured to endorse the whole framework.
+
+## Attribution, rights, and privacy
+Credit sources and contributors appropriately. Only submit material you have the right to share. Do not disclose personal or confidential information. Respect Indigenous sovereignty, cultural authority, consent, and restrictions on sharing knowledge.
+
+Contributions are proposals for consideration, not automatic endorsements. Acceptance should depend on clarity, evidence, consistency with fundamental rights and responsibilities, practical scrutiny, and open review.
