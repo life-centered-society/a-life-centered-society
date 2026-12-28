@@ -67,6 +67,8 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [Curiosity, Imagination, and Creativity](CURIOSITY_IMAGINATION_AND_CREATIVITY.md) — curiosity for its own sake, imagination, creative freedom, lifelong expression, equitable access, cultural rights, creator protections, responsible AI, and safeguards against commercial and institutional capture.
 
+- [Freedom to Play, Explore, and Experience Life](FREEDOM_TO_PLAY_EXPLORE_AND_EXPERIENCE_LIFE.md) — lifelong freedom to play, rest, explore, recreate, and enjoy life, with equitable access, consent, safety, cultural respect, animal welfare, and ecological responsibility.
+
 ## Healthcare and whole-life care
 
 - [Healthcare and Whole-Life Care](HEALTHCARE_AND_WHOLE_LIFE_CARE.md) — universal access to healthcare, prevention, mental and physical well-being, patient rights, care workers, animal health, and safeguards against domination and corruption.
