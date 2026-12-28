@@ -75,6 +75,7 @@ This is the working map of A Life-Centered Society. It organizes areas that need
 - Include safeguards, affected perspectives, costs, tradeoffs, and implementation conditions.
 - Apply the cross-domain anti-domination test: ask whether anyone could use control over a system to gain power over another person's ability to live well, and specify prevention, detection, challenge, independent review, and remedy.
 - Ensure life's essentials cannot be used as leverage, and test every allocation or service for dependency, gatekeeping, favoritism, corruption, and capture.
+- Treat life's basic essentials—including clean air, water, food, shelter, education, and medical care—as the shared inheritance of life, freely and equitably accessible to all living beings. No individual, corporation, institution, or government may own or control them in a way that permits exclusion or domination. Distinguish common stewardship of essentials from responsible operation and maintenance of the facilities and systems that provide them.
 - Allow local adaptation while maintaining fundamental rights and ecological responsibilities.
 
 The numbering is organizational. It does not imply a fixed order of priority or a final table of contents.
