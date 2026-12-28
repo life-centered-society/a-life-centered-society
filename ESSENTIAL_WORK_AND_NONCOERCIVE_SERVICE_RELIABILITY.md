@@ -250,3 +250,24 @@ Every proposal must answer:
 If the answer is not yet known, say so. Continue researching and improving the system without pretending the problem is solved or abandoning the commitment against coercion.
 
 **The purpose of essential work is to sustain life. The purpose of society is not to make people serve a system, but to make systems serve life.**
+
+
+## 14. Work as a free and meaningful contribution to life
+
+The framework should not begin by assuming that people must be persuaded or compelled to perform the work society needs. It should begin by creating the conditions in which people can live securely, develop their interests and abilities, form meaningful relationships, and freely choose to contribute.
+
+**When everyone's basic needs are securely met, people should be free to contribute their interests, abilities, knowledge, creativity, care, and time toward the well-being of all life. Work should serve genuine needs and shared flourishing—not determine who deserves to live.**
+
+This changes the starting question from “How do we get people to do necessary work?” to:
+
+**“How do we create the conditions in which people can live well, freely develop their abilities, and choose to contribute to the needs and flourishing of their communities and all life?”**
+
+The project's money-free direction is relevant here. Production should respond to genuine needs and ecological realities, not the need to sell products, generate profit, accumulate wealth, create artificial demand, or compete for survival. The aim is to provide what is needed, maintain and improve shared systems, reduce waste, and leave the living world better.
+
+Meaningful contribution can take many forms: growing and preparing food; caring for people and animals; teaching and learning; healthcare; repair and maintenance; research and invention; ecological restoration; art and culture; community support; and many other activities. Rest, play, exploration, recovery, and personal development also have value in themselves. A person's worth is never measured by output.
+
+Research on human motivation gives this approach a relevant, but limited, evidence base. Self-determination theory emphasizes autonomy, competence, and relatedness. A 2024 meta-analysis across 881 independent samples and 443,556 participants found that interpersonal support for these needs was strongly associated with their satisfaction and subjective well-being, and had small-to-moderate positive associations with performance. This supports creating conditions that respect agency, skill development, and connection. It does not prove that a money-free society will automatically attract enough people for every essential role.
+
+The principle therefore does not remove the unresolved staffing question. People must remain free to decline or leave without losing essentials, dignity, or belonging. Difficult and specialist tasks still require thoughtful design, safe conditions, accessible learning, appropriate technology, shared capacity, and transparent contingency planning. If voluntary capacity remains insufficient, the gap must be acknowledged and addressed without coercion or hidden exploitation.
+
+For the full foundational principle, research references, and further explanation, see [Work as a Free and Meaningful Contribution to Life](WORK_AS_FREE_AND_MEANINGFUL_CONTRIBUTION.md).
