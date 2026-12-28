@@ -15,6 +15,7 @@ This repository is a developing body of work, not a finished ideology or an impl
 - [Master Blueprint Part III](MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md): needs-led economy and provision.
 - [Master Blueprint Part IV](MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md): community organization and shared decisions.
 - [Master Blueprint Part V](MASTER_BLUEPRINT_PART_V_EDUCATION_KNOWLEDGE_SCIENCE_RESEARCH_TECHNOLOGY.md): education, knowledge, science, research, and technology.
+- [Master Blueprint Part VI](MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md): living-world stewardship and ecological flourishing.
 - [Project Status](PROJECT_STATUS.md): current development and limitations.
 - [Open Questions](OPEN_QUESTIONS.md): unresolved questions.
 - [Contributing](CONTRIBUTING.md): how to propose improvements.
