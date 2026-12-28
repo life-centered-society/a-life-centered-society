@@ -98,6 +98,12 @@ The following open GitHub issues are public invitations for bounded independent 
 | [Education and ecological literacy](https://github.com/life-centered-society/a-life-centered-society/issues/16) | Open — awaiting contributors |
 
 
+## Partnership on AI public consultation — working contribution
+
+A systems-governance contribution has been drafted and saved as [PARTNERSHIP_ON_AI_PUBLIC_CONSULTATION_DRAFT.md](PARTNERSHIP_ON_AI_PUBLIC_CONSULTATION_DRAFT.md). It covers autonomy and informed control; privacy and memory; proportionate, reviewable escalation; safe human connection; dependency-resistant design; multi-turn independent evaluation; and cultural/accessibility context. It explicitly does not claim clinical, crisis-response, or lived-experience expertise.
+
+**Status: Draft saved and verified; not submitted.** The public survey/Polis is open to people 18+ through 2027-02-17. Its interactive questions could not be inspected through the available text-access method, so no survey answers have been submitted. PAI's separate full-draft access form requires an individual applicant to state relevant expertise and accept confidentiality conditions; PAI says vetting stops after 2027-02-16. Do not apply as a collective entity or claim expertise that is not established. The project has also emailed the published contact, Sarah Villeneuve, with a question about the appropriate feedback route; response pending.
+
 ## Targeted outreach drafts and send status
 
 Eight individualized outreach drafts are now documented in [TARGETED_OUTREACH_DRAFTS.md](TARGETED_OUTREACH_DRAFTS.md): seven email drafts and one AI Potluck web-route draft. Seven email messages have been submitted individually through Gmail; one of those attempts to the generic Partnership on AI address failed, and a separate message was sent to the organization's published project contact.
