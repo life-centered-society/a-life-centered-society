@@ -184,6 +184,26 @@ The chapter must remain open about difficult questions:
 
 No single solution will fit every place. Fundamental rights, ecological limits, transparent evidence, and the participation of affected people must guide the answers.
 
+### 11A. Preventing domination and corruption in food systems
+
+Food systems must be designed so that control over land, seeds, water, production, storage, transport, information, or distribution cannot be turned into unchecked power over people's ability to eat. The central test is:
+
+**Could someone use control over this food system to gain power over another person's ability to obtain sufficient, safe, nutritious food? If so, how will that possibility be prevented, detected, challenged, and remedied?**
+
+Apply the following safeguards in ways suited to local conditions:
+
+- **No survival leverage:** Essential food access must not be conditional on employment, wealth, political support, obedience, religious or ideological conformity, participation in a program, or personal favor.
+- **Distributed capacity:** Avoid unnecessary dependence on a single producer, landholder, seed supplier, processor, warehouse, transporter, digital platform, or distributor. Build diverse and redundant sources and routes where feasible.
+- **Fair and public allocation:** Publish understandable allocation criteria, shortage rules, reserve policies, and relevant resource flows. Prioritize need, nutrition, safety, and rights. Explain decisions and provide accessible ways to challenge errors.
+- **Protection against capture:** Monitor and address monopolies, land and water concentration, seed and input dependency, hoarding, artificial scarcity, favoritism, bribery, hidden rationing, discriminatory access, and conflicts of interest.
+- **Checks on discretion:** Separate key responsibilities where practical; require documented reasons for consequential decisions; disclose conflicts and require recusal; maintain independent audits and review of procurement, contracts, reserves, and distribution.
+- **Safe reporting and remedy:** Provide confidential and accessible channels for workers, producers, and recipients to report corruption, unsafe food, exploitation, or unfair treatment without retaliation. Ensure fair investigation, due process, independent review, and effective correction or remedy.
+- **Meaningful participation:** Include affected food workers, producers, Indigenous communities, consumers, and people experiencing food insecurity in decisions. Participation must never be a condition for receiving food.
+- **Privacy and dignity:** Collect only information genuinely needed to provide services and protect safety. Do not turn food assistance into intrusive surveillance, public stigma, or a tool for social control.
+- **Continuity under stress:** Test whether fair access can continue during crop failures, transport interruptions, energy outages, disasters, and disputes. Emergency powers and temporary allocation rules must be limited, reviewable, and ended when no longer necessary.
+
+Transparency and oversight must themselves be accountable. Independent reviewers must disclose their own conflicts, remain subject to review, and have no unchecked authority. These safeguards cannot guarantee that corruption or abuse will never occur; they are intended to reduce the conditions that enable it, make wrongdoing harder to conceal, and ensure that people can safely challenge decisions and obtain remedies.
+
 ## 12. Research foundations
 
 The following sources provide starting points, not blanket endorsements of every proposal in this chapter:
