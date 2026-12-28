@@ -47,3 +47,4 @@ No person, institution, organization, or AI system should own the ideas or contr
 - [Research, Evidence, and Review Standards](RESEARCH_AND_REVIEW_STANDARDS.md)
 - [Recovery Register — recovered decisions, drafts, and gaps](RECOVERY_REGISTER.md)
 - [Economic Model and Shared Coordination](ECONOMIC_MODEL_AND_SHARED_COORDINATION.md)
+- [Identity, Governance, and Life-Centered Safeguards](IDENTITY_GOVERNANCE_AND_LIFE_CENTERED_SAFEGUARDS.md)
