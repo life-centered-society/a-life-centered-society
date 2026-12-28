@@ -90,7 +90,8 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 ## Community organization, local autonomy, and global cooperation
 
-- [Community Organization, Local Autonomy, and Global Cooperation](COMMUNITY_ORGANIZATION_LOCAL_AUTONOMY_AND_GLOBAL_COOPERATION.md) — voluntary community self-organization, mutual aid, local decision-making, cooperation across communities, and accountable global coordination without domination.
+- [Community Organization, Local Autonomy, and Global Cooperation](COMMUNITY_ORGANIZATION_LOCAL_AUTONOMY_AND_GLOBAL_COOPERATION.md)
+- [A Practical Community Operating Model](PRACTICAL_COMMUNITY_OPERATING_MODEL.md) — proposed day-to-day arrangements for identifying needs, coordinating voluntary contributions, maintaining shared services, making accountable decisions, resolving problems, and cooperating across communities without concentrated power. — voluntary community self-organization, mutual aid, local decision-making, cooperation across communities, and accountable global coordination without domination.
 
 ## Communications, information, and the freedom to connect
 
