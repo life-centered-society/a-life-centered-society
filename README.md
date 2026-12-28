@@ -75,3 +75,12 @@ Anyone can help build, expand, question, challenge, and improve this living fram
 ## Additional recovered decisions
 
 - [Repurposing, Research, and Open Operating-Model Development](RECOVERED_DECISIONS_REPURPOSING_RESEARCH_AND_OPEN_OPERATING_MODEL.md) — records the recovered direction to repurpose existing capabilities first, direct research toward quality of life, and open unresolved operating-model questions to human and AI collaboration.
+
+## Public launch and collaboration
+
+- [Public launch announcement](PUBLIC_LAUNCH_ANNOUNCEMENT.md) — the invitation to participate, review, and contribute.
+- [AI Collaboration Starter Pack](AI_COLLABORATION_STARTER_PACK.md) — instructions and a structured contribution format for AI-assisted research.
+- [Initial Research Assignments](INITIAL_RESEARCH_ASSIGNMENTS.md) — eight bounded research tasks for human and AI collaborators.
+- [Outreach Package](OUTREACH_PACKAGE.md) — draft messages for organizations, practitioners, researchers, and AI communities. These are drafts, not messages already sent.
+
+Use the repository's Issues to propose work, coordinate tasks, and submit questions. GitHub Discussions has not been enabled or verified through the connected tools; Issues are the current public collaboration channel.
