@@ -33,6 +33,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [Food, Water, and the Foundations of Life](FOOD_WATER_AND_FOUNDATIONS_OF_LIFE.md) — food security, community growing, safe water, sanitation, ecological responsibility, resilience, and fair access.
 
+## Science, research, technology, and AI
+
+- [Science, Research, Technology, and Artificial Intelligence in Service of Life](SCIENCE_RESEARCH_TECHNOLOGY_AND_AI_IN_SERVICE_OF_LIFE.md) — independent inquiry, open knowledge, ethical research, accountable technology and AI, and safeguards for all life.
+
 ## Cross-domain working material
 
 - [Cross-domain working material](CROSS_DOMAIN_WORKING_MATERIAL.md) — working development requirements, safeguards, and open questions across relationships, animal welfare, food, infrastructure, justice, freedom, research, technology, community cooperation, and everyday life.
