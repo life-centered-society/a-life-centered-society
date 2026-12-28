@@ -84,7 +84,7 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 - [Energy, Essential Infrastructure, and Community Resilience](ENERGY_INFRASTRUCTURE_AND_COMMUNITY_RESILIENCE.md) — universal access, responsible energy, connected grids, transport, communications, repair, accountability, and emergency continuity.
 
 
-- [Food, Water, and the Foundations of Life](FOOD_WATER_AND_FOUNDATIONS_OF_LIFE.md) — food security, community growing, safe water, sanitation, ecological responsibility, resilience, and fair access.
+- [Food, Water, and the Foundations of Life](FOOD_WATER_AND_FOUNDATIONS_OF_LIFE.md) — food security, community growing, seed sovereignty and protection against seed/input monopolies, sustainable production that prevents avoidable harm, safe water, sanitation, ecological responsibility, resilience, and fair access.
 
 ## Transportation, mobility, and freedom of movement
 
