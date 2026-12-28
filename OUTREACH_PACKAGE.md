@@ -2,6 +2,10 @@
 
 This document provides reusable outreach text for introducing A Life-Centered Society to practitioners, researchers, community initiatives, organizations, and AI research communities.
 
+**Project contact:** a_life_centered_society@yahoo.com
+
+People who prefer not to use GitHub may contact the project by email. Do not send sensitive personal information.
+
 **Important:** These are draft messages. Their presence in the repository does not mean they have been sent. Personalize each message, identify a relevant recipient, and send only where the invitation is appropriate.
 
 ## Short public post
