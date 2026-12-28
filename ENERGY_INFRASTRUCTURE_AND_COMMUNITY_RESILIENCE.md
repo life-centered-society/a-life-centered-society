@@ -132,6 +132,25 @@ Safeguards should include:
 
 No provider should have unchecked power over access to life's necessities. At the same time, accountability must not undermine the technical independence needed for safe operation or expose sensitive security information.
 
+### 8A. Preventing domination and corruption in essential infrastructure
+
+Essential infrastructure must not become a means of controlling people's lives. No provider, owner, operator, public authority, contractor, platform, or other actor should be able to use control over energy, water, sanitation, transport, communications, or other essential services to demand obedience, extract improper advantage, silence criticism, or punish people.
+
+Apply the following anti-domination safeguards:
+
+- **Essential access without leverage:** Protect a sufficient level of essential service. Do not make basic access conditional on employment, wealth, political support, obedience, or personal favor. Disconnection or restriction must never be arbitrary or retaliatory. Any necessary limitation must follow clear, lawful, proportionate rules, provide notice and accessible appeal where practicable, and protect people whose health or safety depends on continuity.
+- **Distributed control and alternatives:** Avoid unnecessary dependence on a single provider, owner, operator, supplier, fuel, technology, communications route, software platform, or critical facility. Assess practical alternatives, interconnections, local capacity, and backup arrangements, while recognizing that duplication must be proportionate to risk and ecological cost.
+- **Transparent decisions and resource flows:** Publish understandable service standards, tariffs or allocation rules where applicable, major contracts, procurement criteria, ownership and control interests, outage data, performance results, and reasons for consequential service decisions, subject to narrowly defined security and privacy protections.
+- **Prevent capture and conflicts:** Identify and address monopoly abuse, exclusive dependencies, political or commercial capture, bribery, favoritism, procurement manipulation, revolving-door conflicts, undisclosed beneficial interests, and the use of public resources for private advantage. Require conflict disclosure and recusal, competitive and reviewable procurement where appropriate, and independent scrutiny.
+- **Limits on unchecked discretion:** Separate duties and approval powers where practical. Document exceptions, emergency decisions, and significant changes to access or service. Ensure that no individual or body can secretly change essential-service rules without review.
+- **Independent oversight with accountability:** Provide technically competent, institutionally independent safety and service oversight, public audits, accessible complaint processes, and meaningful remedies. Oversight bodies must disclose conflicts, explain decisions, and themselves be subject to review; they must not become new centers of unchecked power.
+- **Worker and community voice:** Include infrastructure workers and affected communities in planning, monitoring, and evaluation. Protect workers and residents who raise safety, corruption, environmental, or service-quality concerns from retaliation. Participation must not be a condition of receiving essential services.
+- **Privacy and security together:** Collect only information necessary for safe, reliable operation and legitimate accountability. Protect personal data and sensitive infrastructure details without using security as a blanket excuse for secrecy, suppression of criticism, or avoidance of independent review.
+- **Emergency powers with boundaries:** Temporary emergency control must be necessary, proportionate, time-limited, recorded, independently reviewable, and ended when the emergency no longer justifies it. Emergency measures must not be used to entrench permanent control or deny essential access to disfavored groups.
+- **Continuity and remedy:** Define who is responsible for maintenance, safe operation, backup, incident response, and restoration. When a failure or decision causes harm, provide timely information, investigate fairly, correct the cause, and offer appropriate remedy.
+
+These protections should be tested in normal operation as well as during shortages, outages, disasters, ownership changes, and technological transitions. Transparency must not expose people to surveillance or create avoidable security risks; technical expertise must not become immunity from accountability. No design can honestly promise that corruption or abuse will never occur. The aim is to remove enabling conditions, make misconduct harder to initiate and conceal, increase the likelihood of detection, and ensure fair independent correction.
+
 ## 9. Ecological responsibility and full lifecycle assessment
 
 Infrastructure has material and ecological footprints from extraction through construction, operation, maintenance, and decommissioning.
