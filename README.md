@@ -104,6 +104,7 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 ## Practical protection, restoration, and regeneration of living systems
 
 - [Practical Protection, Restoration, and Regeneration of Living Systems](PRACTICAL_PROTECTION_RESTORATION_AND_REGENERATION_OF_LIVING_SYSTEMS.md) — practical pathways for protecting air, water, soil, forests, freshwater, oceans, biodiversity, animals, food systems, and communities; preventing pollution; restoring damaged places; reusing existing infrastructure and materials; and ensuring long-term, accountable stewardship.
+- [Pollution Prevention, Waste Elimination, and Circular Material Stewardship](POLLUTION_PREVENTION_WASTE_ELIMINATION_AND_CIRCULAR_MATERIAL_STEWARDSHIP.md) — practical measures to prevent pollution at source, assess full material lifecycles, design for durability and repair, reuse and recycle safely, protect workers and communities, and prevent waste and environmental injustice.
 
 ## Research, testing, and practical implementation
 
