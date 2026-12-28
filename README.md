@@ -134,6 +134,7 @@ No person, institution, organization, or AI system should own the ideas or contr
 - [Recovered extended blueprint architecture and chapter map](RECOVERED_BLUEPRINT_ARCHITECTURE.md)
 - [Economic Model and Shared Coordination](ECONOMIC_MODEL_AND_SHARED_COORDINATION.md)
 - [Essential Work and Non-Coercive Service Reliability](ESSENTIAL_WORK_AND_NONCOERCIVE_SERVICE_RELIABILITY.md) — a working design paper on reliable essential services without compulsory labor, economic coercion, or conditional access to necessities.
+- [Unfilled Essential Roles: Evidence, Options, and the Limits of Non-Coercion](UNFILLED_ESSENTIAL_ROLES_RESEARCH_AND_OPTIONS.md) — research on what can be done when essential roles remain unfilled, including real-world evidence, voluntary capacity-sharing, safeguards, and the honest limits of guaranteeing every service without coercion.
 - [Identity, Governance, and Life-Centered Safeguards](IDENTITY_GOVERNANCE_AND_LIFE_CENTERED_SAFEGUARDS.md)
 - [Earlier foundations and original vision recovered from prior conversations](EARLIER_FOUNDATIONS_AND_ORIGINAL_VISION.md)
 - [Recovered decisions on water, housing, and whole-life care](RECOVERED_WATER_HOUSING_AND_WHOLE_LIFE_CARE.md)
