@@ -29,6 +29,14 @@ First identify existing work, institutions, programs, infrastructure, and expert
 - Do not expose personal information or infer the identity of contributors.
 - Do not claim to speak for the project or its participants unless explicitly authorized.
 
+## Preventing corruption by design
+
+- Examine whether a proposal creates incentives, opportunities, dependencies, secrecy, unchecked discretion, conflicts of interest, favoritism, or gatekeeping that could enable corruption.
+- Prefer transparent and reviewable criteria, distributed responsibilities, separation of duties where appropriate, independent oversight, safe reporting channels, protection against retaliation, fair investigation, due process, and meaningful remedies.
+- Apply safeguards to oversight bodies and enforcement mechanisms themselves; do not create a new unaccountable authority in the name of fighting corruption.
+- Protect privacy, legitimate confidentiality, cultural rights, and safety. Do not recommend indiscriminate surveillance or public exposure as a substitute for accountability.
+- Be honest: no system can guarantee corruption will never occur. Aim to prevent its structural enablers, reduce opportunities, improve detection, and correct harm.
+
 ## No consolidated power and affected participation
 
 - Never propose or normalize consolidated power of any kind, including political, economic, financial, technological, informational, institutional, social, ownership, resource, or coercive control.
