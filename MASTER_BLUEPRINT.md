@@ -230,19 +230,20 @@ The Master Blueprint connects and guides detailed chapters; it does not replace 
 
 ## 9. Development sequence
 
-The blueprint should be developed in connected parts:
+The blueprint is being developed in connected parts. The sequence below reflects the parts now published and the intended next areas of work:
 
-1. Purpose, foundations, and integrated architecture — this document's present scope.
-2. Everyday life and universal essentials — access to care, food, water, housing, learning, safety, relationships, mobility, and freedom.
-3. Economic and productive coordination — needs-led production, shared distribution, resources, scarcity, reserves, repair, and non-coercive essential work.
-4. Community organization and decision-making — local autonomy, participation, wider coordination, rights, accountability, and anti-corruption.
-5. Living-world stewardship — ecological limits, agriculture, animals, water, land, biodiversity, restoration, and intergenerational responsibility.
-6. Infrastructure, science, technology, and AI — resilient essential systems, independent research, responsible automation, and information access.
-7. Resilience and protection — continuity, emergency response, redundancy, prevention, conflict resolution, and protection from exploitation and domination.
-8. Transition and practical demonstrations — existing capabilities, pilots, worker and community participation, service continuity, evaluation, and staged change.
-9. Measures, independent review, and continuous learning — how to judge outcomes, identify failures, and revise the blueprint without creating unaccountable authority.
+1. **Purpose, foundations, and integrated architecture** — [Part I](MASTER_BLUEPRINT.md).
+2. **Everyday life and universal essentials** — [Part II](MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md): care, food, water, housing, learning, safety, relationships, mobility, and freedom.
+3. **Economic and productive coordination** — [Part III](MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md): needs-led production, shared distribution, resources, scarcity, reserves, repair, and non-coercive essential work.
+4. **Community organization and decision-making** — [Part IV](MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md): local autonomy, participation, wider coordination, rights, accountability, and anti-corruption.
+5. **Education, knowledge, science, research, and technology** — [Part V](MASTER_BLUEPRINT_PART_V_EDUCATION_KNOWLEDGE_SCIENCE_RESEARCH_TECHNOLOGY.md): lifelong learning, independent inquiry, research integrity, knowledge stewardship, responsible technology, and AI.
+6. **Living-world stewardship** — [Part VI](MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md): ecological limits, agriculture, animals, water, land, biodiversity, restoration, and intergenerational responsibility.
+7. **Infrastructure and essential-system resilience** — future part: energy, water, sanitation, housing, transport, communications, repair, redundancy, and lifecycle responsibility.
+8. **Resilience and protection** — future part: continuity, emergency response, prevention, conflict resolution, and protection from exploitation and domination.
+9. **Transition and practical demonstrations** — future part: existing capabilities, pilots, worker and community participation, service continuity, evaluation, and staged change.
+10. **Measures, independent review, and continuous learning** — future part: how to judge outcomes, identify failures, and revise the blueprint without creating unaccountable authority.
 
-This sequence is a working development plan, not a claim that the recovered extended blueprint's original parts had exactly these titles or order.
+This is a working development sequence. It does not claim that the recovered extended blueprint's original parts had exactly these titles or order. The sequence may be refined as missing original material is recovered and the integrated architecture is tested.
 
 ## 10. Questions for later parts
 
