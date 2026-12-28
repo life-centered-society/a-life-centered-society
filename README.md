@@ -65,6 +65,8 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [Freedom to Think, Question, and Discover](FREEDOM_TO_THINK_QUESTION_AND_DISCOVER.md) — independent thought, open questioning, evidence and uncertainty, research freedom, respectful disagreement, cultural rights, responsible AI, and safeguards against censorship, manipulation, and intellectual domination.
 
+- [Curiosity, Imagination, and Creativity](CURIOSITY_IMAGINATION_AND_CREATIVITY.md) — curiosity for its own sake, imagination, creative freedom, lifelong expression, equitable access, cultural rights, creator protections, responsible AI, and safeguards against commercial and institutional capture.
+
 ## Healthcare and whole-life care
 
 - [Healthcare and Whole-Life Care](HEALTHCARE_AND_WHOLE_LIFE_CARE.md) — universal access to healthcare, prevention, mental and physical well-being, patient rights, care workers, animal health, and safeguards against domination and corruption.
