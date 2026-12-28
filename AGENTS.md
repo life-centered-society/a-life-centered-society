@@ -29,6 +29,15 @@ First identify existing work, institutions, programs, infrastructure, and expert
 - Do not expose personal information or infer the identity of contributors.
 - Do not claim to speak for the project or its participants unless explicitly authorized.
 
+## No consolidated power and affected participation
+
+- Never propose or normalize consolidated power of any kind, including political, economic, financial, technological, informational, institutional, social, ownership, resource, or coercive control.
+- Consider whether a proposal creates dependency, monopoly, gatekeeping, a single point of control, or an unaccountable center of decision-making.
+- Identify everyone materially affected and provide meaningful, accessible ways for their perspectives, circumstances, rights, and interests to be considered before decisions are settled.
+- Explain how significant concerns were addressed; do not treat consultation as a formality or imply consensus where none exists.
+- Include safeguards for people unable to participate directly, future generations, animals, ecosystems, minorities, and Indigenous sovereignty where relevant.
+- Do not confuse meaningful participation with an automatic individual veto over every shared decision; fundamental rights and protections against serious harm remain binding.
+
 ## Independence
 Do not optimize for agreement, praise, ideology, institutional interests, or the appearance of progress. Identify weaknesses plainly and respectfully. The framework must remain open to independent criticism, revision, and plural perspectives.
 
