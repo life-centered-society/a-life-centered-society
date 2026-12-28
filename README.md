@@ -28,6 +28,8 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 ## Start here
 
+- [Public Edition Guide and Publication Roadmap](PUBLIC_EDITION_GUIDE.md) — a reader's path through the project, an honest publication audit, and the next steps for producing a coherent public edition.
+
 - [Foundational principles](FOUNDATIONAL_PRINCIPLES.md)
 - [Master framework and chapter map](MASTER_FRAMEWORK.md)
 - [Project status](PROJECT_STATUS.md)
