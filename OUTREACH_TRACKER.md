@@ -98,16 +98,16 @@ The following open GitHub issues are public invitations for bounded independent 
 | [Education and ecological literacy](https://github.com/life-centered-society/a-life-centered-society/issues/16) | Open — awaiting contributors |
 
 
-## Targeted drafts prepared — not sent
+## Targeted outreach drafts and send status
 
-Five individualized outreach drafts were prepared and saved in [TARGETED_OUTREACH_DRAFTS.md](TARGETED_OUTREACH_DRAFTS.md). Preparation is not contact; every item below remains **Not sent** until the project owner confirms actual sending.
+Five individualized outreach drafts were prepared and saved in [TARGETED_OUTREACH_DRAFTS.md](TARGETED_OUTREACH_DRAFTS.md). Four email drafts have now been submitted individually through Gmail; the fifth is a web-form draft and has not been submitted.
 
 | Organization / route | Public contact or participation route | Draft status | Next step |
 |---|---|---|---|
-| Agent Community | collab@agentcommunity.org | **Sent — Gmail returned message ID** | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
-| Possible Planet Lab | jcloud@possibleplanet.org | **Sent — Gmail returned message ID** | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
-| Earth5R / BlueCities | community@earth5r.org | **Sent — Gmail returned message ID** | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
-| UN Biodiversity Lab | support@unbiodiversitylab.org | **Sent — Gmail returned message ID** | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
+| Agent Community | collab@agentcommunity.org | **Sent — Gmail returned message ID** (`1a2bf0035aceb558`) | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
+| Possible Planet Lab | jcloud@possibleplanet.org | **Sent — Gmail returned message ID** (`1a2bf00432c103ba`) | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
+| Earth5R / BlueCities | community@earth5r.org | **Sent — Gmail returned message ID** (`1a2bf004d9b454b4`) | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
+| UN Biodiversity Lab | support@unbiodiversitylab.org | **Sent — Gmail returned message ID** (`1a2bf0056531450f`) | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
 | AI Potluck | https://www.aipotluck.org/contribute | Web-form draft prepared — not submitted | Review current contribution route and submit only if appropriate |
 
 The four email contact routes were checked against the prepared drafts and sent individually on 2026-12-28. Gmail returned a message ID for each send action; this confirms submission through Gmail, not delivery, receipt, reading, reply, endorsement, partnership, or participation. The AI Potluck web-form draft remains unsubmitted.
