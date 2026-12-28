@@ -43,6 +43,7 @@ No person, institution, organization, or AI system should own the ideas or contr
 
 ## Participate and review
 
+- [Consolidated working framework — integrated public working document](CONSOLIDATED_WORKING_FRAMEWORK.md)
 - [Invitation to Participate](COLLABORATION_INVITATION.md)
 - [Research, Evidence, and Review Standards](RESEARCH_AND_REVIEW_STANDARDS.md)
 - [Recovery Register — recovered decisions, drafts, and gaps](RECOVERY_REGISTER.md)
