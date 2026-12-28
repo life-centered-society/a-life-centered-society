@@ -11,7 +11,7 @@ The project is an evolving, open framework. A chapter should not be described as
 | Society of Open Learning | A consolidated foundational edition has been drafted and approved for continued development in the project conversation. | Publish the complete approved text, preserving all sections, principles, safeguards, and evaluation indicators. |
 | Essential Work and Shared Responsibility | Foundational chapter material has been developed. | Recover and publish the complete working draft; do not substitute a summary for the original. |
 | Life-Centered Economy | Foundational chapter material has been developed. | Recover and publish the complete working draft, including unresolved economic questions and safeguards. |
-| Land, Housing, and Freedom of Residence | Foundational chapter material has been developed. | Recover and publish the complete working draft, preserving rights, ecological limits, and Indigenous sovereignty protections. |
+| Land, Housing, and Freedom of Residence | A substantive public working chapter and a companion land-stewardship paper are already present. | Review, strengthen evidence and cross-references, and invite scrutiny; do not describe the chapter as absent. Preserve rights, ecological limits, and Indigenous sovereignty protections. |
 
 ## Publication principles
 
