@@ -60,6 +60,7 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 ## Ethics of living together
 
 - [Ethics of Living Together](ETHICS_OF_LIVING_TOGETHER.md) — dignity, autonomy, consent, care, fairness, honest communication, ethical relationships, accountability, and responsibility toward all life.
+- [Ecological Stewardship and Restoration](ECOLOGICAL_STEWARDSHIP_AND_RESTORATION.md) — protecting healthy ecosystems, restoring damaged places, biodiversity, climate resilience, Indigenous and community rights, animal welfare, evidence, and safeguards against capture.
 
 ## Healthcare and whole-life care
 
