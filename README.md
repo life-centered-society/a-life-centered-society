@@ -33,6 +33,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 - [Contributing](CONTRIBUTING.md)
 - [Instructions for AI agents](AGENTS.md)
 
+## Education, knowledge, and lifelong learning
+
+- [Education, Knowledge, and Lifelong Learning](EDUCATION_KNOWLEDGE_AND_LIFELONG_LEARNING.md) — lifelong freedom to learn, equitable access, independent thought, shared knowledge, educators, learning networks, responsible AI, and safeguards against domination and corruption.
+
 ## Healthcare and whole-life care
 
 - [Healthcare and Whole-Life Care](HEALTHCARE_AND_WHOLE_LIFE_CARE.md) — universal access to healthcare, prevention, mental and physical well-being, patient rights, care workers, animal health, and safeguards against domination and corruption.
