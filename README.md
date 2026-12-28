@@ -133,6 +133,7 @@ No person, institution, organization, or AI system should own the ideas or contr
 - [Recovery Register — recovered decisions, drafts, and gaps](RECOVERY_REGISTER.md)
 - [Recovered extended blueprint architecture and chapter map](RECOVERED_BLUEPRINT_ARCHITECTURE.md)
 - [Economic Model and Shared Coordination](ECONOMIC_MODEL_AND_SHARED_COORDINATION.md)
+- [Everyday Life in a Needs-Led Economy](EVERYDAY_LIFE_IN_A_NEEDS_LED_ECONOMY.md) — a practical exploration of how people can access food, clothing, household goods, tools, transport, repairs, care, learning, and community services without money as the gatekeeper, while protecting privacy, personal choice, and ecological health.
 - [Needs-Led Production and Shared Distribution](NEEDS_LED_PRODUCTION_AND_SHARED_DISTRIBUTION.md) — a developing money-free economic design based on genuine needs, shared production, unconditional access, ecological limits, fair scarcity processes, privacy, and distributed coordination.
 - [Essential Work and Non-Coercive Service Reliability](ESSENTIAL_WORK_AND_NONCOERCIVE_SERVICE_RELIABILITY.md) — a working design paper on reliable essential services without compulsory labor, economic coercion, or conditional access to necessities.
 - [Work as a Free and Meaningful Contribution to Life](WORK_AS_FREE_AND_MEANINGFUL_CONTRIBUTION.md) — a foundational principle that secure, unconditional access to life's essentials should free people to choose meaningful contributions, while production serves genuine needs rather than money, profit, or competition.
