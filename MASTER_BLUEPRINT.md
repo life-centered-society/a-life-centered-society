@@ -278,3 +278,13 @@ The next developed part is [Part IV: Community Organization, Governance, and Sha
 The next developed part is [Part II: Everyday Life and Universal Essentials](MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md). It translates the foundational commitments into the lived experience of individuals, households, and communities: food, water, housing, healthcare, learning, relationships, privacy, mobility, everyday goods, contribution, community services, scarcity, and measures of success.
 
 Part II is an integrated working synthesis grounded in existing subject chapters. It does not replace those detailed papers or claim that every proposed operating arrangement has been proven. Its unresolved questions and safeguards must feed into later blueprint parts and practical research.
+
+
+## Master Blueprint continuation
+
+- [Part II — Everyday Life and Universal Essentials](MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md)
+- [Part III — The Life-Centered Economy](MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md)
+- [Part IV — Community Organization, Governance, and Shared Decision-Making](MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md)
+- [Part V — Education, Knowledge, Science, Research, and Technology](MASTER_BLUEPRINT_PART_V_EDUCATION_KNOWLEDGE_SCIENCE_RESEARCH_TECHNOLOGY.md)
+
+Part V is a working synthesis grounded in the existing Society of Open Learning and related research and knowledge-commons documents. It does not replace those companion documents or claim to recover missing original wording.
