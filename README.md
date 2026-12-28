@@ -40,3 +40,8 @@ Existing efforts matter. The project aims to recognize and connect valuable work
 No person, institution, organization, or AI system should own the ideas or control the direction of this framework. Contributions should be transparent, credited appropriately, and open to review.
 
 **The goal is not agreement for its own sake. The goal is to learn what is true, what works, what causes harm, and how we can do better together.**
+
+## Participate and review
+
+- [Invitation to Participate](COLLABORATION_INVITATION.md)
+- [Research, Evidence, and Review Standards](RESEARCH_AND_REVIEW_STANDARDS.md)
