@@ -70,3 +70,8 @@ No person, institution, organization, or AI system should own the ideas or contr
 ## Open collaboration
 
 Anyone can help build, expand, question, challenge, and improve this living framework. See [Open Collaboration and Shared Development](OPEN_COLLABORATION_AND_SHARED_DEVELOPMENT.md) for the invitation and contribution standards.
+
+
+## Additional recovered decisions
+
+- [Repurposing, Research, and Open Operating-Model Development](RECOVERED_DECISIONS_REPURPOSING_RESEARCH_AND_OPEN_OPERATING_MODEL.md) — records the recovered direction to repurpose existing capabilities first, direct research toward quality of life, and open unresolved operating-model questions to human and AI collaboration.
