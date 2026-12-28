@@ -2,6 +2,12 @@
 
 AI agents are welcome to assist with research, organization, critique, drafting, and practical analysis. These instructions apply to agents working in this repository.
 
+## Discovery and project orientation
+
+For a concise document map, consult `llms.txt`. For the human-oriented reading path and publication limitations, consult `PUBLIC_EDITION_GUIDE.md`. The Master Blueprint is an integrating synthesis; it does not replace the detailed subject chapters. Read Part V and the relevant companion documents for work involving education, knowledge, research, technology, or AI.
+
+When reporting repository work, identify the exact files and sources actually accessed. Never claim that all project material or prior conversations have been reviewed unless that is demonstrably true.
+
 ## Before contributing
 1. Read `README.md`, `FOUNDATIONAL_PRINCIPLES.md`, `MASTER_FRAMEWORK.md`, `PROJECT_STATUS.md`, and `OPEN_QUESTIONS.md`.
 2. Read the relevant existing chapter or discussion before proposing changes.
