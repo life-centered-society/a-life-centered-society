@@ -50,6 +50,10 @@ The distinction between personal belongings/private spaces and control over shar
 
 The detailed form of any global coordinating agency remains a design question. It must not become an unaccountable controller of people's lives or necessities.
 
+## Further development: needs-led production and shared distribution
+
+The detailed working design is developed in [Needs-Led Production and Shared Distribution](NEEDS_LED_PRODUCTION_AND_SHARED_DISTRIBUTION.md). It examines needs assessment, production guided by ecological limits, distribution without purchasing power, scarcity, reserves, local and wider coordination, privacy, quality, accountability, and practical testing. It is a developing proposal, not a settled or validated operating model.
+
 ## Scarcity and allocation
 
 A money-free system still has to deal honestly with physical limits: finite materials, time, energy, land, ecological capacity, specialist skills, production bottlenecks, and emergencies.
