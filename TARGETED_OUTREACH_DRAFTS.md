@@ -178,3 +178,62 @@ Before sending each message:
 - Earth5R BlueCities: https://earth5r.org/urban-sustainability/
 - UN Biodiversity Lab support: https://unbiodiversitylab.org/en/support/
 - AI Potluck contribute: https://www.aipotluck.org/contribute
+
+
+---
+
+## 6. Institute for Decentralized AI
+
+**To:** collaborations@decentralized-ai.org  
+**Subject:** Request for critical research exchange: decentralized AI, shared governance, and human agency  
+**Status:** Sent individually through Gmail on 2026-12-28. Gmail returned message ID `1a2bf019c9aaeab0`; delivery and reading unverified.
+
+Hello Institute for Decentralized AI team,
+
+I’m writing on behalf of A Life-Centered Society, an open, evolving framework exploring how societies can secure essential needs, prevent concentrated power and exploitation, protect ecological foundations, and organize shared stewardship in ways that support life.
+
+Your institute’s research on decentralized AI, distributed governance and oversight, multi-agent security, and AI that remains loyal to the people it serves has a particularly strong connection to questions we are trying to examine carefully.
+
+The project is not a finished or validated model. We are seeking rigorous criticism, evidence, and practical guidance. One question where your perspective could be especially valuable is: what governance, technical, and institutional safeguards are necessary to distribute AI power and oversight without creating new forms of insecurity, collusion, or unaccountable control?
+
+We have published an open project repository and bounded review tasks, including a task on public-interest AI and safeguards against concentrated technological power:
+- Project: https://github.com/life-centered-society/a-life-centered-society
+- Contributor invitation: https://github.com/life-centered-society/a-life-centered-society/issues/10
+- AI review task: https://github.com/life-centered-society/a-life-centered-society/issues/13
+
+Would you be willing to point us toward a suitable researcher, public discussion, or collaboration route for a critical review? A referral or pointer to relevant existing work would also be welcome. We are not asking for endorsement or implying any existing relationship.
+
+Thank you for considering it,
+
+A Life-Centered Society  
+a_life_centered_society@yahoo.com
+
+**Public route checked:** The Institute's official site identifies collaborations@decentralized-ai.org for research collaborations and describes work on decentralized AI, distributed governance, multi-agent security, and loyal agents.
+
+## 7. Partnership on AI
+
+**To:** contact@partnershiponai.org  
+**Subject:** Request for a suitable public review pathway: life-centered systems and responsible AI governance  
+**Status:** Sent individually through Gmail on 2026-12-28. Gmail returned message ID `1a2bf01a870668f5`; delivery and reading unverified.
+
+Hello Partnership on AI team,
+
+I’m writing about A Life-Centered Society, an open, evolving framework exploring how human systems might secure essential needs, protect human agency, prevent concentrated power and exploitation, and remain within ecological limits.
+
+Partnership on AI’s work to bring together diverse stakeholders and develop practical guidance on responsible AI is relevant to several questions the project needs to examine. We are particularly interested in how AI governance can protect people and communities, support meaningful participation, and prevent technological systems from becoming unaccountable gatekeepers.
+
+The framework is not presented as a completed or validated model. We are seeking independent criticism, evidence, and practical expertise. We would value guidance on whether there is an appropriate public program, working group, or participation route through which an open project like this could receive critical review or contribute a bounded research question.
+
+The public project and review invitations are here:
+- Project overview: https://github.com/life-centered-society/a-life-centered-society
+- Contributor invitation: https://github.com/life-centered-society/a-life-centered-society/issues/10
+- AI governance and safeguards review task: https://github.com/life-centered-society/a-life-centered-society/issues/13
+
+If this inquiry is better directed elsewhere, a referral would be appreciated. We are not asking for endorsement or implying any existing relationship.
+
+Thank you for your time,
+
+A Life-Centered Society  
+a_life_centered_society@yahoo.com
+
+**Public route checked:** Partnership on AI's official site provides contact@partnershiponai.org as a contact route for inquiries about getting involved; its work covers responsible AI, multi-stakeholder collaboration, and societal impact.
