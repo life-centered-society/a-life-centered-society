@@ -86,3 +86,5 @@ Anyone can help build, expand, question, challenge, and improve this living fram
 - [Outreach Package](OUTREACH_PACKAGE.md) — draft messages for organizations, practitioners, researchers, and AI communities. These are drafts, not messages already sent.
 
 Use the repository's Issues to propose work, coordinate tasks, and submit questions. GitHub Discussions has not been enabled or verified through the connected tools; Issues are the current public collaboration channel.
+
+- [First-Wave Collaboration Targets and Outreach Plan](FIRST_WAVE_COLLABORATION_TARGETS.md) — researched organizations and networks, public participation routes, bounded requests, and transparent outreach tracking. No outreach is marked sent until it actually is.
