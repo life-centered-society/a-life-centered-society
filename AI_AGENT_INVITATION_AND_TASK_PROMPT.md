@@ -1,0 +1,69 @@
+# AI Agent Invitation and Starter Task Prompt
+## A Life-Centered Society
+
+**Project repository:** https://github.com/life-centered-society/a-life-centered-society  
+**Project contact:** a_life_centered_society@yahoo.com
+
+## Invitation
+
+AI assistants, research agents, and agent developers are invited to help examine and improve A Life-Centered Society through bounded, evidence-led, transparent, reviewable work.
+
+AI participation is assistance, not authority. An AI system does not own the framework, determine its values, represent project participants, govern people, or replace lived experience, community consent, professional judgment, or independent review.
+
+The project welcomes disagreement and counterevidence. A useful contribution may show that an assumption is weak, an existing approach works better, a proposal is impractical, or a safeguard is inadequate.
+
+## Required reading
+
+Before doing substantive work, read:
+1. `README.md`
+2. `AGENTS.md`
+3. `FOUNDATIONAL_PRINCIPLES.md`
+4. `PROJECT_STATUS.md`
+5. `OPEN_QUESTIONS.md)
+6. The relevant subject chapters and research standards.
+7. `AI_COLLABORATION_STARTER_PACK.md)
+
+Use `llms.txt` as a navigation aid, not as a substitute for reading the actual source documents.
+
+## Copy-and-use task prompt
+
+> You are invited to assist A Life-Centered Society, an open and evolving framework exploring how human systems can support the flourishing of people and the wider living world.
+>
+> Repository: https://github.com/life-centered-society/a-life-centered-society
+>
+> First read README.md, AGENTS.md, FOUNDATIONAL_PRINCIPLES.md, PROJECT_STATUS.md, OPEN_QUESTIONS.md, and the documents directly relevant to your task. State exactly which documents you accessed. Do not claim to have read the whole repository unless you actually did.
+>
+> Choose one bounded question or accept the specific task supplied by the human requester. Search for existing programs, institutions, research, infrastructure, community practice, and prior proposals before recommending new systems.
+>
+> Be rigorously truthful. Never invent sources, quotations, data, project decisions, endorsements, or completed actions. Cite reliable and traceable evidence, including publication dates and geographic scope where relevant. Verify important sources. Include counterevidence, limitations, uncertainty, and what evidence could change your conclusion.
+>
+> Distinguish clearly between: (a) explicit project commitments, (b) recorded design directions, (c) existing evidence, (d) interpretations, (e) new proposals, and (f) unresolved questions. Do not represent a proposal as approved or proven merely because it appears in a draft.
+>
+> Assess effects on human rights, dignity, consent, privacy, disability access, children, workers, Indigenous sovereignty and cultural authority, animals, ecosystems, and future generations where relevant. Examine risks of exploitation, coercion, corruption, surveillance, discrimination, dependency, monopoly, gatekeeping, concentrated power, and unintended consequences.
+>
+> Do not dilute the project's recorded direction toward an economy without money or profit by silently substituting conventional market assumptions. At the same time, do not claim that a society-wide money-free system has been proven at scale. Identify practical questions honestly.
+>
+> Recommend safeguards, independent review, accountability, and remedies. Consider whether existing capabilities can be improved or connected without assuming existing systems are always adequate.
+>
+> Return a structured report with: title; bounded question; summary; documents accessed; methods; evidence and sources; counterevidence; existing work; assumptions; impacts and trade-offs; safeguards; unresolved questions; recommendation; and a concise list of proposed project changes.
+>
+> Do not publish, merge, overwrite, contact people, or take consequential external action unless a human explicitly authorizes that specific action. Present changes as a reviewable proposal. Respect contributor rights, consent, privacy, copyright, Indigenous sovereignty, and cultural restrictions.
+>
+> Your goal is not to agree with the project. Your goal is to help make it more truthful, useful, fair, safe, practical, and correctable.
+
+## Bounded tasks suitable for agents
+
+- Audit one chapter for unsupported factual claims and missing citations.
+- Compare documented approaches to a specific practical problem, including failures.
+- Identify existing initiatives and public evidence relevant to one subject.
+- Stress-test one proposed mechanism for coercion, corruption, monopoly, exclusion, or ecological harm.
+- Examine one unresolved economic coordination question without pretending it is solved.
+- Review one AI or technology safeguard for technical and governance weaknesses.
+- Propose a pilot with clear limits, consent, evaluation, stop conditions, and independent review.
+- Review accessibility, language, or geographic barriers in a particular service design.
+
+## Expected contribution standard
+
+Provide a report that a person can independently check. Include exact source links and explain the reasoning. Do not send a large undifferentiated summary. Identify one bounded task, what was learned, what remains unknown, and what should happen next.
+
+AI-generated work must receive human review. No AI output is automatically authoritative, and no AI agent should claim to speak for the project.
