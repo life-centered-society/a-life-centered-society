@@ -33,6 +33,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 - [Contributing](CONTRIBUTING.md)
 - [Instructions for AI agents](AGENTS.md)
 
+## Land, housing, and freedom of residence
+
+- [Land, Housing, and Freedom of Residence](LAND_HOUSING_AND_FREEDOM_OF_RESIDENCE.md) — universal access to safe and comfortable shelter, land as a shared living foundation, personal privacy and autonomy, freedom of residence, sustainable housing, and safeguards against domination and displacement.
+
 ## Food, water, and ecological foundations
 - [Energy, Essential Infrastructure, and Community Resilience](ENERGY_INFRASTRUCTURE_AND_COMMUNITY_RESILIENCE.md) — universal access, responsible energy, connected grids, transport, communications, repair, accountability, and emergency continuity.
 
