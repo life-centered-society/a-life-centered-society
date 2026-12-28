@@ -18,6 +18,8 @@ Thank you for helping develop A Life-Centered Society. Contributions from differ
 4. Cite sources and describe their limitations.
 5. Identify who could benefit and who could bear costs or risks.
 6. Include alternatives, tradeoffs, and safeguards where relevant.
+7. Examine whether the proposal creates dependency, gatekeeping, conflicts of interest, opaque resource allocation, unchecked discretion, monopoly, or incentives and opportunities for corruption.
+8. Explain how people affected can participate, challenge decisions, report concerns safely, and obtain independent review without risking access to essential needs.
 7. Note what remains uncertain and what would need testing.
 
 ## Suggested contribution format
