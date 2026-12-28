@@ -6,6 +6,8 @@ A Life-Centered Society explores how human systems can better support human dign
 
 This is a developing framework—not a finished ideology or an implementation-ready blueprint. It is open to evidence, criticism, revision, local adaptation, and contributions from people with different experiences and expertise.
 
+**Project contact:** a_life_centered_society@yahoo.com
+
 ## Additional recovery material
 
 - [Recovered Decisions: Life, Economy, Ecology, and Cooperation](RECOVERED_DECISIONS_LIFE_ECONOMY_ECOLOGY_GOVERNANCE.md)
