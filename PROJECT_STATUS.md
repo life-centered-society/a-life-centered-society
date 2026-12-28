@@ -1,0 +1,32 @@
+# Project Status
+
+**Status: Active, developing, and open for collaboration.**
+
+A Life-Centered Society is a developing framework. Some foundational principles and chapter areas have been discussed and drafted; many subjects still require research, design, testing, and broad participation.
+
+## Areas with substantial foundational development
+- Essential Work and Shared Responsibility.
+- Life-Centered Economy.
+- Land, Housing, and Freedom of Residence.
+- Society of Open Learning, including lifelong learning, open inquiry, freedom to think and question, responsible knowledge sharing, learning from the living world, creativity, play, and responsible technology.
+
+These areas contain developed principles and proposals, but they should not be described as fully validated policy systems or implementation-ready plans.
+
+## Current priorities
+1. Preserve and organize existing chapters and approved principles.
+2. Publish clear foundational material and instructions for collaboration.
+3. Identify existing programs, institutions, expertise, and practical efforts that can be connected, repurposed, or improved.
+4. Research proposals and test assumptions against credible evidence.
+5. Identify risks, tradeoffs, unintended consequences, and safeguards.
+6. Make unresolved questions visible and invite independent review.
+7. Develop practical, locally adaptable implementation pathways only as evidence and deliberation support them.
+
+## Important limitations
+- The framework is not complete.
+- Not every proposal has been independently researched or tested.
+- No claim is made that a single model will work in every community or context.
+- Economic, legal, technical, ecological, and governance questions remain unresolved.
+- A principle being desirable does not by itself establish that a particular mechanism is feasible or effective.
+
+## Standards for progress
+Progress means greater clarity, stronger evidence, broader participation, better protection of rights and living systems, more realistic implementation, and correction of errors—not simply more pages or faster agreement.
