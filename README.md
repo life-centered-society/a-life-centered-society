@@ -12,7 +12,9 @@ This is a developing framework—not a finished ideology or an implementation-re
 
 - [Recovered Decisions: Life, Economy, Ecology, and Cooperation](RECOVERED_DECISIONS_LIFE_ECONOMY_ECOLOGY_GOVERNANCE.md)
 
-## Our guiding principle
+## Our guiding principles
+
+> **Never any consolidated power of any kind. Everyone affected has a say, and everyone affected must be considered.** Decision-making, ownership, information, resources, and authority must not accumulate in a controlling center. Affected people must have meaningful opportunities to participate, and their perspectives, circumstances, rights, and interests must be genuinely considered.
 
 > **Harm to none.** Prevent avoidable harm to people, animals, ecosystems, and future generations; reduce unavoidable risks and suffering; respect rights, consent, dignity, and ecological limits; and take responsibility for correcting and repairing harm.
 >
