@@ -100,7 +100,7 @@ The following open GitHub issues are public invitations for bounded independent 
 
 ## Targeted outreach drafts and send status
 
-Five individualized outreach drafts were prepared and saved in [TARGETED_OUTREACH_DRAFTS.md](TARGETED_OUTREACH_DRAFTS.md). Four email drafts have now been submitted individually through Gmail; the fifth is a web-form draft and has not been submitted.
+Five individualized outreach drafts were prepared and saved in [TARGETED_OUTREACH_DRAFTS.md](TARGETED_OUTREACH_DRAFTS.md). Six email drafts have now been submitted individually through Gmail; the AI Potluck-specific inquiry remains unsubmitted pending a verifiable appropriate route.
 
 | Organization / route | Public contact or participation route | Draft status | Next step |
 |---|---|---|---|
@@ -108,19 +108,21 @@ Five individualized outreach drafts were prepared and saved in [TARGETED_OUTREAC
 | Possible Planet Lab | jcloud@possibleplanet.org | **Sent — Gmail returned message ID** (`1a2bf00432c103ba`) | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
 | Earth5R / BlueCities | community@earth5r.org | **Sent — Gmail returned message ID** (`1a2bf004d9b454b4`) | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
 | UN Biodiversity Lab | support@unbiodiversitylab.org | **Sent — Gmail returned message ID** (`1a2bf0056531450f`) | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
-| AI Potluck | https://www.aipotluck.org/contribute | Web-form draft prepared — not submitted | Review current contribution route and submit only if appropriate |
+| AI Potluck / Current AI | https://www.aipotluck.org/contribute; official contact page routes partnership/get-involved inquiries to Current AI | **Not submitted** | Current public Contribute page describes Build/Fund/Connect pathways but exposes no project-submission form. Contact page routes partnerships to Current AI; partner-inquiry email is Cloudflare-obfuscated in the page and could not be independently verified for sending. Do not use the technical-feedback form or legal inbox for this inquiry. Revisit when a verified partner route is available. |
+| Institute for Decentralized AI | collaborations@decentralized-ai.org | **Sent — Gmail returned message ID** (`1a2bf019c9aaeab0`) | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
+| Partnership on AI | contact@partnershiponai.org | **Sent — Gmail returned message ID** (`1a2bf01a870668f5`) | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
 
-The four email contact routes were checked against the prepared drafts and sent individually on 2026-12-28. Gmail returned a message ID for each send action; this confirms submission through Gmail, not delivery, receipt, reading, reply, endorsement, partnership, or participation. The AI Potluck web-form draft remains unsubmitted.
+The six email contact routes were checked against the prepared drafts and sent individually on 2026-12-28. Gmail returned a message ID for each send action; this confirms submission through Gmail, not delivery, receipt, reading, reply, endorsement, partnership, or participation. The AI Potluck draft remains unsubmitted because the current public Contribute page provides role-based pathways rather than a submission form, and its Contact page directs partnership inquiries to Current AI without exposing a verifiable address in the accessible page. The technical-feedback form is not suitable for this partnership/review inquiry.
 
 ## Project owner's outreach direction — 2026-12-28
 
 The project owner has explicitly directed that the prepared outreach be actively pursued and that additional appropriate human and AI-agent connections be developed so the project can be discovered, critically reviewed, and joined by as many willing participants as possible.
 
 This is an ongoing priority, not evidence that outreach has already occurred. Work should proceed in a careful, traceable sequence:
-1. Gmail connector access and sending capability are now verified by successful send operations returning message IDs for four individually addressed messages on 2026-12-28. Continue to distinguish Gmail submission from confirmed delivery.
+1. Gmail connector access and sending capability are now verified by successful send operations returning message IDs for six individually addressed messages on 2026-12-28. Continue to distinguish Gmail submission from confirmed delivery.
 2. Recheck each recipient's current public contact route and the existing draft before any further sending. Preserve individualized, respectful messages and avoid duplicate, bulk, or unwanted contact.
 3. Send only through a verified account and record each actual send with its date and recipient. Never infer delivery, receipt, response, endorsement, partnership, or participation from sending alone.
 4. Continue developing appropriate discovery and collaboration routes for people, communities, organizations, researchers, and AI agents. Respect platform rules, moderator guidance, privacy, opt-outs, and each community's own participation process.
 5. Keep the public GitHub invitation and six independent-review tasks discoverable, and record confirmed contributors and substantive contributions only when evidence exists.
 
-Four of the five targeted email drafts were sent individually through Gmail on 2026-12-28; each send operation returned a Gmail message ID. The AI Potluck contribution-form draft remains unsubmitted. The three initial emails remain **reported sent — delivery unverified**, as recorded above.
+Six targeted email drafts were sent individually through Gmail on 2026-12-28; each send operation returned a Gmail message ID. The AI Potluck-specific contribution/partnership inquiry remains unsubmitted because no suitable verifiable submission route was available. The three initial emails remain **reported sent — delivery unverified**, as recorded above.
