@@ -53,6 +53,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [Geographic Freedom and Access to Learning](GEOGRAPHIC_FREEDOM_AND_ACCESS_TO_LEARNING.md) — equitable access across distance and circumstance, mobile and digital/offline learning, local autonomy, regional cooperation, and safeguards against exclusion and domination.
 
+## Learning from the living world
+
+- [Learning from the Living World](LEARNING_FROM_THE_LIVING_WORLD.md) — ecological understanding, direct experience, animal welfare, Indigenous and local knowledge, responsible research, equitable access, and stewardship of all life.
+
 ## Healthcare and whole-life care
 
 - [Healthcare and Whole-Life Care](HEALTHCARE_AND_WHOLE_LIFE_CARE.md) — universal access to healthcare, prevention, mental and physical well-being, patient rights, care workers, animal health, and safeguards against domination and corruption.
