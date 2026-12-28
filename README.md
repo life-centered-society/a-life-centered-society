@@ -57,3 +57,8 @@ No person, institution, organization, or AI system should own the ideas or contr
 - [Identity, Governance, and Life-Centered Safeguards](IDENTITY_GOVERNANCE_AND_LIFE_CENTERED_SAFEGUARDS.md)
 - [Earlier foundations and original vision recovered from prior conversations](EARLIER_FOUNDATIONS_AND_ORIGINAL_VISION.md)
 - [Recovered decisions on water, housing, and whole-life care](RECOVERED_WATER_HOUSING_AND_WHOLE_LIFE_CARE.md)
+
+
+## Additional recovered original decisions
+
+- [Recovered Original Vision and Community Decisions](RECOVERED_ORIGINAL_VISION_AND_COMMUNITY_DECISIONS.md) — records the recovered direction on a successful life, health and happiness rather than economic growth, freedom of thought, community-based cooperation, distributed coordination, global cooperation without world government, adequate reserves without hoarding, and coordinated transformation.
