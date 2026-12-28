@@ -87,3 +87,11 @@ We welcome independent, critical contributions—not promotional summaries or au
 - Do not claim that an organization has reviewed or supported the project unless it has.
 - Avoid sharing private contact information in public repository issues.
 - Record outreach transparently without publishing personal details or confidential correspondence.
+
+
+## Supporting public materials
+
+- [One-Page Introduction](ONE_PAGE_INTRODUCTION.md) — concise first introduction.
+- [Subject-Specific Outreach Package](SUBJECT_SPECIFIC_OUTREACH_PACKAGE.md) — tailored messages by subject area.
+- [Outreach Tracker](OUTREACH_TRACKER.md) — status definitions and transparent outreach record.
+- [Public Distribution and AI Discovery Plan](PUBLIC_DISTRIBUTION_AND_AI_DISCOVERY_PLAN.md) — distribution strategy and safeguards.
