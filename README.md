@@ -27,6 +27,10 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 - [Contributing](CONTRIBUTING.md)
 - [Instructions for AI agents](AGENTS.md)
 
+## Food, water, and ecological foundations
+
+- [Food, Water, and the Foundations of Life](FOOD_WATER_AND_FOUNDATIONS_OF_LIFE.md) — food security, community growing, safe water, sanitation, ecological responsibility, resilience, and fair access.
+
 ## Cross-domain working material
 
 - [Cross-domain working material](CROSS_DOMAIN_WORKING_MATERIAL.md) — working development requirements, safeguards, and open questions across relationships, animal welfare, food, infrastructure, justice, freedom, research, technology, community cooperation, and everyday life.
