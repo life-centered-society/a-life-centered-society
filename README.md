@@ -87,6 +87,7 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [Land Stewardship and Equitable Access to Food-Growing Land](LAND_STEWARDSHIP_AND_FOOD_GROWING_ACCESS.md) — land as a living foundation; secure, fair access to grow food; prevention of land concentration and exploitation; Indigenous sovereignty; ecological protection; plural stewardship models; and safeguards against displacement and unaccountable control.
 - [Food, Water, and the Foundations of Life](FOOD_WATER_AND_FOUNDATIONS_OF_LIFE.md) — food security, community growing, seed sovereignty and protection against seed/input monopolies, sustainable production that prevents avoidable harm, safe water, sanitation, ecological responsibility, resilience, and fair access.
+- [Water Protection, Restoration, and Universal Water Security](WATER_PROTECTION_RESTORATION_AND_UNIVERSAL_WATER_SECURITY.md) — a practical companion on source-water protection, safe drinking water and sanitation, groundwater, freshwater and coastal systems, pollution prevention, restoration, universal access, fair scarcity allocation, resilient infrastructure, and accountable stewardship.
 
 ## Transportation, mobility, and freedom of movement
 
