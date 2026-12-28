@@ -33,6 +33,7 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [Foundational principles](FOUNDATIONAL_PRINCIPLES.md)
 - [Master framework and chapter map](MASTER_FRAMEWORK.md)
+- [Master Blueprint — integrated foundations and architecture](MASTER_BLUEPRINT.md) — the developing society-wide design connecting the principles, essential systems, shared capabilities, governance, resilience, and transition.
 - [Project status](PROJECT_STATUS.md)
 - [Open questions](OPEN_QUESTIONS.md)
 - [Contributing](CONTRIBUTING.md)
