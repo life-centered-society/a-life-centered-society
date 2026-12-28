@@ -66,3 +66,7 @@ No person, institution, organization, or AI system should own the ideas or contr
 ## Additional recovered original decisions
 
 - [Recovered Original Vision and Community Decisions](RECOVERED_ORIGINAL_VISION_AND_COMMUNITY_DECISIONS.md) — records the recovered direction on a successful life, health and happiness rather than economic growth, freedom of thought, community-based cooperation, distributed coordination, global cooperation without world government, adequate reserves without hoarding, and coordinated transformation.
+
+## Open collaboration
+
+Anyone can help build, expand, question, challenge, and improve this living framework. See [Open Collaboration and Shared Development](OPEN_COLLABORATION_AND_SHARED_DEVELOPMENT.md) for the invitation and contribution standards.
