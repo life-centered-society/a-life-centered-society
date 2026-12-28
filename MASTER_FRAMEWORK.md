@@ -73,6 +73,8 @@ This is the working map of A Life-Centered Society. It organizes areas that need
 - Record open questions rather than hiding unresolved issues.
 - Review existing institutions and efforts before proposing new structures.
 - Include safeguards, affected perspectives, costs, tradeoffs, and implementation conditions.
+- Apply the cross-domain anti-domination test: ask whether anyone could use control over a system to gain power over another person's ability to live well, and specify prevention, detection, challenge, independent review, and remedy.
+- Ensure life's essentials cannot be used as leverage, and test every allocation or service for dependency, gatekeeping, favoritism, corruption, and capture.
 - Allow local adaptation while maintaining fundamental rights and ecological responsibilities.
 
 The numbering is organizational. It does not imply a fixed order of priority or a final table of contents.
