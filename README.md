@@ -16,6 +16,8 @@ This is a developing framework—not a finished ideology or an implementation-re
 
 > **Never any consolidated power of any kind. Everyone affected has a say, and everyone affected must be considered.** Decision-making, ownership, information, resources, and authority must not accumulate in a controlling center. Affected people must have meaningful opportunities to participate, and their perspectives, circumstances, rights, and interests must be genuinely considered.
 
+> **Prevent corruption by design.** Remove the conditions, incentives, and opportunities that enable corruption; make consequential decisions and resource use transparent and reviewable; prevent unchecked discretion and conflicts of interest; and ensure independent oversight, safe reporting, due process, and meaningful remedies. Apply these safeguards to everyone, including those responsible for enforcing them.
+
 > **Harm to none.** Prevent avoidable harm to people, animals, ecosystems, and future generations; reduce unavoidable risks and suffering; respect rights, consent, dignity, and ecological limits; and take responsibility for correcting and repairing harm.
 >
 > **In all aspects of life, from macro to micro, leave it better than you found it.**
