@@ -55,7 +55,7 @@ This is the working map of A Life-Centered Society. It organizes areas that need
 ## VII. Governance and Shared Responsibility
 39. Democratic Participation and Local Autonomy
 40. Transparent and Accountable Institutions
-41. Preventing Concentrated Power and Corruption
+41. No Consolidated Power of Any Kind, and Safeguards Against Domination and Corruption
 42. Cooperation Across Communities and Nations
 43. Indigenous Sovereignty and Cultural Rights
 
