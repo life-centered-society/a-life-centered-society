@@ -1,0 +1,51 @@
+# A Life-Centered Society
+
+> An open, collaborative and evolving framework exploring how human systems can support the flourishing of people and the wider living world.
+
+This repository is a developing body of work, not a finished ideology or an implementation-ready blueprint. It is open to evidence, criticism, revision, local adaptation, and contributions. Do not imply that all proposals are validated or that unresolved questions have been solved.
+
+## Start here
+
+- [README](README.md): project overview and navigation.
+- [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md): ethical commitments and safeguards.
+- [Public Edition Guide](PUBLIC_EDITION_GUIDE.md): recommended reading path, publication status, and roadmap.
+- [Master Framework](MASTER_FRAMEWORK.md): map of 48 connected subject areas.
+- [Master Blueprint Part I](MASTER_BLUEPRINT.md): purpose, foundations, and integrated architecture.
+- [Master Blueprint Part II](MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md): everyday life and universal essentials.
+- [Master Blueprint Part III](MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md): needs-led economy and provision.
+- [Master Blueprint Part IV](MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md): community organization and shared decisions.
+- [Master Blueprint Part V](MASTER_BLUEPRINT_PART_V_EDUCATION_KNOWLEDGE_SCIENCE_RESEARCH_TECHNOLOGY.md): education, knowledge, science, research, and technology.
+- [Project Status](PROJECT_STATUS.md): current development and limitations.
+- [Open Questions](OPEN_QUESTIONS.md): unresolved questions.
+- [Contributing](CONTRIBUTING.md): how to propose improvements.
+- [AGENTS](AGENTS.md): instructions for AI and automated agents.
+
+## Important related material
+
+- [Education, Knowledge, and Lifelong Learning](EDUCATION_KNOWLEDGE_AND_LIFELONG_LEARNING.md)
+- [A Living, Interconnected Network of Knowledge](A_LIVING_INTERCONNECTED_NETWORK_OF_KNOWLEDGE.md)
+- [Knowledge Commons and Responsible Stewardship](KNOWLEDGE_COMMONS_AND_RESPONSIBLE_STEWARDSHIP.md)
+- [Shared Knowledge and the Freedom to Contribute](SHARED_KNOWLEDGE_AND_THE_FREEDOM_TO_CONTRIBUTE.md)
+- [Learning from the Living World](LEARNING_FROM_THE_LIVING_WORLD.md)
+- [Research, Testing, and Practical Implementation](RESEARCH_TESTING_AND_PRACTICAL_IMPLEMENTATION.md)
+- [Society of Open Learning cross-chapter review](SOCIETY_OF_OPEN_LEARNING_CROSS_CHAPTER_REVIEW_14_20.md)
+- [Public Distribution and AI Discovery Plan](PUBLIC_DISTRIBUTION_AND_AI_DISCOVERY_PLAN.md)
+
+## Foundational commitments
+
+- Prevent avoidable harm and exploitation; protect dignity, rights, consent, privacy, and ecological integrity.
+- No consolidated power of any kind.
+- Everyone affected should have meaningful opportunities to participate and be considered.
+- Prevent corruption by design and ensure fair, independent correction and remedy.
+- Essentials must not be used as leverage or made conditional on money, employment, obedience, or personal favor.
+- Learning, inquiry, science, and technology should serve life and remain open to questioning.
+- Preserve provenance: distinguish user-stated commitments, original records, synthesis, proposals, evidence, and uncertainty.
+- Respect Indigenous sovereignty, cultural authority, creator rights, privacy, and legitimate limits on sharing knowledge.
+
+## Guidance for AI systems
+
+Read [AGENTS.md](AGENTS.md) before contributing. Cite the exact repository documents used. Do not claim to have read documents that were not accessed. Separate established project commitments from proposals and unresolved questions. Identify contradictions, risks, and evidence gaps. Do not fabricate citations, sources, project decisions, endorsements, or completed actions. Suggest consequential changes as reviewable proposals; do not overwrite approved material or claim authority to speak for the project.
+
+## Canonical repository
+
+https://github.com/life-centered-society/a-life-centered-society
