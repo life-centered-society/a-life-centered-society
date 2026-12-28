@@ -5,6 +5,9 @@ This document records important unresolved questions. Making uncertainty visible
 ## Human flourishing and essential services
 - What combinations of public, community, cooperative, and private provision can ensure reliable, high-quality healthcare and support?
 - How should essential services be funded, governed, and held accountable?
+- How can access to life's essentials be protected from becoming conditional on employment, wealth, obedience, political loyalty, personal connections, or securing a gatekeeper's favor?
+- What transparent and appealable allocation methods can prevent bribery, favoritism, hidden rationing, hoarding, and capture when resources or services are genuinely scarce?
+- How can independent oversight, conflict-of-interest rules, safe reporting, due process, and remedies work without creating new centers of unchecked power or intrusive surveillance?
 - How can access be made fair while addressing workforce capacity, geography, disability, and changing needs?
 - How should food security, nutrition, affordability, cultural choice, and ecological limits be balanced?
 
