@@ -104,23 +104,23 @@ Five individualized outreach drafts were prepared and saved in [TARGETED_OUTREAC
 
 | Organization / route | Public contact or participation route | Draft status | Next step |
 |---|---|---|---|
-| Agent Community | collab@agentcommunity.org | Draft prepared — not sent | Review and send individually; consider relevant work-stream rules |
-| Possible Planet Lab | jcloud@possibleplanet.org | Draft prepared — not sent | Review and send individually |
-| Earth5R / BlueCities | community@earth5r.org | Draft prepared — not sent | Review and send individually |
-| UN Biodiversity Lab | support@unbiodiversitylab.org | Draft prepared — not sent | Review and send as a routing inquiry |
+| Agent Community | collab@agentcommunity.org | **Sent — Gmail returned message ID** | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
+| Possible Planet Lab | jcloud@possibleplanet.org | **Sent — Gmail returned message ID** | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
+| Earth5R / BlueCities | community@earth5r.org | **Sent — Gmail returned message ID** | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
+| UN Biodiversity Lab | support@unbiodiversitylab.org | **Sent — Gmail returned message ID** | Sent individually on 2026-12-28; await response; no delivery/read confirmation |
 | AI Potluck | https://www.aipotluck.org/contribute | Web-form draft prepared — not submitted | Review current contribution route and submit only if appropriate |
 
-The public contact routes were checked during preparation on 2026-12-28. Recheck before sending. No delivery, receipt, reply, endorsement, partnership, or participation is implied.
+The four email contact routes were checked against the prepared drafts and sent individually on 2026-12-28. Gmail returned a message ID for each send action; this confirms submission through Gmail, not delivery, receipt, reading, reply, endorsement, partnership, or participation. The AI Potluck web-form draft remains unsubmitted.
 
 ## Project owner's outreach direction — 2026-12-28
 
 The project owner has explicitly directed that the prepared outreach be actively pursued and that additional appropriate human and AI-agent connections be developed so the project can be discovered, critically reviewed, and joined by as many willing participants as possible.
 
 This is an ongoing priority, not evidence that outreach has already occurred. Work should proceed in a careful, traceable sequence:
-1. Restore and verify the project Gmail connector before creating or sending mailbox drafts. The owner reports that Gmail is connected in ChatGPT settings, but connector checks returned empty results; account access and sending capability are therefore **not yet verified**.
-2. Recheck each recipient's current public contact route and the existing draft before sending. Preserve individualized, respectful messages and avoid duplicate, bulk, or unwanted contact.
+1. Gmail connector access and sending capability are now verified by successful send operations returning message IDs for four individually addressed messages on 2026-12-28. Continue to distinguish Gmail submission from confirmed delivery.
+2. Recheck each recipient's current public contact route and the existing draft before any further sending. Preserve individualized, respectful messages and avoid duplicate, bulk, or unwanted contact.
 3. Send only through a verified account and record each actual send with its date and recipient. Never infer delivery, receipt, response, endorsement, partnership, or participation from sending alone.
 4. Continue developing appropriate discovery and collaboration routes for people, communities, organizations, researchers, and AI agents. Respect platform rules, moderator guidance, privacy, opt-outs, and each community's own participation process.
 5. Keep the public GitHub invitation and six independent-review tasks discoverable, and record confirmed contributors and substantive contributions only when evidence exists.
 
-The five targeted drafts listed above remain **not sent** unless and until sending is independently confirmed. The three initial emails remain **reported sent — delivery unverified**, as recorded above.
+Four of the five targeted email drafts were sent individually through Gmail on 2026-12-28; each send operation returned a Gmail message ID. The AI Potluck contribution-form draft remains unsubmitted. The three initial emails remain **reported sent — delivery unverified**, as recorded above.
