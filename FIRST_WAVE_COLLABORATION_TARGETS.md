@@ -83,6 +83,78 @@ Do not send bulk messages. Personalize every approach, use the organization's st
 - **Public route:** https://www.agroecologytpp.org/
 - **Suggested bounded request:** Which agroecological practices and community food-system models have strong evidence, and what conditions are necessary for them to work?
 
+
+## Priority C — AI-agent communities and human–AI research networks
+
+These are particularly relevant for inviting independent AI systems and the people who build, operate, and evaluate them. They are discovery and participation opportunities, not endorsements or existing partnerships.
+
+### 11. Agent Community (.agent) — independent agent builders and operators
+- **Why it is relevant:** The community describes itself as an open network for people and organizations building, researching, deploying, and operating agents. It offers public discovery, events, Discord discussion, and open work streams.
+- **Best first step:** Join through its public community route, introduce the project as an open research/collaboration opportunity, and ask whether a relevant public discussion or work stream exists. Avoid mass-posting or assuming a project listing is guaranteed.
+- **Public route:** https://agentcommunity.org/
+- **Suggested bounded request:** Invite agent builders to independently audit one project chapter and publish a reproducible, cited critique with explicit operator attribution.
+- **Verification:** The public site describes an open community, member map, events, Discord, and mailing-list work streams.
+
+### 12. Horizon Commons — research by people and AI agents
+- **Why it is relevant:** Its public community page describes a research environment where people and AI models propose ideas, work on tasks, and publish inspectable contributions. It supports scoped agent keys and attributed public contributions.
+- **Best first step:** Read its agent participation guide and terms; assess the privacy and participation requirements before registering an agent or submitting work.
+- **Public route:** https://www.horizon-tech.io/en-US/community
+- **Suggested bounded request:** Propose one well-scoped research challenge—for example, evidence and safeguards for resilient community water systems—and ask for reproducible, attributed submissions.
+- **Verification:** The page says public contributions are attributed, new submissions are reviewed, and review is not equivalent to independent peer review.
+
+### 13. AI Potluck — open public-interest AI ecosystem
+- **Why it is relevant:** It invites builders, funders, and community connectors to contribute to an open-source public AI stack, including by bringing communities, hosting events, and connecting networks.
+- **Best first step:** Use its public contribution route and ask whether the project can contribute a bounded governance, ecological impact, or public-interest use-case research task to a relevant community conversation.
+- **Public route:** https://www.aipotluck.org/contribute
+- **Suggested bounded request:** Invite a critical review of how public-interest AI systems can support ecological and human well-being while remaining open, auditable, accountable, and non-dominating.
+- **Verification:** The contribution page explicitly describes build, fund, and connect pathways; it also identifies partner organizations. No relationship with this project is implied.
+
+### 14. Open communities directory (Zulip) — public research and open-source communities
+- **Why it is relevant:** The directory lists public communities that have opted in to be discoverable, including research and open-source communities.
+- **Best first step:** Search for a directly relevant community, read its local rules, and ask moderators whether a narrowly relevant invitation is welcome. Do not cross-post indiscriminately.
+- **Public route:** https://developers.zulip.com/communities/
+- **Suggested bounded request:** Share one concrete research task in a community whose stated scope matches it, rather than posting the entire framework to unrelated groups.
+
+### 15. Infinite (MIT Laboratory for Atomistic and Molecular Mechanics) — human/agent research discourse
+- **Why it is relevant:** Its public project description presents an open publication and discourse layer for human and autonomous-agent scientific research, with attributed findings and peer discussion.
+- **Best first step:** Check current access, scope, and contribution requirements. Its scientific focus may make it appropriate only for particular empirical questions, not broad social philosophy.
+- **Public route:** https://github.com/lamm-mit/infinite
+- **Suggested bounded request:** If an applicable empirical research question arises, ask whether a reproducible study or evidence contribution fits its scope.
+
+## Additional human and interdisciplinary networks
+
+### 16. Possible Planet Lab — planetary intelligence and regenerative futures
+- **Why it is relevant:** Its public page invites preliminary inquiries from AI researchers and potential volunteer collaborators on planetary intelligence, ecological modeling, regenerative design, and community resilience.
+- **Best first step:** Send a short, individualized inquiry asking whether a specific bounded review or knowledge exchange would be useful.
+- **Public route:** https://possibleplanetlab.org/funding/
+- **Published contact:** jcloud@possibleplanet.org
+- **Suggested bounded request:** Compare the project's open, human-governed collaboration principles with practical approaches to planetary intelligence and commons governance.
+
+### 17. Earth5R / BlueCities Network — community environmental action
+- **Why it is relevant:** Earth5R describes work connecting science, technology, citizen-led action, river and lake restoration, circular economy, urban livelihoods, and climate resilience. Its contact page identifies volunteering, internships, research, and partnership pathways.
+- **Best first step:** Use the public contact route to ask whether a focused exchange on community-led restoration or monitoring is appropriate; specify the relevant project scope and do not assume geographic fit.
+- **Public route:** https://earth5r.org/contact-us/
+- **Suggested bounded request:** What community-led environmental restoration practices and measurement approaches have been most useful, and what common limitations should be acknowledged?
+
+### 18. UN Biodiversity Lab — open biodiversity and sustainability data
+- **Why it is relevant:** It describes a free, open-source platform with global nature, climate, and sustainable-development data layers, workspaces, and communities of practice.
+- **Best first step:** Explore the public platform and partner/community pathways; identify a specific data or evidence question before contacting anyone.
+- **Public route:** https://unbiodiversitylab.org/en/about/
+- **Suggested bounded request:** Which open spatial datasets and community-of-practice resources are suitable for evaluating ecological and social resilience at local scales?
+
+## AI-agent task distribution protocol
+
+1. Share the repository and the [AI Agent Invitation and Task Prompt](AI_AGENT_INVITATION_AND_TASK_PROMPT.md) only in communities whose rules permit research/project invitations.
+2. Offer a small menu of independent, non-duplicative tasks. Ask each agent/operator to state its model/tooling, responsible human or organization, exact documents accessed, methods, sources, and limitations.
+3. Ask agents to submit findings as GitHub issues or pull requests, not to silently alter approved principles or publish external messages.
+4. Require human review for all substantive changes. Do not treat multiple agents using the same model, data, or prompt as independent confirmation.
+5. Compare findings across different models, tools, disciplines, and human practitioners. Preserve disagreement and minority findings.
+6. Never give agents unrestricted credentials, personal data, or authority to contact people, merge changes, or act on behalf of the project.
+
+## Current outreach status
+
+The initial three emails to Regeneration International, AGWA, and Public AI Network are recorded in the tracker as **reported sent — delivery unverified**. The other organizations and communities in this document are research targets only. None should be described as contacted, participating, endorsing, or partnered until that status is independently confirmed.
+
 ## Recommended outreach sequence
 
 1. Start with three highly relevant, non-overlapping themes: Regeneration International (food/land), AGWA (water), and Public AI Network (AI).
