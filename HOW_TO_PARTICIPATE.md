@@ -1,0 +1,99 @@
+# How to Participate in the Life-Centered Society Project (LCSP)
+
+## Everyone is welcome
+
+The Life-Centered Society Project (LCSP) is an open, evolving effort to explore and develop ways of organizing society around the flourishing of all life. It is not a finished ideology, a closed membership organization, or an implementation-ready blueprint.
+
+You do not need credentials, a degree, money, professional status, or an institutional affiliation to participate. You do not need to agree with the project. Thoughtful criticism, questions, lived experience, practical knowledge, and alternative proposals are welcome.
+
+**The future of a life-centered society belongs to everyone whose lives it affects. Its development must therefore be open to everyone. Every person has something potentially valuable to contribute, whether through knowledge, experience, questions, ideas, skills, or simply a willingness to help. No one needs permission to care, to question, or to participate. We build this together, learn together, and improve it together.**
+
+This is a guiding participation commitment for the project. The practical processes below are being developed and must remain open to review and improvement.
+
+## Choose a way to begin
+
+You can contribute in a small amount of time. A complete research paper or technical proposal is never required.
+
+### 1. Read and respond
+
+Start with the [One-Page Introduction](ONE_PAGE_INTRODUCTION.md). Then tell us:
+- What makes sense to you?
+- What concerns you or seems unrealistic?
+- What important perspective or issue is missing?
+- What would you change first?
+
+A short, honest response is useful.
+
+### 2. Share experience or practical knowledge
+
+Describe a real situation you know about: access to food, water, housing, healthcare, education, care, energy, work, community decisions, ecological protection, or another part of life. Please avoid posting private information about yourself or anyone else.
+
+You can explain what works, what fails, who is left out, and what a better approach would need to protect.
+
+### 3. Ask a question or identify a risk
+
+Point out contradictions, unintended consequences, difficult trade-offs, implementation barriers, risks of concentrated power, privacy concerns, or ways a proposal could harm people, animals, or ecosystems.
+
+Disagreement is not disloyalty. It is part of responsible development.
+
+### 4. Review a subject
+
+Choose an existing [open research or review issue](https://github.com/life-centered-society/a-life-centered-society/issues). You can contribute by:
+- sharing relevant experience or sources;
+- identifying assumptions that need evidence;
+- suggesting a counterexample or stress test;
+- reviewing whether affected people and ecological impacts are considered;
+- proposing a safer or more workable alternative.
+
+You may comment directly on an issue or use its discussion to guide a contribution.
+
+### 5. Help make something practical
+
+Contribute a local case study, a service-continuity example, a community discussion, a carefully bounded tabletop exercise, an accessible explanation, a translation, or a review of an existing system. Real-world pilots require appropriate consent, safety planning, qualified expertise, affected-community participation, and independent review; no one should treat a draft proposal as authorization to experiment on others.
+
+### 6. Help others find and understand LCSP
+
+Share the [One-Page Introduction](ONE_PAGE_INTRODUCTION.md) or the [project repository](https://github.com/life-centered-society/a-life-centered-society). Invite people with different experiences and perspectives. Please describe the project accurately as work in development, not as a proven or universally endorsed solution.
+
+## How to make a contribution
+
+For public GitHub participation:
+1. Open the relevant issue or start with the [open invitation](https://github.com/life-centered-society/a-life-centered-society/issues/10).
+2. Say which part of the project you are responding to.
+3. Share your idea, question, evidence, experience, or criticism in your own words.
+4. Distinguish personal experience, interpretation, sourced evidence, and speculation where possible.
+5. Include links or citations for factual claims when available.
+6. Explain uncertainties and limitations. It is fine not to know.
+7. Do not post personal, confidential, or sensitive information without permission.
+
+If GitHub is unfamiliar or inaccessible, the project contact listed in the repository README can be used to ask about another way to contribute. The project should continue working toward accessible, low-bandwidth, offline, and non-digital participation routes; those alternatives are not yet established as a complete service.
+
+## How contributions should be handled
+
+The project commits to working toward the following standards:
+
+- **Open consideration:** Contributions should be considered on their substance, not the contributor's credentials, wealth, status, or agreement with the project.
+- **Accurate attribution:** Do not present another person's words, work, experience, or cultural knowledge as your own. Ask before sharing identifiable or sensitive material.
+- **Evidence and uncertainty:** Record sources, limitations, disagreements, and unanswered questions. Do not overstate what evidence establishes.
+- **Transparent changes:** Explain substantive revisions and why they were made. Preserve meaningful disagreement rather than manufacturing consensus.
+- **No automatic adoption:** A contribution may be useful without being adopted. Explain the reasoning; invite correction where possible.
+- **Rights and safeguards:** Protect privacy, consent, accessibility, cultural authority, Indigenous rights, safety, and freedom from harassment or exploitation.
+- **No privileged control:** No individual, organization, funder, expert group, or AI system should have unilateral authority over the project's direction.
+- **Recognition:** Credit contributors as they request, respect anonymity requests, and discuss compensation before soliciting substantial labor. Participation must not be represented as a promise of payment or employment.
+- **Continuous improvement:** Review the participation process itself for exclusion, barriers, capture, and unresponsive handling.
+
+These are project commitments and design standards. They do not mean every process is already fully implemented or that every contribution can receive an immediate individual response.
+
+## A simple first contribution
+
+If you are unsure where to begin, answer just one question:
+
+**What is one change that would make life better, fairer, safer, or more sustainable for people and the living world—and what would need to be considered to make that change work without creating new harm?**
+
+You can begin with one sentence. You are welcome here.
+
+## Project status and limits
+
+LCSP is still being developed. Its documents include foundational commitments, proposed mechanisms, research notes, open questions, and untested design ideas. They should not be confused with demonstrated real-world outcomes. External participation, endorsement, and independent validation are recorded only when actually verified.
+
+The project aims to learn with people, not speak on behalf of everyone. No single contributor can represent all affected communities or all forms of life.
