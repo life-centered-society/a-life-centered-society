@@ -284,3 +284,6 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 - [Problem Submission Template](PROBLEM_SUBMISSION_TEMPLATE.md) — a low-barrier way to identify a problem, question, source, risk, or missing perspective without needing a complete solution.
 - [Problem-First, Collaborative Solution Development](PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md) — the shared method for framing, investigating, challenging, testing, and revising possible responses.
 - [Public invitation: Issue #28](https://github.com/life-centered-society/a-life-centered-society/issues/28) — help identify problems LCSP should work on together.
+
+
+- [Open Problem Review and Triage Method](OPEN_PROBLEM_REVIEW_AND_TRIAGE_METHOD.md) — proposed transparent approach to clarifying, reviewing, and selecting questions for further investigation without popularity scoring or false precision.
