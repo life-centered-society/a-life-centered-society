@@ -404,6 +404,6 @@ Published [OPEN_PROBLEM_RESEARCH_TASKS.md](OPEN_PROBLEM_RESEARCH_TASKS.md), turn
 
 - The first static landing-page source and responsive stylesheet are committed under `site/`.
 - Added a GitHub Actions workflow at `.github/workflows/deploy-pages.yml` to deploy the site using the free GitHub Pages service.
-- GitHub recognizes the workflow as active, but the Actions runs endpoint returned zero runs at the latest check. Deployment is not yet confirmed; no live website URL should be shared as operational until a successful deployment is verified.
+- GitHub recognizes the workflow as active and it has run. The build job succeeded, but deployment failed because the connected GitHub integration lacks permission to create/enable the Pages site (GitHub returned `Resource not accessible by integration`). No live website URL should be shared as operational until a repository administrator enables Pages with GitHub Actions as the source, reruns the workflow, and the deployed site is verified.
 - The next deployment step is to trigger or enable the workflow through repository Actions/Pages settings, then test the exact live URL and its links and accessibility.
 - A non-GitHub contribution route, privacy notice, and moderation/response arrangements remain prerequisites to claiming that participation is accessible without GitHub.
