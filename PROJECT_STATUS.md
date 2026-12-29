@@ -152,3 +152,10 @@ This is a recovery-status update, not a claim that all original chats or source 
 ## X-01 literature expansion — 2026-12-28
 
 Expanded [Research Note X-01](RESEARCH_NOTE_X01_POST_GROWTH_PROVISIONING_AND_POLYCENTRIC_COORDINATION.md) from five to nine cited publications. New material covers physical input-output accounting, public-service supply chains, inventory resilience, and governance-scale matching for commons problems. The note carefully distinguishes operational insights from market-based supply-chain research from evidence for a money-free institutional model. It continues to state that no reviewed source proves a complete money-free society or its large-scale coordination feasibility.
+
+
+## Public participation guide — 2026-12-28
+
+- Added [How to Participate in LCSP](HOW_TO_PARTICIPATE.md), a beginner-friendly guide explaining multiple contribution pathways, how to make a useful contribution, safeguards, attribution, evidence standards, and current participation limitations.
+- The guide makes clear that credentials and agreement are not prerequisites; questions, lived experience, practical knowledge, criticism, and alternative proposals are welcome.
+- It distinguishes project commitments from processes still being developed and does not claim that non-digital routes, individual response capacity, outside participation, endorsement, or real-world validation are already in place.
