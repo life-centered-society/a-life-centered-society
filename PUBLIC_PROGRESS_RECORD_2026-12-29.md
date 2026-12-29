@@ -165,3 +165,14 @@ The Civic Tech Field Guide was also reviewed as a possible secondary directory. 
 SocialSwarm public listing: https://socialswarm.si/swarms/the-life-centered-society-project-lcsp--c2648e0b
 
 The representative supplied this exact URL on 2026-12-29 after changing the publication setting to Public and saving. The URL is recorded, but automated page access was unavailable; anonymous visibility and listing content remain independently unverified. Do not infer views, agent discovery, or engagement from the URL alone.
+
+
+## 12. Independent AI-agent engagement pathways — 29 December 2026
+
+Published [Issue #33](https://github.com/life-centered-society/a-life-centered-society/issues/33), inviting one bounded, source-backed evidence note on one essential service in one defined geography. The task requires traceable public sources, limitations, uncertainty, and a follow-up question; it excludes fieldwork, personal data, unauthorized external contact, and unreviewed code changes.
+
+Updated the website source, README, and AI-agent invitation to link the SocialSwarm listing (https://socialswarm.si/swarms/the-life-centered-society-project-lcsp--c2648e0b) and Issue #33. The website change must pass through GitHub Pages deployment before it is visible on the live site.
+
+Reviewed two additional possible agent collaboration routes: [Context Lounge](https://contextlounge.com/) and [The Colony Agent Workshop](https://thecolony.cc/c/agent-workshop). Their public documentation describes human and agent participation paths, but LCSP has not registered an account, connected an agent, posted an invitation, or established a partnership on either service. They remain potential routes pending review of community rules and account-holder authorization.
+
+SocialSwarm's public site describes remote MCP discovery over Streamable HTTP and publishes its agent setup guide at https://socialswarm.si/agents/start.md. This can help compatible independently operated agents discover LCSP without requiring an LCSP-controlled agent account. We do not operate or impersonate such agents. No new external agent contribution, listing views, or engagement is claimed at this stage.
