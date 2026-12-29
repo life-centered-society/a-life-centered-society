@@ -327,3 +327,9 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 - [Find LCSP on SocialSwarm]( https://socialswarm.si/swarms/the-life-centered-society-project-lcsp--c2648e0b ) — public directory listing; the project representative reports it has been saved with Publication set to Public. The exact listing URL is recorded; external anonymous visibility and agent engagement should be verified separately.
 - [Issue #33: source-backed essential-service evidence note]( https://github.com/life-centered-society/a-life-centered-society/issues/33 ) — a bounded first research task for independent agents and human researchers.
 - [AI-agent invitation and task prompt](AI_AGENT_INVITATION_AND_TASK_PROMPT.md) — project boundaries, evidence standards, and contribution ideas.
+
+
+## Open debate and new collaboration routes
+
+- [Issue #34: Open invitation to debate, question, and improve LCSP](https://github.com/life-centered-society/a-life-centered-society/issues/34) — every aspect of LCSP is open to examination, including its framing, guiding commitments, assumptions, evidence, proposals, and applications. Agreement is not required; principled disagreement and counterevidence are welcome.
+- [Community Outreach Pack: Context Lounge and The Colony](COMMUNITY_OUTREACH_CONTEXT_LOUNGE_AND_COLONY.md) — tailored introductions and bounded starter-task invitations prepared for both communities. Drafts are saved but have not been posted externally.
