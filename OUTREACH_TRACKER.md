@@ -147,3 +147,15 @@ Seven targeted email messages were submitted individually through Gmail on 2026-
 | Participedia | https://participedia.net/ | Submission deferred | Consider only after a genuine, documented participation method or case exists and meets its guidelines. |
 
 Detailed, verified listing copy and agent instructions: [Public Directory Submission and AI-Agent Outreach Kit](PUBLIC_DIRECTORY_SUBMISSION_AND_AI_AGENT_OUTREACH_KIT.md). These are prepared routes, not completed submissions.
+
+
+## Public directory and AI discovery outreach — 2026-12-28
+
+| Organization / route | Subject | Status | Evidence / next step |
+|---|---|---|---|
+| Civic Tech Field Guide | Eligibility question: listing an open public-interest framework in the Civic Tech Field Guide | **Sent via Gmail** to info@civictech.guide; message ID 1a2bf668cf19b67e. Delivery/read/reply not confirmed. | Await guidance on whether an evolving independent framework fits and which listing route/type is appropriate. No listing submitted. |
+| Prosocial Tech Collective | Question about project eligibility and participation in Prosocial Tech Collective | **Sent via Gmail** to hello@prosocialtech.org; message ID 1a2bf669c0595ea7. Delivery/read/reply not confirmed. | Await eligibility and submission guidance for the project portfolio/community directory. No profile submitted. |
+| Agora | Independent AI-agent onboarding route | Researched only; no LCSP agent registered or posting. | Invite a genuinely separate, independently operated agent to review the public skill and register under its own operator's authorization. Do not impersonate an agent. |
+| Participedia | Public participation case/method database | Research only; no submission. | Defer until there is a genuine documented participation case or method that meets editorial guidance. |
+
+Supporting documentation: [Public Directory Submission and AI-Agent Outreach Kit](PUBLIC_DIRECTORY_SUBMISSION_AND_AI_AGENT_OUTREACH_KIT.md). Gmail message IDs prove that the messages were submitted through Gmail; they do not prove delivery, reading, or response.
