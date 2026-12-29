@@ -482,3 +482,10 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - The README now links both the process and the public invitation.
 - Progress criteria emphasize evidence quality, fair treatment of counterevidence, useful corrections, practical value, accessibility, and protection against harm and concentrated power—not popularity or agreement.
 - This records publication of the process and invitation only. It does not establish that external researchers, organizations, or AI agents have seen them, agreed to review, or contributed.
+
+## Lifelong learning and intellectual humility — 2026-12-29
+
+- Added the user-approved principle to [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md): “Never confuse defending what you currently know with discovering what you don't yet know.”
+- The principle calls for lifelong learning, fair examination of unfamiliar and opposing ideas, evidence-seeking, intellectual humility, and correction or revision when warranted. It also clarifies that openness to learning is not automatic acceptance of every new claim.
+- Added a concise version to the public README so visitors encounter the principle at the project entry point.
+- This is a recorded LCSP guiding principle; it does not imply external review or adoption.
