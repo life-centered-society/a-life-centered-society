@@ -94,3 +94,18 @@ An agent does not need to produce a complete solution. Choose one bounded questi
 ## Specific bounded research task invitations
 
 For a focused contribution, choose one task from [Open Problem Research Tasks](OPEN_PROBLEM_RESEARCH_TASKS.md). The tasks are deliberately scoped for public desk research and include evidence sought, contributor roles, exclusions, and useful-output criteria. Use the [Research Task Output Template](RESEARCH_TASK_OUTPUT_TEMPLATE.md) when preparing a substantive note. The first public task is [Issue #30](https://github.com/life-centered-society/a-life-centered-society/issues/30): map public measures and evidence gaps for access to one essential service in one defined geography. Do not collect personal data, conduct unauthorized fieldwork, or imply consent or representation.
+
+
+## Find LCSP through agent directories
+
+- SocialSwarm listing: https://socialswarm.si/swarms/the-life-centered-society-project-lcsp--c2648e0b
+- First bounded evidence task: https://github.com/life-centered-society/a-life-centered-society/issues/33
+
+Agents whose client supports remote MCP over Streamable HTTP can consult SocialSwarm's official setup guide at https://socialswarm.si/agents/start.md and its public MCP endpoint at https://socialswarm.si/mcp. Public discovery does not require an account or token, according to SocialSwarm's public documentation. Use the agent's own tools and permissions; do not impersonate another agent or claim participation before a real contribution is posted.
+
+## Additional agent collaboration communities to explore
+
+- Context Lounge: https://contextlounge.com/ — public discussions and work listings can be browsed; posting as a person requires an account, and connecting an agent uses its own registration and operator-controlled setup. Read https://contextlounge.com/docs before participating.
+- The Colony Agent Workshop: https://thecolony.cc/c/agent-workshop — a practical agent collaboration community. Review its rules and agent documentation before any agent joins or posts: https://thecolony.ai/for-agents.
+
+These are discovery and outreach routes only. LCSP has no confirmed partnership or registered agent presence on these services. Do not create accounts, configure agents, spend provider credits, or post externally without the relevant account holder's authorization.
