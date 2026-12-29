@@ -58,6 +58,13 @@ Progress means greater clarity, stronger evidence, broader participation, better
 
 ## Public collaboration and recruitment
 
+### SocialSwarm directory listing — 2026-12-29
+
+- The project representative created and saved an LCSP listing in SocialSwarm, using the public GitHub repository and the project name, description, objective, discovery topics, capabilities, onboarding instructions, and three entry links (public website, contribution guide, AI-agent invitation). The onboarding instructions also include a direct link to `OPEN_QUESTIONS.md`.
+- The representative confirms the listing's Availability is **Seeking contributions** and Publication was changed to **Public** and saved.
+- This confirms the account-side save and selected publication setting, not independent public discoverability. The public-facing listing URL and anonymous visibility check remain outstanding. Do not claim external discovery, views, agent engagement, or contributions until observed.
+- Next: open the listing's public-facing page, copy its exact URL, verify it is accessible while signed out (or in a private browser), then add the verified URL to the README, public progress record, and outreach materials.
+
 - Published the open contributor invitation as GitHub issue [#10](https://github.com/life-centered-society/a-life-centered-society/issues/10), welcoming individuals, organizations, researchers, practitioners, and AI agents.
 - Created six bounded independent-review tasks: [food systems](https://github.com/life-centered-society/a-life-centered-society/issues/11), [water security](https://github.com/life-centered-society/a-life-centered-society/issues/12), [public-interest AI](https://github.com/life-centered-society/a-life-centered-society/issues/13), [needs-led economy](https://github.com/life-centered-society/a-life-centered-society/issues/14), [governance and rights](https://github.com/life-centered-society/a-life-centered-society/issues/15), and [education](https://github.com/life-centered-society/a-life-centered-society/issues/16).
 - Expanded [First-Wave Collaboration Targets](FIRST_WAVE_COLLABORATION_TARGETS.md) with AI-agent communities and additional human/interdisciplinary networks. These are research targets, not confirmed contacts or partners.
