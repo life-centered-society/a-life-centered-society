@@ -311,3 +311,12 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Added a source-attributed update and explicit outcome-validation questions to `LOCAL_CASE_STUDY_AUDIT_PORTLAND_WATER_AND_RESILIENCE_HUBS.md`. Updated `PROJECT_STATUS.md` accordingly.
 - GitHub audit commit: `eee31fba994d56596089ec24796fa185ff4efd4b`; project-status commit: `a00838dbe028c2aa067cc6688694ea297e54e746`.
 - This is a public-source desk review only. It does not establish measured improvements, independent evaluation, community consultation, local pilot, partnership, or LCSP validation.
+
+
+## Follow-up review invitation on updated One Water evidence — 2026-12-29
+
+- Posted and fetched back a follow-up comment on public issue #24 linking the updated Portland case-study audit and distinguishing City-reported implementation activity from demonstrated outcomes.
+- Comment: https://github.com/life-centered-society/a-life-centered-society/issues/24#issuecomment-8200825616 (ID `8200825616`).
+- Invites public evaluations, baseline/target measures, completed assessment summaries, source leads, and corrections. No endorsement or unpaid substantial work requested.
+- A targeted Gmail search for replies since 2026-12-28 from the Portland-region contacts, Kijani Collective, US Water Alliance, and Partnership on AI returned no matching threads at the time checked. This is limited to the query and time checked; it is not proof of non-delivery or absence of messages in every folder.
+- No new external review, reply, partnership, or participation is claimed.
