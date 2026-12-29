@@ -392,3 +392,10 @@ Published [OPEN_PROBLEM_RESEARCH_TASKS.md](OPEN_PROBLEM_RESEARCH_TASKS.md), turn
 - Clarified the responsible meaning of “harm to none”: prevent avoidable harm, take precaution, minimize unavoidable harm and suffering, disclose trade-offs honestly, respect rights and consent, and provide remedy/restoration where possible. Do not claim that zero impact can always be guaranteed.
 - Updated and verified [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md) and [Website Landing Page Draft](WEBSITE_LANDING_PAGE.md) to make this distinction explicit. The methods and applications remain open to evidence, scrutiny, safe testing, adaptation, and revision; foundational ethical commitments guide and constrain all project activity.
 - This is a recorded project direction, not evidence that the wider public has reviewed or adopted the principles.
+
+
+## Public website preparation — 2026-12-29
+
+- Added a first static public landing page at [site/index.html](site/index.html) and responsive styles at [site/styles.css](site/styles.css). The page introduces LCSP as a cooperative engagement, distinguishes foundational ethical commitments from revisable methods, and links visitors to current open questions and bounded contribution routes.
+- Added [Website Build and Launch Checklist](WEBSITE_BUILD_AND_LAUNCH_CHECKLIST.md), covering deployment, accessibility, privacy, moderation, and truthful launch claims.
+- These are published website source files, **not a live or verified public website**. GitHub Pages configuration and deployment remain unconfirmed; no custom domain has been purchased or configured. A non-GitHub participation route and operational privacy/moderation arrangements also remain to be established before claiming fully accessible participation beyond GitHub.
