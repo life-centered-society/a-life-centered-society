@@ -9,6 +9,8 @@
 
 The common [Service Criticality and Continuity Framework](SERVICE_CRITICALITY_AND_CONTINUITY_FRAMEWORK.md) provides a proposed cross-sector structure for service classes, dependencies, backup, staffing contingencies, privacy, and restoration. Sector-specific standards remain necessary.
 
+Use the [Essential-Service Continuity Plan Template](ESSENTIAL_SERVICE_CONTINUITY_PLAN_TEMPLATE.md) to develop place- and sector-specific plans; it does not set universal numerical guarantees or replace technical standards.
+
 ## 1. The purpose of human systems and infrastructure
 
 Infrastructure exists to support life. Its value is measured not by how much is built, how much energy or material flows through it, or how large an institution becomes, but by whether people and communities can reliably meet genuine needs while protecting the living world.
