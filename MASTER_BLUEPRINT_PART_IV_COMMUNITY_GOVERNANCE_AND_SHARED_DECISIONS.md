@@ -8,6 +8,8 @@
 
 ---
 
+The proposed [Privacy-Preserving Needs Recognition and Essential-Service Access](PRIVACY_PRESERVING_NEEDS_RECOGNITION_AND_SERVICE_ACCESS.md) protocol develops multiple access routes, data minimization, consent-based outreach, and protections against gatekeeping. It remains open for review and service-specific legal/privacy assessment.
+
 ## 1. The purpose of governance: help people live well together
 
 Governance is the way people make, carry out, review, and correct decisions that affect shared life. It should help communities protect rights, meet needs, care for shared resources, resolve disagreements, and cooperate beyond local boundaries.
