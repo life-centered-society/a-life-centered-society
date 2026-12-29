@@ -181,3 +181,7 @@ Eleven additional outreach emails were submitted through Gmail to publicly liste
 
 
 A further four outreach emails were submitted to the Wellbeing Economy Alliance, People Powered, Doughnut Economics Action Lab, and The Democracy Collaborative. The messages seek critical review and appropriate community/practitioner routes, not endorsement. Gmail message IDs and follow-up caveats are recorded in [OUTREACH_TRACKER.md](OUTREACH_TRACKER.md). These contacts are not evidence of participation or partnership.
+
+
+- Opened [Issue #20](https://github.com/life-centered-society/a-life-centered-society/issues/20), a public invitation for community members and practitioners to contribute lived experience, examples, criticism, and practical test ideas without needing formal credentials.
+- The expanded outreach wave now includes 15 additional individually addressed Gmail messages across 14 organizations, plus the two previously sent directory-eligibility inquiries. Full message IDs and public-source rationale are documented in [OUTREACH_TRACKER.md](OUTREACH_TRACKER.md). No recipient is considered involved absent an actual reply and contribution.
