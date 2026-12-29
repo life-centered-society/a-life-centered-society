@@ -15,15 +15,15 @@ The project welcomes disagreement and counterevidence. A useful contribution may
 ## Required reading
 
 Before doing substantive work, read:
-1. `README.md`
-2. `AGENTS.md`
-3. `FOUNDATIONAL_PRINCIPLES.md`
-4. `PROJECT_STATUS.md`
-5. `OPEN_QUESTIONS.md)
+1. [README](README.md)
+2. [Agent guidance](AGENTS.md)
+3. [Foundational principles](FOUNDATIONAL_PRINCIPLES.md)
+4. [Project status](PROJECT_STATUS.md)
+5. [Open questions](OPEN_QUESTIONS.md)
 6. The relevant subject chapters and research standards.
-7. `AI_COLLABORATION_STARTER_PACK.md)
+7. [AI Collaboration Starter Pack](AI_COLLABORATION_STARTER_PACK.md)
 
-Use `llms.txt` as a navigation aid, not as a substitute for reading the actual source documents.
+Use [llms.txt](llms.txt) as a navigation aid, not as a substitute for reading the actual source documents.
 
 ## Copy-and-use task prompt
 
