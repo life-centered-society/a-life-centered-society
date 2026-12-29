@@ -4,6 +4,10 @@
 
 ## 1. Purpose
 
+This operating protocol supports the approved [LCSP Participation Commitment and Implementation Plan](PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md). Its principles are project direction; the detailed handling process remains capacity-dependent and is not a claim that a staffed service exists.
+
+
+
 An open invitation is meaningful only if contributions can be received, understood, considered, and handled fairly. This protocol sets out a lightweight, transparent path for contributions of every size—from a one-line question or broken-link report to a substantial research review.
 
 The aim is not to maximize the number of submissions. It is to make participation accessible, safe, useful, non-extractive, and resistant to capture.
