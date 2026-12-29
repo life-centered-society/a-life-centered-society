@@ -21,7 +21,7 @@
 | Organization | Subject | Date | Status | Next step |
 |---|---|---|---|---|
 | Regeneration International | Regenerative food systems and land stewardship | 2026-12-28 | Reported sent — delivery unverified | Wait for a reasonable response period; verify any reply before recording it. |
-| Alliance for Global Water Adaptation | Water resilience and climate adaptation | 2026-12-28 | **Not delivered** — Yahoo failure notice confirms `550 5.1.1` for `gmkeane@alliance4water.org` (recipient account does not exist) | Do not retry this address. Verify a current official contact route before considering any new contact. |
+| Alliance for Global Water Adaptation | Water resilience and climate adaptation | 2026-12-28 | **Not delivered** — Yahoo failure notice confirms `550 5.1.1` for `gmkeane@alliance4water.org` (recipient account does not exist) | Do not retry this address. The official AGWA Contact Us page provides a form for the Secretariat: https://www.alliance4water.org/contact-us. The Join Us page still displays the bounced address, so use the separate contact form only if a new inquiry is later approved; no form has been submitted. |
 | Public AI Network | Public-interest AI and responsible AI collaboration | 2026-12-28 | Reported sent — delivery unverified | Wait for a reasonable response period; verify any reply before recording it. |
 
 These statuses reflect the project owner's report and subsequent evidence. The Alliance for Global Water Adaptation address above is now confirmed undeliverable by the returned `550 5.1.1` notice; the other two initial messages remain reported sent with delivery unverified.
