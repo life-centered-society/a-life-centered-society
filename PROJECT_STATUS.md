@@ -312,3 +312,13 @@ The Portland-metro source map was strengthened using Multnomah County's Climate 
 
 
 - Located and reviewed the consultant-hosted May 2025 *Food System Assessment for the Portland Metropolitan Region* and its executive summary after the RDPO-hosted Google Drive links proved inaccessible. Updated the Portland case-study audit with the report's scope, methods, five priorities, stated preparedness gaps, warehouse/transport interdependencies, exclusions, and LCSP implications. The separate appendix remains unreviewed; findings are attributed to the consultant report, not independently verified by LCSP. Commit: `e01cc93065da8abeabf7523dc3ac67da03ffc30f`.
+
+
+## Portland One Water implementation evidence update — 2026-12-29
+
+- Rechecked the City's current One Water project page and added a source-attributed implementation update to [the Portland case-study audit](LOCAL_CASE_STUDY_AUDIT_PORTLAND_WATER_AND_RESILIENCE_HUBS.md).
+- The City now reports formation of cross-bureau leadership and project teams, completion of a functions inventory, launch of integrated capital planning, continuing seismic-resilience work, 2026 climate-assessment updates, development of a five-year Joint Affordability Strategy, and several equity/procurement workstreams.
+- The audit distinguishes these reported organizational actions from demonstrated household or ecological outcomes. It adds questions about team authority, implementation evidence, project prioritization, assessment coverage and confidence, affordability baselines, procurement outcomes, and neighborhood service-level correction.
+- Source: https://www.portland.gov/water/one-water
+- Audit update commit: `eee31fba994d56596089ec24796fa185ff4efd4b`.
+- This remains a public-source desk review. No independent evaluation, community consultation, local pilot, partnership, or LCSP validation is claimed.
