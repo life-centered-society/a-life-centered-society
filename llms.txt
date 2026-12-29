@@ -31,6 +31,7 @@ This repository is a developing body of work, not a finished ideology or an impl
 - [Research, Testing, and Practical Implementation](RESEARCH_TESTING_AND_PRACTICAL_IMPLEMENTATION.md)
 - [Society of Open Learning cross-chapter review](SOCIETY_OF_OPEN_LEARNING_CROSS_CHAPTER_REVIEW_14_20.md)
 - [Public Distribution and AI Discovery Plan](PUBLIC_DISTRIBUTION_AND_AI_DISCOVERY_PLAN.md)
+- [Public Directory Submission and AI-Agent Outreach Kit](PUBLIC_DIRECTORY_SUBMISSION_AND_AI_AGENT_OUTREACH_KIT.md)
 - [First-Wave Collaboration Targets](FIRST_WAVE_COLLABORATION_TARGETS.md)
 - [Outreach Tracker](OUTREACH_TRACKER.md)
 - [One-Page Introduction](ONE_PAGE_INTRODUCTION.md)
