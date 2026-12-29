@@ -124,3 +124,16 @@ Outreach is being pursued respectfully, without duplicate or bulk contact, and w
 This is a dated snapshot, not a substitute for the underlying project documents or the detailed outreach tracker. The repository's Git history provides a public change history for this record and linked documents. Corrections should be proposed publicly or through the project's published contact route. Material errors should be corrected transparently, with the nature of the correction recorded rather than silently obscured.
 
 **The standard is simple: record what happened, distinguish it from what is hoped for, and keep the work open to everyone who wants to help make it better.**
+
+
+## 9. Public website now deployed and opened — 29 December 2026
+
+The first LCSP static landing page has been successfully deployed through GitHub Pages. After the repository's Pages source was set to **GitHub Actions**, the existing deployment workflow completed successfully, with both build and deployment jobs passing.
+
+The public URL was then opened in a mobile browser. A screenshot supplied by the project owner shows the page rendered at:
+
+https://life-centered-society.github.io/a-life-centered-society/
+
+The visible page includes the LCSP name and navigation, the opening statement “A better world is something we build together,” a short description of the cooperative project, a contribution invitation, and a link to the working repository.
+
+This confirms a real public deployment and successful page load on the device shown. It does not yet establish full link integrity, accessibility conformance, compatibility across devices and browsers, or the availability of non-GitHub participation. Those checks remain open and must be completed before making broader launch-readiness claims.
