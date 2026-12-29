@@ -241,3 +241,48 @@ The project page says the assessment examined where the regional food system may
 **Status:** source documents identified; full report, appendix, and executive summary not yet reviewed. The RDPO project manager has already been contacted for an accessible copy or alternative route. Do not cite specific report conclusions until the underlying documents are obtained and examined.
 
 A separate older Feeding Cities Group archive describes earlier RDPO food preparedness work involving a five-county hazard assessment and review of mass-care feeding and recovery plans. That archive may provide useful historical context, but it is not a substitute for the 2024–2025 assessment and must not be conflated with it.
+
+
+## 7. Follow-on review: accessible May 2025 RDPO food-system assessment
+
+**Added:** 2026-12-29  
+**Direct public source:** [Food System Assessment for the Portland Metropolitan Region](https://feedingcitiesgroup.com/wp-content/uploads/RDPO_Food-System-Assessment_Report_final.pdf), The Feeding Cities Group, May 2025 (27 pages). The consultant's project library independently links this report from its RDPO case-study page. The RDPO-hosted Google Drive route remains inaccessible in the research interface, but the consultant-hosted PDF is accessible and has now been reviewed.  
+**Related source:** [Executive summary](https://feedingcitiesgroup.com/wp-content/uploads/RDPO_Food-System-Assessment_Executive-Summary_final.pdf) (2 pages). The separate appendix listed by RDPO has not yet been obtained or reviewed.
+
+### Scope and method
+
+The assessment covers the five-county RDPO region: Multnomah, Clackamas, Washington, and Columbia counties in Oregon, and Clark County in Washington. It uses an emergency-management perspective, focusing on food distribution, equitable access, selected food processing (dairy, bakeries, eggs), emergency feeding, and recovery of food retail and food assistance. It explicitly excludes farm production, institutions such as schools and care facilities, in-home food preparation/storage, food waste, and detailed comparison of cash-based versus in-kind food benefits. The report says the work included comprehensive data analysis, review of local emergency plans, and more than 75 local interviews; six priority hazards were considered: wildfire, flooding, landslides, ice storms, terrorism to food subsystems, and global food-supply-chain disruptions.
+
+### Findings reported by the assessment
+
+- The report identifies five priorities: centralize coordination for food-system planning; strengthen mass-care feeding plans; develop plans for at-risk communities; improve food-retail resilience in priority areas; and strengthen local food-distribution resilience.
+- It reports that no single coordinating structure or designated lead position/team for food disaster planning existed across the region's cities and counties at the time of the assessment.
+- It finds county-level mass-feeding plans likely inadequate for a mid-sized event. Counties differed in plan maturity; only one county had mass-feeding vendor contracts, and the report says there were no county agreements (MOUs) with disaster-relief organizations. It also reports that plans did not cover all three phases from immediate feeding through normalization.
+- Rural areas and socially vulnerable populations are identified as facing greater risk of food access after disasters. The report warns that preparedness based on past events may be inadequate for more severe future events.
+- The analysis identifies food distribution warehouses and their transport routes as important potential failure points. It identifies nine primary warehouses in the region and discusses geographic exposure, including a Troutdale facility in a FEMA flood zone and repeated ice-storm effects.
+- It emphasizes interdependencies with roads, electricity, telecommunications, and fuel. It identifies landslide-related road closures as a significant concern for key freight routes and recommends further exploration of access implications for some communities.
+
+These are findings and recommendations reported by the consultant's assessment, not independent verification by LCSP. The report is a regional emergency-planning assessment, not a comprehensive evaluation of food sovereignty, agricultural production, seed access, soil health, food-system ownership, or year-round household food security.
+
+### LCSP implications and limits
+
+1. **Food continuity is wider than emergency meal provision.** LCSP should distinguish immediate feeding, sustained culturally appropriate nutrition, restoration of normal retail access, and longer-term recovery. A response that delivers calories but cannot bridge households back to ordinary food access is incomplete.
+2. **Food is an interdependent essential service.** Model roads, electricity, telecommunications, fuel, warehousing, refrigeration, labor, payment systems, and food assistance together. A nominally diverse supplier network may still share a critical warehouse, route, energy source, or communications dependency.
+3. **Access must be measured at the household level.** Regional inventory and distribution capacity do not prove that rural residents, people without cars, disabled people, unhoused residents, culturally specific communities, or people with dietary needs can obtain suitable food.
+4. **Emergency planning is not the whole food-system design.** The report expressly excludes farm production and seed systems. LCSP's foundational commitments on seed access, ecological production, local knowledge, and freedom from concentrated control therefore remain separate questions requiring agricultural and community evidence.
+5. **Plans need named owners and funded execution.** Coordination structures, vendor contracts, mutual-aid agreements, staff capacity, accessible communication, and recovery financing should be verified as operational—not counted merely because recommended.
+6. **Community participation needs careful interpretation.** The report describes interviews and an advisory process; this does not establish that all affected communities were represented, that participation was compensated, or that participants held decision authority. Those questions require further evidence.
+
+### Questions for further local validation
+
+- What actions in the report's regional roadmap have since been funded, assigned, completed, tested, or independently evaluated?
+- Have counties established the recommended food-system coordination roles, vendor contracts, and disaster-relief agreements?
+- Which emergency feeding plans now cover immediate, sustained, and normalization phases, and what exercises demonstrate capability?
+- What are the current service gaps for rural residents, unhoused people, disabled people, and communities with culturally specific food needs?
+- What backup arrangements exist for critical warehouses, cold storage, fuel, power, communications, and transport routes?
+- What is the relationship between this emergency-management assessment and each county's community food assessment, agricultural plans, seed networks, and food-sovereignty initiatives?
+- Can the separate appendix be obtained to check interview coverage, participant lists, data sources, and methodological detail?
+
+### Source access correction
+
+The earlier note in this audit that the 2024–2025 report itself had not been reviewed is superseded by this section: the consultant-hosted May 2025 report and its executive summary have now been accessed. The separate appendix remains outstanding. The report's stated scope exclusions and methodology limits must travel with any use of its findings.
