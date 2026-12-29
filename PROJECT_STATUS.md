@@ -226,3 +226,10 @@ A further four outreach emails were submitted to the Wellbeing Economy Alliance,
 - Added a local evidence dossier requirement and cautious evidence classifications so that one successful case study is not mistaken for universal proof.
 - Updated research track X-08 to reflect the audit while retaining its draft status.
 - This remains preliminary desk research. No independent specialist review, affected-community review, local data collection, tabletop exercise, or pilot is claimed.
+
+
+## Public invitation for independent sector evidence review — 2026-12-29
+
+- Opened [Issue #22](https://github.com/life-centered-society/a-life-centered-society/issues/22), inviting independent specialist and affected-community review of the four-sector evidence synthesis, evidence-to-design audit, and continuity plans.
+- The invitation requests specific source corrections, counterexamples, failure modes, safety and rights concerns, measurable indicators, and better documented cases. It explicitly welcomes disagreement and does not request endorsement.
+- No reviewer, comment, independent validation, or partnership is claimed at the time of opening.
