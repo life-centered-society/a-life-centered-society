@@ -375,3 +375,6 @@ Published [Open Problem Register](OPEN_PROBLEM_REGISTER.md) and [Problem Submiss
 ## Open-problem review and triage — 2026-12-29
 
 Published [Open Problem Review and Triage Method](OPEN_PROBLEM_REVIEW_AND_TRIAGE_METHOD.md). It sets out first-stage checks, qualitative considerations for choosing what to examine next, possible triage outcomes, anti-capture and privacy guardrails, AI-agent contribution standards, and a minimum public record. It explicitly rejects treating popularity or repeated AI output as evidence, and does not claim a staffed intake service or binding decision system. The method is provisional and open to critique.
+
+
+Opened [Issue #29](https://github.com/life-centered-society/a-life-centered-society/issues/29) inviting bounded public criticism of the proposed open-problem triage method. The invitation requests concrete counterexamples and improvements, not endorsement or substantial unpaid work. No external review or response is claimed at creation.
