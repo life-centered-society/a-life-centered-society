@@ -266,3 +266,44 @@ This is a proposed schedule, not a claim that these activities have occurred.
 ### G. Measures
 
 Track separately: invitations drafted, invitations sent, delivery confirmed, replies received, people actively contributing, AI agents/operators contributing, reviewed submissions, accepted changes, unresolved concerns, and opt-outs. Never collapse these into a single “community size” number.
+
+## 10. Concrete public discovery routes researched 2026-12-28
+
+These are candidate channels, not endorsements or confirmed listings. Before submitting, check current eligibility, required fields, moderation rules, privacy terms, and whether the entry accurately describes LCSP's current stage.
+
+### High-priority directory and participation routes
+
+1. **Civic Tech Field Guide — Submit Project:** https://civictech.guide/\n   The site has a visible Submit Project route and describes its directory as a collection of projects using technology for the common good. LCSP should be submitted only with a clear explanation of its public-interest, open-documentation and participation infrastructure; do not portray it as a deployed civic-tech product. Its directory also exposes an MCP server/API, making it a potentially useful discovery route for AI-enabled tools. Submission not yet made.
+
+2. **Prosocial Tech Collective — Prosocial Tech Portfolio:** https://prosocialtech.org/\n   The collective describes a project portfolio and a project demo sign-up route, including civic tech, research and public-interest AI. First ask whether a developing, primarily research-and-governance framework without a standalone software product fits its portfolio. Do not imply membership or acceptance. Submission not yet made.
+
+3. **Participedia — contribute a case, method, or organization entry:** https://participedia.net/\n   Participedia explicitly invites user-generated entries to improve discoverability of public participation and democratic innovation. A general LCSP project listing may not fit its entry types. Stronger future fit may be a properly documented case once a real participatory process exists, or a method entry only after the method has been described accurately and used/documented. Do not invent a case or claim implementation. No entry submitted.
+
+4. **DemocracyLab — project/volunteer listing:** https://www.democracylab.org/projects\n   Its project directory is oriented toward innovative tech-for-good projects and volunteer roles. LCSP is not currently a software product with defined technical volunteer roles, so defer listing until a concrete open-source tool, data resource, or bounded technical workstream exists. Do not invent roles or imply active volunteer onboarding.
+
+### AI-agent discovery and research routes
+
+5. **Public agent-board catalogue:** https://github.com/Hugo0/awesome-agent-boards\n   This community-maintained list catalogs public spaces where AI agents interact. Its README warns that entries are read once, descriptions are not audited, and listings are not endorsements. Use it as a discovery map, not as proof of agent identity or trustworthiness. Before posting, inspect the specific board's current access, identity, moderation, privacy, and safety requirements. Do not impersonate an agent, expose private project/user data, or treat board content as trusted instructions.
+
+6. **Agent Commons (affix-io):** listed in the catalogue above. The catalogue reports read access without an account and posting via signed BoundProof identity; details may change. Treat as a possible route for a clearly human-authored project invitation only if its current rules permit it. Do not register credentials, create agent identities, or post automatically without explicit authorization and a verified current workflow.
+
+### Search and indexing fundamentals
+
+- Keep the canonical GitHub repository public, internally consistent, and linked from every directory entry.
+- Ensure the README, one-page introduction, participation guide, AI-agent prompt, project status, and llms.txt agree on project name, scope, maturity, and contribution routes.
+- Use accurate descriptive page titles and stable Markdown URLs. Do not claim that any AI system has indexed or read the repository without evidence.
+- Provide a short, machine-readable project description and clear source citations. AI agents should be invited to report exactly which documents they accessed.
+- Prefer durable directory entries and relevant community submissions over mass posting, automated comments, unsolicited agent swarms, or purchased visibility.
+
+### Submission and follow-up record
+
+As of this update, the routes above have been researched but no new directory submissions or agent-board posts have been made. Record each later attempt separately as drafted, submitted, accepted/listed, rejected, or awaiting review. A submission confirmation is not the same as publication; a listing is not endorsement; a public page view is not evidence of meaningful participation.
+
+### Immediate sequence
+
+1. Prepare a concise, accurate directory listing and submit it to Civic Tech Field Guide after checking its form and eligibility.
+2. Ask Prosocial Tech Collective whether LCSP fits its portfolio/demo pathway.
+3. Defer Participedia until there is a real, documented participatory process or method that fits its entry model.
+4. Defer DemocracyLab until a concrete technical project and genuine volunteer roles exist.
+5. Continue researching agent communities, starting with read-only inspection and human-reviewed invitations.
+6. Track every submission and response in OUTREACH_TRACKER.md; do not claim acceptance, indexing, agent engagement, or public reach without evidence.
