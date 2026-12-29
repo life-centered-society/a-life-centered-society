@@ -407,3 +407,13 @@ Published [OPEN_PROBLEM_RESEARCH_TASKS.md](OPEN_PROBLEM_RESEARCH_TASKS.md), turn
 - GitHub recognizes the workflow as active and it has run. The build job succeeded, but deployment failed because the connected GitHub integration lacks permission to create/enable the Pages site (GitHub returned `Resource not accessible by integration`). No live website URL should be shared as operational until a repository administrator enables Pages with GitHub Actions as the source, reruns the workflow, and the deployed site is verified.
 - The next deployment step is to trigger or enable the workflow through repository Actions/Pages settings, then test the exact live URL and its links and accessibility.
 - A non-GitHub contribution route, privacy notice, and moderation/response arrangements remain prerequisites to claiming that participation is accessible without GitHub.
+
+
+## Public website deployment verified — 2026-12-29
+
+- The repository owner enabled GitHub Pages with **GitHub Actions** as the source and reran the existing deployment workflow.
+- The subsequent workflow run completed successfully: both the build and deployment jobs passed.
+- The published website was then opened successfully in a mobile browser. A user-provided screenshot shows the LCSP landing page rendered at the GitHub Pages host, including the LCSP navigation, introductory statement, participation invitation, and repository link.
+- Public URL: https://life-centered-society.github.io/a-life-centered-society/
+- This verifies that the landing page is publicly reachable at the time of the screenshot. It does **not** yet establish that every link, accessibility feature, browser/device combination, or contribution pathway has been fully tested.
+- Remaining launch work: test all navigation and page links; conduct keyboard, screen-reader, contrast, and mobile layout checks; verify contribution instructions; and establish a non-GitHub contribution route with appropriate privacy, moderation, and response arrangements before describing participation as broadly accessible beyond GitHub.
