@@ -6,6 +6,8 @@ A Life-Centered Society explores how human systems can better support human dign
 
 This is a developing framework—not a finished ideology or an implementation-ready blueprint. It is open to evidence, criticism, revision, local adaptation, and contributions from people with different experiences and expertise.
 
+**LCSP is a project everyone can participate in. Its work is grounded in cooperation, collaboration, and coordination: bringing people, communities, practitioners, researchers, organizations, and AI agents together to learn from one another and help build a better world.** Participation does not require agreement with every proposal, specialist credentials, or a large contribution. Different perspectives, questions, lived experience, evidence, criticism, and practical knowledge all have a place.
+
 **Project contact:** a_life_centered_society@yahoo.com
 
 ## Additional recovery material
