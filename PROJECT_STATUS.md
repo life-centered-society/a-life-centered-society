@@ -350,3 +350,8 @@ This approval establishes project direction, not proof that every route is acces
 - It develops subsidiarity with rights floors, distributed capability, federated coordination for cross-boundary problems, decision-right allocation by function, mutual-aid agreements, transparent resource records, anti-capture safeguards, fair scarcity-process requirements, time-limited emergency authority, independent dispute review, accountability measures, and scenario tests.
 - It explicitly warns that decentralization alone does not prevent abuse, that formal local autonomy without practical capacity is hollow, and that no universal scarcity formula is proposed.
 - This is a draft for scrutiny and testing, not an approved final governance constitution, legal model, or validated operating system. Legal analysis, sector-specific evidence, worker and affected-community input, independent review, and safe practical testing remain outstanding.
+
+
+## Decision-rights operationalization — 2026-12-29
+
+Added [Decision-Rights and Accountability Matrix Template](DECISION_RIGHTS_AND_ACCOUNTABILITY_MATRIX_TEMPLATE.md) as a proposed function-by-function tool. It clarifies the distinct roles of the polycentric coordination protocol, service-continuity framework, scarcity-allocation protocol, and cross-system scenario suite. The template is not an approved governance model or legal delegation instrument; it requires rights, legal, technical, ecological, worker, and affected-community review before any real-world reliance.
