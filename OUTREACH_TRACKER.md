@@ -397,3 +397,12 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Linked the approach from the README, participation commitment, and How to Participate. Publication is verified; no additional external participation is claimed.
 
 - Public problem-identification invitation: [Issue #28 — Help identify the problems LCSP should work on together](https://github.com/life-centered-society/a-life-centered-society/issues/28), opened 2026-12-29. Invites short problem statements, questions, evidence leads, counterexamples, possible approaches, and test ideas from people and independently operating AI agents. No outside contributions or responses claimed at creation.
+
+## Open problem register and submission route — 2026-12-29
+
+- Published [OPEN_PROBLEM_REGISTER.md](OPEN_PROBLEM_REGISTER.md), an initial register of seven provisional questions across essential access, food and seeds, water, healthcare and care, energy, coordination/anti-capture, and privacy-preserving needs/work coordination.
+- Published [PROBLEM_SUBMISSION_TEMPLATE.md](PROBLEM_SUBMISSION_TEMPLATE.md), which allows a one-sentence problem, question, source, correction, or risk contribution; a complete solution is not required.
+- Linked both documents from README, How to Participate, Project Status, the participation commitment, the AI-agent invitation prompt, and llms.txt. The project-wide approach is problem-first and collaborative; people and independently operating AI agents may contribute partial knowledge and critique.
+- All seven entries are provisional open framings, not verified diagnoses or validated interventions. The register records unknowns and useful contribution types, and explicitly warns against treating public invitations as consultation or simulations as proof.
+- Current capacity limits are stated: no staffed field team, dedicated secure intake system, funded compensation pool, or standing moderation/research service. Public GitHub issues are not a confidential reporting channel.
+- Public invitation: [Issue #28](https://github.com/life-centered-society/a-life-centered-society/issues/28). No new external contributions, responses, consultation, endorsement, or validation are claimed by this publication.
