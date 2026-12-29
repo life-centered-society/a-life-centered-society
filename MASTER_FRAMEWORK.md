@@ -79,3 +79,19 @@ This is the working map of A Life-Centered Society. It organizes areas that need
 - Allow local adaptation while maintaining fundamental rights and ecological responsibilities.
 
 The numbering is organizational. It does not imply a fixed order of priority or a final table of contents.
+
+## Crosswalk to the eight-part Master Blueprint
+
+The 48-subject map and the integrated Master Blueprint serve different purposes. This file is the subject inventory; the eight blueprint parts connect those subjects into a system-wide design. The relationship is many-to-many, not a rigid one-chapter-per-part assignment.
+
+- **Part I — Purpose, Foundations, and Integrated Architecture:** applies across all eight sections.
+- **Part II — Everyday Life and Universal Essentials:** primarily Sections II and III, with links to infrastructure, governance, and ecology.
+- **Part III — The Life-Centered Economy:** primarily Section IV, connected to essential services, infrastructure, ecology, and transition.
+- **Part IV — Community Organization, Governance, and Shared Decision-Making:** primarily Section VII, with safeguards across every section.
+- **Part V — Education, Knowledge, Science, Research, and Technology:** primarily Section III and subjects 35–37, with connections throughout.
+- **Part VI — Living-World Stewardship:** primarily Section V, with ecological responsibilities applying to every other section.
+- **Part VII — Human Systems, Essential Infrastructure, and Community Resilience:** primarily Section VI, connected to everyday essentials, economic coordination, governance, and ecological limits.
+- **Part VIII — Transition, Practical Implementation, and Continuous Evolution:** primarily Section VIII and the implementation implications of every other section.
+
+A subject is not complete merely because it appears in this map or is discussed in a blueprint part. Each subject still requires appropriate detailed development, evidence, affected-community participation, safeguards, and review.
+
