@@ -118,3 +118,10 @@ Part VIII requires continuity and rollback, but those commitments need operation
 A second pass should examine each part section-by-section and each companion chapter against the integration questions above. Priority should go to the scarcity protocol, voluntary staffing and service continuity, privacy-preserving coordination, and cross-community accountability because failures in these areas could undermine several foundational commitments at once.
 
 **Review status:** First-pass audit drafted and open for independent challenge. No project principle has been changed by this audit.
+
+
+## Follow-on design work — common scarcity protocol
+
+Following this audit, a proposed [Common Protocol for Genuine Scarcity and Essential Allocation](COMMON_SCARCITY_AND_ESSENTIAL_ALLOCATION_PROTOCOL.md) has been drafted and published. It covers verification of genuine scarcity, essential-needs priorities, ecological minimums, privacy, independent oversight, appeals, temporary emergency authority, and a worked water-shortage example.
+
+**Status:** Design proposal only. It is not an approved universal rulebook or validated allocation system. It requires sector-specific evidence, legal and ecological review, affected-community participation, and independent challenge.
