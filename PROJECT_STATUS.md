@@ -100,3 +100,12 @@ Open GitHub research and independent-review invitations currently show zero comm
 A targeted search of the connected Library and available prior-conversation context was completed for the original Society of Open Learning Foundational Edition and series, Essential Work and Shared Responsibility, Life-Centered Economy, and Land/Housing drafts. No matching Library files were returned. Conversation-context recovery confirms selected exact Society of Open Learning statements and chapter structures, but not the complete verbatim originals. The Recovery Register now records the recovered statements, the 14-section/13-principle consolidated edition, the known missing Parts IV–IX of the twelve-part series, and the remaining full-draft gaps.
 
 This is a recovery-status update, not a claim that all original chats or source files have been found. Exact originals must remain distinct from summaries and new synthesis.
+
+
+## Cross-system scenario testing — 2026-12-28
+
+- Added [Cross-System Scenario Test Suite](CROSS_SYSTEM_SCENARIO_TEST_SUITE.md), with seven structured scenarios: prolonged drought; unfilled essential healthcare role; crop disease and harvest failure; digital platform failure or capture; infrastructure/ecological conflict; informal power in volunteer coordination; and compound disruption across services.
+- The suite includes shared exercise rules, required decision records, red-line failure conditions, minimum evidence before a pilot, cross-scenario evaluation dimensions, and proceed/revise/stop criteria.
+- This is a test specification, not evidence that any scenario has been exercised or that the framework has passed. No real-world pilot or external review is claimed.
+
+**Next:** conduct a section-by-section audit of the detailed companion papers; then run tabletop exercises with appropriately diverse and independent participants before proposing any real pilot.
