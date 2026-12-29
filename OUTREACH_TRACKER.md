@@ -336,3 +336,10 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Created [PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md](PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md), covering open access, plain-language understanding, welcome disagreement, meaningful participation, no privileged ownership, transparent contribution handling, non-extractive practice, accessibility, evidence-led learning, human/AI collaboration, durable records, and measurable process checks.
 - Linked the approved commitment from README, Master Blueprint, How to Participate, the contribution protocol, Project Status, and machine-readable project index.
 - Approval is of project direction and the written plan; it does not establish new external participation, operational capacity, consultation, endorsement, or completed implementation.
+
+
+## Public evidence review — healthcare and energy continuity — 2026-12-29
+
+- Reviewed Oregon's 2025 Health Care Workforce Needs Assessment, Multnomah County's Climate Justice Plan health section, Oregon OEM's January 2024 winter-weather after-action review, Oregon PUC reliability/resilience reporting, and PGE's 2025 Form 10-K / 2026–2028 wildfire mitigation disclosures.
+- Published `PORTLAND_METRO_HEALTHCARE_AND_ENERGY_CONTINUITY_EVIDENCE_NOTE_2026-12-29.md` with source attribution, evidence boundaries, LCSP design implications, and next validation questions.
+- No new organization contact was made as part of this research note; no consultation, independent evaluation, endorsement, or local validation is claimed.
