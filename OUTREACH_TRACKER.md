@@ -263,3 +263,8 @@ Recipient fit was established from Multnomah County's ACSI Resilience Hub Issue 
 - A targeted Gmail inbox search for replies from the Portland-region contacts, Kijani Collective, and Partnership on AI returned no matching threads. This is a search result at the time checked, not proof that every recipient did or did not receive an earlier message.
 - GitHub comments were checked on public review issues #18, #20, #22, #23, #24, and #25. The existing Codex navigation-test contribution and the project response remain on #18; no comments were present on #20, #22, #23, #24, or #25 at the time checked.
 - No new review, response, partnership, endorsement, or participation is recorded from these checks.
+
+
+## Public review invitation update — 2026-12-29
+
+After the initial comment check above, project follow-up comments were posted and verified on issues #22, #23, and #24. They link the new Local Evidence Validation Protocol and invite bounded critique of sector assumptions, local evidence gaps, privacy/accessibility burdens, and the Portland case-study source interpretation. No response or participation is claimed.
