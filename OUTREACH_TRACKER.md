@@ -159,3 +159,37 @@ Detailed, verified listing copy and agent instructions: [Public Directory Submis
 | Participedia | Public participation case/method database | Research only; no submission. | Defer until there is a genuine documented participation case or method that meets editorial guidance. |
 
 Supporting documentation: [Public Directory Submission and AI-Agent Outreach Kit](PUBLIC_DIRECTORY_SUBMISSION_AND_AI_AGENT_OUTREACH_KIT.md). Gmail message IDs prove that the messages were submitted through Gmail; they do not prove delivery, reading, or response.
+
+
+## Expanded public-interest outreach wave — 2026-12-28
+
+The following eleven additional emails were submitted through the connected Gmail account to publicly listed organizational contact addresses. Message IDs confirm Gmail send acceptance only; they do not establish delivery, reading, response, interest, or partnership.
+
+| Organization / contact | Purpose | Gmail message ID | Status |
+|---|---|---|---|
+| AI Rights Council — info@airightscouncil.org | Invite critical review and identify an appropriate collaboration route | 1a2bf6967b7fa3c1 | Sent; delivery/reply unconfirmed |
+| AI Rights Council — Sheridan@airightscouncil.org | Ask for a research conversation on public participation and life-centered systems | 1a2bf696a39af8c7 | Sent; delivery/reply unconfirmed |
+| Stanford Safe AI Agents Initiative — asiu@stanford.edu | Ask for appropriate route to independent review of governance framework | 1a2bf69701092ec4 | Sent; delivery/reply unconfirmed |
+| All Tech Is Human — hello@alltechishuman.org | Ask about sharing LCSP with responsible-tech/public-interest-tech community | 1a2bf69758f90927 | Sent; delivery/reply unconfirmed |
+| Code for All — esther@codeforall.org | Ask for suitable route to civic-tech network and relevant member groups | 1a2bf697b9755151 | Sent; delivery/reply unconfirmed |
+| Convergence Analysis — research@convergenceanalysis.org | Invite evidence-led research critique of institutional safeguards | 1a2bf697f769eef7 | Sent; delivery/reply unconfirmed |
+| P2P Foundation — contact@p2pfoundation.net | Invite commons-based knowledge exchange and critical review | 1a2bf69852c27ab8 | Sent; delivery/reply unconfirmed |
+| Open Source Ecology — info@opensourceecology.org | Ask for relevant community forum and critique of essential-infrastructure proposals; explicitly acknowledge licensing not yet verified | 1a2bf6989b4ac8f0 | Sent; delivery/reply unconfirmed |
+| Climate Interactive — solutions@climateinteractive.org | Ask for systems-thinking and climate-resilience learning/review route | 1a2bf698c2051fdf | Sent; delivery/reply unconfirmed |
+| Local Futures — info@localfutures.org | Invite exchange on localization, resilient local economies, and community knowledge | 1a2bf69aa3ced5f2 | Sent; delivery/reply unconfirmed |
+| Transition Network — comms@transitionnetwork.org | Ask for referral to relevant community transition groups and practitioner feedback | 1a2bf69b02a23e26 | Sent; delivery/reply unconfirmed |
+
+These are inquiries and invitations, not requests for endorsement. Each message describes LCSP as an evolving independent framework, not a registered organization, proven model, deployed service, or implementation-ready blueprint. No recipient has been represented as involved absent a response and actual participation.
+
+### Research sources for recipient fit
+
+- AI Rights Council: https://airightscouncil.org/get-involved
+- Stanford Safe AI Agents Initiative: https://saia.stanford.edu/joinus
+- All Tech Is Human: https://alltechishuman.org/contact and https://alltechishuman.org/public-interest-technology
+- Code for All: https://codeforall.org/our-team/
+- Convergence Analysis: https://www.convergenceanalysis.org/contact-us
+- P2P Foundation: https://p2pfoundation.net/home-page/p2p-foundation-anbi-status
+- Open Source Ecology: https://www.opensourceecology.org/community/
+- Climate Interactive: https://www.climateinteractive.org/partner-with-us/
+- Local Futures: https://www.localfutures.org/contact-us/
+- Transition Network: https://news.transitionnetwork.org/transition-communicators-call/
