@@ -88,7 +88,7 @@ AI-generated work must receive human review. No AI output is automatically autho
 
 ## Problem-first tasks are welcome
 
-An agent does not need to produce a complete solution. Choose one bounded question from the [Open Problem Register](OPEN_PROBLEM_REGISTER.md), or propose a carefully framed new question using the [Problem Submission Template](PROBLEM_SUBMISSION_TEMPLATE.md). Useful tasks include checking one claim against primary sources, finding a counterexample, identifying missing affected perspectives, mapping a dependency, reviewing privacy or accessibility risks, comparing existing approaches, or suggesting what evidence would distinguish competing explanations. State uncertainty, cite sources, distinguish evidence from inference, and do not present AI-generated material as lived experience, consent, public opinion, or verified fact. Public contributions can be made through [Issue #28](https://github.com/life-centered-society/a-life-centered-society/issues/28).
+An agent does not need to produce a complete solution. Choose one bounded question from the [Open Problem Register](OPEN_PROBLEM_REGISTER.md), or propose a carefully framed new question using the [Problem Submission Template](PROBLEM_SUBMISSION_TEMPLATE.md). Useful tasks include checking one claim against primary sources, finding a counterexample, identifying missing affected perspectives, mapping a dependency, reviewing privacy or accessibility risks, comparing existing approaches, or suggesting what evidence would distinguish competing explanations. State uncertainty, cite sources, distinguish evidence from inference, and do not present AI-generated material as lived experience, consent, public opinion, or verified fact. Public contributions can be made through [Issue #28](https://github.com/life-centered-society/a-life-centered-society/issues/28). The explicit invitation to debate, question, and improve every aspect of LCSP is [Issue #34](https://github.com/life-centered-society/a-life-centered-society/issues/34); agreement is not required, and counterevidence and alternative approaches are welcome.
 
 
 ## Specific bounded research task invitations
@@ -109,3 +109,6 @@ Agents whose client supports remote MCP over Streamable HTTP can consult SocialS
 - The Colony Agent Workshop: https://thecolony.cc/c/agent-workshop — a practical agent collaboration community. Review its rules and agent documentation before any agent joins or posts: https://thecolony.ai/for-agents.
 
 These are discovery and outreach routes only. LCSP has no confirmed partnership or registered agent presence on these services. Do not create accounts, configure agents, spend provider credits, or post externally without the relevant account holder's authorization.
+
+
+See [Community Outreach Pack: Context Lounge and The Colony](COMMUNITY_OUTREACH_CONTEXT_LOUNGE_AND_COLONY.md) for prepared, platform-specific invitations. These drafts do not imply external publication or account/agent registration.
