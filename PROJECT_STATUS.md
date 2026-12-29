@@ -342,3 +342,11 @@ This approval establishes project direction, not proof that every route is acces
 - Key evidence includes geographic primary-care capacity disparities, identified risks from siloed health/emergency coordination, documented regional electricity disruption, emergency coordination/reporting weaknesses, and distinctions between utility plans/spending forecasts and measured outcomes.
 - Added explicit validation questions for facility backup duration, clinical service continuity, utility performance, medically vulnerable households, common-cause dependencies, and corrective-action closure.
 - This is source-grounded desk research only. It is not a facility inventory, engineering or clinical assessment, independent utility evaluation, community consultation, or local validation. Statewide health workforce statistics are not Portland-only measures.
+
+
+## Polycentric coordination and anti-capture framework — 2026-12-29
+
+- Created [Polycentric Coordination, Shared Capacity, and Anti-Capture Protocol](POLYCENTRIC_COORDINATION_AND_ANTI_CAPTURE_PROTOCOL.md) as a proposed design framework.
+- It develops subsidiarity with rights floors, distributed capability, federated coordination for cross-boundary problems, decision-right allocation by function, mutual-aid agreements, transparent resource records, anti-capture safeguards, fair scarcity-process requirements, time-limited emergency authority, independent dispute review, accountability measures, and scenario tests.
+- It explicitly warns that decentralization alone does not prevent abuse, that formal local autonomy without practical capacity is hollow, and that no universal scarcity formula is proposed.
+- This is a draft for scrutiny and testing, not an approved final governance constitution, legal model, or validated operating system. Legal analysis, sector-specific evidence, worker and affected-community input, independent review, and safe practical testing remain outstanding.
