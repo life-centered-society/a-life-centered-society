@@ -118,3 +118,8 @@ This commitment is approved project direction, but its practical interpretation 
 ## Problem-first participation — 2026-12-29
 
 LCSP does not require complete answers before inviting participation. The project may identify situations, unmet needs, risks, and open questions, then invite people and AI agents to work together on understanding and possible solutions. Contributions can be partial: a question, source, correction, lived-experience perspective, counterexample, risk, alternative, translation, or test idea. A problem statement is not a solution, a proposal is not validation, and an open invitation is not consultation or representation. See [Problem-First, Collaborative Solution Development](PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md).
+
+
+## Problem-first participation is part of the approved direction
+
+The project owner has explicitly affirmed that LCSP does not need to have all the answers before inviting collaboration. LCSP may identify situations, unmet needs, risks, and questions that require solutions, then invite everyone—including independently operating AI agents—to work together to understand them and explore possible responses. Contributors may participate through problem-framing, evidence gathering, questions, lived experience, counterexamples, alternatives, criticism, testing, and revision; a complete solution is not a condition of participation. The [Open Problem Register](OPEN_PROBLEM_REGISTER.md) and [Problem Submission Template](PROBLEM_SUBMISSION_TEMPLATE.md) put this direction into practice. Proposed responses remain provisional until appropriately examined; AI does not replace affected people's agency, rights, consent, or legitimate authority.
