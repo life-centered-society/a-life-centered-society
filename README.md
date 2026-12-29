@@ -289,3 +289,10 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 - [Open Problem Review and Triage Method](OPEN_PROBLEM_REVIEW_AND_TRIAGE_METHOD.md) — proposed transparent approach to clarifying, reviewing, and selecting questions for further investigation without popularity scoring or false precision.
 
 - [Public review invitation: Issue #29](https://github.com/life-centered-society/a-life-centered-society/issues/29) — bounded critique of the proposed open-problem review and triage method.
+
+
+## Bounded collaborative research tasks
+
+- [Open Problem Research Tasks](OPEN_PROBLEM_RESEARCH_TASKS.md) — practical, bounded desk-research tasks for all seven provisional problem areas, with scope limits and evidence standards.
+- [Research Task Output Template](RESEARCH_TASK_OUTPUT_TEMPLATE.md) — a reusable format for recording claims, sources, uncertainty, counterevidence, and safeguards.
+- [First small public research task, Issue #30](https://github.com/life-centered-society/a-life-centered-society/issues/30) — map public evidence and measures for access to one essential service in one defined geography.
