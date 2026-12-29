@@ -206,3 +206,13 @@ A further four outreach emails were submitted to the Wellbeing Economy Alliance,
 - The document includes a qualitative dependency matrix, safeguards for temporary cross-service coordination, a seven-inject fictional tabletop scenario, a required decision record, evaluation dimensions, red-line failures, and limits on what an exercise can establish.
 - The README now links the integration document. The file was fetched after creation to verify its published content.
 - No tabletop exercise has yet been conducted. No local capacity, safe interruption threshold, service standard, or restoration sequence is invented or claimed.
+
+
+## Four-sector real-world evidence review — 2026-12-28
+
+- Added [Real-World Evidence Review: Water, Food and Seeds, Healthcare and Care, and Energy](REAL_WORLD_EVIDENCE_REVIEW_WATER_FOOD_HEALTH_ENERGY.md).
+- The preliminary synthesis examines evaluated water-service strengthening, climate resilience in small utilities, agricultural diversification meta-analysis, community seed banks, agroecological farm assessments, multi-country healthcare continuity studies, WHO emergency-ready primary-care guidance, and field-deployed or simulated microgrid cases.
+- The review records positive findings and counterevidence, including weak institutional capacity in some water utilities, limits of seed-bank scale and viability, healthcare-service disruption during COVID-19, and the engineering, lifecycle, and governance limits of microgrids.
+- Updated Research Evidence Register track X-08 to **Draft findings**. This does not mean the evidence review is complete.
+- The review is not a systematic review, independent review, local service assessment, stakeholder consultation, tabletop exercise, or pilot. No LCSP model is claimed to be proven or adopted.
+- Next steps: source-level checking; expert and affected-community review; local service and ecological data; and revision of sector plans where evidence warrants it.
