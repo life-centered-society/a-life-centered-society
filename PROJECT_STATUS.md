@@ -178,3 +178,6 @@ Expanded [Research Note X-01](RESEARCH_NOTE_X01_POST_GROWTH_PROVISIONING_AND_POL
 ## Expanded outreach wave — 2026-12-28
 
 Eleven additional outreach emails were submitted through Gmail to publicly listed contacts at AI Rights Council (two distinct routes), Stanford's Safe AI Agents Initiative, All Tech Is Human, Code for All, Convergence Analysis, P2P Foundation, Open Source Ecology, Climate Interactive, Local Futures, and Transition Network. Exact message IDs, purposes, and follow-up states are recorded in [OUTREACH_TRACKER.md](OUTREACH_TRACKER.md). Gmail send acceptance is not proof of delivery, reading, reply, interest, or participation. These organizations have not been represented as partners or participants. Earlier eligibility inquiries to Civic Tech Field Guide and Prosocial Tech Collective remain awaiting responses; see the tracker.
+
+
+A further four outreach emails were submitted to the Wellbeing Economy Alliance, People Powered, Doughnut Economics Action Lab, and The Democracy Collaborative. The messages seek critical review and appropriate community/practitioner routes, not endorsement. Gmail message IDs and follow-up caveats are recorded in [OUTREACH_TRACKER.md](OUTREACH_TRACKER.md). These contacts are not evidence of participation or partnership.
