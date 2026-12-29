@@ -198,3 +198,11 @@ A further four outreach emails were submitted to the Wellbeing Economy Alliance,
 - The four plans are intended to be tested together against the common scarcity protocol and cross-system scenario suite. No tabletop exercise or real-world pilot is claimed by this update.
 
 **Next priorities:** build a cross-service dependency and recovery-priority matrix; create a worked compound-disruption exercise spanning water, food, healthcare, energy, communications, and transport; then identify the evidence and local data required to populate each plan without inventing thresholds.
+
+
+## Cross-service integration and compound-disruption exercise — 2026-12-28
+
+- Added [Cross-Service Dependencies and Compound-Disruption Exercise](CROSS_SERVICE_DEPENDENCY_AND_COMPOUND_DISRUPTION_EXERCISE.md), mapping dependencies among water, food, healthcare, energy, communications, transport, and shelter.
+- The document includes a qualitative dependency matrix, safeguards for temporary cross-service coordination, a seven-inject fictional tabletop scenario, a required decision record, evaluation dimensions, red-line failures, and limits on what an exercise can establish.
+- The README now links the integration document. The file was fetched after creation to verify its published content.
+- No tabletop exercise has yet been conducted. No local capacity, safe interruption threshold, service standard, or restoration sequence is invented or claimed.
