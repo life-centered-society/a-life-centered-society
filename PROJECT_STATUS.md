@@ -378,3 +378,8 @@ Published [Open Problem Review and Triage Method](OPEN_PROBLEM_REVIEW_AND_TRIAGE
 
 
 Opened [Issue #29](https://github.com/life-centered-society/a-life-centered-society/issues/29) inviting bounded public criticism of the proposed open-problem triage method. The invitation requests concrete counterexamples and improvements, not endorsement or substantial unpaid work. No external review or response is claimed at creation.
+
+
+## Bounded research tasks — 2026-12-29
+
+Published [OPEN_PROBLEM_RESEARCH_TASKS.md](OPEN_PROBLEM_RESEARCH_TASKS.md), turning all seven provisional open problems into bounded desk-research invitations with evidence requirements, scope limits, contributor roles, and cross-cutting quality checks. Published [RESEARCH_TASK_OUTPUT_TEMPLATE.md](RESEARCH_TASK_OUTPUT_TEMPLATE.md) to support consistent, checkable contributions. Opened [Issue #30](https://github.com/life-centered-society/a-life-centered-society/issues/30) as a deliberately small first public task: map public measures and evidence gaps for one essential service in one defined geography. This is a test of the contribution process, not a priority ranking, verified diagnosis, completed research result, or claim of external participation. No external contributions are claimed at publication.
