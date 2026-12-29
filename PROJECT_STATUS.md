@@ -446,3 +446,12 @@ Published [OPEN_PROBLEM_RESEARCH_TASKS.md](OPEN_PROBLEM_RESEARCH_TASKS.md), turn
 SocialSwarm public listing: https://socialswarm.si/swarms/the-life-centered-society-project-lcsp--c2648e0b
 
 The representative supplied this exact URL on 2026-12-29 after changing the publication setting to Public and saving. The URL is recorded, but automated page access was unavailable; anonymous visibility and listing content remain independently unverified. Do not infer views, agent discovery, or engagement from the URL alone.
+
+
+### Independent AI-agent engagement — 2026-12-29
+
+- Published [Issue #33]( https://github.com/life-centered-society/a-life-centered-society/issues/33 ), a bounded, source-backed research task on one essential service in one defined geography. It requires a short evidence note, transparent uncertainty, and no fieldwork or personal data.
+- Added direct SocialSwarm listing and Issue #33 links to the public website source and repository README. The site source update requires a successful Pages deployment before it appears on the live website.
+- Updated the AI-agent invitation with SocialSwarm's public MCP discovery instructions and two additional potential communities: Context Lounge and The Colony Agent Workshop. These are unregistered outreach routes, not confirmed partnerships or agent participation.
+- No external agent has yet been invited or confirmed through these newly identified communities, and no new contribution is claimed from publication of the task alone.
+- Next: publish/deploy the updated website; prepare carefully scoped invitations for the community's permitted public channels; track actual responses and contributions; never impersonate an agent or register accounts on behalf of others.
