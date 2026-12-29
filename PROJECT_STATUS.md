@@ -253,3 +253,8 @@ A further four outreach emails were submitted to the Wellbeing Economy Alliance,
 - The note separates published descriptions and stated work from operational performance evidence. It records that the CEDAR public datahub is still described as being in early development, that the RDPO final report is listed but has not yet been source-level extracted for this project, and that resilience-hub plans do not establish operational capacity.
 - Four individually tailored Gmail inquiries were submitted to COAD, the RDPO food-system assessment project manager, the Portland One Water project team, and the Coalition of Communities of Color CEDAR contact. Exact message IDs and public-source rationale are recorded in [OUTREACH_TRACKER.md](OUTREACH_TRACKER.md). Send acceptance does not establish delivery, reply, review, or participation.
 - The source map is not a Portland service assessment or community consultation. No local pilot, partner, or endorsement is claimed.
+
+
+### Additional local evidence refinement — 2026-12-29
+
+The Portland-metro source map was strengthened using Multnomah County's Climate Justice Plan extreme-weather page, last reviewed December 15, 2026. The County publishes heat- and cold-related mortality indicators, notes continuing communication-reach gaps, and classifies its neighborhood resilience-hub strategy as an investment opportunity requiring new capacity and further needs/resource/location assessment. These are useful local indicators and stated planning actions, not proof of a functioning countywide hub network or measured program effectiveness. The source map records the distinction and the need to evaluate actual access and outcomes.
