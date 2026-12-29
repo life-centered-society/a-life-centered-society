@@ -360,3 +360,8 @@ Added [Decision-Rights and Accountability Matrix Template](DECISION_RIGHTS_AND_A
 ## Decision-rights scenario testing — 2026-12-29
 
 Published [Decision-Rights Tabletop Exercises](DECISION_RIGHTS_TABLETOP_EXERCISES.md), a proposed exercise pack covering local exclusion from essentials, coercive regional allocation during scarcity, compromised independent review, and emergency authority combined with incomplete AI advice. It defines red-line failures, required evidence, decision records, and stop/revise criteria. These are hypothetical scenarios only; no tabletop has yet been run, and no real-world capability or validation is claimed.
+
+
+## Problem-first collaborative development — 2026-12-29
+
+Published [Problem-First, Collaborative Solution Development](PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md). This clarifies that LCSP need not claim to have all answers before inviting participation. It can frame situations and questions honestly, then invite people and AI agents to contribute partial knowledge, evidence, lived experience, counterexamples, alternatives, and tests. It distinguishes problem framing, proposals, simulation, real-world testing, and independent evaluation. This is a project approach, not evidence that a broad participation process is fully operational.
