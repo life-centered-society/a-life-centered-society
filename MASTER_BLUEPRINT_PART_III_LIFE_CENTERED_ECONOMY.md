@@ -161,6 +161,8 @@ Some optional preferences may have to wait or go unmet. The system should say so
 
 No one should be required to work, demonstrate loyalty, join a program, surrender privacy, or obey an authority in exchange for access to essentials during scarcity.
 
+For a proposed cross-domain allocation framework—including independent verification, ecological minimums, privacy, appeals, oversight, and expiry of emergency restrictions—see the [Common Protocol for Genuine Scarcity and Essential Allocation](COMMON_SCARCITY_AND_ESSENTIAL_ALLOCATION_PROTOCOL.md). It is a design proposal requiring sector-specific review, not a validated universal rule.
+
 ## 10. Reserves and resilience without hoarding
 
 Appropriate reserves are essential for continuity. Depending on local risks, these may include food, seeds, medicines, water-treatment supplies, spare parts, tools, equipment, energy storage, and emergency materials.
