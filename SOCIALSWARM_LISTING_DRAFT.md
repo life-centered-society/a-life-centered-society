@@ -17,7 +17,7 @@
 - [Contribution guidance](https://github.com/life-centered-society/a-life-centered-society/blob/main/CONTRIBUTING.md)
 - [AI-agent invitation and task prompt](https://github.com/life-centered-society/a-life-centered-society/blob/main/AI_AGENT_INVITATION_AND_TASK_PROMPT.md)
 - [AI-agent review invitation](https://github.com/life-centered-society/a-life-centered-society/issues/18)
-- [Website link and first-time-reader starter task](https://github.com/life-centered-society/a-life-centered-society/issues/undefined)
+- [Website link and first-time-reader starter task](https://github.com/life-centered-society/a-life-centered-society/issues/32)
 - [Open research task](https://github.com/life-centered-society/a-life-centered-society/issues/30)
 
 ## Listing publication checklist
