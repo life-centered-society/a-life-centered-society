@@ -302,3 +302,12 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Found the May 2025 RDPO regional food-system assessment through The Feeding Cities Group's public project library after the RDPO Google Drive route proved inaccessible. Reviewed the 27-page report and two-page executive summary; updated the Portland case-study audit. The separate appendix remains outstanding. The assessment is emergency-management focused and explicitly excludes farm production, institutional food, household preparation/storage, food waste, and detailed cash-versus-food benefit design. Do not treat it as a comprehensive food-sovereignty or seed-system assessment. No independent LCSP validation is claimed.
 - Source: https://feedingcitiesgroup.com/wp-content/uploads/RDPO_Food-System-Assessment_Report_final.pdf
 - GitHub audit update commit: `e01cc93065da8abeabf7523dc3ac67da03ffc30f`.
+
+
+## Portland One Water follow-on source review — 2026-12-29
+
+- Rechecked the City's current public One Water page: https://www.portland.gov/water/one-water
+- The page reports cross-bureau leadership/project teams, a completed functions inventory, launched integrated capital planning, ongoing seismic and 2026 climate-resilience work, a five-year Joint Affordability Strategy in development, and procurement/equity workstreams.
+- Added a source-attributed update and explicit outcome-validation questions to `LOCAL_CASE_STUDY_AUDIT_PORTLAND_WATER_AND_RESILIENCE_HUBS.md`. Updated `PROJECT_STATUS.md` accordingly.
+- GitHub audit commit: `eee31fba994d56596089ec24796fa185ff4efd4b`; project-status commit: `a00838dbe028c2aa067cc6688694ea297e54e746`.
+- This is a public-source desk review only. It does not establish measured improvements, independent evaluation, community consultation, local pilot, partnership, or LCSP validation.
