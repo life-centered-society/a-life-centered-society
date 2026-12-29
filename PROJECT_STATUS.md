@@ -129,3 +129,13 @@ This is a recovery-status update, not a claim that all original chats or source 
 - Explicitly leaves safe interruption thresholds and minimum capacity to sector-specific evidence, qualified practitioners, affected communities, and independent review.
 
 **Next priority:** develop a privacy-preserving unmet-needs and service-access protocol, then service-specific continuity templates for water, food, healthcare, energy, sanitation, shelter, and care.
+
+
+## Privacy-preserving needs recognition — 2026-12-28
+
+- Added [Privacy-Preserving Needs Recognition and Essential-Service Access](PRIVACY_PRESERVING_NEEDS_RECOGNITION_AND_SERVICE_ACCESS.md).
+- Addresses the two-sided design problem: unmet needs can remain invisible when people cannot access formal channels, while attempts to identify every need can become intrusive surveillance.
+- Proposes multiple access routes, layered minimum-information collection, consent-based outreach, aggregate gap detection, safeguards for underrepresented groups, anti-gatekeeping rules, technology governance, pilot tests, and evaluation measures.
+- This is a design proposal, not a final privacy policy or legal compliance certification. Service-specific privacy/security review and affected-person participation remain required.
+
+**Next priority:** create sector-specific continuity templates, beginning with water, food, healthcare, and energy, and test their interaction with the scarcity protocol and scenario suite.
