@@ -381,3 +381,10 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Published [Decision-Rights Tabletop Exercises](DECISION_RIGHTS_TABLETOP_EXERCISES.md), adding four hypothetical stress tests to the matrix work: local exclusion; coercive regional resource allocation and inaccurate inventories; compromised independent review; and emergency authority with incomplete AI recommendations.
 - The pack is linked from the README and project status. It has not yet been run; no exercise participants, findings, external review, or operational validation are claimed.
 - Issue #27 remains the public invitation for bounded review of the matrix and related operationalization.
+
+
+## Follow-up verification — 2026-12-29
+
+- Rechecked Gmail for incoming messages after 2026-12-28. The returned results contained the previously recorded automated leave notices in the UN Biodiversity Lab thread and the known failed delivery to the generic Partnership on AI address; no new substantive organizational response was identified in this search. Search coverage is limited to the query and connector results, not proof that no message exists elsewhere.
+- Read the UN Biodiversity Lab outreach thread: it contains three automated out-of-office notices (Anne Virnig, Violeta Muñoz-Fuentes, and Scott Atkinson), not a substantive reply. The stated return dates are 2027-01-04 or 2027-01-05; follow up only after those dates if appropriate.
+- Checked GitHub issues #18, #26, and #27. Issue #18 still contains the previously logged Codex navigation contribution and the project's response; issue #26 has no comments; issue #27 has only the project's own follow-up comment linking the tabletop exercise pack. No new independent review or external response is claimed.
