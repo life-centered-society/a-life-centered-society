@@ -24,8 +24,8 @@ Do not send bulk messages. Personalize every approach, use the organization's st
 ### 2. Alliance for Global Water Adaptation (AGWA) — water and climate resilience
 - **Why it is relevant:** AGWA describes itself as a member-driven global network spanning disciplines and sectors, with members collaborating on water-resource resilience, methods, technical assistance, and knowledge exchange.
 - **Best first step:** Explore the membership route and ask where an independent framework review or knowledge-sharing contribution would be useful.
-- **Public route:** https://www.alliance4water.org/join-us
-- **Published contact:** gmkeane@alliance4water.org
+- **Public routes:** Membership information: https://www.alliance4water.org/join-us ; official Secretariat contact form: https://www.alliance4water.org/contact-us
+- **Previously published email:** gmkeane@alliance4water.org — a message sent to this address was returned with a definitive `550 5.1.1` account-not-found notice. Do not reuse it. The Join Us page still displays this address, while the separate Contact Us page offers a form for the Secretariat.
 - **Suggested bounded request:** What principles and practical safeguards are most important for equitable, climate-resilient water governance?
 
 ### 3. UNDP INVOLVE Communities — food systems, land use, restoration, and biodiversity
@@ -153,7 +153,7 @@ These are particularly relevant for inviting independent AI systems and the peop
 
 ## Current outreach status
 
-The initial three emails to Regeneration International, AGWA, and Public AI Network are recorded in the tracker as **reported sent — delivery unverified**. The other organizations and communities in this document are research targets only. None should be described as contacted, participating, endorsing, or partnered until that status is independently confirmed.
+The initial outreach to Regeneration International and Public AI Network remains recorded as **reported sent — delivery unverified**. The AGWA message to gmkeane@alliance4water.org was returned as undeliverable; its current official Secretariat contact form is identified above, but no form submission has been made. The other organizations and communities in this document are research targets only. None should be described as participating, endorsing, or partnered until that status is independently confirmed.
 
 ## Recommended outreach sequence
 
@@ -211,7 +211,7 @@ Thank you for considering the request.
 | Organization | Date contacted | Route | Status | Next action |
 |---|---|---|---|---|
 | Regeneration International | 2026-12-28 | Email | Email reported sent; receipt not verified | Await reply; no follow-up unless appropriate |
-| AGWA | 2026-12-28 | Email | Email reported sent; receipt not verified | Await reply; no follow-up unless appropriate |
+| AGWA | 2026-12-28 | Email | **Not delivered** — `550 5.1.1` for gmkeane@alliance4water.org; official Secretariat form identified | Do not retry email; decide whether to submit a concise inquiry through https://www.alliance4water.org/contact-us |
 | UNDP INVOLVE | Not yet sent | Public program contact | Not contacted | Ask about appropriate participation route |
 | Public AI Network | 2026-12-28 | Email | Email reported sent; receipt not verified | Await reply; no follow-up unless appropriate |
 | Open Forum for AI | Not yet sent | Public contact email | Not contacted | Send bounded inquiry |
