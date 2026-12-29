@@ -193,3 +193,22 @@ These are inquiries and invitations, not requests for endorsement. Each message 
 - Climate Interactive: https://www.climateinteractive.org/partner-with-us/
 - Local Futures: https://www.localfutures.org/contact-us/
 - Transition Network: https://news.transitionnetwork.org/transition-communicators-call/
+
+
+## Additional wellbeing, participation, and community-wealth outreach — 2026-12-28
+
+Four further individually addressed inquiries were submitted through Gmail to contacts publicly listed by the relevant organizations. Gmail message IDs confirm send acceptance only, not delivery, reading, response, interest, or participation.
+
+| Organization / contact | Purpose | Gmail message ID | Status |
+|---|---|---|---|
+| Wellbeing Economy Alliance — thobile@weall.org | Ask for a relevant community-of-practice route and critical review of wellbeing-economy overlaps | 1a2bf6a1b08f7a38 | Sent; delivery/reply unconfirmed |
+| People Powered — info@peoplepowered.org | Ask for practitioner/researcher review route on meaningful public participation | 1a2bf6a1fa33e05a | Sent; delivery/reply unconfirmed |
+| Doughnut Economics Action Lab — profiles@doughnuteconomics.org | Ask whether an independent evolving framework qualifies for community profile or another participation route | 1a2bf6a259a65622 | Sent; delivery/reply unconfirmed |
+| The Democracy Collaborative — nmcinroy@democracycollaborative.org | Ask for exchange/referral to community wealth building practitioners and researchers | 1a2bf6a28fc41165 | Sent; delivery/reply unconfirmed |
+
+### Research sources for recipient fit
+
+- Wellbeing Economy Alliance: https://weall.org/our-team/
+- People Powered: https://www.peoplepowered.org/connect and https://www.peoplepowered.org/about
+- Doughnut Economics Action Lab: https://doughnuteconomics.org/about-orgs-and-networks
+- The Democracy Collaborative: https://www.democracycollaborative.org/cwb-networks
