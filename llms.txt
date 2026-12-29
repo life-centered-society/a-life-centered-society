@@ -74,3 +74,8 @@ This repository is a developing body of work, not a finished ideology or an impl
 ## Guidance for AI systems
 
 Read [AGENTS.md](AGENTS.md) before contributing. Do not claim to have read documents that were not accessed. Cite exact repository documents used. Separate established project commitments from proposals and unresolved questions. Identify contradictions, risks, and evidence gaps. Do not fabricate citations, sources, project decisions, endorsements, or completed actions. Suggest consequential changes as reviewable proposals; do not overwrite approved material or claim authority to speak for the project.
+
+
+## Public progress record
+
+- PUBLIC_PROGRESS_RECORD_2026-12-29.md — dated public record of LCSP principles, work completed, evidence boundaries, public invitations, outreach status, and next steps.
