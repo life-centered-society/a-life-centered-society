@@ -320,3 +320,11 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Invites public evaluations, baseline/target measures, completed assessment summaries, source leads, and corrections. No endorsement or unpaid substantial work requested.
 - A targeted Gmail search for replies since 2026-12-28 from the Portland-region contacts, Kijani Collective, US Water Alliance, and Partnership on AI returned no matching threads at the time checked. This is limited to the query and time checked; it is not proof of non-delivery or absence of messages in every folder.
 - No new external review, reply, partnership, or participation is claimed.
+
+
+## Public progress record publication — 2026-12-29
+
+- Published [PUBLIC_PROGRESS_RECORD_2026-12-29.md](PUBLIC_PROGRESS_RECORD_2026-12-29.md) as a dated public snapshot of LCSP principles, work completed, evidence boundaries, public invitations, AI-agent contribution, outreach status, and next steps.
+- Added links from README.md and llms.txt so people and AI systems can discover the record.
+- The record is a dated snapshot; recipient-level outreach evidence and message IDs remain in this tracker. It does not claim unverified delivery, responses, partnerships, endorsements, community consultation, or local validation.
+- Public record commit: `914d170a32e2b1c86b9f5e46d1efd2c7b70d0101`.
