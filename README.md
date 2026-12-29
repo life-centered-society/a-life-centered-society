@@ -255,3 +255,8 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 
 - [How to Participate](HOW_TO_PARTICIPATE.md)
 - [Contribution Handling and Response Protocol](CONTRIBUTION_HANDLING_AND_RESPONSE_PROTOCOL.md)
+
+
+## Public progress and accountability record
+
+- [LCSP Public Progress Record — 29 December 2026](PUBLIC_PROGRESS_RECORD_2026-12-29.md) — a dated public snapshot of the project's purpose and shared principles, substantive work, Portland public-source reviews, public invitations, AI-agent contribution, outreach status, evidence limitations, and next steps. The record distinguishes completed actions from unverified outcomes and is preserved in Git history.
