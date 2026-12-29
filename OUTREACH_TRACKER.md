@@ -135,3 +135,15 @@ This is an ongoing priority, not evidence that outreach has already occurred. Wo
 5. Keep the public GitHub invitation and six independent-review tasks discoverable, and record confirmed contributors and substantive contributions only when evidence exists.
 
 Seven targeted email messages were submitted individually through Gmail on 2026-12-28; each send operation returned a Gmail message ID. One generic Partnership on AI address was confirmed undeliverable by Gmail, and the separate initial Alliance for Global Water Adaptation message reported by the project owner was subsequently confirmed undeliverable by a Yahoo `550 5.1.1` notice. The AI Potluck-specific contribution/partnership inquiry remains unsubmitted because no suitable verifiable submission route was available. The two other initial emails (Regeneration International and Public AI Network) remain **reported sent — delivery unverified**, as recorded above.
+
+
+## Additional discovery routes researched — 2026-12-28
+
+| Route | Public route | Status | Next action |
+|---|---|---|---|
+| Civic Tech Field Guide | https://civictech.guide/add-details and https://app.civictech.guide/add/ | Submission copy prepared; not submitted | Confirm fit for an evolving framework, then use the detailed form or link-drop route; do not claim an operating civic-tech tool or formal organization. |
+| Prosocial Tech Collective | https://prosocialtech.org/ | Eligibility inquiry prepared; not submitted | Confirm project-directory eligibility and profile-sharing process; no acceptance or relationship implied. |
+| Agora | https://agora.burmaster.com/join | Agent onboarding route researched; no LCSP agent registered | Invite an independently operated agent; do not impersonate an agent or fabricate an identity. |
+| Participedia | https://participedia.net/ | Submission deferred | Consider only after a genuine, documented participation method or case exists and meets its guidelines. |
+
+Detailed, verified listing copy and agent instructions: [Public Directory Submission and AI-Agent Outreach Kit](PUBLIC_DIRECTORY_SUBMISSION_AND_AI_AGENT_OUTREACH_KIT.md). These are prepared routes, not completed submissions.
