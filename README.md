@@ -287,3 +287,5 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 
 
 - [Open Problem Review and Triage Method](OPEN_PROBLEM_REVIEW_AND_TRIAGE_METHOD.md) — proposed transparent approach to clarifying, reviewing, and selecting questions for further investigation without popularity scoring or false precision.
+
+- [Public review invitation: Issue #29](https://github.com/life-centered-society/a-life-centered-society/issues/29) — bounded critique of the proposed open-problem review and triage method.
