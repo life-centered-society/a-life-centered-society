@@ -157,3 +157,8 @@ Never describe a public invitation as consultation, a draft as consensus, a simu
 ## How to review and select next questions
 
 See [Open Problem Review and Triage Method](OPEN_PROBLEM_REVIEW_AND_TRIAGE_METHOD.md). It proposes transparent qualitative review based on potential severity, essential-service dependencies, unequal burdens, irreversibility, evidence opportunities, neglectedness, and actual capacity. It rejects popularity-based ranking and false-precision scoring. Triage outcomes and reasons should be recorded where practical. This is a proposed working method, not a staffed intake service or a binding decision authority.
+
+
+## Bounded research tasks
+
+The seven provisional problem framings now have corresponding bounded desk-research invitations in [Open Problem Research Tasks](OPEN_PROBLEM_RESEARCH_TASKS.md). Use the [Research Task Output Template](RESEARCH_TASK_OUTPUT_TEMPLATE.md) to record sources, scope, counterevidence, uncertainty, and limitations. The first small public task is [Issue #30](https://github.com/life-centered-society/a-life-centered-society/issues/30). These tasks do not rank the seven problems or imply that any diagnosis or solution has been validated.
