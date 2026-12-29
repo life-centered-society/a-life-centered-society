@@ -327,3 +327,10 @@ The Portland-metro source map was strengthened using Multnomah County's Climate 
 ## Public progress record — 2026-12-29
 
 Published [PUBLIC_PROGRESS_RECORD_2026-12-29.md](PUBLIC_PROGRESS_RECORD_2026-12-29.md), a dated public account of LCSP's shared-participation purpose, foundational commitments, substantive framework work, Portland public-source reviews, invitations and AI-agent contribution, outreach status, evidence boundaries, and next steps. It explicitly distinguishes reported activity from verified outcomes and Gmail send acceptance from delivery or response. The README and llms.txt now link to this record.
+
+
+## Approved participation commitment and implementation plan — 2026-12-29
+
+The project owner approved the guiding participation commitment and the associated standards: open participation without credential or wealth barriers; understandable public entry points; welcome disagreement; meaningful participation; no privileged ownership or unilateral control; transparent contribution handling; non-extractive practice; accessibility; and continuous correction. The approved wording and staged work plan are recorded in [PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md](PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md).
+
+This approval establishes project direction, not proof that every route is accessible or operational. Current limits remain: no staffed response team, guaranteed response time, formal appeal body, secure intake system, established translation service, complete offline network, or funded compensation pool. The project will continue work on public discovery, fair contribution handling, four-sector evidence review, local validation, independent human and AI review, and accurate public recordkeeping. Numerical participation targets will not be invented before baselines exist.
