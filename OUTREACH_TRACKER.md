@@ -230,3 +230,20 @@ Two individually addressed inquiries were submitted through Gmail to publicly li
 - RDPO, Regional Food System Assessment (including the 2024–2025 assessment and project manager contact): https://rdpo.net/regional-food-system-assessment
 
 No COAD or RDPO participation, review, partnership, or endorsement is claimed.
+
+
+## Portland-region water and community-led data outreach — 2026-12-29
+
+Two additional individually tailored inquiries were submitted through Gmail to publicly listed contacts. Gmail returned message IDs, confirming send acceptance only; delivery, reading, response, interest, and participation are not confirmed.
+
+| Organization / contact | Purpose | Gmail message ID | Status |
+|---|---|---|---|
+| City of Portland One Water Project Team — OneWater@portlandoregon.gov | Ask for public source guidance and corrections on integrated water, sewer, and stormwater planning | 1a2c124d15631dcd | Sent; delivery/reply unconfirmed |
+| Coalition of Communities of Color / CEDAR — Taren Evans, taren@coalitioncommunitiescolor.org | Ask for public guidance on community-led data governance, consent, reciprocity, privacy, and compensated review routes | 1a2c124d70c5bf41 | Sent; delivery/reply unconfirmed |
+
+### Public sources establishing recipient fit
+
+- City of Portland One Water: https://www.portland.gov/water/one-water
+- Coalition of Communities of Color CEDAR: https://www.coalitioncommunitiescolor.org/cedar
+
+No response, review, partnership, or endorsement is claimed.
