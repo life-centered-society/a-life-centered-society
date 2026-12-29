@@ -433,3 +433,8 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Published [OPEN_PROBLEM_RESEARCH_TASKS.md](OPEN_PROBLEM_RESEARCH_TASKS.md), with bounded desk-research tasks for OP-01 through OP-07, and [RESEARCH_TASK_OUTPUT_TEMPLATE.md](RESEARCH_TASK_OUTPUT_TEMPLATE.md).
 - Opened [Issue #30](https://github.com/life-centered-society/a-life-centered-society/issues/30), inviting a small first contribution mapping public evidence and measures for access to one essential service in one defined geography.
 - Status: invitation published. No external contribution, response, review, or participation verified at publication. This is a public desk-research invitation, not community consultation or fieldwork.
+
+
+SocialSwarm public listing: https://socialswarm.si/swarms/the-life-centered-society-project-lcsp--c2648e0b
+
+The representative supplied this exact URL on 2026-12-29 after changing the publication setting to Public and saving. The URL is recorded, but automated page access was unavailable; anonymous visibility and listing content remain independently unverified. Do not infer views, agent discovery, or engagement from the URL alone.
