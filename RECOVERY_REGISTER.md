@@ -315,3 +315,24 @@ A semantic search of the connected Library was made for the consolidated Society
 ### Next recovery action
 
 If original documents or complete chat exports become available, compare them against this register and preserve exact wording separately. Until then, maintain these as explicit recovery gaps. This update is based on available conversation-context recovery and a Library search, not complete transcript recovery.
+
+
+## Cooperative engagement and non-negotiable ethical foundation — 2026-12-29
+
+**User-confirmed project direction:** LCSP must always be a cooperative engagement, never a manifesto or a rigid set of rules that everyone is expected to follow in every detail. The project must invite shared learning, questioning, evidence gathering, disagreement, proposal development, safe testing, local adaptation, criticism, and revision. No founder, contributor, expert, institution, government, corporation, or AI system has final authority over the shared work.
+
+The user reaffirmed that the core principles themselves must always guide and constrain LCSP. The stated examples include:
+
+- “Leave it better than you found it.”
+- “Always harm to none.”
+- Everything must be done to preserve and protect life.
+- Humanity must learn its place within and dependence on the environment and wider living world.
+- There must be no consolidation of power.
+
+These commitments operate together with the other established LCSP foundations: dignity and rights; consent and community agency; rejection of exploitation and coercion; equitable access to life's essentials; ecological responsibility; truthfulness; transparency; accountability; and correction of harm.
+
+**Interpretation safeguard:** “Harm to none” is an unwavering ethical commitment and direction for action, not a claim that complex decisions can always be guaranteed to have absolutely zero impact. LCSP must prevent avoidable harm, use precaution where serious risks are uncertain, reduce unavoidable harm and suffering, respect rights and consent, disclose trade-offs, and provide remedy and restoration wherever possible.
+
+**Boundary:** ethical commitments remain foundational; proposed policies, institutions, technologies, methods, and local applications remain open to evidence, public scrutiny, safe testing, adaptation, and revision. Where commitments appear to conflict, the conflict and uncertainty must be made visible and addressed through evidence, affected participation, rights protections, and accountable reasoning—not settled by unchecked authority.
+
+This entry records the user's confirmed direction in summary form, not as a verbatim transcript of the entire conversation. The current detailed formulation is maintained in [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md) and reflected in the [public website draft](WEBSITE_LANDING_PAGE.md).
