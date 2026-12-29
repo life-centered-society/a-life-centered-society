@@ -93,3 +93,10 @@ The [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md) now reflects
 - **X-01:** Draft findings, based on the new preliminary literature synthesis on post-growth welfare, provisioning, and polycentric coordination. It is not a systematic review or proof of a society-wide money-free model.
 
 Open GitHub research and independent-review invitations currently show zero comments in the repository search conducted on 2026-12-28. They remain open invitations, not evidence of contributors or completed external reviews.
+
+
+## Original-material recovery check — 2026-12-28
+
+A targeted search of the connected Library and available prior-conversation context was completed for the original Society of Open Learning Foundational Edition and series, Essential Work and Shared Responsibility, Life-Centered Economy, and Land/Housing drafts. No matching Library files were returned. Conversation-context recovery confirms selected exact Society of Open Learning statements and chapter structures, but not the complete verbatim originals. The Recovery Register now records the recovered statements, the 14-section/13-principle consolidated edition, the known missing Parts IV–IX of the twelve-part series, and the remaining full-draft gaps.
+
+This is a recovery-status update, not a claim that all original chats or source files have been found. Exact originals must remain distinct from summaries and new synthesis.
