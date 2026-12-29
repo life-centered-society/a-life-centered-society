@@ -29,6 +29,10 @@ This is a developing framework—not a finished ideology or an implementation-re
 
 Improve or restore where reasonably possible, protect what is already healthy, prevent avoidable harm, and pass on better conditions. Improvements should be evidence-informed, context-sensitive, and must not create new harm or override rights.
 
+## Participation commitment
+
+The project's approved guiding statement is: **“The future of a life-centered society belongs to everyone whose lives it affects. Its development must therefore be open to everyone. Every person has something potentially valuable to contribute, whether through knowledge, experience, questions, ideas, skills, or simply a willingness to help. No one needs permission to care, to question, or to participate. We build this together, learn together, and improve it together.”** See the [Participation Commitment and Implementation Plan](PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md) for the standards, practical routes, implementation priorities, and honest current limits.
+
 ## Start here
 
 - [Public Edition Guide and Publication Roadmap](PUBLIC_EDITION_GUIDE.md) — a reader's path through the project, an honest publication audit, and the next steps for producing a coherent public edition.
