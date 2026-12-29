@@ -109,3 +109,13 @@ This is a recovery-status update, not a claim that all original chats or source 
 - This is a test specification, not evidence that any scenario has been exercised or that the framework has passed. No real-world pilot or external review is claimed.
 
 **Next:** conduct a section-by-section audit of the detailed companion papers; then run tabletop exercises with appropriately diverse and independent participants before proposing any real pilot.
+
+
+## Companion-paper audit — 2026-12-28
+
+- Added [Companion-Paper Audit: Economy, Community, and Essential Work](COMPANION_PAPER_AUDIT_ECONOMY_COMMUNITY_AND_ESSENTIAL_WORK.md).
+- Reviewed every section of the three published papers: *Needs-Led Production and Shared Distribution* (15 sections), *A Practical Community Operating Model* (16 sections), and *Essential Work and Non-Coercive Service Reliability* (14 sections).
+- The papers are broadly consistent at the foundational level. The most important unresolved issues are operational: service criticality and continuity thresholds, privacy-preserving detection of unmet needs, reserve governance, non-coercive staffing contingencies, cross-community dispute resolution, offline data continuity, and independent review in small communities.
+- This is a document audit only. It does not validate feasibility or establish external review.
+
+**Next priority:** build a common service criticality and continuity framework, then apply it to the healthcare staffing and compound-disruption scenarios before considering any real-world pilot.
