@@ -70,6 +70,9 @@ If GitHub is unfamiliar or inaccessible, the project contact listed in the repos
 
 ## How contributions should be handled
 
+See the [Contribution Handling and Response Protocol](CONTRIBUTION_HANDLING_AND_RESPONSE_PROTOCOL.md) for a fuller proposed process covering intake, privacy, triage, evidence checks, response outcomes, recognition, workload, and review of participation barriers. It is a proposed operating protocol, not a claim that a staffed response service already exists.
+
+
 The project commits to working toward the following standards:
 
 - **Open consideration:** Contributions should be considered on their substance, not the contributor's credentials, wealth, status, or agreement with the project.
