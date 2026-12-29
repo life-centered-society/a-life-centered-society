@@ -286,3 +286,39 @@ These are findings and recommendations reported by the consultant's assessment, 
 ### Source access correction
 
 The earlier note in this audit that the 2024–2025 report itself had not been reviewed is superseded by this section: the consultant-hosted May 2025 report and its executive summary have now been accessed. The separate appendix remains outstanding. The report's stated scope exclusions and methodology limits must travel with any use of its findings.
+
+
+## 8. One Water implementation update: current City project page
+
+**Reviewed:** 2026-12-29  
+**Primary source:** City of Portland, [One Water: Integrating Water, Sewer, and Stormwater Services](https://www.portland.gov/water/one-water), current public project page accessed 2026-12-29.
+
+### Actions the City now reports as underway or completed
+
+The City's current page adds an implementation update beyond the October 2024 feasibility study. It reports that:
+
+- A One Water Leadership Team and supporting Project Management Team have been formed across Environmental Services, Transportation, and the Water Bureau.
+- A functions inventory has been completed, identifying opportunities for coordination in affordability programs, capital improvement projects, emergency management, and maintenance systems.
+- Integrated capital planning has been launched across Public Works bureaus.
+- Seismic-resilience work has continued, including assessments of many water, wastewater, and stormwater systems.
+- Climate assessments are being updated in 2026 for heat, drought, wildfire, and flooding; the page describes vulnerability assessment and climate-smart infrastructure work as ongoing.
+- A five-year Joint Affordability Strategy is being developed, with rate structures, flexible payment options, assistance-program data, cost control, and community partnerships among its stated areas of focus.
+- The page also describes procurement, anti-racism strategy sessions, fair-contracting forums, equity data tools, targeted investment, and neighborhood service-level evaluation as work undertaken or being advanced.
+
+These are the City's own descriptions of organizational actions and workstreams. The page does not provide enough outcome data to establish that household affordability, reliability, ecological condition, seismic safety, climate resilience, or neighborhood equity have measurably improved. In particular, a formed team, inventory, launched planning process, or assessment is not itself proof of a delivered service outcome.
+
+### Revised evidence questions
+
+1. What are the terms of reference, decision rights, membership, meeting cadence, public reporting, and accountability route for the Leadership and Project Management Teams?
+2. What did the functions inventory find, what changes have been implemented, and how are cross-bureau conflicts or duplicated responsibilities resolved?
+3. What projects are included in integrated capital planning, what prioritization criteria are used, and how are trade-offs, delivery constraints, and neighborhood consequences published?
+4. Which systems have completed seismic and climate vulnerability assessments, what methods and confidence levels were used, and what corrective investments have been funded and delivered?
+5. What baseline and target measures will the Joint Affordability Strategy use for household burden, shutoffs or arrears, assistance reach, service quality, and distributional impacts? How will privacy and community data governance be protected?
+6. What evidence demonstrates that procurement and contracting changes have widened fair access and improved outcomes for historically excluded businesses and communities?
+7. How are neighborhood service-level differences measured, independently checked, and corrected?
+
+### Implications for LCSP
+
+The update strengthens one positive lesson: cross-service coordination can be advanced through named teams, shared functional inventories, and integrated planning rather than remaining only an abstract aspiration. It also reinforces a central LCSP evidence rule: report institutional actions separately from service outcomes. A public framework should ask not only whether coordination structures exist, but whether they change reliability, affordability, ecological performance, worker conditions, and equitable access—and who independently verifies those changes.
+
+**Evidence boundary:** This is a desk review of the City's public project page, not an independent evaluation. No underlying implementation records, performance datasets, community testimony, or independent outcome assessment were reviewed for this update. No LCSP adoption, partnership, or local validation is implied.
