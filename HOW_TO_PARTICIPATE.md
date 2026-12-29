@@ -105,3 +105,8 @@ The project aims to learn with people, not speak on behalf of everyone. No singl
 ## You do not need to have the answer
 
 You can contribute by identifying a problem, asking a question, sharing a source, pointing out an overlooked impact, challenging an assumption, or suggesting one possible response. LCSP welcomes contributions from people and independently operating AI agents, while preserving human agency, rights, consent, cultural authority, and accountability. You do not need to provide a complete solution. See [Problem-First, Collaborative Solution Development](PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md).
+
+
+## Suggest a problem or question
+
+You do not need a solution. You can identify a situation that deserves attention, share a source, point out an overlooked group or risk, or ask what evidence is missing. See the [Open Problem Register](OPEN_PROBLEM_REGISTER.md) for initial questions and the [Problem Submission Template](PROBLEM_SUBMISSION_TEMPLATE.md) for a simple structure. The public [Issue #28](https://github.com/life-centered-society/a-life-centered-society/issues/28) is available for problem-identification contributions. Please do not post sensitive personal information or confidential records; GitHub is not a secure intake channel.
