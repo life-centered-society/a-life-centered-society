@@ -286,3 +286,32 @@ Every relevant chapter must be checked against these commitments. Where an exist
 ### Recovery limit
 
 The available source remains conversation-context summaries and selected records, not complete transcripts of every prior chat. The recovery gaps listed above remain open. Do not claim that all original conversations or exact approved wording have been recovered.
+
+
+## Recovery continuation check — 2026-12-28
+
+A further search of the available prior-conversation context and the connected Library was performed while continuing the publication and integration work.
+
+### Society of Open Learning — recovered exact statements and limits
+
+The consolidated *Society of Open Learning — Foundational Edition* is recorded as having **14 sections and 13 foundational principles**. The following short statements are preserved as exact recovered wording:
+
+> “Knowledge belongs to humanity. The opportunity to learn should be open to everyone.”
+
+> “The opportunity to learn is part of the freedom to live.”
+
+The complete verbatim text of the consolidated edition was not available in the retrieved context or the Library search. The twelve-part series is separately recorded; Parts IV–IX remain among the known missing original materials. Do not reconstruct missing sections and present them as originals.
+
+### Essential Work, Life-Centered Economy, and Land/Housing
+
+- *Essential Work and Shared Responsibility* (also recorded under the related title *Work, Contribution, Care, and Shared Responsibility*) is confirmed as an earlier full draft with ten commitments, but its complete original wording was not recovered in this check.
+- The earlier *Life-Centered Economy* chapter is recorded as having thirteen commitments, safeguards, and an unresolved-questions table. Its complete original wording was not recovered in this check. Its historical content must be preserved distinctly from the later explicit money-free, non-profit-driven direction; any apparent conflict must be resolved through provenance, not silent rewriting.
+- The original *Land, Housing, and Freedom of Residence* draft and its thirteen proposed commitments remain unrecovered in full. The existing public chapter is substantive current project material, not proof that the original draft was recovered.
+
+### Library search result
+
+A semantic search of the connected Library was made for the consolidated Society of Open Learning Foundational Edition, the original Essential Work and Shared Responsibility draft, the original Life-Centered Economy draft, the original Land/Housing draft, and the twelve-part Society of Open Learning series. **No matching Library files were returned.** This means no such file was located by this search; it does not prove that no copy exists elsewhere or that the original conversations never contained the material.
+
+### Next recovery action
+
+If original documents or complete chat exports become available, compare them against this register and preserve exact wording separately. Until then, maintain these as explicit recovery gaps. This update is based on available conversation-context recovery and a Library search, not complete transcript recovery.
