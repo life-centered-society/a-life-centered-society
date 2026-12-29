@@ -507,3 +507,13 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - Clarified that inconclusive evidence and genuine value conflicts should be stated honestly rather than presented as settled facts. This extends the existing “Be truthful, learn, and correct course” principle; it does not add another core principle.
 - This is a clarification of LCSP's own intended practice, not a claim of external validation or adoption.
 - Updated the public README and landing-page source to make this responsibility visible to first-time readers. The source changes are committed; the latest Pages deployment and live rendering have not yet been verified.
+
+
+## Distributed intelligence in living systems — 2026-12-29
+
+- Opened [Research Note: Distributed Intelligence in Living Systems](RESEARCH_NOTE_DISTRIBUTED_INTELLIGENCE_LIVING_SYSTEMS.md), an exploratory desk-research track prompted by questions about octopus neural organization, corvid cognition and social behavior, local capability, and wider coordination.
+- Added research track X-09 to the [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md) and linked the note from the public README.
+- The note distinguishes observed findings from interpretation and analogy. It explicitly warns against treating nature as automatically ethical or copying animal behavior into human institutions. Biological systems can also be violent, exclusionary, fragile, or highly dependent on context.
+- The preliminary research suggests a question worth investigating: how local sensing and action can coexist with wider coordination, and what trade-offs or failure modes arise. It does **not** establish that decentralized human systems are inherently more effective, fair, resilient, or ethical.
+- Next research steps: deepen primary-source review; compare species and mechanisms; investigate counterexamples and limits of biological analogy; then compare the questions with human evidence on polycentric governance, community-managed commons, mutual aid, and distributed infrastructure.
+- This is an exploratory research note, not independent review, fieldwork, or a validated design.
