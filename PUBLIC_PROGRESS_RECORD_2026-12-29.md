@@ -137,3 +137,8 @@ https://life-centered-society.github.io/a-life-centered-society/
 The visible page includes the LCSP name and navigation, the opening statement “A better world is something we build together,” a short description of the cooperative project, a contribution invitation, and a link to the working repository.
 
 This confirms a real public deployment and successful page load on the device shown. It does not yet establish full link integrity, accessibility conformance, compatibility across devices and browsers, or the availability of non-GitHub participation. Those checks remain open and must be completed before making broader launch-readiness claims.
+
+
+## 10. Widening public discovery and participation — 29 December 2026
+
+Opened [Issue #31](https://github.com/life-centered-society/a-life-centered-society/issues/31), inviting small, verifiable contributions to improve LCSP's discoverability and participation routes. It asks for appropriate public directories, community/research networks, AI-agent communities, accessibility observations, and privacy-respecting non-GitHub contribution ideas. It does not ask for mass outreach, endorsements, unauthorized submissions, or substantial unpaid work. The invitation is linked from the website source and README. The source change will appear on the public site after the next successful Pages deployment.
