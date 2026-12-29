@@ -489,3 +489,12 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - The principle calls for lifelong learning, fair examination of unfamiliar and opposing ideas, evidence-seeking, intellectual humility, and correction or revision when warranted. It also clarifies that openness to learning is not automatic acceptance of every new claim.
 - Added a concise version to the public README so visitors encounter the principle at the project entry point.
 - This is a recorded LCSP guiding principle; it does not imply external review or adoption.
+
+
+## Foundational-principles clarity review — 2026-12-29
+
+- Reorganized [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md) into three levels: eight concise core principles; explanatory detail that clarifies their meaning and limits; and practical questions for applying them.
+- Replaced the longer repeated list of foundational commitments with a reference to the concise core set and a retained explanation of the important “harm to none” safeguard. This reduces repetition without removing the ethical distinction between preventing avoidable harm and falsely promising that complex actions can have no impact.
+- Updated the public README to present the same eight principles in a short, readable form and link to the fuller explanations.
+- The review grouped overlapping themes rather than adding more principles: learning, truthfulness, scrutiny, and correction sit together; dignity, rights, freedom, and consent sit together; and preventing harm and exploitation sit together. Detailed topics such as essentials, seeds, land, anti-corruption, technology, and governance remain explanatory applications rather than competing headline principles.
+- This is an editorial clarification of LCSP's existing commitments, not a claim that the principles have been externally validated or adopted by others. Future reviews should check for duplication, ambiguity, contradictions, and unintended exclusions without casually weakening the core ethical commitments.
