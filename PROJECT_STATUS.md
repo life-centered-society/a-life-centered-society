@@ -245,3 +245,11 @@ A further four outreach emails were submitted to the Wellbeing Economy Alliance,
 - No local service assessment, community consultation, tabletop exercise, or pilot is claimed.
 
 **Next priorities:** seek independent local feedback on the dossier's usefulness and burden; identify public regional evidence sources; and invite appropriate community resilience and service practitioners to critique the template without implying their participation.
+
+
+## Portland-metro public evidence map — 2026-12-29
+
+- Added [Portland-Metro Public Evidence Leads](PORTLAND_METRO_PUBLIC_EVIDENCE_LEADS.md), a preliminary source map covering Portland COAD, the RDPO regional food-system assessment, Multnomah County resilience hubs, Portland's One Water initiative, and the Coalition of Communities of Color's CEDAR project.
+- The note separates published descriptions and stated work from operational performance evidence. It records that the CEDAR public datahub is still described as being in early development, that the RDPO final report is listed but has not yet been source-level extracted for this project, and that resilience-hub plans do not establish operational capacity.
+- Four individually tailored Gmail inquiries were submitted to COAD, the RDPO food-system assessment project manager, the Portland One Water project team, and the Coalition of Communities of Color CEDAR contact. Exact message IDs and public-source rationale are recorded in [OUTREACH_TRACKER.md](OUTREACH_TRACKER.md). Send acceptance does not establish delivery, reply, review, or participation.
+- The source map is not a Portland service assessment or community consultation. No local pilot, partner, or endorsement is claimed.
