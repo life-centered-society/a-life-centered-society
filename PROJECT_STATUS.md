@@ -185,3 +185,16 @@ A further four outreach emails were submitted to the Wellbeing Economy Alliance,
 
 - Opened [Issue #20](https://github.com/life-centered-society/a-life-centered-society/issues/20), a public invitation for community members and practitioners to contribute lived experience, examples, criticism, and practical test ideas without needing formal credentials.
 - The expanded outreach wave now includes 15 additional individually addressed Gmail messages across 14 organizations, plus the two previously sent directory-eligibility inquiries. Full message IDs and public-source rationale are documented in [OUTREACH_TRACKER.md](OUTREACH_TRACKER.md). No recipient is considered involved absent an actual reply and contribution.
+
+
+## Sector-specific essential-service continuity plans — 2026-12-28
+
+- Added [Water Service Continuity Plan](WATER_SERVICE_CONTINUITY_PLAN.md), covering source protection, drinking-water and sanitation continuity, drought and contamination, ecological flows, fair scarcity response, privacy, workforce, and accountability.
+- Added [Food and Seed System Continuity Plan](FOOD_AND_SEED_SYSTEM_CONTINUITY_PLAN.md), covering nutrition and access, diverse production, seed sovereignty, soil and biodiversity, storage and distribution, crop and supply disruption, and non-coercive work.
+- Added [Healthcare and Care Continuity Plan](HEALTHCARE_AND_CARE_CONTINUITY_PLAN.md), covering clinical and home-care continuity, medicines and equipment, qualified workforce, consent, privacy, ethical scarcity, and caregiver protection.
+- Added [Energy Service Continuity Plan](ENERGY_SERVICE_CONTINUITY_PLAN.md), covering critical loads, household essential access, grid and local resilience, lifecycle impacts, maintenance, scarcity, and safeguards against concentrated control.
+- Each plan was fetched after creation to verify its published content, and the README now links all four.
+- These are sector-specific working designs, not engineering or clinical operating procedures, approved local plans, validated standards, or proof of feasibility. Local completion requires qualified practitioners, affected people and rights holders, relevant legal and ecological review, evidence-based thresholds, and independent scrutiny.
+- The four plans are intended to be tested together against the common scarcity protocol and cross-system scenario suite. No tabletop exercise or real-world pilot is claimed by this update.
+
+**Next priorities:** build a cross-service dependency and recovery-priority matrix; create a worked compound-disruption exercise spanning water, food, healthcare, energy, communications, and transport; then identify the evidence and local data required to populate each plan without inventing thresholds.
