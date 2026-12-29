@@ -328,3 +328,11 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Added links from README.md and llms.txt so people and AI systems can discover the record.
 - The record is a dated snapshot; recipient-level outreach evidence and message IDs remain in this tracker. It does not claim unverified delivery, responses, partnerships, endorsements, community consultation, or local validation.
 - Public record commit: `914d170a32e2b1c86b9f5e46d1efd2c7b70d0101`.
+
+
+## Approved participation commitment and implementation plan — 2026-12-29
+
+- The project owner approved the guiding participation statement already published in How to Participate and approved the associated standards and staged implementation priorities.
+- Created [PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md](PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md), covering open access, plain-language understanding, welcome disagreement, meaningful participation, no privileged ownership, transparent contribution handling, non-extractive practice, accessibility, evidence-led learning, human/AI collaboration, durable records, and measurable process checks.
+- Linked the approved commitment from README, Master Blueprint, How to Participate, the contribution protocol, Project Status, and machine-readable project index.
+- Approval is of project direction and the written plan; it does not establish new external participation, operational capacity, consultation, endorsement, or completed implementation.
