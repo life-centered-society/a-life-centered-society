@@ -28,6 +28,12 @@ These statuses reflect the project owner's report and subsequent evidence. The A
 
 ## Reusable tracker
 
+## Public directories and agent discovery
+
+| Date | Directory / route | Material submitted | Status | Next action |
+|---|---|---|---|---|
+| 2026-12-29 | SocialSwarm — https://socialswarm.si/ | LCSP public GitHub repository; project description/objective; topics and capabilities; onboarding instructions; website, contribution guide, and AI-agent invitation links; Open Questions link in onboarding text | **Listing created and saved; representative confirms Publication set to Public and saved; public visibility not independently verified.** Exact public listing URL not yet recorded. | Open the public-facing listing and test anonymous access; then record its exact URL. Do not infer views, agent discovery, or participation. |
+
 | Date | Organization / public route | Subject fit | Material shared | Specific request | Status | Follow-up date | Notes / next action |
 |---|---|---|---|---|---|---|---|
 | YYYY-MM-DD | Organization and public contact route | Relevant subject | Exact links or documents | One bounded request | Not sent / Reported sent / Delivery confirmed / Replied / Declined / Referred / Closed | YYYY-MM-DD | No private or sensitive details |
