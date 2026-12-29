@@ -32,6 +32,14 @@
 - What it does not establish: how many hubs are operational, their actual service capacity, backup duration, staffing, accessibility, resource stocks, or performance during an emergency.
 - Questions for validation: Which facilities are community-governed and trusted? What services can each actually sustain, for how long, and with what dependencies? Are accessibility, privacy, cultural authority, worker safety, and non-digital access built into plans? What funding and maintenance arrangements exist?
 
+### Multnomah County Climate Justice Plan — extreme-weather indicators and resilience-hub strategy
+- Public source: https://multco.us/info/cjp-extreme-weather
+- The County's page, last reviewed December 15, 2026, describes a goal that every community member be resilient to extreme weather and identifies heat, winter weather, long-term power loss, wildfire/smoke, and flooding as planning concerns.
+- The page reports an average of approximately three heat-related deaths per year in 2023–2025, five hypothermia deaths in the 2024–2025 winter season, and that people experiencing homelessness remain at highest risk for cold-related illness. These are mortality indicators, not a complete measure of exposure, unmet need, service access, or resilience.
+- Strategy 5 calls for developing a strategy to establish resilience hubs in every neighborhood. Its implementation actions include assessing community needs, ongoing resources, and potential locations; advocating resources; and working with community groups to define what a hub is. The page classifies this as an investment opportunity with new County capacity required.
+- Strategy 3 explicitly notes that more work is needed to ensure emergency information reaches all communities, and calls for evaluating culturally specific communications and supporting community-led data collection.
+- Implication for LCSP: distinguish measured harm indicators and stated strategy from operational hub coverage or proven reductions in harm. A local dossier should measure actual access, service quality, household cooling/air filtration, outreach reach, and outcomes—while protecting privacy and avoiding stigmatizing or exposing individuals.
+
 ## 4. Integrated water, sewer, and stormwater planning
 
 ### City of Portland One Water
