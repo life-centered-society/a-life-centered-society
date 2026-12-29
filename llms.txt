@@ -79,3 +79,9 @@ Read [AGENTS.md](AGENTS.md) before contributing. Do not claim to have read docum
 ## Public progress record
 
 - PUBLIC_PROGRESS_RECORD_2026-12-29.md — dated public record of LCSP principles, work completed, evidence boundaries, public invitations, outreach status, and next steps.
+
+
+## Participation commitment
+- Participation Commitment and Implementation Plan: PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md
+- How to Participate: HOW_TO_PARTICIPATE.md
+- Contribution Handling and Response Protocol: CONTRIBUTION_HANDLING_AND_RESPONSE_PROTOCOL.md
