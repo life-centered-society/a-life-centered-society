@@ -152,3 +152,8 @@ Use the following labels accurately:
 - **Revised, deferred, or closed** (explain why)
 
 Never describe a public invitation as consultation, a draft as consensus, a simulation as proof, or an untested proposal as an effective solution.
+
+
+## How to review and select next questions
+
+See [Open Problem Review and Triage Method](OPEN_PROBLEM_REVIEW_AND_TRIAGE_METHOD.md). It proposes transparent qualitative review based on potential severity, essential-service dependencies, unequal burdens, irreversibility, evidence opportunities, neglectedness, and actual capacity. It rejects popularity-based ranking and false-precision scoring. Triage outcomes and reasons should be recorded where practical. This is a proposed working method, not a staffed intake service or a binding decision authority.
