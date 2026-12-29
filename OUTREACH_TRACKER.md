@@ -357,3 +357,10 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Published `POLYCENTRIC_COORDINATION_AND_ANTI_CAPTURE_PROTOCOL.md`, a proposed framework for coordination across local, regional, and wider scales without concentrating control.
 - The draft covers distributed capability, decision rights, mutual aid, resource transparency, capture risks, scarcity safeguards, emergency authority limits, independent challenge, measures, and scenario tests.
 - No new external review or endorsement is claimed. This draft is open for bounded critique and requires further evidence, legal analysis, affected-community and worker input, and testing.
+
+
+## Independent review invitation — polycentric coordination — 2026-12-29
+
+- Opened [issue #26](https://github.com/life-centered-society/a-life-centered-society/issues/26) inviting bounded criticism of the proposed Polycentric Coordination, Shared Capacity, and Anti-Capture Protocol.
+- The invitation seeks concrete failure modes, counterexamples, supporting or challenging sources, practical improvements, and accessibility observations. It requests no endorsement and no substantial unpaid work.
+- Issue is open. No external review or response is yet claimed.
