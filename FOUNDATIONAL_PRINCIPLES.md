@@ -2,6 +2,29 @@
 
 These principles are the ethical and conceptual foundation of A Life-Centered Society. They guide inquiry and proposals; they do not substitute for evidence, detailed design, or public deliberation.
 
+To keep the framework clear rather than turning it into a complicated rulebook, it is organized in three levels:
+
+1. **Core principles:** a short, memorable set of commitments that can guide decisions across different areas of life.
+2. **Explanations:** supporting detail that clarifies their meaning, limits, and implications. These explanations are not a separate collection of additional rules.
+3. **Practical application:** questions to help people use the principles thoughtfully in real situations.
+
+## Level 1 — Core principles
+
+1. **Protect and support life.** Put the flourishing and continuity of people and the wider living world at the heart of human systems.
+2. **Respect dignity, rights, freedom, and consent.** Protect meaningful agency and prevent coercion, discrimination, exploitation, and arbitrary power.
+3. **Ensure fair access to life's essentials.** Treat the conditions necessary for life and well-being as a shared inheritance, held in responsible common stewardship and never used as leverage or a means of domination.
+4. **Live within and care for the living world.** Recognize humanity's dependence on nature and protect ecological health, biodiversity, and future generations.
+5. **Prevent the concentration and abuse of power.** Keep authority, resources, knowledge, and decision-making distributed, accountable, contestable, and open to meaningful participation by those affected.
+6. **Prevent harm and exploitation.** Avoid preventable harm, take precaution, reduce unavoidable suffering, and never use vulnerability or dependency to extract advantage.
+7. **Be truthful, learn, and correct course.** Distinguish evidence from interpretation and proposals, make uncertainty visible, welcome scrutiny, and revise beliefs when warranted.
+8. **Leave it better than you found it.** Across every scale, improve or restore where reasonably possible, protect what is healthy, and pass on better conditions without creating greater harm.
+
+These principles are intended to be memorable, not exhaustive. They must be considered together; none should be used as a shortcut to ignore rights, evidence, context, or the effects on others.
+
+## Level 2 — Explanations and supporting detail
+
+The sections below explain the core principles and preserve important commitments and practical distinctions. They are supporting guidance, not a demand that every community adopt one uniform system.
+
 ## 1. Life and well-being are the purpose
 Human systems should be evaluated by how well they support the flourishing of people and the wider living world. Economic output, institutional survival, technological advancement, and administrative convenience are means—not ultimate ends.
 
@@ -71,7 +94,7 @@ Seeds, plant varieties, breeding knowledge, water, soil-building materials, tool
 
 Land must be cared for in ways that protect the living systems, communities, and future generations that depend on it. No person, corporation, institution, or government should accumulate or exercise controlling power over land in ways that deny essential access, enable exploitation, or make communities dependent on arbitrary permission. People and communities should have fair, secure opportunities to grow food where ecologically suitable, while respecting existing rights, homes, livelihoods, Indigenous sovereignty, and ecological limits. No single ownership or tenure model should be imposed everywhere; stewardship arrangements must be transparent, distributed, accountable, and open to independent review. Changes to land arrangements must prevent displacement and avoid creating new domination or harm. Land access must never make food, shelter, healthcare, education, or other essentials conditional on labor, wealth, obedience, or personal favor.
 
-## Applying the principles
+## Level 3 — Applying the principles
 For every proposal, ask who benefits and who bears costs; what evidence supports it; what remains uncertain; what existing work could be improved; what rights, cultures, animals, or ecosystems may be affected; what could go wrong; and what safeguards, independent review, and correction mechanisms are needed.
 
 
@@ -79,16 +102,7 @@ For every proposal, ask who benefits and who bears costs; what evidence supports
 
 LCSP is not a manifesto, a finished ideology, or a rigid set of instructions for every community. It is a cooperative, evolving engagement through which people and communities can learn, deliberate, investigate problems, develop proposals, test them, identify harms, and improve their work together. No founder, contributor, expert, organization, government, or AI system has final authority over the project or the future it explores.
 
-This openness does not mean that the ethical foundation is optional. The following commitments guide and constrain all LCSP activity:
-
-- **Preserve and protect life.** Human systems and decisions must serve the flourishing and continuity of life, including people, animals, ecosystems, and future generations.
-- **Harm to none.** Do not knowingly cause or permit avoidable harm. Prevent harm where possible, take precaution where serious risks are uncertain, reduce unavoidable harm and suffering, respect rights and consent, disclose trade-offs honestly, and take responsibility for remedy and restoration. This is a binding ethical direction, not a dishonest guarantee that complex actions can always be proven to cause absolutely no harm.
-- **Leave it better than you found it.** Across every scale, improve or restore where reasonably possible, protect what is healthy, and pass on better conditions without creating greater harm.
-- **Recognize humanity's place within the living world.** Humanity is part of and dependent on the environment, not separate from or entitled to dominate it. Learn from ecological relationships, respect limits, and act as responsible participants and stewards.
-- **Prevent the consolidation of power.** Do not allow controlling authority, ownership, information, or dependency to accumulate in any individual, institution, corporation, government, platform, or AI system. Keep power distributed, accountable, contestable, and subject to meaningful participation by those affected.
-- **Reject exploitation and coercion.** Do not use vulnerability, dependency, scarcity, or unequal power to extract labor, resources, obedience, or advantage.
-- **Respect dignity, rights, consent, and the meaningful agency of affected communities.** Participation must not become a pretext to override the people whose lives and environments are affected.
-- **Be truthful and correctable.** Distinguish evidence from interpretation and proposals; make uncertainty visible; welcome criticism; correct errors; and do not claim success, consent, validation, or participation without evidence.
+This openness does not mean that the ethical foundation is optional. The eight core principles at Level 1 are the concise statement of LCSP's ethical commitments. The detailed sections above explain their scope, including the meaning of “harm to none”: prevent avoidable harm, take precaution where serious risks are uncertain, reduce unavoidable harm and suffering, respect rights and consent, disclose trade-offs honestly, and take responsibility for remedy and restoration. This is a binding ethical direction, not a guarantee that complex actions can always be proven to cause absolutely no harm.
 
 These commitments are applied together. When they appear to conflict, LCSP must not hide the conflict or declare a convenient answer by authority. It should make the competing duties, affected interests, evidence, uncertainty, and possible harms visible; seek the knowledge and participation of those affected; and explain the reasoning behind any proposed course of action. Rights and protections against serious harm are not to be traded away for convenience or aggregate benefit.
 
