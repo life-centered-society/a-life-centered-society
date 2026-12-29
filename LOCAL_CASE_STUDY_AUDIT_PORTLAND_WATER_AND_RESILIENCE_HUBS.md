@@ -171,3 +171,73 @@ These are proposed refinements for further review, not yet user-approved final w
 - Ask community-led hub organizations whether they publish their own descriptions, governance, site status, or evaluation materials; respect their control over whether to engage.
 - Review hub capability using a non-sensitive checklist and qualified site-level assessment; do not publish security-sensitive details.
 - Invite affected residents and paid/authorized community reviewers to critique the proposed requirements before adopting them into LCSP.
+
+
+## 5. Follow-on evidence review: Citywide Asset Management Strategy and 2025–26 Citywide Assets Report
+
+**Added:** 2026-12-29  
+**Sources reviewed:**
+- City of Portland, [Citywide Asset Management Strategy](https://www.portland.gov/hello/news/2026/10/7/city-portland-asset-management-strategy), published October 7, 2026.
+- City of Portland, [Citywide Asset Management Strategy Report (PDF)](https://www.portland.gov/hello/documents/citywide-asset-management-strategy-report/download).
+- City of Portland, [2025–26 Citywide Assets Report (PDF)](https://www.portland.gov/budget/documents/2025-26-citywide-assets-report/download).
+
+### What the public documents establish
+
+The Citywide Asset Management Strategy (CAMS) is a first-draft, working strategy. It sets a 2035 vision and six objectives covering governance and capacity; standardized asset data; investment prioritization; lifecycle, equity, and community need; seismic and climate resilience; and public trust through engagement, performance management, and reporting. Its first-year priorities include stronger governance, a citywide asset register with data-accountability roles, and common risk-management methods.
+
+The strategy is explicit that many of these are actions to be developed, not completed systems. For example, it proposes a future unified resilience screening framework, future citywide key performance indicators, future public dashboards, and future standardized community-engagement expectations. The report identifies staff, analysts, engagement capacity, language and disability access, and public-reporting resources as implementation needs. These should not be represented as already delivered.
+
+The 2025–26 Citywide Assets Report provides important quantified context:
+- It estimates approximately $82 billion in City assets and an estimated $14 billion total 10-year capital funding gap (reported in 2025 dollars).
+- Public Works accounts for about $77.5 billion, or 96% of City asset value, with a combined estimated 10-year capital gap of $13 billion.
+- The Bureau of Environmental Services (BES) reports approximately $18.6 billion (67%) of assets in very good, good, or fair condition. It also reports that condition information is unavailable for about 23% of assets, mainly stormwater infrastructure, facilities, and force mains; age is being used as an interim proxy in some cases, with the report acknowledging greater uncertainty.
+- BES reports a $6.68 billion estimated funding gap over ten years, or $668 million annually to catch up in that period. It estimates about $500 million annually to maintain a sustainable investment level after catch-up, while current annual investment is reported as $178 million.
+- The Portland Water Bureau reports about $1.6 billion of assets—roughly 7% of its $24.2 billion asset base—in poor or very poor condition. Nearly half of that value is attributed to small service connections using age-based estimates with lower confidence than measured condition.
+- The Water Bureau estimates an $86 million ten-year capital funding gap. Its water-main portfolio is reported at about 2,200 miles, with an average distribution-main age of approximately 73 years.
+
+These figures are the City's own reported estimates and should be interpreted with the report's stated scope, accounting conventions, confidence levels, and time horizon. They are not an independent engineering audit, and a reported condition category does not alone establish immediate failure probability or service impact.
+
+### What this changes in the LCSP case-study assessment
+
+This evidence strengthens the case that infrastructure continuity must include maintenance backlogs, asset-condition uncertainty, workforce capacity, lifecycle costs, and transparent prioritization. It also makes the data-quality problem concrete: a large share of one major service portfolio has condition information gaps, and age-based proxies have lower confidence than direct assessment.
+
+The scale of BES's reported investment gap means that a resilience plan cannot assume that capital renewal can be delivered simply by declaring it a priority. Funding, qualified staff, procurement capacity, construction capacity, operating budgets, and the sequence of competing needs all matter. LCSP must model those constraints rather than imply that better coordination alone removes them.
+
+The CAMS's proposed move away from complaint volume and ad hoc allocation toward service-gap, lifecycle, risk, and demographic analysis is potentially useful. Its own text also says the criteria and weighting should be transparent in advance and account for who bears the consequences of asset failure, not only the probability of failure. LCSP should adopt the underlying test cautiously: data-driven prioritization can improve fairness, but only if data gaps, model bias, affected-community input, appeal, and rights constraints are visible. A weighted score must not override non-negotiable rights or conceal disproportionate harm.
+
+### Additional LCSP design tests proposed for review
+
+1. **Condition-data confidence:** Record whether condition is directly inspected, instrument-measured, modelled, inferred from age, or unknown. Never display an age proxy as equivalent to verified condition.
+2. **Maintenance debt visibility:** Publish maintenance and renewal backlogs alongside new-capital proposals, including the service consequences of deferral.
+3. **Capability-adjusted investment:** Test whether staffing, procurement, supply-chain, design, and construction capacity can actually deliver the proposed investment schedule.
+4. **Consequence-sensitive prioritization:** Assess who bears harm if an asset fails, including people with medical, mobility, housing, language, or other access dependencies, while protecting private information.
+5. **Lifecycle funding integrity:** Match service-level commitments to full operation, maintenance, renewal, and end-of-life costs, not just initial capital funding.
+6. **Open performance evidence:** Pair technical indicators (condition, response time, maintenance ratio, restoration) with customer-facing measures (actual access, service quality, affordability, and unmet need).
+7. **Engagement as an implemented obligation:** Distinguish a strategy that proposes engagement from a funded, accessible, ongoing process that demonstrates how community input changed decisions.
+8. **Independent challenge and correction:** Make methods, criteria, data quality, tradeoffs, and correction routes open to scrutiny without publishing security-sensitive infrastructure details.
+
+These are LCSP design proposals derived from the source review, not approved final principles or claims that Portland has adopted LCSP.
+
+### Important unresolved questions for the City
+
+- What parts of the CAMS first-year action plan have actually been completed since its October 2026 publication?
+- Has the Citywide Asset Register been established, and what asset classes and data-confidence fields does it cover?
+- What is the status, scope, and public reporting route for the proposed unified seismic/climate risk framework?
+- Which of the reported BES condition-data gaps have been closed through direct assessment, and what uncertainty remains?
+- How are the BES funding-gap estimates reconciled with annual budgets, rate impacts, grants, debt, and delivery capacity?
+- What public measures will show changes in water/sewer service reliability, water quality, affordability, outages, restoration, and neighborhood-level service gaps?
+- How will community input be compensated, made accessible, and shown to have changed prioritization decisions?
+
+### Evidence boundary
+
+The CAMS and Citywide Assets Report are official City planning and asset-reporting sources. They provide materially more detail than the One Water summary page, but they do not independently establish the success of One Water or the actual household-level outcomes of its implementation. The asset figures are estimates with documented data limitations. No local community consultation, independent engineering review, or LCSP pilot is claimed here.
+
+## 6. RDPO regional food-system assessment: access status
+
+The RDPO project page identifies a 2024–2025 regional food-system assessment and lists a final report, appendix, and executive summary. The three links were followed on 2026-12-29. Each opens a Google Drive file page that displays a loading/sign-in state in the available research interface, without exposing the PDF contents.
+
+The project page says the assessment examined where the regional food system may fail during disasters and how emergency management can respond equitably and support recovery of food retail and food assistance. It identifies a multi-agency task force. These are descriptions of the project's purpose and participants, not findings from the inaccessible report.
+
+**Status:** source documents identified; full report, appendix, and executive summary not yet reviewed. The RDPO project manager has already been contacted for an accessible copy or alternative route. Do not cite specific report conclusions until the underlying documents are obtained and examined.
+
+A separate older Feeding Cities Group archive describes earlier RDPO food preparedness work involving a five-county hazard assessment and review of mass-care feeding and recovery plans. That archive may provide useful historical context, but it is not a substitute for the 2024–2025 assessment and must not be conflated with it.
