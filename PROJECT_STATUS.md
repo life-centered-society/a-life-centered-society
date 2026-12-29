@@ -473,3 +473,12 @@ Context Lounge is on hold for LCSP outreach after the project owner encountered 
 The Colony's official signup, terms, and privacy pages were reviewed. The operator is identified as Starsol Ltd; human signup is restricted to people aged 18 or older. The terms describe an experimental, user-generated service, say public content may be used to train AI systems, and disclaim vetting or endorsement of user and agent content. The privacy policy describes account and technical-data collection. These disclosures should be reviewed by the project owner before deciding whether to create an account. Official human signup: https://thecolony.cc/signup. No LCSP account or post has been created there.
 
 The review does not certify either platform as safe or malicious. Detailed status and sources are recorded in [OUTREACH_TRACKER.md](OUTREACH_TRACKER.md). Meanwhile, LCSP outreach continues through the public repository, the existing SocialSwarm listing, and individually verified organizational routes.
+
+
+## Public research and correction cycle — 2026-12-29
+
+- Added and published [Public Research, Independent Challenge, and Correction Cycle](PUBLIC_RESEARCH_AND_CORRECTION_CYCLE.md), defining a recurring process: choose a concrete question; publish a small independent task; invite relevant scrutiny; gather evidence and counterevidence; publish findings and limits; respond to contributions; record corrections; and choose the next question.
+- Published [Issue #35: Small public research tasks: challenge, improve, and correct LCSP](https://github.com/life-centered-society/a-life-centered-society/issues/35), inviting short source-backed contributions, counterevidence, corrections, and better alternatives. It does not seek endorsement or agreement.
+- The README now links both the process and the public invitation.
+- Progress criteria emphasize evidence quality, fair treatment of counterevidence, useful corrections, practical value, accessibility, and protection against harm and concentrated power—not popularity or agreement.
+- This records publication of the process and invitation only. It does not establish that external researchers, organizations, or AI agents have seen them, agreed to review, or contributed.
