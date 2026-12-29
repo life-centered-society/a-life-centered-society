@@ -48,6 +48,7 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 - [Master Blueprint Part IV — Community Organization, Governance, and Shared Decision-Making](MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md) — meaningful participation, limited authority, representation, accountability, anti-corruption, rights, conflict resolution, and cooperation across communities.
 - [Master Blueprint Part V — Education, Knowledge, Science, Research, and Technology](MASTER_BLUEPRINT_PART_V_EDUCATION_KNOWLEDGE_SCIENCE_RESEARCH_TECHNOLOGY.md) — lifelong learning, independent thought, public-interest research, knowledge commons, responsible technology and AI, and safeguards against informational domination.
 - [Master Blueprint Part VI — Living-World Stewardship and the Foundations of Ecological Flourishing](MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md) — ecological limits, food, water, land, seeds, animal welfare, biodiversity, pollution prevention, restoration, and intergenerational responsibility.
+- [Master Blueprint Part VII — Human Systems, Essential Infrastructure, and Community Resilience](MASTER_BLUEPRINT_PART_VII_HUMAN_SYSTEMS_AND_INFRASTRUCTURE.md) — energy, water and sanitation, housing, mobility, communications, repair, maintenance, resilience, lifecycle responsibility, and accountable infrastructure stewardship.
 - [Project status](PROJECT_STATUS.md)
 - [Open questions](OPEN_QUESTIONS.md)
 - [Contributing](CONTRIBUTING.md)
