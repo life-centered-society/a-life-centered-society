@@ -295,7 +295,7 @@ This part connects the everyday essentials in Part II with the money-free needs-
 
 The detailed companion papers remain necessary for technical evidence and place-specific design. This part does not settle energy choices, engineering standards, transport priorities, or institutional forms for every community.
 
-The next part should address the practical transition and implementation pathway: how existing systems, workers, resources, laws, institutions, and communities can move toward life-centered arrangements without risking essential services, rights, livelihoods, or ecological stability.
+The practical transition and implementation pathway is developed in [Master Blueprint Part VIII: Transition, Practical Implementation, and Continuous Evolution](MASTER_BLUEPRINT_PART_VIII_TRANSITION_AND_IMPLEMENTATION.md).
 
 ---
 
