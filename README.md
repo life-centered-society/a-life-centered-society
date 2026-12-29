@@ -244,3 +244,4 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 - [Evidence-to-Design Audit: Four Essential Services](EVIDENCE_TO_DESIGN_AUDIT_FOUR_ESSENTIAL_SERVICES.md)
 
 - [Local Evidence Dossier Template](LOCAL_EVIDENCE_DOSSIER_TEMPLATE.md)
+- [Portland-Metro Public Evidence Leads](PORTLAND_METRO_PUBLIC_EVIDENCE_LEADS.md) — preliminary map of public regional food, water, resilience-hub, community-preparedness, and community-led data sources, with explicit evidence limits.
