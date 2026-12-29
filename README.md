@@ -242,3 +242,5 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 
 
 - [Evidence-to-Design Audit: Four Essential Services](EVIDENCE_TO_DESIGN_AUDIT_FOUR_ESSENTIAL_SERVICES.md)
+
+- [Local Evidence Dossier Template](LOCAL_EVIDENCE_DOSSIER_TEMPLATE.md)
