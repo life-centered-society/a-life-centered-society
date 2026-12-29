@@ -399,3 +399,11 @@ Published [OPEN_PROBLEM_RESEARCH_TASKS.md](OPEN_PROBLEM_RESEARCH_TASKS.md), turn
 - Added a first static public landing page at [site/index.html](site/index.html) and responsive styles at [site/styles.css](site/styles.css). The page introduces LCSP as a cooperative engagement, distinguishes foundational ethical commitments from revisable methods, and links visitors to current open questions and bounded contribution routes.
 - Added [Website Build and Launch Checklist](WEBSITE_BUILD_AND_LAUNCH_CHECKLIST.md), covering deployment, accessibility, privacy, moderation, and truthful launch claims.
 - These are published website source files, **not a live or verified public website**. GitHub Pages configuration and deployment remain unconfirmed; no custom domain has been purchased or configured. A non-GitHub participation route and operational privacy/moderation arrangements also remain to be established before claiming fully accessible participation beyond GitHub.
+
+## Public website deployment
+
+- The first static landing-page source and responsive stylesheet are committed under `site/`.
+- Added a GitHub Actions workflow at `.github/workflows/deploy-pages.yml` to deploy the site using the free GitHub Pages service.
+- GitHub recognizes the workflow as active, but the Actions runs endpoint returned zero runs at the latest check. Deployment is not yet confirmed; no live website URL should be shared as operational until a successful deployment is verified.
+- The next deployment step is to trigger or enable the workflow through repository Actions/Pages settings, then test the exact live URL and its links and accessibility.
+- A non-GitHub contribution route, privacy notice, and moderation/response arrangements remain prerequisites to claiming that participation is accessible without GitHub.
