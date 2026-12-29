@@ -52,6 +52,7 @@ This repository is a developing body of work, not a finished ideology or an impl
 
 ## Coordination and anti-capture design
 
+- [Decision-Rights and Accountability Matrix Template](DECISION_RIGHTS_AND_ACCOUNTABILITY_MATRIX_TEMPLATE.md) — proposed function-by-function template for assigning and reviewing decision, operating, resource, audit, appeal, and remedy roles.
 - [Polycentric Coordination, Shared Capacity, and Anti-Capture Protocol](POLYCENTRIC_COORDINATION_AND_ANTI_CAPTURE_PROTOCOL.md): proposed framework for subsidiarity, federated coordination, shared resources, anti-capture safeguards, fair scarcity, emergency limits, appeals, and scenario testing.
 
 ## Essential-service continuity and cross-system resilience
