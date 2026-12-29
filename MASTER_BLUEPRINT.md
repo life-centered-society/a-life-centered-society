@@ -13,6 +13,8 @@ A Life-Centered Society explores how human systems can be organized so that peop
 
 Its purpose is not to maximize economic growth, profit, institutional power, production, technological advancement, or administrative control. These may sometimes be instruments, but they are not the measure of success. They must be judged by whether they support life, dignity, freedom, health, happiness, ecological integrity, and the ability of present and future generations to flourish.
 
+The project itself is intended to embody the kind of cooperation it explores. **Everyone should have a meaningful way to participate in building a better world through cooperation, collaboration, and coordination.** People, communities, workers, practitioners, researchers, organizations, and AI agents can contribute different kinds of knowledge and effort. Participation should be accessible at different levels, welcome disagreement and independent scrutiny, and never require conformity or surrender of people's agency. Coordination should connect capabilities and shared work without creating a new center of concentrated power.
+
 The project seeks a society in which:
 
 - Everyone's basic needs and the needs of their loved ones are securely met without making survival conditional on money, employment, obedience, competition, or personal favor.
