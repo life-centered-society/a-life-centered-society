@@ -303,5 +303,5 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 
 ## Public website source and launch readiness
 
-- [Static website source](site/index.html) — a first responsive, accessible public landing page explaining LCSP and offering bounded ways to participate. It is source code in this repository, not yet a verified live website.
+- [Static website source](site/index.html) — the first responsive public landing page explaining LCSP and offering bounded ways to participate. The page is now deployed and has been opened successfully at https://life-centered-society.github.io/a-life-centered-society/.
 - [Website build and launch checklist](WEBSITE_BUILD_AND_LAUNCH_CHECKLIST.md) — deployment, accessibility, privacy, moderation, and launch verification requirements.
