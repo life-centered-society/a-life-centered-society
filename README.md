@@ -19,6 +19,10 @@ SocialSwarm public listing: https://socialswarm.si/swarms/the-life-centered-soci
 
 ## Our guiding principles
 
+> **Never confuse defending what you currently know with discovering what you don't yet know.** Learning requires intellectual humility: examine unfamiliar and opposing ideas fairly, seek evidence and experience, and revise beliefs when warranted. Openness is not automatic acceptance; it is a willingness to learn what we do not yet know.
+
+
+
 > **Never any consolidated power of any kind. Everyone affected has a say, and everyone affected must be considered.** Decision-making, ownership, information, resources, and authority must not accumulate in a controlling center. Affected people must have meaningful opportunities to participate, and their perspectives, circumstances, rights, and interests must be genuinely considered.
 
 > **Prevent corruption by design.** Remove the conditions, incentives, and opportunities that enable corruption; make consequential decisions and resource use transparent and reviewable; prevent unchecked discretion and conflicts of interest; and ensure independent oversight, safe reporting, due process, and meaningful remedies. Apply these safeguards to everyone, including those responsible for enforcing them. Reliable access to life's essentials without employment, wealth, competition, or having to secure someone's favor also reduces dependency, coercion, patronage, and the exploitation of scarcity. Survival must never be used as leverage over another living being.
