@@ -1,58 +1,96 @@
 # Open Questions
 
-This document records important unresolved questions. Making uncertainty visible is essential to responsible development. These are prompts for research and deliberation, not assumptions that one answer will fit every place.
+**Status:** Active research and deliberation register. These questions do not weaken or reopen the project's explicitly recorded foundational commitments. They identify the practical, empirical, legal, technical, ecological, and governance questions that remain to be answered.
+
+Making uncertainty visible is essential to responsible development. These are prompts for research and deliberation, not assumptions that one answer will fit every place.
 
 ## Human flourishing and essential services
-- What combinations of public, community, cooperative, and private provision can ensure reliable, high-quality healthcare and support?
-- How should essential services be funded, governed, and held accountable?
-- How can access to life's essentials be protected from becoming conditional on employment, wealth, obedience, political loyalty, personal connections, or securing a gatekeeper's favor?
-- What transparent and appealable allocation methods can prevent bribery, favoritism, hidden rationing, hoarding, and capture when resources or services are genuinely scarce?
+
+- What service arrangements can ensure reliable, high-quality healthcare, care, education, food, water, shelter, and other essentials while keeping access unconditional and preventing any operator or steward from gaining power to exclude or dominate?
+- How can shared stewardship, skilled operation, maintenance, and fair coordination work together without converting responsibility for a service into ownership of the right to access it?
+- How can access be equitable while addressing workforce capacity, geography, disability, age, culture, and changing needs?
+- What transparent, privacy-respecting, and appealable allocation methods can prevent bribery, favoritism, hidden rationing, hoarding, and capture when resources or services are genuinely scarce?
 - How can independent oversight, conflict-of-interest rules, safe reporting, due process, and remedies work without creating new centers of unchecked power or intrusive surveillance?
-- How can access be made fair while addressing workforce capacity, geography, disability, and changing needs?
-- How should food security, nutrition, affordability, cultural choice, and ecological limits be balanced?
+- How can service quality, continuity, and people's lived experience be assessed without reducing well-being to a single score?
 
-## Work and economic security
-- How can essential work be staffed reliably and difficult tasks distributed fairly without compulsory labor?
-- How should compensation, working conditions, training, automation, and worker participation be improved?
-- What forms of universal economic security are feasible, and how should they interact with existing benefits and services?
-- How should scarcity be managed transparently and fairly?
+## Work, contribution, and service reliability
 
-## Land, housing, and resources
-- What mix of ownership, rental, cooperative housing, community land trusts, and other arrangements best protects security and freedom?
-- How can land and housing speculation, monopoly, displacement, and artificial scarcity be reduced without unjustly harming residents or responsible owners?
-- How should land use respect ecological limits, Indigenous sovereignty, treaties, and community rights?
-- What are fair approaches to water, energy, minerals, and other shared resources?
+- How can essential work be staffed reliably while protecting everyone's freedom not to work and keeping access to necessities independent of contribution?
+- How can dangerous, unpleasant, repetitive, emergency, and highly specialized tasks be reduced, redesigned, automated safely, shared fairly, and supported without compulsory labor?
+- What evidence exists about the conditions that support voluntary participation, retention, training, skill development, and reliable service?
+- How can caregiving and other contributions be recognized without shifting hidden or unfair burdens onto families, volunteers, or particular groups?
+- What should happen when voluntary capacity, safe automation, redesign, and mutual aid are insufficient for a critical service, without crossing the boundary into coercion?
+- How can workers' safety, autonomy, practical knowledge, and meaningful voice be protected through transition?
 
-## Economic structures
-- What roles should markets, public institutions, cooperatives, commons, and independent enterprises play in different sectors?
-- How should money, taxation, inheritance, investment, trade, and public finance work within a life-centered economy?
-- How can wealth and power concentration be limited while preserving initiative, innovation, and freedom?
-- Which indicators can assess well-being and ecological health without collapsing them into a single score?
+## Land, housing, and shared resources
 
-## Governance and accountability
-- What decision-making arrangements best combine local autonomy, democratic participation, fundamental rights, and coordination across regions?
-- How can institutions be transparent and accountable without creating intrusive surveillance?
-- What checks prevent capture by political, commercial, ideological, or technical elites?
-- How should conflicts, appeals, and disagreements between communities be handled?
+- What land stewardship and housing arrangements best protect secure access, personal privacy, freedom of residence, ecological limits, Indigenous sovereignty, and community rights?
+- How can land and housing speculation, monopoly, displacement, and artificial scarcity be reduced without unjustly harming residents or violating legitimate rights?
+- How should access to water, energy, minerals, land, and other shared resources be coordinated transparently and fairly within ecological limits?
+- How can seed diversity, seed saving and exchange, breeding knowledge, soil-building materials, tools, water, and other essential food-production capabilities remain accessible and resistant to monopoly?
+- How can local food-growing capacity be developed in every community while recognizing different climates, land availability, skills, water conditions, and the continuing need for regional and global cooperation?
+
+## Money-free, needs-led economic coordination
+
+The project's recorded direction is a money-free, non-profit-driven economy in which production and distribution are shared and people freely contribute and freely receive. The questions below concern how to make that direction reliable, fair, resilient, and workable; they do not reopen money or profit as the organizing purpose.
+
+- How can local, regional, and global production and distribution be coordinated according to genuine needs and available capabilities without money, markets, purchasing power, or centralized command?
+- What privacy-preserving information systems can help communities understand needs, stocks, flows, capacities, dependencies, and shortages without becoming surveillance or gatekeeping systems?
+- How should scarce goods, specialist services, and limited materials be prioritized transparently, fairly, and with meaningful appeal?
+- How can quality, durability, repair, research, creativity, and innovation be supported without profit competition or new status hierarchies?
+- How can communities share production capacity and coordinate across distance while preventing monopoly, hoarding, informal privilege, black markets, and hidden coercive exchange?
+- What arrangements can sustain long-term maintenance, reserves, emergency response, and complex supply chains without creating unaccountable centers of control?
+- What evidence and practical demonstrations would be sufficient to assess reliability at larger scales?
+
+## Governance, rights, and accountability
+
+- What decision-making arrangements best combine local autonomy, meaningful participation, fundamental rights, and coordination across regions?
+- How can people who cannot attend meetings or participate regularly still have meaningful influence?
+- How should responsibilities and representation be selected, rotated, supported, reviewed, and replaced without creating permanent rulers or hidden power?
+- How can independent oversight remain genuinely independent, accountable, and protected from capture?
+- What safeguards prevent informal gatekeeping, factional domination, conflicts of interest, retaliation, and corruption?
+- How can institutions be transparent and accountable without exposing personal information or creating intrusive surveillance?
+- How should serious conflicts, appeals, and disagreements between communities be handled while respecting rights, cultural authority, and Indigenous sovereignty?
+- What emergency decision arrangements are effective without normalizing exceptional authority or allowing it to become permanent?
 
 ## Technology, science, and information
-- What governance and oversight are needed for powerful AI and other consequential technologies?
-- How can research independence, open knowledge, privacy, safety, and fair access be protected?
-- How should misinformation and manipulation be addressed without suppressing legitimate dissent or inquiry?
-- How can digital and offline access both be maintained?
+
+- What governance and independent oversight are needed for powerful AI and other consequential technologies?
+- How can research independence, open knowledge, privacy, safety, accessibility, and fair access be protected?
+- How can digital infrastructure remain interoperable, portable, secure, resilient, and available through non-digital alternatives?
+- How can misinformation and manipulation be addressed without suppressing legitimate dissent, inquiry, or cultural expression?
+- How can AI systems be evaluated, challenged, corrected, replaced, or exited without one provider becoming indispensable?
+- How can knowledge commons respect Indigenous and cultural authority, privacy, creator rights, legitimate confidentiality, and the provenance of information?
 
 ## Ecology and future generations
-- How should ecological limits and uncertainty shape production, consumption, agriculture, energy, and infrastructure?
-- Which restoration approaches are effective in particular ecosystems, and how should outcomes be measured?
-- How should human needs, animal welfare, biodiversity, and ecosystem integrity be considered when interests conflict?
-- What institutions can represent long-term and future-generation interests responsibly?
 
-## Transition and implementation
-- Which existing systems and programs can be improved or connected first?
-- What changes can be piloted locally, and what evidence should determine whether they scale?
-- How can transition costs, disruption, and unequal burdens be minimized?
-- What funding, workforce, legal, infrastructure, and governance capacities are required?
-- What independent evaluation and correction mechanisms should be in place?
+- How should ecological limits, cumulative impacts, and uncertainty shape food, energy, materials, infrastructure, and resource use?
+- Which restoration approaches are effective in particular ecosystems, and how should long-term outcomes and unintended harms be measured?
+- How should human needs, animal welfare, biodiversity, ecosystem integrity, and future generations be considered when interests conflict?
+- What arrangements can protect healthy ecosystems before damage occurs and ensure restoration responsibility over the long timeframes required?
+- How can ecological monitoring be independently accountable without intrusive surveillance or disclosure of sensitive cultural or species information?
+- How can climate adaptation avoid displacement, unequal burdens, and the export of harm to other communities?
+
+## Transition, research, and implementation
+
+- Which existing systems, public services, community initiatives, and programs can be improved or connected first?
+- What evidence and safeguards should be required before a new arrangement replaces or materially changes an existing service?
+- What changes can be tested locally without putting essential services, rights, livelihoods, or ecological stability at risk?
+- How can a transition from money-based arrangements toward a money-free, needs-led economy protect people, workers, communities, and continuity of supply?
+- How should transition costs, disruption, and unequal starting conditions be addressed fairly?
+- What legal, technical, workforce, ecological, and governance capacities are required in different contexts?
+- What independent evaluation, public reporting, correction, and reversal mechanisms should be in place?
+- How can practical demonstrations include under-resourced communities rather than only places with abundant time, money, and institutional support?
+- What evidence should determine whether a pilot is continued, changed, expanded, or stopped?
 
 ## Working with these questions
-Contributors should add relevant questions when they identify a genuine gap. Where possible, pair each question with evidence, affected perspectives, possible approaches, and a plan for learning. Do not erase uncertainty simply to make the framework appear complete.
+
+Contributors should add relevant questions when they identify a genuine gap. Where possible, pair each question with:
+- evidence and its limitations;
+- existing work and relevant experience;
+- the people and living systems affected;
+- possible approaches and counterarguments;
+- risks, trade-offs, and safeguards;
+- a practical method for learning or testing.
+
+Do not erase uncertainty simply to make the framework appear complete. Do not reopen foundational user-stated commitments by presenting superseded assistant proposals as neutral alternatives. Practical mechanisms remain open to evidence, criticism, and revision.
