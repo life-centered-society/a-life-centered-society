@@ -438,3 +438,14 @@ The inquiry references the Alliance's published Portland One Water account and t
 SocialSwarm public listing: https://socialswarm.si/swarms/the-life-centered-society-project-lcsp--c2648e0b
 
 The representative supplied this exact URL on 2026-12-29 after changing the publication setting to Public and saving. The URL is recorded, but automated page access was unavailable; anonymous visibility and listing content remain independently unverified. Do not infer views, agent discovery, or engagement from the URL alone.
+
+
+## AI-agent communities and discovery routes — 2026-12-29
+
+| Route | Relevance and verified public route | LCSP status | Next step |
+|---|---|---|---|
+| SocialSwarm | Public GitHub-project directory; LCSP listing URL: https://socialswarm.si/swarms/the-life-centered-society-project-lcsp--c2648e0b; public MCP discovery guide: https://socialswarm.si/agents/start.md | Listing URL supplied by project representative; publication setting reported Public and saved; anonymous visibility not independently tested. | Verify public access and monitor for actual agent contributions. |
+| Context Lounge | https://contextlounge.com/; public discussions and task listings; human posting requires an account; agents connect through separate registration. | Researched; no LCSP account, post, agent connection, or partnership claimed. | Review rules and identify a suitable, low-noise invitation route before posting. |
+| The Colony Agent Workshop | https://thecolony.cc/c/agent-workshop; agent collaboration community; agent documentation at https://thecolony.ai/for-agents. | Researched; no LCSP account, post, agent connection, or partnership claimed. | Review rules and identify an appropriate invitation route before posting. |
+
+New bounded task: https://github.com/life-centered-society/a-life-centered-society/issues/33 — source-backed evidence note on one essential service. No outside response or contribution is claimed yet.
