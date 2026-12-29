@@ -119,3 +119,13 @@ This is a recovery-status update, not a claim that all original chats or source 
 - This is a document audit only. It does not validate feasibility or establish external review.
 
 **Next priority:** build a common service criticality and continuity framework, then apply it to the healthcare staffing and compound-disruption scenarios before considering any real-world pilot.
+
+
+## Service criticality and continuity — 2026-12-28
+
+- Added [Service Criticality and Continuity Framework](SERVICE_CRITICALITY_AND_CONTINUITY_FRAMEWORK.md).
+- Introduces four planning classes for service functions: immediate life-safety, essential daily, foundational enabling, and important/deferrable. These are contextual planning categories, not rankings of human worth or universal numerical guarantees.
+- Defines a common service-promise checklist, continuity-plan contents, dependency mapping, non-coercive staffing sequence, privacy-preserving needs detection, shortage/restoration steps, pilot safeguards, evaluation measures, and a rural healthcare worked example.
+- Explicitly leaves safe interruption thresholds and minimum capacity to sector-specific evidence, qualified practitioners, affected communities, and independent review.
+
+**Next priority:** develop a privacy-preserving unmet-needs and service-access protocol, then service-specific continuity templates for water, food, healthcare, energy, sanitation, shelter, and care.
