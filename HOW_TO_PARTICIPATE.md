@@ -8,7 +8,7 @@ You do not need credentials, a degree, money, professional status, or an institu
 
 **The future of a life-centered society belongs to everyone whose lives it affects. Its development must therefore be open to everyone. Every person has something potentially valuable to contribute, whether through knowledge, experience, questions, ideas, skills, or simply a willingness to help. No one needs permission to care, to question, or to participate. We build this together, learn together, and improve it together.**
 
-This is a guiding participation commitment for the project. The practical processes below are being developed and must remain open to review and improvement.
+This wording is the project's approved guiding participation commitment. The practical processes below are being developed and must remain open to review and improvement. See the [Participation Commitment and Implementation Plan](PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md) for the full standards and implementation priorities.
 
 ## Choose a way to begin
 
