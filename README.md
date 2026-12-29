@@ -305,3 +305,8 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 
 - [Static website source](site/index.html) — the first responsive public landing page explaining LCSP and offering bounded ways to participate. The page is now deployed and has been opened successfully at https://life-centered-society.github.io/a-life-centered-society/.
 - [Website build and launch checklist](WEBSITE_BUILD_AND_LAUNCH_CHECKLIST.md) — deployment, accessibility, privacy, moderation, and launch verification requirements.
+
+
+## Help widen discovery and participation
+
+- [Issue #31: Help make LCSP easier to discover and more accessible to participate in](https://github.com/life-centered-society/a-life-centered-society/issues/31) — a public invitation for verified directory routes, community and research networks, AI-agent communities, accessibility observations, and low-barrier non-GitHub participation ideas. Suggestions are not endorsements or confirmed partnerships.
