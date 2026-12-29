@@ -234,3 +234,8 @@ Anyone can help build, expand, question, challenge, and improve this living fram
 Use the repository's Issues to propose work, coordinate tasks, and submit questions. GitHub Discussions has not been enabled or verified through the connected tools; Issues are the current public collaboration channel.
 
 - [First-Wave Collaboration Targets and Outreach Plan](FIRST_WAVE_COLLABORATION_TARGETS.md) — researched organizations and networks, public participation routes, bounded requests, and transparent outreach tracking. No outreach is marked sent until it actually is.
+
+
+## Sector evidence review
+
+- [Real-World Evidence Review: Water, Food and Seeds, Healthcare and Care, and Energy](REAL_WORLD_EVIDENCE_REVIEW_WATER_FOOD_HEALTH_ENERGY.md) — preliminary evidence synthesis, counterevidence, limitations, and open research questions.
