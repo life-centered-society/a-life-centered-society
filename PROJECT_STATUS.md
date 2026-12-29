@@ -276,3 +276,12 @@ The Portland-metro source map was strengthened using Multnomah County's Climate 
 - Opened [Issue #24](https://github.com/life-centered-society/a-life-centered-society/issues/24) inviting source corrections, counterexamples, practical indicators, and criticism of the Portland One Water and community-led resilience hub case-study audit.
 - The invitation explicitly distinguishes proposals, funded work, ongoing activity, completed assets, and independently evaluated outcomes; protects private community data and sensitive infrastructure details; and rejects unpaid labor expectations or implied endorsement.
 - No independent reviewer, community consultation, site assessment, partnership, pilot, or validation is claimed.
+
+
+## Contribution accessibility and response process — 2026-12-29
+
+- Added [Contribution Handling and Response Protocol](CONTRIBUTION_HANDLING_AND_RESPONSE_PROTOCOL.md), a proposed process for low-barrier contributions, privacy and consent, fair triage, evidence checking, decision outcomes, transparency, attribution, compensation, safeguards against capture, workload limits, and review of participation barriers.
+- The protocol explicitly states current limits: no staffed moderation team, guaranteed response service, formal appeal body, dedicated secure intake system, established translation service, or complete offline participation network is claimed.
+- Linked the protocol from the public participation guide, README, and `llms.txt` so that both people and AI-assisted discovery can find it.
+- Opened [Issue #25](https://github.com/life-centered-society/a-life-centered-society/issues/25), inviting people and AI agents to critique the contribution process itself. A one-sentence observation is explicitly welcome; no unpaid substantial work is expected.
+- The protocol is a proposed operating design, not proof that a complete response process is staffed or functioning. Feedback, review, and implementation remain outstanding.
