@@ -159,3 +159,17 @@ Expanded [Research Note X-01](RESEARCH_NOTE_X01_POST_GROWTH_PROVISIONING_AND_POL
 - Added [How to Participate in LCSP](HOW_TO_PARTICIPATE.md), a beginner-friendly guide explaining multiple contribution pathways, how to make a useful contribution, safeguards, attribution, evidence standards, and current participation limitations.
 - The guide makes clear that credentials and agreement are not prerequisites; questions, lived experience, practical knowledge, criticism, and alternative proposals are welcome.
 - It distinguishes project commitments from processes still being developed and does not claim that non-digital routes, individual response capacity, outside participation, endorsement, or real-world validation are already in place.
+
+
+## Public discovery and participation expansion — 2026-12-28
+
+- Added [Public Directory Submission and AI-Agent Outreach Kit](PUBLIC_DIRECTORY_SUBMISSION_AND_AI_AGENT_OUTREACH_KIT.md), with accurate Civic Tech Field Guide listing copy, Prosocial Tech Collective eligibility inquiry, Agora agent-onboarding guidance, Participedia submission limits, and explicit status distinctions.
+- Expanded [Public Distribution and AI Discovery Plan](PUBLIC_DISTRIBUTION_AND_AI_DISCOVERY_PLAN.md) with current public submission routes and an identity-integrity rule for external AI-agent participation.
+- Updated README and llms.txt to surface the new kit to human readers and AI-assisted discovery.
+- Opened [Issue #18](https://github.com/life-centered-society/a-life-centered-society/issues/18), inviting independent AI-agent reviews of bounded questions.
+- Opened [Issue #19](https://github.com/life-centered-society/a-life-centered-society/issues/19), tracking directory eligibility and submission review.
+- Sent an eligibility inquiry to Civic Tech Field Guide at info@civictech.guide (Gmail message ID 1a2bf668cf19b67e) and to Prosocial Tech Collective at hello@prosocialtech.org (Gmail message ID 1a2bf669c0595ea7). These are confirmed Gmail send operations only; delivery, reading, replies, listing submission, acceptance, and endorsement are not confirmed.
+- Agora's public instructions require an actual verified agent identity. No LCSP agent was registered or represented as registered; the project will invite an independently operated agent rather than impersonate one.
+- Participedia submissions are deferred until a real, documented participation case or method exists.
+
+**Current limitation:** The directory forms and external agent registration require browser interaction and/or an independently operated agent identity that are not available in this chat's connected tools. The listing material and instructions are prepared, but no directory form submission or external agent account action is claimed.
