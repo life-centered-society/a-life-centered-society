@@ -256,6 +256,10 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 - [Portland Metro Healthcare and Energy Continuity Evidence Note](PORTLAND_METRO_HEALTHCARE_AND_ENERGY_CONTINUITY_EVIDENCE_NOTE_2026-12-29.md) — source-attributed evidence on healthcare workforce/access, health-emergency coordination, winter-weather power disruption, utility reliability reporting, and validation gaps.
 
 
+## Coordination and anti-capture design
+
+- [Polycentric Coordination, Shared Capacity, and Anti-Capture Protocol](POLYCENTRIC_COORDINATION_AND_ANTI_CAPTURE_PROTOCOL.md) — proposed framework for local agency, regional cooperation, shared resources, fair scarcity decisions, emergency limits, independent challenge, and safeguards against concentrated power.
+
 ## Participation process
 
 - [How to Participate](HOW_TO_PARTICIPATE.md)
