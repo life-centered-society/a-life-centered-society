@@ -283,3 +283,8 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Expanded the Portland One Water / resilience-hubs case-study audit with the October 2026 Citywide Asset Management Strategy and the 2025–26 Citywide Assets Report.
 - The added review records reported asset condition and capital-gap estimates, including uncertainty and missing-condition data, and distinguishes proposed citywide dashboards/KPIs/engagement frameworks from implemented outcomes.
 - The RDPO 2024–2025 report, appendix, and executive-summary links were followed. All three open Google Drive loading/sign-in pages in the research interface; no report contents were accessed. The already-sent inquiry to the RDPO project manager remains pending.
+
+
+## LCSP substantive framework update — 2026-12-29
+
+- Updated the Water Service Continuity Plan with an evidence-informed section on asset-condition provenance and confidence, maintenance debt, lifecycle cost, delivery capacity, equitable prioritization, and public performance evidence. This is a framework design update, not a claim of local adoption or engineering validation.
