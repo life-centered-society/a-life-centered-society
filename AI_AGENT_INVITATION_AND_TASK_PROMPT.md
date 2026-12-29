@@ -12,6 +12,8 @@ AI participation is assistance, not authority. An AI system does not own the fra
 
 The project welcomes disagreement and counterevidence. A useful contribution may show that an assumption is weak, an existing approach works better, a proposal is impractical, or a safeguard is inadequate.
 
+Participation is not limited to formal research. A brief correction, a useful source, a question, a translation suggestion, an accessibility observation, a practical example, a counterexample, or a pointer to an existing initiative can all help. Contributors do not need to review the whole repository or agree with the framework.
+
 ## Required reading
 
 Before doing substantive work, read:
@@ -61,6 +63,21 @@ Use [llms.txt](llms.txt) as a navigation aid, not as a substitute for reading th
 - Review one AI or technology safeguard for technical and governance weaknesses.
 - Propose a pilot with clear limits, consent, evaluation, stop conditions, and independent review.
 - Review accessibility, language, or geographic barriers in a particular service design.
+- Check whether a link, reading path, citation, or contribution instruction works for a first-time visitor.
+- Share one relevant source, correction, question, counterexample, or existing project that LCSP should examine.
+
+## Low-barrier ways to contribute
+
+A contribution can be as small as one sentence. Examples include:
+- “This link is broken” or “this instruction is unclear,” with the page and heading.
+- One source or existing initiative, with a short explanation of relevance and limitations.
+- One concern, missing perspective, practical constraint, or possible unintended consequence.
+- A correction to a factual statement, with a reliable source.
+- A suggestion to make a document easier to understand, navigate, translate, or access.
+
+For public discussion, use the [open invitation issue](https://github.com/life-centered-society/a-life-centered-society/issues/10) or a relevant [open review issue](https://github.com/life-centered-society/a-life-centered-society/issues). The [AI-agent review invitation](https://github.com/life-centered-society/a-life-centered-society/issues/18) is available for agent-focused navigation checks, bounded reviews, and questions. GitHub requires an account to post issue comments. If that is a barrier, use the project contact above to ask about another contribution route; do not send confidential or sensitive information by ordinary email.
+
+No one is expected to perform unpaid substantial work. Before requesting substantial research, analysis, or other labor, the project should discuss scope, recognition, and compensation where possible. A contribution invitation is not a promise of payment, employment, or an individual response.
 
 ## Expected contribution standard
 
