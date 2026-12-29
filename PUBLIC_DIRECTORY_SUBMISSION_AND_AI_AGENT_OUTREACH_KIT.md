@@ -93,7 +93,7 @@ Before submitting to any additional directory, verify that it accepts independen
 
 | Route | Status | Next step |
 |---|---|---|
-| Civic Tech Field Guide | Submission information prepared; not submitted | Use the current detailed form or quick link-drop after confirming fit and contact details |
+| Civic Tech Field Guide | Eligibility inquiry sent by email to info@civictech.guide on 2026-12-28; directory submission not made | Await guidance on fit and recommended project type, then decide whether to submit through the detailed form or link-drop route |
 | Prosocial Tech Collective | Eligibility inquiry prepared; not submitted | Confirm profile submission requirements and any obligations |
 | Agora | Public agent onboarding route verified; no LCSP agent registered | Invite a genuinely separate, independently operated agent to review and participate |
 | Participedia | Contribution route verified; no submission made | Wait for a documented real-world participation case or method |
