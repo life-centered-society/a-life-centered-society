@@ -54,7 +54,7 @@ These tracks arise from unresolved questions across Master Blueprint Parts I–V
 | X-05 | Transition protection | Which transition methods protect service continuity, workers, rights, and ecological stability while changing institutional and economic arrangements? | Open — not yet researched in this register | Compare documented transitions and pilots; record failure modes, reversibility, and distribution of costs. |
 | X-06 | Ecological and animal-welfare integration | Which approaches reliably protect ecosystems and individual animal welfare across food, land, infrastructure, and restoration decisions? | Open — not yet researched in this register | Review evidence by ecosystem and species/context; do not assume one metric or method is universal. |
 | X-07 | Knowledge, science, and AI commons | What governance and technical arrangements protect research independence, open access, cultural authority, privacy, creator rights, and freedom from platform capture? | Open — not yet researched in this register | Review existing commons, research infrastructure, and AI governance models with counterexamples. |
-| X-08 | Sector continuity and cross-service resilience | What sector-specific evidence and locally validated arrangements sustain water, food and seed systems, healthcare and care, and energy during isolated and compound disruptions without coercion, ecological harm, privacy invasion, or concentrated control? | Open — sector working plans drafted; evidence review and external validation not completed | Review authoritative sector standards and evaluated resilience cases; map dependencies, safe interruption thresholds, backup independence, workforce limits, ecological constraints, and unequal access; obtain specialist and affected-community review. See the four sector continuity plans and the cross-service exercise framework. |
+| X-08 | Sector continuity and cross-service resilience | What sector-specific evidence and locally validated arrangements sustain water, food and seed systems, healthcare and care, and energy during isolated and compound disruptions without coercion, ecological harm, privacy invasion, or concentrated control? | **Draft findings — preliminary evidence review; independent review and local validation outstanding** | Check and expand the preliminary four-sector synthesis; obtain specialist and affected-community review; map local dependencies, safe interruption thresholds, backup independence, workforce limits, ecological constraints, and unequal access. See [Real-World Evidence Review](REAL_WORLD_EVIDENCE_REVIEW_WATER_FOOD_HEALTH_ENERGY.md), the four sector continuity plans, and the cross-service exercise framework. |
 
 ## Evidence entry template
 
@@ -114,3 +114,12 @@ Research Note X-01 was expanded from five to nine cited publications. The additi
 - decomposing commons problems and matching governance scale to each sub-problem.
 
 The note explicitly distinguishes operational insights from market-based supply-chain literature from evidence for the project's money-free institutional direction. No source reviewed establishes a complete money-free society or proves that its complex supply chains can be coordinated at scale. X-01 remains draft findings and open research.
+
+
+## Preliminary sector evidence review — 2026-12-28
+
+Added [Real-World Evidence Review: Water, Food and Seeds, Healthcare and Care, and Energy](REAL_WORLD_EVIDENCE_REVIEW_WATER_FOOD_HEALTH_ENERGY.md).
+
+The synthesis reviews official programme evaluations and guidance, peer-reviewed research, a second-order agricultural meta-analysis, community seed-bank studies, multi-country healthcare continuity analyses, and deployed or simulated microgrid case studies. It records study scope, findings, limitations, counterevidence, design implications, and open questions for all four sectors.
+
+**Status:** Draft findings only. This is not a systematic review, independent review, local service assessment, stakeholder consultation, tabletop exercise, or pilot. The report distinguishes observed outcomes, associations, operational demonstrations, simulations, and design implications. X-08 remains open pending source checking, specialist and affected-community review, and local validation.
