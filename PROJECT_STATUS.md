@@ -309,3 +309,6 @@ The Portland-metro source map was strengthened using Multnomah County's Climate 
 
 
 - Updated [Water Service Continuity Plan](WATER_SERVICE_CONTINUITY_PLAN.md) with a new evidence-informed section on condition-data confidence, maintenance debt, lifecycle affordability, delivery capacity, equitable prioritization, and paired technical/customer-facing performance measures. The addition is grounded in the City's 2025–26 asset report but does not treat Portland estimates as universal values.
+
+
+- Located and reviewed the consultant-hosted May 2025 *Food System Assessment for the Portland Metropolitan Region* and its executive summary after the RDPO-hosted Google Drive links proved inaccessible. Updated the Portland case-study audit with the report's scope, methods, five priorities, stated preparedness gaps, warehouse/transport interdependencies, exclusions, and LCSP implications. The separate appendix remains unreviewed; findings are attributed to the consultant report, not independently verified by LCSP. Commit: `e01cc93065da8abeabf7523dc3ac67da03ffc30f`.
