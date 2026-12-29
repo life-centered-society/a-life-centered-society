@@ -246,13 +246,16 @@ These results do not prove that no other original conversations or drafts exist.
 
 ## Immediate priorities
 
-1. Continue recovering original material and record source dates, conversation titles, exact wording, and approval status wherever possible.
-2. Recover the full original Society of Open Learning Parts I–XII and its separate Foundational Edition.
-3. Recover complete original drafts of Essential Work and Shared Responsibility, Life-Centered Economy, and Land, Housing, and Freedom of Residence.
-4. Preserve the extended blueprint versions separately until their source material can be compared.
-5. Develop the five programs above into detailed chapters, clearly labelling new material.
-6. Build an evidence-backed directory of existing efforts rather than assuming the project must create new institutions.
-7. Prepare public outreach and contributor pathways after the archive and review process are clear.
+The integrated Master Blueprint now has working synthesis documents for Parts I–VIII. This is a major organizational milestone, not a claim that the 48-subject framework, all original chapters, evidence base, or practical models are complete.
+
+1. **Cross-part integration:** review Parts I–VIII together for contradictions, duplicated material, missing dependencies, inconsistent terms, and safeguards that need to apply across domains. Keep the 48-subject Master Framework as the subject map.
+2. **Original-material recovery:** continue recovering the original Society of Open Learning Parts I–XII and its separate Foundational Edition; recover complete original drafts of Essential Work and Shared Responsibility, Life-Centered Economy, and Land, Housing, and Freedom of Residence. Preserve the extended blueprint versions separately until their source material can be compared.
+3. **Research and evidence:** turn the eight initial research assignments and the open questions into a traceable evidence program. Record primary sources, dates, methods, limitations, counterevidence, affected perspectives, and what remains unknown. Do not mark a question resolved without adequate support.
+4. **Existing-initiatives directory:** identify and assess current public services, community initiatives, research, organizations, and infrastructure that may be connected, improved, or repurposed. Distinguish verified operating examples from prospective contacts.
+5. **Practical demonstrations:** identify locally relevant, voluntary, bounded pilot questions with baseline evidence, service-continuity safeguards, rights and ecological protections, independent evaluation, stop conditions, and remedies. Do not claim a demonstration exists until confirmed.
+6. **Transition design:** develop context-specific transition pathways only after mapping dependencies, workers, legal duties, supply chains, resources, and risks. Protect essentials, rights, livelihoods, and ecological stability.
+7. **Public participation and outreach:** continue individualized, verified outreach; maintain accurate sent/delivered/replied status; invite independent criticism and contributions; respect opt-outs and avoid duplicate or bulk messages.
+8. **Publication and accessibility:** maintain the README, public reading path, machine-readable index, project status, and clear provenance labels. Keep the project open to disagreement and revision.
 
 ## Integrity statement
 
