@@ -54,3 +54,11 @@ The current repository connection can create and verify source files, but it has
 4. Verify the live site and all links.
 5. Establish a non-GitHub contact/contribution route and moderation/privacy arrangements.
 6. Then submit the verified public website URL to appropriate directories and update outreach materials.
+
+## Update — 2026-12-29
+
+- Added `.github/workflows/deploy-pages.yml`, a free GitHub Actions workflow that packages the static `site/` directory and attempts to enable/configure GitHub Pages before deployment.
+- GitHub recognizes the workflow as active (workflow ID 473599313).
+- At the time of this check, the repository's Actions runs endpoint returned zero workflow runs. No deployment has therefore been confirmed, and no live URL is being claimed.
+- The workflow requires a successful run with the repository's actual Actions permissions and Pages enablement. If it does not trigger automatically, a repository administrator must run it manually from the Actions tab or use the repository settings.
+- Verified that the landing page's referenced `CONTRIBUTING.md` file exists. Further deployed-site link, mobile, keyboard, and screen-reader checks remain outstanding.
