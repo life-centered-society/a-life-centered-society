@@ -350,3 +350,10 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Posted and fetched back a new comment on issue #22 linking the Portland Metro Healthcare and Energy Continuity Evidence Note and inviting bounded specialist corrections or missing sources. Comment ID `8200981328`: https://github.com/life-centered-society/a-life-centered-society/issues/22#issuecomment-8200981328.
 - Posted and fetched back a correction on issue #24 clarifying that the consultant-hosted May 2025 RDPO food-system assessment and executive summary were subsequently located and reviewed; the separate appendix remains unreviewed. Comment ID `8200981962`: https://github.com/life-centered-society/a-life-centered-society/issues/24#issuecomment-8200981962.
 - These are public invitations and a correction to the record, not evidence of external review, response, endorsement, consultation, or partnership.
+
+
+## Governance design development — 2026-12-29
+
+- Published `POLYCENTRIC_COORDINATION_AND_ANTI_CAPTURE_PROTOCOL.md`, a proposed framework for coordination across local, regional, and wider scales without concentrating control.
+- The draft covers distributed capability, decision rights, mutual aid, resource transparency, capture risks, scarcity safeguards, emergency authority limits, independent challenge, measures, and scenario tests.
+- No new external review or endorsement is claimed. This draft is open for bounded critique and requires further evidence, legal analysis, affected-community and worker input, and testing.
