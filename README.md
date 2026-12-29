@@ -50,7 +50,8 @@ The project's approved guiding statement is: **“The future of a life-centered 
 - [Outreach Tracker](OUTREACH_TRACKER.md) — transparent record of reported outreach and verified follow-up status.
 - [llms.txt](llms.txt) — concise machine-readable entry point and document map for AI systems.
 
-- [Foundational principles](FOUNDATIONAL_PRINCIPLES.md)
+- [Foundational principles](FOUNDATIONAL_PRINCIPLES.md) — including the distinction between non-negotiable ethical commitments and open, revisable methods.
+- LCSP is a cooperative engagement, not a manifesto or a rigid blueprint: its principles guide the work while proposals and local applications remain open to evidence, criticism, and revision.
 - [Master framework and chapter map](MASTER_FRAMEWORK.md)
 - [Master Blueprint — integrated foundations and architecture](MASTER_BLUEPRINT.md)
 - [First-Pass Cross-Blueprint Integration Audit](CROSS_BLUEPRINT_INTEGRATION_AUDIT_2026-12-28.md) — cross-part interfaces, unresolved system-wide questions, and scenario tests.
