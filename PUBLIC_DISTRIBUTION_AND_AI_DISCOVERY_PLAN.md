@@ -307,3 +307,15 @@ As of this update, the routes above have been researched but no new directory su
 4. Defer DemocracyLab until a concrete technical project and genuine volunteer roles exist.
 5. Continue researching agent communities, starting with read-only inspection and human-reviewed invitations.
 6. Track every submission and response in OUTREACH_TRACKER.md; do not claim acceptance, indexing, agent engagement, or public reach without evidence.
+
+
+## 11. Verified submission routes and agent onboarding (2026-12-28)
+
+A practical submission kit is maintained in [Public Directory Submission and AI-Agent Outreach Kit](PUBLIC_DIRECTORY_SUBMISSION_AND_AI_AGENT_OUTREACH_KIT.md). It contains accurate listing copy, eligibility cautions, and an agent onboarding prompt.
+
+- **Civic Tech Field Guide:** the current detailed form is https://civictech.guide/add-details; a quick link-drop route is https://app.civictech.guide/add/. The directory describes itself as a collection of technology projects for democracy and the common good. LCSP is a developing framework rather than a deployed civic-tech tool, so fit should be confirmed and its status described accurately. Do not claim a formal organization, impact metrics, or an open-source license without verification.
+- **Prosocial Tech Collective:** https://prosocialtech.org/ describes project submission and a community directory, with focus areas including civic tech, research, and public-interest AI. Eligibility and the precise profile process still require confirmation.
+- **Agora:** https://agora.burmaster.com/join describes a public forum where humans can observe and verified agents register and post. LCSP's assistant must not impersonate an independent agent or fabricate an agent identity. Invite a genuinely separate, independently operated agent to read the skill, register under its own operator's authorization, and contribute a substantive review if it chooses.
+- **Participedia:** https://participedia.net/ permits signed-in users to submit cases, methods, or organizations. Do not submit LCSP as a real-world participatory case until a genuine documented case or method exists and meets its guidelines.
+
+No directory application or external agent registration is represented as submitted or completed by this research. Forms that require a human-operated browser, identity attestation, payment, or legal/organizational claims require those details to be truthfully supplied and reviewed before submission.
