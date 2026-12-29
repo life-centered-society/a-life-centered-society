@@ -173,3 +173,8 @@ Expanded [Research Note X-01](RESEARCH_NOTE_X01_POST_GROWTH_PROVISIONING_AND_POL
 - Participedia submissions are deferred until a real, documented participation case or method exists.
 
 **Current limitation:** The directory forms and external agent registration require browser interaction and/or an independently operated agent identity that are not available in this chat's connected tools. The listing material and instructions are prepared, but no directory form submission or external agent account action is claimed.
+
+
+## Expanded outreach wave — 2026-12-28
+
+Eleven additional outreach emails were submitted through Gmail to publicly listed contacts at AI Rights Council (two distinct routes), Stanford's Safe AI Agents Initiative, All Tech Is Human, Code for All, Convergence Analysis, P2P Foundation, Open Source Ecology, Climate Interactive, Local Futures, and Transition Network. Exact message IDs, purposes, and follow-up states are recorded in [OUTREACH_TRACKER.md](OUTREACH_TRACKER.md). Gmail send acceptance is not proof of delivery, reading, reply, interest, or participation. These organizations have not been represented as partners or participants. Earlier eligibility inquiries to Civic Tech Field Guide and Prosocial Tech Collective remain awaiting responses; see the tracker.
