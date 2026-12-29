@@ -1,0 +1,56 @@
+# Public Website Build and Launch Checklist
+
+## Current implementation status
+
+A first static website implementation has been added under `site/`:
+
+- `site/index.html` — semantic, responsive public landing page.
+- `site/styles.css` — lightweight responsive styles, visible keyboard focus, skip link, and reduced-motion support.
+
+This is a prepared site source, **not a published or verified live website**. The repository is public, but a GitHub Pages deployment has not been configured or confirmed. No custom domain has been purchased or configured.
+
+## Launch requirements
+
+### Before public launch
+
+- [ ] Confirm the GitHub Pages publishing source or approved static hosting provider.
+- [ ] Enable and verify HTTPS.
+- [ ] Check the deployed site on mobile, desktop, keyboard-only navigation, and a screen reader.
+- [ ] Check every link and page title/description after deployment.
+- [ ] Confirm that the public project contact route is usable and monitored.
+- [ ] Add a non-GitHub contribution route before describing participation as fully accessible without GitHub.
+- [ ] Publish a clear privacy notice explaining what is and is not collected. Do not solicit sensitive personal information through public forms or issue trackers.
+- [ ] Establish who will review submissions, response expectations, moderation boundaries, and how corrections or harmful content are handled.
+- [ ] Confirm the public progress/status page accurately distinguishes drafts, evidence, proposals, and verified outcomes.
+- [ ] Invite independent accessibility and plain-language review.
+
+### Accessibility and inclusion
+
+- Use semantic headings and landmarks; preserve keyboard access and visible focus.
+- Maintain readable contrast, responsive text, and a mobile-friendly layout.
+- Respect reduced-motion preferences.
+- Avoid requiring accounts or specialist vocabulary wherever possible.
+- Provide a clear route for people who cannot use GitHub; do not claim this exists until it is operational.
+- Offer contribution formats that do not require a complete proposal or extensive unpaid work.
+
+### Ethical and governance checks
+
+- Keep foundational commitments visible while making clear that methods and applications remain open to scrutiny and revision.
+- Do not claim public consensus, community consent, partnership, validation, or endorsements without evidence.
+- Do not publish confidential, sensitive, or identifying information about contributors or affected communities.
+- Do not imply AI agents have human lived experience, consent, or authority.
+- Explain how submissions are acknowledged, reviewed, credited, challenged, corrected, deferred, or declined.
+- Avoid creating an unaccountable central gatekeeper or a single point of control.
+
+## Deployment decision
+
+The current repository connection can create and verify source files, but it has not confirmed a configured Pages site or provided a verified deployment action. A repository administrator must enable/configure Pages or select another host. Do not tell the public the website is live until the exact published URL is independently opened and checked.
+
+## Next practical steps
+
+1. Verify GitHub Pages configuration and available deployment permissions.
+2. Configure a deployment workflow or source only after confirming the repository settings path.
+3. Deploy to a temporary GitHub Pages URL before considering a custom domain.
+4. Verify the live site and all links.
+5. Establish a non-GitHub contact/contribution route and moderation/privacy arrangements.
+6. Then submit the verified public website URL to appropriate directories and update outreach materials.
