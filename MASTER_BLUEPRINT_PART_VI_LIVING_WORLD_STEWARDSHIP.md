@@ -241,7 +241,7 @@ If not, revise, strengthen safeguards, gather more evidence, or do not proceed.
 
 This part integrates existing ecological, food, water, land, animal-welfare, pollution, and restoration papers. It does not replace them or claim that one template applies everywhere. Detailed technical proposals and cited evidence remain in the companion documents and should be updated as research changes.
 
-The next Master Blueprint part should develop infrastructure and essential-system resilience, including energy, water, sanitation, housing, transport, communications, repair, and redundancy, while linking back to ecological limits and the knowledge and technology safeguards in Part V.
+The infrastructure and essential-system resilience subject is developed in [Master Blueprint Part VII: Human Systems, Essential Infrastructure, and Community Resilience](MASTER_BLUEPRINT_PART_VII_HUMAN_SYSTEMS_AND_INFRASTRUCTURE.md). The next Master Blueprint part should develop the practical transition and implementation pathway, linking all preceding domains while protecting service continuity, rights, livelihoods, and ecological stability.
 
 ---
 
