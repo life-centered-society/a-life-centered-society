@@ -322,3 +322,8 @@ The Portland-metro source map was strengthened using Multnomah County's Climate 
 - Source: https://www.portland.gov/water/one-water
 - Audit update commit: `eee31fba994d56596089ec24796fa185ff4efd4b`.
 - This remains a public-source desk review. No independent evaluation, community consultation, local pilot, partnership, or LCSP validation is claimed.
+
+
+## Public progress record — 2026-12-29
+
+Published [PUBLIC_PROGRESS_RECORD_2026-12-29.md](PUBLIC_PROGRESS_RECORD_2026-12-29.md), a dated public account of LCSP's shared-participation purpose, foundational commitments, substantive framework work, Portland public-source reviews, invitations and AI-agent contribution, outreach status, evidence boundaries, and next steps. It explicitly distinguishes reported activity from verified outcomes and Gmail send acceptance from delivery or response. The README and llms.txt now link to this record.
