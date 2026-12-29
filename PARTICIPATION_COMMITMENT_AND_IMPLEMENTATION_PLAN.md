@@ -113,3 +113,8 @@ LCSP has public repository documentation, GitHub discussion issues, and a publis
 This commitment is approved project direction, but its practical interpretation and implementation remain open to scrutiny. Anyone may question whether the project lives up to it. Changes to this document should preserve the approved guiding wording unless the project openly records a reasoned revision. Disagreement and minority concerns should remain visible where privacy and safety permit.
 
 **The test is not how often LCSP says participation is open. The test is whether people can actually understand, access, influence, challenge, and help improve the work—and whether the project is honest when it cannot yet provide those things.**
+
+
+## Problem-first participation — 2026-12-29
+
+LCSP does not require complete answers before inviting participation. The project may identify situations, unmet needs, risks, and open questions, then invite people and AI agents to work together on understanding and possible solutions. Contributions can be partial: a question, source, correction, lived-experience perspective, counterexample, risk, alternative, translation, or test idea. A problem statement is not a solution, a proposal is not validation, and an open invitation is not consultation or representation. See [Problem-First, Collaborative Solution Development](PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md).
