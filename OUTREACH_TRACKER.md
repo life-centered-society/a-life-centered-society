@@ -268,3 +268,18 @@ Recipient fit was established from Multnomah County's ACSI Resilience Hub Issue 
 ## Public review invitation update — 2026-12-29
 
 After the initial comment check above, project follow-up comments were posted and verified on issues #22, #23, and #24. They link the new Local Evidence Validation Protocol and invite bounded critique of sector assumptions, local evidence gaps, privacy/accessibility burdens, and the Portland case-study source interpretation. No response or participation is claimed.
+
+
+## Additional water-sector outreach — 2026-12-29
+
+| Organization / contact | Purpose | Gmail message ID | Status |
+|---|---|---|---|
+| US Water Alliance — info@uswateralliance.org | Request public outcome evaluations and an appropriate practitioner-review route for Portland One Water and essential-service resilience | 1a2c2f319292c9ff | Sent via Gmail; delivery/read/reply not confirmed |
+
+The inquiry references the Alliance's published Portland One Water account and the City's 2026 asset-management sources. It asks for public resources or a referral only; no endorsement, privileged access, unpaid substantial work, or partnership was requested.
+
+## Portland source-review update — 2026-12-29
+
+- Expanded the Portland One Water / resilience-hubs case-study audit with the October 2026 Citywide Asset Management Strategy and the 2025–26 Citywide Assets Report.
+- The added review records reported asset condition and capital-gap estimates, including uncertainty and missing-condition data, and distinguishes proposed citywide dashboards/KPIs/engagement frameworks from implemented outcomes.
+- The RDPO 2024–2025 report, appendix, and executive-summary links were followed. All three open Google Drive loading/sign-in pages in the research interface; no report contents were accessed. The already-sent inquiry to the RDPO project manager remains pending.
