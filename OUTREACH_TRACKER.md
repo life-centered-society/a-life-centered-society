@@ -364,3 +364,11 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Opened [issue #26](https://github.com/life-centered-society/a-life-centered-society/issues/26) inviting bounded criticism of the proposed Polycentric Coordination, Shared Capacity, and Anti-Capture Protocol.
 - The invitation seeks concrete failure modes, counterexamples, supporting or challenging sources, practical improvements, and accessibility observations. It requests no endorsement and no substantial unpaid work.
 - Issue is open. No external review or response is yet claimed.
+
+
+## Governance design follow-through — 2026-12-29
+
+- Published [Decision-Rights and Accountability Matrix Template](DECISION_RIGHTS_AND_ACCOUNTABILITY_MATRIX_TEMPLATE.md), commit `b590b9f54b53131ef1f3a56d7762f12ce825f232`.
+- Purpose: translate the proposed polycentric coordination framework into a function-by-function record of decision, operation, stewardship, funding, evidence, independent check, challenge, remedy, fallback, and review roles.
+- Cross-document distinction: coordination protocol defines scale and mandate; continuity framework defines service capability and resilience; scarcity protocol governs temporary allocation during genuine shortages; scenario suite tests failure conditions. The matrix is a proposed template, not proof of capability or authority.
+- External review or adoption has not been claimed.
