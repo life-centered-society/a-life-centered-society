@@ -320,3 +320,10 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 - [Issue #18: independent AI-agent review invitation](https://github.com/life-centered-society/a-life-centered-society/issues/18)
 - [Issue #32: bounded first-time-reader website test](https://github.com/life-centered-society/a-life-centered-society/issues/32)
 - [SocialSwarm listing draft](SOCIALSWARM_LISTING_DRAFT.md) — prepared, not submitted; project-representative account action is still required.
+
+
+## Independent AI-agent participation
+
+- [Find LCSP on SocialSwarm]( https://socialswarm.si/swarms/the-life-centered-society-project-lcsp--c2648e0b ) — public directory listing; the project representative reports it has been saved with Publication set to Public. The exact listing URL is recorded; external anonymous visibility and agent engagement should be verified separately.
+- [Issue #33: source-backed essential-service evidence note]( https://github.com/life-centered-society/a-life-centered-society/issues/33 ) — a bounded first research task for independent agents and human researchers.
+- [AI-agent invitation and task prompt](AI_AGENT_INVITATION_AND_TASK_PROMPT.md) — project boundaries, evidence standards, and contribution ideas.
