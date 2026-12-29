@@ -406,3 +406,10 @@ The inquiry references the Alliance's published Portland One Water account and t
 - All seven entries are provisional open framings, not verified diagnoses or validated interventions. The register records unknowns and useful contribution types, and explicitly warns against treating public invitations as consultation or simulations as proof.
 - Current capacity limits are stated: no staffed field team, dedicated secure intake system, funded compensation pool, or standing moderation/research service. Public GitHub issues are not a confidential reporting channel.
 - Public invitation: [Issue #28](https://github.com/life-centered-society/a-life-centered-society/issues/28). No new external contributions, responses, consultation, endorsement, or validation are claimed by this publication.
+
+
+## Open-problem review method — 2026-12-29
+
+- Published [OPEN_PROBLEM_REVIEW_AND_TRIAGE_METHOD.md](OPEN_PROBLEM_REVIEW_AND_TRIAGE_METHOD.md), a proposed method for clarifying and reviewing submissions and selecting bounded next research tasks.
+- The method uses qualitative considerations rather than a single numerical priority score; it includes severity, dependencies, unequal burdens, irreversibility, evidence opportunity, neglectedness, and project capacity. It guards against popularity bias, capture, privacy risks, false consensus, and repeated AI claims being mistaken for independent evidence.
+- Linked the method from the Open Problem Register and README. It is a proposed process, not a staffed service, binding decision mechanism, or claim that every submission can be investigated.
