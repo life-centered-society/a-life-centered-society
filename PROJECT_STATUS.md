@@ -297,3 +297,12 @@ The Portland-metro source map was strengthened using Multnomah County's Climate 
 
 - Added and fetched back a [Local Evidence Validation Protocol](LOCAL_EVIDENCE_VALIDATION_PROTOCOL.md), including readiness gates and explicit capacity limitations. Linked it from the README.
 - Posted follow-up comments on public review issues [#22](https://github.com/life-centered-society/a-life-centered-society/issues/22), [#23](https://github.com/life-centered-society/a-life-centered-society/issues/23), and [#24](https://github.com/life-centered-society/a-life-centered-society/issues/24), linking the new protocol and inviting bounded, specific critique. The comments are project invitations, not evidence of response or participation.
+
+
+## Portland asset evidence review — 2026-12-29
+
+- Expanded [Local Case-Study Audit: Portland One Water and Community-Led Resilience Hubs](LOCAL_CASE_STUDY_AUDIT_PORTLAND_WATER_AND_RESILIENCE_HUBS.md) with a source-level review of the City's October 2026 Citywide Asset Management Strategy and 2025–26 Citywide Assets Report.
+- Recorded key official estimates and their limitations: approximately $14B total Citywide 10-year capital gap; approximately $6.68B BES 10-year gap; approximately 23% of BES assets lacking condition data; and the Water Bureau's reported $86M 10-year capital gap. Age-based condition estimates are explicitly identified as lower confidence than direct measurement.
+- Added LCSP design tests for data confidence, maintenance debt, delivery capacity, consequence-sensitive prioritization, lifecycle funding, public performance evidence, meaningful engagement, and independent correction.
+- Followed the RDPO 2024–2025 food-system report, appendix, and executive-summary links. All currently show Google Drive loading/sign-in pages in the research interface; their contents remain unread. The project manager inquiry already sent remains the appropriate route for an accessible copy.
+- Sent an additional tailored inquiry to the US Water Alliance at its published general-inquiries address, asking for public outcome evidence and an appropriate practitioner-review route. Gmail returned message ID `1a2c2f319292c9ff`; this confirms Gmail send acceptance only, not delivery or response.
