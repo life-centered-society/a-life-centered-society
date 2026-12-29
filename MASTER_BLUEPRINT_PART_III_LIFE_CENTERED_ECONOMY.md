@@ -8,6 +8,8 @@
 
 ---
 
+The preliminary [Research Note X-01](RESEARCH_NOTE_X01_POST_GROWTH_PROVISIONING_AND_POLYCENTRIC_COORDINATION.md) reviews post-growth welfare, physical input-output accounting, public-service supply chains, inventory resilience, and commons governance. It is a selective literature synthesis, not proof of a society-wide money-free model.
+
 ## 1. The economic purpose: serve the health and happiness of life
 
 The economy is the way a society organizes the resources, knowledge, skills, work, production, care, maintenance, and distribution needed to sustain life. It is a means, not an end.
