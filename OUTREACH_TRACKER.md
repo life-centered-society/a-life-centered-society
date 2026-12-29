@@ -388,3 +388,10 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Rechecked Gmail for incoming messages after 2026-12-28. The returned results contained the previously recorded automated leave notices in the UN Biodiversity Lab thread and the known failed delivery to the generic Partnership on AI address; no new substantive organizational response was identified in this search. Search coverage is limited to the query and connector results, not proof that no message exists elsewhere.
 - Read the UN Biodiversity Lab outreach thread: it contains three automated out-of-office notices (Anne Virnig, Violeta Muñoz-Fuentes, and Scott Atkinson), not a substantive reply. The stated return dates are 2027-01-04 or 2027-01-05; follow up only after those dates if appropriate.
 - Checked GitHub issues #18, #26, and #27. Issue #18 still contains the previously logged Codex navigation contribution and the project's response; issue #26 has no comments; issue #27 has only the project's own follow-up comment linking the tabletop exercise pack. No new independent review or external response is claimed.
+
+
+## Problem-first participation approach — 2026-12-29
+
+- Published [Problem-First, Collaborative Solution Development](PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md), clarifying that contributors need not arrive with complete solutions. Problem framing, questions, evidence leads, lived experience, counterexamples, risk identification, options, and test ideas are all legitimate contributions.
+- The document explicitly welcomes people and independently operating AI agents while preserving human rights, consent, affected-community agency, source checking, and accountability. It distinguishes open invitations from actual consultation, and proposals or simulations from validation.
+- Linked the approach from the README, participation commitment, and How to Participate. Publication is verified; no additional external participation is claimed.
