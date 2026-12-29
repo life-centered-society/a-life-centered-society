@@ -239,3 +239,6 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 ## Sector evidence review
 
 - [Real-World Evidence Review: Water, Food and Seeds, Healthcare and Care, and Energy](REAL_WORLD_EVIDENCE_REVIEW_WATER_FOOD_HEALTH_ENERGY.md) — preliminary evidence synthesis, counterevidence, limitations, and open research questions.
+
+
+- [Evidence-to-Design Audit: Four Essential Services](EVIDENCE_TO_DESIGN_AUDIT_FOUR_ESSENTIAL_SERVICES.md)
