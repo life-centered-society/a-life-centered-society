@@ -73,3 +73,25 @@ Land must be cared for in ways that protect the living systems, communities, and
 
 ## Applying the principles
 For every proposal, ask who benefits and who bears costs; what evidence supports it; what remains uncertain; what existing work could be improved; what rights, cultures, animals, or ecosystems may be affected; what could go wrong; and what safeguards, independent review, and correction mechanisms are needed.
+
+
+## Foundational commitments and cooperative engagement
+
+LCSP is not a manifesto, a finished ideology, or a rigid set of instructions for every community. It is a cooperative, evolving engagement through which people and communities can learn, deliberate, investigate problems, develop proposals, test them, identify harms, and improve their work together. No founder, contributor, expert, organization, government, or AI system has final authority over the project or the future it explores.
+
+This openness does not mean that the ethical foundation is optional. The following commitments guide and constrain all LCSP activity:
+
+- **Preserve and protect life.** Human systems and decisions must serve the flourishing and continuity of life, including people, animals, ecosystems, and future generations.
+- **Harm to none.** Do not knowingly cause or permit avoidable harm. Prevent harm where possible, take precaution where serious risks are uncertain, reduce unavoidable harm and suffering, respect rights and consent, disclose trade-offs honestly, and take responsibility for remedy and restoration. This is a binding ethical direction, not a dishonest guarantee that complex actions can always be proven to cause absolutely no harm.
+- **Leave it better than you found it.** Across every scale, improve or restore where reasonably possible, protect what is healthy, and pass on better conditions without creating greater harm.
+- **Recognize humanity's place within the living world.** Humanity is part of and dependent on the environment, not separate from or entitled to dominate it. Learn from ecological relationships, respect limits, and act as responsible participants and stewards.
+- **Prevent the consolidation of power.** Do not allow controlling authority, ownership, information, or dependency to accumulate in any individual, institution, corporation, government, platform, or AI system. Keep power distributed, accountable, contestable, and subject to meaningful participation by those affected.
+- **Reject exploitation and coercion.** Do not use vulnerability, dependency, scarcity, or unequal power to extract labor, resources, obedience, or advantage.
+- **Respect dignity, rights, consent, and the meaningful agency of affected communities.** Participation must not become a pretext to override the people whose lives and environments are affected.
+- **Be truthful and correctable.** Distinguish evidence from interpretation and proposals; make uncertainty visible; welcome criticism; correct errors; and do not claim success, consent, validation, or participation without evidence.
+
+These commitments are applied together. When they appear to conflict, LCSP must not hide the conflict or declare a convenient answer by authority. It should make the competing duties, affected interests, evidence, uncertainty, and possible harms visible; seek the knowledge and participation of those affected; and explain the reasoning behind any proposed course of action. Rights and protections against serious harm are not to be traded away for convenience or aggregate benefit.
+
+**What remains open:** the methods, institutions, technologies, policies, governance arrangements, local practices, and implementation pathways proposed to uphold these commitments. They must be investigated, challenged, tested safely, adapted to context, and revised when evidence or experience shows they are inadequate. No single template should be imposed on every community.
+
+Cooperation is therefore both the way LCSP works and part of what it seeks to strengthen. The project should help people coordinate without creating a new center of control, and should make room for disagreement as a contribution to learning rather than treating disagreement as disloyalty.
