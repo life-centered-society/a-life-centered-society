@@ -7,6 +7,8 @@
 
 ---
 
+Use the [Cross-System Scenario Test Suite](CROSS_SYSTEM_SCENARIO_TEST_SUITE.md) to examine compound failure, transition risks, and service continuity before considering pilots. The [Service Criticality and Continuity Framework](SERVICE_CRITICALITY_AND_CONTINUITY_FRAMEWORK.md) provides a common planning structure; neither document establishes that a proposed transition is safe without local evidence and independent review.
+
 ## 1. The purpose of transition
 
 The purpose of transition is to improve the conditions for life while protecting people, communities, and ecosystems throughout the change.
