@@ -288,3 +288,10 @@ The inquiry references the Alliance's published Portland One Water account and t
 ## LCSP substantive framework update — 2026-12-29
 
 - Updated the Water Service Continuity Plan with an evidence-informed section on asset-condition provenance and confidence, maintenance debt, lifecycle cost, delivery capacity, equitable prioritization, and public performance evidence. This is a framework design update, not a claim of local adoption or engineering validation.
+
+
+## Independent-review invitation update — 2026-12-29
+
+- Posted and verified a new comment on issue #24 linking the expanded Portland case-study audit and updated Water Service Continuity Plan. It summarizes the City asset report's condition-data gaps and invites a bounded correction, outcome measure, or accessible evaluation.
+- Posted and verified a new comment on issue #22 linking the updated Water Service Continuity Plan and Portland case-study audit, inviting specialist critique of condition-data confidence, maintenance debt, lifecycle funding, and delivery capacity.
+- Comment IDs: #22 comment `8194802993`; #24 comment `8194802268`. These are invitations only; no new external review or response is claimed.
