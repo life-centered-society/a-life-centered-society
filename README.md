@@ -42,7 +42,9 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 
 - [Foundational principles](FOUNDATIONAL_PRINCIPLES.md)
 - [Master framework and chapter map](MASTER_FRAMEWORK.md)
-- [Master Blueprint — integrated foundations and architecture](MASTER_BLUEPRINT.md) — the developing society-wide design connecting the principles, essential systems, shared capabilities, governance, resilience, and transition.
+- [Master Blueprint — integrated foundations and architecture](MASTER_BLUEPRINT.md)
+- [First-Pass Cross-Blueprint Integration Audit](CROSS_BLUEPRINT_INTEGRATION_AUDIT_2026-12-28.md) — cross-part interfaces, unresolved system-wide questions, and scenario tests.
+- [Research Note X-01: Post-Growth Provisioning and Polycentric Coordination](RESEARCH_NOTE_X01_POST_GROWTH_PROVISIONING_AND_POLYCENTRIC_COORDINATION.md) — preliminary literature synthesis with explicit limitations. — the developing society-wide design connecting the principles, essential systems, shared capabilities, governance, resilience, and transition.
 - [Master Blueprint Part II — Everyday Life and Universal Essentials](MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md) — how universal access, personal freedom, care, learning, community services, and everyday needs should work in practice.
 - [Master Blueprint Part III — The Life-Centered Economy and How Society Provides for Everyone](MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md) — needs-led production, shared distribution, scarcity, voluntary contribution, service reliability, and economic coordination without concentrated power.
 - [Master Blueprint Part IV — Community Organization, Governance, and Shared Decision-Making](MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md) — meaningful participation, limited authority, representation, accountability, anti-corruption, rights, conflict resolution, and cooperation across communities.
