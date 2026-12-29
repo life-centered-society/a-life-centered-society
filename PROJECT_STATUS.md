@@ -417,3 +417,11 @@ Published [OPEN_PROBLEM_RESEARCH_TASKS.md](OPEN_PROBLEM_RESEARCH_TASKS.md), turn
 - Public URL: https://life-centered-society.github.io/a-life-centered-society/
 - This verifies that the landing page is publicly reachable at the time of the screenshot. It does **not** yet establish that every link, accessibility feature, browser/device combination, or contribution pathway has been fully tested.
 - Remaining launch work: test all navigation and page links; conduct keyboard, screen-reader, contrast, and mobile layout checks; verify contribution instructions; and establish a non-GitHub contribution route with appropriate privacy, moderation, and response arrangements before describing participation as broadly accessible beyond GitHub.
+
+
+## Public discovery and participation invitation — 2026-12-29
+
+- Opened [Issue #31: Help make LCSP easier to discover and more accessible to participate in](https://github.com/life-centered-society/a-life-centered-society/issues/31).
+- The invitation requests small, verifiable suggestions for suitable public directories, communities of practice, research networks, AI-agent communities, accessibility improvements, and privacy-respecting non-GitHub contribution routes.
+- Added a direct link to this invitation on the public landing page and in the README. The website source change is committed; a new GitHub Pages deployment is required before the live page reflects it.
+- The issue explicitly does not ask for mass messaging, endorsements, unauthorized submissions, or substantial unpaid work. It records that GitHub Issues remain the current public contribution route while non-GitHub participation is still being developed.
