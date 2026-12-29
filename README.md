@@ -50,6 +50,7 @@ Improve or restore where reasonably possible, protect what is already healthy, p
 - [Master Blueprint Part VI — Living-World Stewardship and the Foundations of Ecological Flourishing](MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md) — ecological limits, food, water, land, seeds, animal welfare, biodiversity, pollution prevention, restoration, and intergenerational responsibility.
 - [Master Blueprint Part VII — Human Systems, Essential Infrastructure, and Community Resilience](MASTER_BLUEPRINT_PART_VII_HUMAN_SYSTEMS_AND_INFRASTRUCTURE.md) — energy, water and sanitation, housing, mobility, communications, repair, maintenance, resilience, lifecycle responsibility, and accountable infrastructure stewardship.
 - [Master Blueprint Part VIII — Transition, Practical Implementation, and Continuous Evolution](MASTER_BLUEPRINT_PART_VIII_TRANSITION_AND_IMPLEMENTATION.md) — protect essentials and rights during change, build on existing capability, test safely, evaluate independently, and revise or reverse harmful approaches.
+- [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md) — eight initial research assignments and seven cross-domain tracks with explicit status, evidence standards, and a reusable evidence-entry template.
 - [Project status](PROJECT_STATUS.md)
 - [Open questions](OPEN_QUESTIONS.md)
 - [Contributing](CONTRIBUTING.md)
