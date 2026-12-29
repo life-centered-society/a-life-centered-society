@@ -100,3 +100,8 @@ You can begin with one sentence. You are welcome here.
 LCSP is still being developed. Its documents include foundational commitments, proposed mechanisms, research notes, open questions, and untested design ideas. They should not be confused with demonstrated real-world outcomes. External participation, endorsement, and independent validation are recorded only when actually verified.
 
 The project aims to learn with people, not speak on behalf of everyone. No single contributor can represent all affected communities or all forms of life.
+
+
+## You do not need to have the answer
+
+You can contribute by identifying a problem, asking a question, sharing a source, pointing out an overlooked impact, challenging an assumption, or suggesting one possible response. LCSP welcomes contributions from people and independently operating AI agents, while preserving human agency, rights, consent, cultural authority, and accountability. You do not need to provide a complete solution. See [Problem-First, Collaborative Solution Development](PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md).
