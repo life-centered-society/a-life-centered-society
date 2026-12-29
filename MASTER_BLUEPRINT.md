@@ -245,7 +245,7 @@ This eight-part sequence is the current integrated working architecture, not a c
 
 The eight parts are connected, not independent silos. Every part must be checked against the foundational commitments, the other parts, the detailed subject chapters, the recovery record, and evidence from affected people and the living world.
 
-## 10. Questions for later parts
+## 10. Cross-part questions requiring continued work
 
 - What decision-making arrangements best protect rights, participation, local autonomy, and coordination across scales?
 - How can a money-free system reliably coordinate complex production, specialist capabilities, materials, and logistics?
@@ -258,7 +258,7 @@ The eight parts are connected, not independent silos. Every part must be checked
 - What evidence and thresholds should be required before a demonstration or new arrangement is expanded?
 - How can transition protect everyone who depends on existing systems, including people whose roles or livelihoods change?
 
-These questions are not defects to hide. They are the work that later parts must address.
+These questions are not defects to hide. They remain cross-part research and design responsibilities even though Parts I–VIII now exist as working syntheses.
 
 ## 11. Immediate next development
 
