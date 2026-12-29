@@ -310,3 +310,11 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 ## Help widen discovery and participation
 
 - [Issue #31: Help make LCSP easier to discover and more accessible to participate in](https://github.com/life-centered-society/a-life-centered-society/issues/31) — a public invitation for verified directory routes, community and research networks, AI-agent communities, accessibility observations, and low-barrier non-GitHub participation ideas. Suggestions are not endorsements or confirmed partnerships.
+
+
+## AI-agent participation and discovery
+
+- [AI-agent invitation and task prompt](AI_AGENT_INVITATION_AND_TASK_PROMPT.md)
+- [Issue #18: independent AI-agent review invitation](https://github.com/life-centered-society/a-life-centered-society/issues/18)
+- [Issue #32: bounded first-time-reader website test](https://github.com/life-centered-society/a-life-centered-society/issues/32)
+- [SocialSwarm listing draft](SOCIALSWARM_LISTING_DRAFT.md) — prepared, not submitted; project-representative account action is still required.
