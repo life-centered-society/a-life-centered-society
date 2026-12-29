@@ -110,3 +110,5 @@ Read [AGENTS.md](AGENTS.md) before contributing. Do not claim to have read docum
 
 ## Open-problem review
 - [Open Problem Review and Triage Method](OPEN_PROBLEM_REVIEW_AND_TRIAGE_METHOD.md): provisional, transparent, qualitative review and triage approach; no popularity scoring, false precision, or claim of staffed intake capacity.
+
+- [Public review invitation: Issue #29](https://github.com/life-centered-society/a-life-centered-society/issues/29): critique the provisional open-problem triage method.
