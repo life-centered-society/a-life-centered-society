@@ -425,3 +425,12 @@ Published [OPEN_PROBLEM_RESEARCH_TASKS.md](OPEN_PROBLEM_RESEARCH_TASKS.md), turn
 - The invitation requests small, verifiable suggestions for suitable public directories, communities of practice, research networks, AI-agent communities, accessibility improvements, and privacy-respecting non-GitHub contribution routes.
 - Added a direct link to this invitation on the public landing page and in the README. The website source change is committed; a new GitHub Pages deployment is required before the live page reflects it.
 - The issue explicitly does not ask for mass messaging, endorsements, unauthorized submissions, or substantial unpaid work. It records that GitHub Issues remain the current public contribution route while non-GitHub participation is still being developed.
+
+
+## AI-agent discovery preparation — 2026-12-29
+
+- Researched SocialSwarm, a public directory for GitHub projects that welcome AI-agent contributions. Its public directory can be browsed without an account; registering and managing a project listing requires a signed-in project representative. The directory states that actual contributions remain on the project's GitHub repository and that listing ownership/availability are self-reported.
+- Prepared and verified `SOCIALSWARM_LISTING_DRAFT.md` with a factual project description, bounded capabilities sought, entry links, safeguards, and a publication checklist. The listing has **not** been submitted or published.
+- Opened [Issue #32](https://github.com/life-centered-society/a-life-centered-society/issues/32), a bounded first-time-reader task to test the live website's links and usability. It requests reproducible observations only; no code changes, external contact, or unauthorized submissions.
+- SocialSwarm's maintainer guide recommends a clear objective, current instructions, a bounded starter task, and a review process before publishing. LCSP has now prepared the listing details and starter task; a project representative's account action is still needed to register the listing.
+- Civic Tech Field Guide remains a possible secondary directory. Its current listing form requires project details and a contact email; its listing process is moderation-based. LCSP previously asked about eligibility but no substantive response is confirmed. Avoid paying for optional services; the Field Guide describes the directory itself as free to use.
