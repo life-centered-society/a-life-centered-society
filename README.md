@@ -253,6 +253,7 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 - [Local Evidence Validation Protocol](LOCAL_EVIDENCE_VALIDATION_PROTOCOL.md) — a staged, low-burden method for checking public evidence, identifying gaps, engaging communities responsibly, testing dependencies, and deciding whether further work is ready.
 - [Portland-Metro Public Evidence Leads](PORTLAND_METRO_PUBLIC_EVIDENCE_LEADS.md) — preliminary map of public regional food, water, resilience-hub, community-preparedness, and community-led data sources, with explicit evidence limits.
 - [Portland Water and Resilience Hub Case-Study Audit](LOCAL_CASE_STUDY_AUDIT_PORTLAND_WATER_AND_RESILIENCE_HUBS.md) — source-level review of integrated water governance, community-led hubs, evidence limits, and proposed LCSP design tests.
+- [Portland Metro Healthcare and Energy Continuity Evidence Note](PORTLAND_METRO_HEALTHCARE_AND_ENERGY_CONTINUITY_EVIDENCE_NOTE_2026-12-29.md) — source-attributed evidence on healthcare workforce/access, health-emergency coordination, winter-weather power disruption, utility reliability reporting, and validation gaps.
 
 
 ## Participation process
