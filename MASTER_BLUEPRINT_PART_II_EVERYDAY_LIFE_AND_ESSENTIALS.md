@@ -7,6 +7,8 @@
 
 ---
 
+The proposed [Privacy-Preserving Needs Recognition and Essential-Service Access](PRIVACY_PRESERVING_NEEDS_RECOGNITION_AND_SERVICE_ACCESS.md) protocol supports accessible, low-disclosure routes to essential services. The [Service Criticality and Continuity Framework](SERVICE_CRITICALITY_AND_CONTINUITY_FRAMEWORK.md) and [Essential-Service Continuity Plan Template](ESSENTIAL_SERVICE_CONTINUITY_PLAN_TEMPLATE.md) support service-specific continuity planning; all remain working proposals.
+
 ## 1. The everyday-life test
 
 A society's design must be judged by the lives people can actually lead within it. It is not enough to declare that essentials are universal or that people are free. People must be able to experience those commitments in ordinary situations: waking up without fear of losing shelter, obtaining food they can eat and enjoy, receiving care when ill, learning throughout life, choosing relationships or solitude, moving around, pursuing interests, and having a meaningful voice in decisions that affect them.
