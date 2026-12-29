@@ -147,3 +147,8 @@ This is a recovery-status update, not a claim that all original chats or source 
 - Provides a common structure for service definition, criticality, measurable service requirements, access, capacity/dependencies, non-coercive staffing, fallback arrangements, scarcity, accountability, privacy, ecological lifecycle, testing, stop rules, and review.
 - Includes sector supplements for water/sanitation, food/seeds, healthcare/care, energy, shelter/housing, communications/transport, and education/knowledge.
 - This is a blank planning tool, not a completed service plan or source of authority. Each completed plan requires sector expertise, affected participation, evidence, and independent review.
+
+
+## X-01 literature expansion — 2026-12-28
+
+Expanded [Research Note X-01](RESEARCH_NOTE_X01_POST_GROWTH_PROVISIONING_AND_POLYCENTRIC_COORDINATION.md) from five to nine cited publications. New material covers physical input-output accounting, public-service supply chains, inventory resilience, and governance-scale matching for commons problems. The note carefully distinguishes operational insights from market-based supply-chain research from evidence for a money-free institutional model. It continues to state that no reviewed source proves a complete money-free society or its large-scale coordination feasibility.
