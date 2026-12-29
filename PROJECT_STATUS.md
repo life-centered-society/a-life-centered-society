@@ -84,3 +84,12 @@ Progress means greater clarity, stronger evidence, broader participation, better
 
 
 - Added [Common Protocol for Genuine Scarcity and Essential Allocation](COMMON_SCARCITY_AND_ESSENTIAL_ALLOCATION_PROTOCOL.md) as a proposed response to a cross-part design gap. It establishes a researchable structure for verifying shortages, protecting essential and ecological needs, privacy, fair allocation, appeals, independent oversight, and emergency expiry. It is explicitly a draft proposal, not a proven or universally approved policy.
+
+
+## Research register reconciliation — 2026-12-28
+
+The [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md) now reflects two existing research-informed notes that had been understated by the earlier status labels:
+- **R-04 and X-02:** Draft findings, based on the existing *Unfilled Essential Roles* research note. Further sector coverage, source checking, testing, and independent review remain necessary.
+- **X-01:** Draft findings, based on the new preliminary literature synthesis on post-growth welfare, provisioning, and polycentric coordination. It is not a systematic review or proof of a society-wide money-free model.
+
+Open GitHub research and independent-review invitations currently show zero comments in the repository search conducted on 2026-12-28. They remain open invitations, not evidence of contributors or completed external reviews.
