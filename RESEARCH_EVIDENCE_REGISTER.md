@@ -1,0 +1,92 @@
+# A Life-Centered Society — Research and Evidence Register
+
+**Status:** Initial tracking register; research tasks are open unless a dated entry below says otherwise.  
+**Purpose:** Make the evidence behind project claims, proposals, and implementation decisions traceable. This register is a work-control document, not a source of findings by itself.
+
+## Research integrity rules
+
+- Begin with a clear question and identify who and what may be affected.
+- Review existing project documents and external work before proposing a new solution.
+- Prefer primary sources, systematic reviews, transparent datasets, official records, independent evaluations, and relevant community knowledge.
+- Record publication date, research period, geography, methods, sample or scope, funding/conflicts where available, and limitations.
+- Seek counterevidence and serious criticism. Do not collect only supportive examples.
+- Distinguish values and project commitments from empirical claims, interpretations, proposals, and predictions.
+- Do not present an initiative's self-description as independent evidence of its outcomes.
+- Include affected perspectives, including workers, communities, Indigenous peoples and authorities, disabled people, and people who face access barriers, with appropriate consent and respect.
+- Examine impacts on animals, ecosystems, biodiversity, and future generations where relevant.
+- Do not claim fieldwork, stakeholder consultation, independent review, or practical testing unless it occurred and can be verified.
+- A research task is not complete merely because a summary exists. Findings must be checked, limitations stated, and relevant project documents updated transparently.
+
+## Status definitions
+
+- **Open — not yet researched:** A question is identified; no completed evidence review is recorded here.
+- **In progress:** Sources are being gathered and assessed; no conclusion should be treated as settled.
+- **Draft findings:** A documented synthesis exists but needs review and source verification.
+- **Independently reviewed:** A reviewer who did not produce the synthesis has checked its methods, claims, and limitations.
+- **Updated from evidence:** Relevant project material has been revised with traceable evidence and provenance.
+- **Paused / insufficient evidence:** The question remains open because evidence or safe methods are not currently sufficient.
+
+## Initial research portfolio
+
+The following tasks come from [Initial Research Assignments](INITIAL_RESEARCH_ASSIGNMENTS.md). They are research prompts, not completed findings.
+
+| ID | Research area | Core question | Current status | Immediate next action |
+|---|---|---|---|---|
+| R-01 | Community food systems | What existing community-led food-growing, food-sharing, cooperative, and local resilience programs have demonstrated useful outcomes? | Open — not yet researched in this register | Identify diverse initiatives and independent evaluations; record climate, land, water, capacity, and transfer limits. |
+| R-02 | Water protection and restoration | Which approaches prevent pollution, monitor water quality independently, identify polluters, and restore water systems effectively? | Open — not yet researched in this register | Map pollution pathways, public monitoring models, prevention, remediation, and accountability evidence. |
+| R-03 | Housing through existing capacity | What evidence supports vacant-building reuse, adaptive reuse, accessory units, cooperatives, land trusts, supportive housing, and voluntary shared housing? | Open — not yet researched in this register | Compare program evidence with safety, habitability, privacy, accessibility, consent, tenant rights, and displacement safeguards. |
+| R-04 | Essential services without coercive work requirements | How can essential services be staffed reliably while protecting freedom not to work and unconditional access to necessities? | Open — not yet researched in this register | Review staffing, retention, training, worker voice, automation, task redesign, burnout, and difficult-role evidence. |
+| R-05 | Local autonomy and emergency coordination | What arrangements support local decisions while coordinating mutual aid, disaster response, and cross-border supply resilience? | Open — not yet researched in this register | Compare documented governance and emergency coordination models; assess accountability and rights protections. |
+| R-06 | Repurposing existing systems | What evidence shows when connecting, repairing, and repurposing existing institutions and infrastructure improves outcomes? | Open — not yet researched in this register | Identify evaluated cases, costs, service continuity, dependencies, and failure conditions. |
+| R-07 | Measuring flourishing | Which indicators can assess human well-being and ecological health without reducing life to a single score? | Open — not yet researched in this register | Compare multidimensional measures, lived-experience methods, ecological indicators, and risks of surveillance or gaming. |
+| R-08 | AI contribution and accountability | How can AI assistants and agents contribute useful research while remaining verifiable, bounded, privacy-respecting, and subordinate to human accountability? | Open — not yet researched in this register | Review evaluation, provenance, oversight, privacy, agent permissions, reproducibility, and human review practices. |
+
+## Additional cross-blueprint research tracks
+
+These tracks arise from unresolved questions across Master Blueprint Parts I–VIII. They should be linked to the initial assignments above rather than duplicating work unnecessarily.
+
+| ID | Cross-domain track | Core research question | Current status | Immediate next action |
+|---|---|---|---|---|
+| X-01 | Money-free needs-and-capabilities coordination | What evidence and models can inform reliable production and distribution without money, markets, purchasing power, or centralized command? | Open — not yet researched in this register | Map coordination models and limitations; explicitly examine complex supply chains, scarcity, privacy, maintenance, and informal privilege. |
+| X-02 | Non-coercive essential work | What conditions improve reliable staffing of dangerous, unpleasant, emergency, and specialist work without compulsory labor? | Open — not yet researched in this register | Coordinate with R-04 and the unfilled-essential-roles paper; identify evidence gaps and hard limits. |
+| X-03 | Anti-corruption and anti-capture design | Which safeguards reduce conflicts of interest, gatekeeping, secrecy, monopoly, and unchecked discretion while protecting privacy and due process? | Open — not yet researched in this register | Compare independently evaluated oversight and accountability arrangements across sectors. |
+| X-04 | Infrastructure resilience and lifecycle | Which combinations of maintenance, redundancy, distributed capability, and regional coordination improve resilience at acceptable ecological and social cost? | Open — not yet researched in this register | Identify sector-specific case studies and lifecycle assessments. |
+| X-05 | Transition protection | Which transition methods protect service continuity, workers, rights, and ecological stability while changing institutional and economic arrangements? | Open — not yet researched in this register | Compare documented transitions and pilots; record failure modes, reversibility, and distribution of costs. |
+| X-06 | Ecological and animal-welfare integration | Which approaches reliably protect ecosystems and individual animal welfare across food, land, infrastructure, and restoration decisions? | Open — not yet researched in this register | Review evidence by ecosystem and species/context; do not assume one metric or method is universal. |
+| X-07 | Knowledge, science, and AI commons | What governance and technical arrangements protect research independence, open access, cultural authority, privacy, creator rights, and freedom from platform capture? | Open — not yet researched in this register | Review existing commons, research infrastructure, and AI governance models with counterexamples. |
+
+## Evidence entry template
+
+Create one entry per distinct claim or evidence set. Do not combine unrelated claims into a single citation list.
+
+### [EVIDENCE-ID] Descriptive title
+
+- **Related research IDs:**
+- **Question examined:**
+- **Claim or finding:**
+- **Claim type:** Empirical finding / interpretation / proposal / prediction / lived experience / project principle.
+- **Source title and publisher:**
+- **Source URL or stable identifier:**
+- **Publication date / research period:**
+- **Geography and population or system studied:**
+- **Methods and scope:**
+- **Key result relevant to the project:**
+- **Counterevidence or conflicting findings:**
+- **Limitations and uncertainty:**
+- **Funding or conflicts of interest:**
+- **Affected perspectives represented or missing:**
+- **Human, animal, ecological, and rights implications:**
+- **Implications for the relevant blueprint part:**
+- **What would change the conclusion:**
+- **Reviewer and review date:**
+- **Status and next action:**
+
+## Decision rule
+
+Evidence can inform revision, but it does not silently change a foundational user-stated commitment. When evidence challenges a proposed mechanism, revise the mechanism or leave the question open. When evidence reveals a conflict between a principle and a practical consequence, document the conflict clearly and return it for deliberation rather than hiding it.
+
+A research conclusion should never be upgraded to project consensus or approval merely because it is added to this register.
+
+## Current audit note — 2026-12-28
+
+This register has just been established from the eight tasks in the existing Initial Research Assignments document and unresolved questions across the eight-part Master Blueprint. No completed evidence reviews are claimed in this initial version. Existing project chapters, literature references, and research prompts should be checked individually before any task is marked in progress or complete.
