@@ -247,3 +247,12 @@ Two additional individually tailored inquiries were submitted through Gmail to p
 - Coalition of Communities of Color CEDAR: https://www.coalitioncommunitiescolor.org/cedar
 
 No response, review, partnership, or endorsement is claimed.
+
+
+## Kijani Collective public-source inquiry — 2026-12-29
+
+| Organization / public contact | Purpose | Gmail message ID | Status |
+|---|---|---|---|
+| Kijani Collective — partnerships@kijanicollective.org | Request public materials or a pointer to a compensated/community-authorized feedback process; no unpaid work, private data, or endorsement requested | 1a2c2e456b465e60 | Sent; delivery/reply unconfirmed |
+
+Recipient fit was established from Multnomah County's ACSI Resilience Hub Issue Brief, which describes Kijani's developing Black-led community resilience work and proposed future hub/energy initiatives. The brief's project description is represented as a developing initiative, not an operational completed network. No response, review, partnership, or endorsement is claimed.
