@@ -276,3 +276,11 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 ## Collaborative problem-solving
 
 - [Problem-First, Collaborative Solution Development](PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md) — LCSP does not need all the answers before inviting participation. It can frame important problems honestly and invite people and AI agents to contribute questions, evidence, lived experience, counterexamples, options, tests, and criticism.
+
+
+## Open problems and collaborative problem-solving
+
+- [Open Problem Register](OPEN_PROBLEM_REGISTER.md) — seven initial, explicitly provisional questions spanning essential access, food and seeds, water, healthcare and care, energy, coordination and anti-capture, and privacy-preserving needs/work coordination.
+- [Problem Submission Template](PROBLEM_SUBMISSION_TEMPLATE.md) — a low-barrier way to identify a problem, question, source, risk, or missing perspective without needing a complete solution.
+- [Problem-First, Collaborative Solution Development](PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md) — the shared method for framing, investigating, challenging, testing, and revising possible responses.
+- [Public invitation: Issue #28](https://github.com/life-centered-society/a-life-centered-society/issues/28) — help identify problems LCSP should work on together.
