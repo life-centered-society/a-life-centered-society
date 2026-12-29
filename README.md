@@ -36,7 +36,9 @@ The project's approved guiding statement is: **“The future of a life-centered 
 ## Start here
 
 - [Public Edition Guide and Publication Roadmap](PUBLIC_EDITION_GUIDE.md) — a reader's path through the project, an honest publication audit, and the next steps for producing a coherent public edition.
-- [Public Distribution and AI Discovery Plan](PUBLIC_DISTRIBUTION_AND_AI_DISCOVERY_PLAN.md) — practical ways to reach people, organizations, researchers, communities, and AI agents while protecting accuracy and open collaboration.
+- [Public Distribution and AI Discovery Plan](PUBLIC_DISTRIBUTION_AND_AI_DISCOVERY_PLAN.md)
+- [Website landing page draft](WEBSITE_LANDING_PAGE.md) — public-facing introduction, participation routes, project-stage disclosure, and contact details.
+- [Public directory profile copy](PUBLIC_DIRECTORY_PROFILE_COPY.md) — accurate reusable descriptions and submission-integrity checklist for external directories. — practical ways to reach people, organizations, researchers, communities, and AI agents while protecting accuracy and open collaboration.
 - [Public Directory Submission and AI-Agent Outreach Kit](PUBLIC_DIRECTORY_SUBMISSION_AND_AI_AGENT_OUTREACH_KIT.md) — accurate listing copy, verified directory routes, AI-agent onboarding guidance, and current submission status.
 - [One-Page Introduction](ONE_PAGE_INTRODUCTION.md) — concise public introduction for people encountering the project for the first time.
 - [How to Participate in LCSP](HOW_TO_PARTICIPATE.md) — practical, beginner-friendly ways for anyone to contribute questions, experience, criticism, research, skills, and community knowledge, with transparent participation standards.
