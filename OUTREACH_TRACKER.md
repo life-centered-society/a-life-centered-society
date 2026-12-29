@@ -295,3 +295,10 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Posted and verified a new comment on issue #24 linking the expanded Portland case-study audit and updated Water Service Continuity Plan. It summarizes the City asset report's condition-data gaps and invites a bounded correction, outcome measure, or accessible evaluation.
 - Posted and verified a new comment on issue #22 linking the updated Water Service Continuity Plan and Portland case-study audit, inviting specialist critique of condition-data confidence, maintenance debt, lifecycle funding, and delivery capacity.
 - Comment IDs: #22 comment `8194802993`; #24 comment `8194802268`. These are invitations only; no new external review or response is claimed.
+
+
+## Evidence review update — 2026-12-29
+
+- Found the May 2025 RDPO regional food-system assessment through The Feeding Cities Group's public project library after the RDPO Google Drive route proved inaccessible. Reviewed the 27-page report and two-page executive summary; updated the Portland case-study audit. The separate appendix remains outstanding. The assessment is emergency-management focused and explicitly excludes farm production, institutional food, household preparation/storage, food waste, and detailed cash-versus-food benefit design. Do not treat it as a comprehensive food-sovereignty or seed-system assessment. No independent LCSP validation is claimed.
+- Source: https://feedingcitiesgroup.com/wp-content/uploads/RDPO_Food-System-Assessment_Report_final.pdf
+- GitHub audit update commit: `e01cc93065da8abeabf7523dc3ac67da03ffc30f`.
