@@ -81,3 +81,6 @@ Progress means greater clarity, stronger evidence, broader participation, better
 - No foundational commitment was changed. No empirical feasibility, independent endorsement, field testing, or implementation readiness is claimed.
 
 **Next priorities:** develop a common rights-respecting scarcity protocol; build worked cross-part scenarios; deepen X-01 with logistics and complex supply-chain evidence; continue R-04 on voluntary staffing and service continuity; and conduct a section-by-section audit of companion chapters.
+
+
+- Added [Common Protocol for Genuine Scarcity and Essential Allocation](COMMON_SCARCITY_AND_ESSENTIAL_ALLOCATION_PROTOCOL.md) as a proposed response to a cross-part design gap. It establishes a researchable structure for verifying shortages, protecting essential and ecological needs, privacy, fair allocation, appeals, independent oversight, and emergency expiry. It is explicitly a draft proposal, not a proven or universally approved policy.
