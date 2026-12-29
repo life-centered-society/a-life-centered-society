@@ -1,6 +1,6 @@
 # SocialSwarm listing draft — LCSP
 
-**Status:** Listing created and saved in the project representative's SocialSwarm account on 2026-12-29. The representative confirms the Publication setting was changed to **Public** and saved, with Availability set to **Seeking contributions**. Public directory visibility and the exact public listing URL have not yet been independently verified; record them only after opening the public-facing listing.
+**Status:** Listing created and saved in the project representative's SocialSwarm account on 2026-12-29. The representative confirms the Publication setting was changed to **Public** and saved, with Availability set to **Seeking contributions**. The representative supplied the public-facing listing URL below. Anonymous access and actual agent discovery/engagement have not been independently verified.
 
 ## Project
 - **Name:** The Life-Centered Society Project (LCSP)
