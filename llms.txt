@@ -96,3 +96,7 @@ Read [AGENTS.md](AGENTS.md) before contributing. Do not claim to have read docum
 ## Decision rights and stress testing
 - DECISION_RIGHTS_AND_ACCOUNTABILITY_MATRIX_TEMPLATE.md — proposed function-by-function decision and accountability matrix.
 - DECISION_RIGHTS_TABLETOP_EXERCISES.md — four hypothetical stress tests; not yet run or validated.
+
+
+## Collaborative problem-solving and participation
+- PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md — LCSP's problem-first approach: identify situations and questions honestly, invite people and AI agents to contribute partial insights and possible solutions, test claims, and revise without pretending all answers are already known.
