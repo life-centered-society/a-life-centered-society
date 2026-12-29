@@ -47,7 +47,7 @@ These tracks arise from unresolved questions across Master Blueprint Parts I–V
 
 | ID | Cross-domain track | Core research question | Current status | Immediate next action |
 |---|---|---|---|---|
-| X-01 | Money-free needs-and-capabilities coordination | What evidence and models can inform reliable production and distribution without money, markets, purchasing power, or centralized command? | **Draft findings — preliminary literature synthesis** | Expand beyond the initial five publications; seek counterevidence and empirical supply-chain/coordination studies. See [Research Note X-01](RESEARCH_NOTE_X01_POST_GROWTH_PROVISIONING_AND_POLYCENTRIC_COORDINATION.md). |
+| X-01 | Money-free needs-and-capabilities coordination | What evidence and models can inform reliable production and distribution without money, markets, purchasing power, or centralized command? | **Draft findings — preliminary literature synthesis** | Expanded to nine publications, including physical input-output accounting, public-service supply chains, inventory resilience, and commons-scale matching; continue with counterevidence and empirical non-market coordination studies. See [Research Note X-01](RESEARCH_NOTE_X01_POST_GROWTH_PROVISIONING_AND_POLYCENTRIC_COORDINATION.md). |
 | X-02 | Non-coercive essential work | What conditions improve reliable staffing of dangerous, unpleasant, emergency, and specialist work without compulsory labor? | **Draft findings — existing research note; further review required** | Coordinate with R-04 and the unfilled-essential-roles paper; broaden sector coverage, test proposals, and commission independent review. |
 | X-03 | Anti-corruption and anti-capture design | Which safeguards reduce conflicts of interest, gatekeeping, secrecy, monopoly, and unchecked discretion while protecting privacy and due process? | Open — not yet researched in this register | Compare independently evaluated oversight and accountability arrangements across sectors. |
 | X-04 | Infrastructure resilience and lifecycle | Which combinations of maintenance, redundancy, distributed capability, and regional coordination improve resilience at acceptable ecological and social cost? | Open — not yet researched in this register | Identify sector-specific case studies and lifecycle assessments. |
@@ -102,3 +102,14 @@ A limited, assistant-prepared literature synthesis has been saved in [Research N
 ## Status reconciliation — R-04 and X-02 (2026-12-28)
 
 The repository already contains [Unfilled Essential Roles: Evidence, Options, and the Limits of Non-Coercion](UNFILLED_ESSENTIAL_ROLES_RESEARCH_AND_OPTIONS.md), a research-informed design note with cited material from the U.S. EPA, WHO, a systematic review of rural and remote health-worker retention, and OECD long-term-care analysis. The prior "Open — not yet researched" labels understated the existing work. R-04 and X-02 are now classified as **Draft findings**, not completed research. The note itself identifies the hard limit that voluntary systems cannot guarantee every essential role will always be staffed, and it does not claim a validated society-wide solution. Further sector coverage, source checking, and independent review remain necessary.
+
+
+### X-01 expansion — 2026-12-28
+
+Research Note X-01 was expanded from five to nine cited publications. The additional sources address:
+- global physical input-output tables and embodied material dependencies;
+- public-service supply-chain management under disruption;
+- inventory resilience strategies such as stockpiling and multi-sourcing;
+- decomposing commons problems and matching governance scale to each sub-problem.
+
+The note explicitly distinguishes operational insights from market-based supply-chain literature from evidence for the project's money-free institutional direction. No source reviewed establishes a complete money-free society or proves that its complex supply chains can be coordinated at scale. X-01 remains draft findings and open research.
