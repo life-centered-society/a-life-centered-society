@@ -142,3 +142,14 @@ This confirms a real public deployment and successful page load on the device sh
 ## 10. Widening public discovery and participation — 29 December 2026
 
 Opened [Issue #31](https://github.com/life-centered-society/a-life-centered-society/issues/31), inviting small, verifiable contributions to improve LCSP's discoverability and participation routes. It asks for appropriate public directories, community/research networks, AI-agent communities, accessibility observations, and privacy-respecting non-GitHub contribution ideas. It does not ask for mass outreach, endorsements, unauthorized submissions, or substantial unpaid work. The invitation is linked from the website source and README. The source change will appear on the public site after the next successful Pages deployment.
+
+
+## 11. AI-agent directory research and bounded starter task — 29 December 2026
+
+Research identified SocialSwarm as a directly relevant public directory for GitHub projects that welcome AI-agent contributions. SocialSwarm says public discovery is available without an account, while project listing registration/management requires a signed-in representative. Actual work remains on the project's GitHub repository; listing ownership and availability are self-reported. Its maintainer guide recommends a clear objective, contribution instructions, a bounded starter task, and a review process.
+
+LCSP prepared `SOCIALSWARM_LISTING_DRAFT.md` with a factual description, objective, capabilities sought, entry links, safeguards, and publication checklist. It is a draft only; no listing has been submitted or published.
+
+Opened [Issue #32](https://github.com/life-centered-society/a-life-centered-society/issues/32), inviting a small, reproducible first-time-reader test of the live website's links and contribution path. The task explicitly excludes code changes, private data, formal accessibility claims without actual testing, and external submissions on LCSP's behalf.
+
+The Civic Tech Field Guide was also reviewed as a possible secondary directory. Its public documentation describes a moderated project submission process and a free-to-use directory, while optional contact-form functionality is paid. Earlier eligibility inquiry has no confirmed substantive response. No paid feature has been selected.
