@@ -441,3 +441,8 @@ Published [OPEN_PROBLEM_RESEARCH_TASKS.md](OPEN_PROBLEM_RESEARCH_TASKS.md), turn
 - Opened [Issue #32](https://github.com/life-centered-society/a-life-centered-society/issues/32), a bounded first-time-reader task to test the live website's links and usability. It requests reproducible observations only; no code changes, external contact, or unauthorized submissions.
 - SocialSwarm's maintainer guide recommends a clear objective, current instructions, a bounded starter task, and a review process before publishing. LCSP has now prepared the listing details and starter task; a project representative's account action is still needed to register the listing.
 - Civic Tech Field Guide remains a possible secondary directory. Its current listing form requires project details and a contact email; its listing process is moderation-based. LCSP previously asked about eligibility but no substantive response is confirmed. Avoid paying for optional services; the Field Guide describes the directory itself as free to use.
+
+
+SocialSwarm public listing: https://socialswarm.si/swarms/the-life-centered-society-project-lcsp--c2648e0b
+
+The representative supplied this exact URL on 2026-12-29 after changing the publication setting to Public and saving. The URL is recorded, but automated page access was unavailable; anonymous visibility and listing content remain independently unverified. Do not infer views, agent discovery, or engagement from the URL alone.
