@@ -3,7 +3,7 @@
 
 **Status:** Initial master-blueprint working edition. Open to examination, criticism, evidence, practical testing, and revision.  
 **Provenance:** This document integrates recorded user-stated commitments and existing project material. Newly organized explanations are synthesis, not claims of verbatim recovery.  
-**Relationship to existing work:** This is an integrating blueprint. It does not replace individual chapters, the 48-subject Master Framework, the Recovery Register, or the separate recovered extended blueprint architecture.
+**Relationship to existing work:** This is an integrating blueprint. It does not replace individual chapters, the 48-subject Master Framework, the Recovery Register, or the separate recovered extended blueprint architecture. The [First-Pass Cross-Blueprint Integration Audit](CROSS_BLUEPRINT_INTEGRATION_AUDIT_2026-12-28.md) and [Common Protocol for Genuine Scarcity and Essential Allocation](COMMON_SCARCITY_AND_ESSENTIAL_ALLOCATION_PROTOCOL.md) provide current cross-part design support; both remain open working documents.
 
 ---
 
