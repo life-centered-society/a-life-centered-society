@@ -7,6 +7,8 @@
 
 ---
 
+The proposed [Privacy-Preserving Needs Recognition and Essential-Service Access](PRIVACY_PRESERVING_NEEDS_RECOGNITION_AND_SERVICE_ACCESS.md) protocol applies privacy, data minimization, human accountability, and non-digital access to needs coordination.
+
 ## 1. The purpose of knowledge in a life-centered society
 
 Knowledge, education, science, research, and technology should expand the ability of people and communities to understand the world, care for one another, solve genuine problems, make informed choices, create, and participate meaningfully in life.
