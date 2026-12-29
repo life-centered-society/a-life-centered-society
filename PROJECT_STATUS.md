@@ -306,3 +306,6 @@ The Portland-metro source map was strengthened using Multnomah County's Climate 
 - Added LCSP design tests for data confidence, maintenance debt, delivery capacity, consequence-sensitive prioritization, lifecycle funding, public performance evidence, meaningful engagement, and independent correction.
 - Followed the RDPO 2024–2025 food-system report, appendix, and executive-summary links. All currently show Google Drive loading/sign-in pages in the research interface; their contents remain unread. The project manager inquiry already sent remains the appropriate route for an accessible copy.
 - Sent an additional tailored inquiry to the US Water Alliance at its published general-inquiries address, asking for public outcome evidence and an appropriate practitioner-review route. Gmail returned message ID `1a2c2f319292c9ff`; this confirms Gmail send acceptance only, not delivery or response.
+
+
+- Updated [Water Service Continuity Plan](WATER_SERVICE_CONTINUITY_PLAN.md) with a new evidence-informed section on condition-data confidence, maintenance debt, lifecycle affordability, delivery capacity, equitable prioritization, and paired technical/customer-facing performance measures. The addition is grounded in the City's 2025–26 asset report but does not treat Portland estimates as universal values.
