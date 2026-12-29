@@ -47,7 +47,7 @@ These tracks arise from unresolved questions across Master Blueprint Parts I–V
 
 | ID | Cross-domain track | Core research question | Current status | Immediate next action |
 |---|---|---|---|---|
-| X-01 | Money-free needs-and-capabilities coordination | What evidence and models can inform reliable production and distribution without money, markets, purchasing power, or centralized command? | Open — not yet researched in this register | Map coordination models and limitations; explicitly examine complex supply chains, scarcity, privacy, maintenance, and informal privilege. |
+| X-01 | Money-free needs-and-capabilities coordination | What evidence and models can inform reliable production and distribution without money, markets, purchasing power, or centralized command? | **Draft findings — preliminary literature synthesis** | Expand beyond the initial five publications; seek counterevidence and empirical supply-chain/coordination studies. See [Research Note X-01](RESEARCH_NOTE_X01_POST_GROWTH_PROVISIONING_AND_POLYCENTRIC_COORDINATION.md). |
 | X-02 | Non-coercive essential work | What conditions improve reliable staffing of dangerous, unpleasant, emergency, and specialist work without compulsory labor? | Open — not yet researched in this register | Coordinate with R-04 and the unfilled-essential-roles paper; identify evidence gaps and hard limits. |
 | X-03 | Anti-corruption and anti-capture design | Which safeguards reduce conflicts of interest, gatekeeping, secrecy, monopoly, and unchecked discretion while protecting privacy and due process? | Open — not yet researched in this register | Compare independently evaluated oversight and accountability arrangements across sectors. |
 | X-04 | Infrastructure resilience and lifecycle | Which combinations of maintenance, redundancy, distributed capability, and regional coordination improve resilience at acceptable ecological and social cost? | Open — not yet researched in this register | Identify sector-specific case studies and lifecycle assessments. |
@@ -90,3 +90,10 @@ A research conclusion should never be upgraded to project consensus or approval 
 ## Current audit note — 2026-12-28
 
 This register has just been established from the eight tasks in the existing Initial Research Assignments document and unresolved questions across the eight-part Master Blueprint. No completed evidence reviews are claimed in this initial version. Existing project chapters, literature references, and research prompts should be checked individually before any task is marked in progress or complete.
+
+
+## Preliminary evidence entry — X-01 (2026-12-28)
+
+A limited, assistant-prepared literature synthesis has been saved in [Research Note X-01](RESEARCH_NOTE_X01_POST_GROWTH_PROVISIONING_AND_POLYCENTRIC_COORDINATION.md). It reviews five peer-reviewed publications on post-growth welfare, universal basic services, alternative-economics principles, polycentric governance, and grassroots social provisioning.
+
+**Status:** Draft findings only. This is not a systematic review, independent review, empirical test of the project, or evidence that a complete money-free society has been demonstrated. The note records explicit limits and the next research tasks. X-01 remains open.
