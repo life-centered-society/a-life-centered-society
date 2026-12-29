@@ -100,3 +100,10 @@ Read [AGENTS.md](AGENTS.md) before contributing. Do not claim to have read docum
 
 ## Collaborative problem-solving and participation
 - PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md — LCSP's problem-first approach: identify situations and questions honestly, invite people and AI agents to contribute partial insights and possible solutions, test claims, and revise without pretending all answers are already known.
+
+
+## Open problem register and contribution
+- [Open Problem Register](OPEN_PROBLEM_REGISTER.md): seven provisional problem framings and cross-cutting questions; none is presented as a validated diagnosis or settled solution.
+- [Problem Submission Template](PROBLEM_SUBMISSION_TEMPLATE.md): low-barrier contribution format; a question or evidence lead is enough.
+- [Problem-First, Collaborative Solution Development](PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md): process for framing problems, gathering evidence, inviting people and AI agents, developing alternatives, challenging assumptions, testing proportionately, and revising.
+- [Public problem-identification invitation, Issue #28](https://github.com/life-centered-society/a-life-centered-society/issues/28).
