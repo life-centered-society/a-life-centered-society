@@ -50,6 +50,10 @@ This repository is a developing body of work, not a finished ideology or an impl
 - [Portland Water and Resilience Hubs Case Study Audit](LOCAL_CASE_STUDY_AUDIT_PORTLAND_WATER_AND_RESILIENCE_HUBS.md)
 - [Portland Metro Healthcare and Energy Continuity Evidence Note](PORTLAND_METRO_HEALTHCARE_AND_ENERGY_CONTINUITY_EVIDENCE_NOTE_2026-12-29.md)
 
+## Coordination and anti-capture design
+
+- [Polycentric Coordination, Shared Capacity, and Anti-Capture Protocol](POLYCENTRIC_COORDINATION_AND_ANTI_CAPTURE_PROTOCOL.md): proposed framework for subsidiarity, federated coordination, shared resources, anti-capture safeguards, fair scarcity, emergency limits, appeals, and scenario testing.
+
 ## Essential-service continuity and cross-system resilience
 
 - [Service Criticality and Continuity Framework](SERVICE_CRITICALITY_AND_CONTINUITY_FRAMEWORK.md)
