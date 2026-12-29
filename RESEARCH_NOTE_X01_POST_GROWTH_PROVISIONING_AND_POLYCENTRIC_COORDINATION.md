@@ -40,6 +40,30 @@ A 2025 *Ecological Economics* case study reports that grassroots initiatives can
 
 **Implication:** Existing community initiatives may provide useful capabilities and learning sites. The project should identify what they actually provide, who participates, who is excluded, how they are resourced, and whether results transfer to different contexts. Local initiatives should complement, not become a substitute for, unconditional access to essential services.
 
+### 2.6 Physical input-output accounting can map material dependencies beyond direct suppliers
+
+Wieland and colleagues' 2022 *Journal of Industrial Ecology* paper describes global physical input-output tables that map direct and embodied material flows between regions and production processes. Their PIOLab method combines primary and secondary data to assemble mass-balanced accounts; the paper demonstrates the approach for global iron and steel supply chains across multiple regions, processes, flow types, and years. The authors also identify incomplete and mismatched primary data, uncertainty, and substantial labor as limitations.
+
+**Implication:** A needs-led coordination system could use physical input-output and material-flow accounting to reveal upstream dependencies, bottlenecks, embodied resource requirements, and ecological burdens that local inventories miss. Such tables are an information and planning aid, not an allocation rule, and they do not themselves resolve whose needs take priority or how decisions are governed.
+
+### 2.7 Public-service supply chains are a distinct resilience research field
+
+A 2023 systematic literature review of public-service supply chain management describes the complexity of continuous public-service delivery under changing conditions, including crises, pandemics, natural and technological threats, and conflict. It reviews how supply-chain approaches may support service efficiency and quality, while the field's context differs from ordinary commercial supply chains.
+
+**Implication:** The project should study public-service logistics and continuity directly rather than assuming that consumer-market supply-chain models transfer unchanged. The review is relevant to resilience and operations; it does not demonstrate money-free coordination.
+
+### 2.8 Inventory resilience strategies offer operational lessons but have limits
+
+A 2025 review of supply-chain resilience from an inventory-management perspective discusses stockpiling, multiple sourcing, capacity reservation, and flexible supply arrangements as responses to supply- and demand-side disruptions.
+
+**Implication:** Reserve planning should compare stockpiling, diversified sources, spare capacity, repairability, and substitution. Some reviewed strategies are embedded in commercial contracts and price-based systems; their physical resilience insights may be relevant, but their institutional and financial assumptions must not be silently imported into this project's money-free model. Stockpiles also create ecological, storage, spoilage, and gatekeeping risks that must be assessed.
+
+### 2.9 Commons governance requires matching the scale to the specific problem
+
+A 2026 *Kyklos* article argues that Ostrom-inspired commons principles should be used diagnostically rather than copied as a universal template. It proposes decomposing global commons problems into governable sub-problems and matching each to the lowest scale where institutional prerequisites can be met, reserving wider coordination for residual problems that cannot be handled at smaller scales. The article discusses markets, clubs, and polycentric arrangements among possible forms; its argument does not endorse the project's rejection of money or markets.
+
+**Implication:** The project should disaggregate each cross-boundary problem—such as watershed management, seed knowledge, grid reliability, or specialized supply chains—and justify its coordination scale. "Local autonomy" and "global cooperation" are not sufficient descriptions by themselves. Each arrangement needs a clear boundary, affected-party map, authority, information requirements, dispute process, and accountability mechanism.
+
 ## 3. What these sources do not establish
 
 The reviewed publications do not demonstrate:
@@ -49,7 +73,7 @@ The reviewed publications do not demonstrate:
 - elimination of scarcity, conflict, informal privilege, or institutional capture;
 - one governance model that works across all cultures, geographies, and ecological conditions.
 
-The evidence base reviewed here is small and selective. This note does not estimate effect sizes, compare all competing models, or claim systematic coverage of the literature.
+The evidence base reviewed here is still selective and not systematic. Some reviewed work concerns existing public-service or commercial supply chains and is used only for operational lessons, not as support for the project's money-free institutional direction. This note does not estimate effect sizes, compare all competing models, or claim comprehensive coverage of the literature.
 
 ## 4. Design questions that follow
 
@@ -78,6 +102,11 @@ The evidence base reviewed here is small and selective. This note does not estim
 3. “Ten principles for transforming economics in a time of global crises,” *Nature Sustainability* 8 (2025), 837–847. DOI: [10.1038/s41893-025-01562-4](https://doi.org/10.1038/s41893-025-01562-4). Qualitative content analysis of 238 documents across 38 approaches.
 4. David Soto-Oñate, Daniel Petrovics, and Thomas Bauwens, “Post-growth meets polycentric governance: Toward an interdisciplinary research program,” *Ecological Economics* 242 (2026), 108891. DOI: [10.1016/j.ecolecon.2025.108891](https://doi.org/10.1016/j.ecolecon.2025.108891). Conceptual research-program paper; explicitly identifies substantial work still needed.
 5. “Building a local structural basis for economic change? A case study on grassroots initiatives from a ‘social provisioning’ perspective,” *Ecological Economics* 227 (2025), 108429. DOI: [10.1016/j.ecolecon.2024.108429](https://doi.org/10.1016/j.ecolecon.2024.108429). Qualitative case study of grassroots initiatives and local provisioning structures.
+
+6. Hanspeter Wieland, Manfred Lenzen, Arne Geschke, Jacob Fry, Dominik Wiedenhofer, Nina Eisenmenger, Johannes Schenk, and Stefan Giljum, “The PIOLab: Building global physical input–output tables in a virtual laboratory,” *Journal of Industrial Ecology* 26 (2022), 683–703. DOI: [10.1111/jiec.13215](https://doi.org/10.1111/jiec.13215). Develops global physical input-output tables and demonstrates iron/steel material-flow mapping; data reconciliation and coverage limitations are discussed.
+7. Katarzyna Sienkiewicz-Małyjurek and Maciej Szymczak, “Understanding public service supply chain management: A systematic literature review,” *Management Review Quarterly* 74 (2024), 1879–1943. DOI: [10.1007/s11301-023-00350-8](https://doi.org/10.1007/s11301-023-00350-8). Systematic review of public-service supply chain management under uncertainty and disruption.
+8. “Supply chain resilience: A review from the inventory management perspective,” *Fundamental Research* 5, no. 2 (2025), 450–463. DOI: [10.1016/j.fmre.2024.08.002](https://doi.org/10.1016/j.fmre.2024.08.002). Reviews inventory-related resilience strategies including stockpiling, multi-sourcing, capacity reservation, and flexible supply arrangements.
+9. Veeshan Rayamajhee, “Unbundling the Global Commons,” *Kyklos* 79, no. 4 (2026), 1114–1131. DOI: [10.1111/kykl.70075](https://doi.org/10.1111/kykl.70075). Argues for decomposing global commons problems and matching governance scale to each sub-problem; discusses markets, clubs, and polycentric arrangements and is not an endorsement of a money-free system.
 
 ## 7. Status and provenance
 
