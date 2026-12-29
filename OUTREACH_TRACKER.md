@@ -372,3 +372,5 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Purpose: translate the proposed polycentric coordination framework into a function-by-function record of decision, operation, stewardship, funding, evidence, independent check, challenge, remedy, fallback, and review roles.
 - Cross-document distinction: coordination protocol defines scale and mandate; continuity framework defines service capability and resilience; scarcity protocol governs temporary allocation during genuine shortages; scenario suite tests failure conditions. The matrix is a proposed template, not proof of capability or authority.
 - External review or adoption has not been claimed.
+
+- Public independent review issue #27: [Decision-rights and accountability matrix](https://github.com/life-centered-society/a-life-centered-society/issues/27) — opened 2026-12-29. Invites bounded criticism of the proposed matrix; no endorsement, substantial unpaid work, or representation claims requested. No external review or response claimed at creation.
