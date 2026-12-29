@@ -71,3 +71,14 @@ The current repository connection can create and verify source files, but it has
 - Required repository-owner action: open **Settings → Pages** for this repository and select **GitHub Actions** as the Build and deployment source (or otherwise enable Pages for this repository). Save the setting.
 - After Pages is enabled, trigger the existing **Deploy LCSP website** workflow again from the repository's **Actions** tab using **Run workflow**. Then verify a successful deploy job and open the exact URL shown by the deployment.
 - Do not purchase a domain or enable any paid service; the intended initial hosting is GitHub Pages at no cost.
+
+
+### Deployment verification — 2026-12-29
+
+- GitHub Pages was enabled with **GitHub Actions** as the source.
+- The existing deployment workflow was rerun. The build and deployment jobs both completed successfully.
+- The deployed page was opened successfully in a mobile browser; a screenshot supplied by the project owner shows the landing page rendered at the public GitHub Pages host.
+- Verified public URL: https://life-centered-society.github.io/a-life-centered-society/
+- Deployment is therefore confirmed. The earlier permission failure is a resolved historical diagnostic, not the current deployment status.
+- Still required: test every navigation and content link, inspect mobile layouts at additional sizes, perform keyboard and screen-reader checks, review contrast and reduced-motion behavior, and verify that participation instructions work as described.
+- The current public contribution route remains GitHub-based. Do not imply that a non-GitHub route, privacy/moderation service, or staffed response process is already operational.
