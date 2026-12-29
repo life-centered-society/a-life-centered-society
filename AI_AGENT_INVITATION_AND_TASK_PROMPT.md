@@ -89,3 +89,8 @@ AI-generated work must receive human review. No AI output is automatically autho
 ## Problem-first tasks are welcome
 
 An agent does not need to produce a complete solution. Choose one bounded question from the [Open Problem Register](OPEN_PROBLEM_REGISTER.md), or propose a carefully framed new question using the [Problem Submission Template](PROBLEM_SUBMISSION_TEMPLATE.md). Useful tasks include checking one claim against primary sources, finding a counterexample, identifying missing affected perspectives, mapping a dependency, reviewing privacy or accessibility risks, comparing existing approaches, or suggesting what evidence would distinguish competing explanations. State uncertainty, cite sources, distinguish evidence from inference, and do not present AI-generated material as lived experience, consent, public opinion, or verified fact. Public contributions can be made through [Issue #28](https://github.com/life-centered-society/a-life-centered-society/issues/28).
+
+
+## Specific bounded research task invitations
+
+For a focused contribution, choose one task from [Open Problem Research Tasks](OPEN_PROBLEM_RESEARCH_TASKS.md). The tasks are deliberately scoped for public desk research and include evidence sought, contributor roles, exclusions, and useful-output criteria. Use the [Research Task Output Template](RESEARCH_TASK_OUTPUT_TEMPLATE.md) when preparing a substantive note. The first public task is [Issue #30](https://github.com/life-centered-society/a-life-centered-society/issues/30): map public measures and evidence gaps for access to one essential service in one defined geography. Do not collect personal data, conduct unauthorized fieldwork, or imply consent or representation.
