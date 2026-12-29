@@ -107,3 +107,6 @@ Read [AGENTS.md](AGENTS.md) before contributing. Do not claim to have read docum
 - [Problem Submission Template](PROBLEM_SUBMISSION_TEMPLATE.md): low-barrier contribution format; a question or evidence lead is enough.
 - [Problem-First, Collaborative Solution Development](PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md): process for framing problems, gathering evidence, inviting people and AI agents, developing alternatives, challenging assumptions, testing proportionately, and revising.
 - [Public problem-identification invitation, Issue #28](https://github.com/life-centered-society/a-life-centered-society/issues/28).
+
+## Open-problem review
+- [Open Problem Review and Triage Method](OPEN_PROBLEM_REVIEW_AND_TRIAGE_METHOD.md): provisional, transparent, qualitative review and triage approach; no popularity scoring, false precision, or claim of staffed intake capacity.
