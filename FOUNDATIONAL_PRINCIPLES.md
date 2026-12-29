@@ -95,3 +95,9 @@ These commitments are applied together. When they appear to conflict, LCSP must 
 **What remains open:** the methods, institutions, technologies, policies, governance arrangements, local practices, and implementation pathways proposed to uphold these commitments. They must be investigated, challenged, tested safely, adapted to context, and revised when evidence or experience shows they are inadequate. No single template should be imposed on every community.
 
 Cooperation is therefore both the way LCSP works and part of what it seeks to strengthen. The project should help people coordinate without creating a new center of control, and should make room for disagreement as a contribution to learning rather than treating disagreement as disloyalty.
+
+## 18. Learn beyond what we currently know
+
+> **Never confuse defending what you currently know with discovering what you don't yet know.**
+
+Treat knowledge as provisional and learning as lifelong. Do not defend a belief merely because it is familiar, personally held, institutionally approved, or associated with LCSP. Give unfamiliar and opposing ideas a fair examination; ask what evidence, experience, and reasoning support them; distinguish a persuasive explanation from a verified claim; and revise or correct beliefs when the evidence warrants it. Openness to learning does not require accepting every new claim: it requires thoughtful scrutiny, intellectual humility, and a genuine willingness to discover what we do not yet know.
