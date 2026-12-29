@@ -212,3 +212,21 @@ Four further individually addressed inquiries were submitted through Gmail to co
 - People Powered: https://www.peoplepowered.org/connect and https://www.peoplepowered.org/about
 - Doughnut Economics Action Lab: https://doughnuteconomics.org/about-orgs-and-networks
 - The Democracy Collaborative: https://www.democracycollaborative.org/cwb-networks
+
+
+## Portland-region community resilience and food-system outreach — 2026-12-29
+
+Two individually addressed inquiries were submitted through Gmail to publicly listed Portland-area contacts. Gmail returned message IDs, confirming send acceptance only; delivery, reading, response, interest, and participation are not confirmed.
+
+| Organization / contact | Purpose | Gmail message ID | Status |
+|---|---|---|---|
+| Portland Community Organizations Active in Disaster (COAD) — coad@portlandoregon.gov | Ask for an appropriate public route for community-preparedness practitioners to critique the LCSP local evidence dossier | 1a2c1247b88c577a | Sent; delivery/reply unconfirmed |
+| Regional Disaster Preparedness Organization — Carol Chang, carol.chang@portlandoregon.gov | Ask for public food-system assessment source guidance and a route for independent practitioner criticism | 1a2c12481417eb76 | Sent; delivery/reply unconfirmed |
+
+### Public sources establishing recipient fit
+
+- City of Portland, COAD overview and public contact: https://www.portland.gov/pbem/coad/about-coad
+- City of Portland, COAD participation information: https://www.portland.gov/pbem/coad/get-involved-coad
+- RDPO, Regional Food System Assessment (including the 2024–2025 assessment and project manager contact): https://rdpo.net/regional-food-system-assessment
+
+No COAD or RDPO participation, review, partnership, or endorsement is claimed.
