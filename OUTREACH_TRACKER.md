@@ -420,3 +420,10 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Opened [Issue #29](https://github.com/life-centered-society/a-life-centered-society/issues/29), inviting bounded critique of the proposed Open Problem Review and Triage Method.
 - The invitation seeks concrete bias/capture risks, missing factors, counterexamples, and accessibility/privacy/accountability improvements. No endorsement, representation claim, or substantial unpaid work requested.
 - No external review or response is claimed at creation.
+
+
+## Public collaborative research invitation — 2026-12-29
+
+- Published [OPEN_PROBLEM_RESEARCH_TASKS.md](OPEN_PROBLEM_RESEARCH_TASKS.md), with bounded desk-research tasks for OP-01 through OP-07, and [RESEARCH_TASK_OUTPUT_TEMPLATE.md](RESEARCH_TASK_OUTPUT_TEMPLATE.md).
+- Opened [Issue #30](https://github.com/life-centered-society/a-life-centered-society/issues/30), inviting a small first contribution mapping public evidence and measures for access to one essential service in one defined geography.
+- Status: invitation published. No external contribution, response, review, or participation verified at publication. This is a public desk-research invitation, not community consultation or fieldwork.
