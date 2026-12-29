@@ -15,6 +15,12 @@ Its purpose is not to maximize economic growth, profit, institutional power, pro
 
 The project itself is intended to embody the kind of cooperation it explores. **Everyone should have a meaningful way to participate in building a better world through cooperation, collaboration, and coordination.** People, communities, workers, practitioners, researchers, organizations, and AI agents can contribute different kinds of knowledge and effort. Participation should be accessible at different levels, welcome disagreement and independent scrutiny, and never require conformity or surrender of people's agency. Coordination should connect capabilities and shared work without creating a new center of concentrated power.
 
+The project's approved participation commitment is:
+
+> **The future of a life-centered society belongs to everyone whose lives it affects. Its development must therefore be open to everyone. Every person has something potentially valuable to contribute, whether through knowledge, experience, questions, ideas, skills, or simply a willingness to help. No one needs permission to care, to question, or to participate. We build this together, learn together, and improve it together.**
+
+This is a governing commitment for the development of LCSP itself. It requires understandable entry points, meaningful and accessible opportunities, welcome disagreement, transparent consideration of contributions, no privileged ownership, and protection against extraction and concentrated influence. It does not claim that all affected people have already been reached or represented, or that every participation route is fully operational. The [Participation Commitment and Implementation Plan](PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md) sets out the approved standards and staged work.
+
 The project seeks a society in which:
 
 - Everyone's basic needs and the needs of their loved ones are securely met without making survival conditional on money, employment, obedience, competition, or personal favor.
