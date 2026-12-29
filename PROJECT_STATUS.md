@@ -216,3 +216,13 @@ A further four outreach emails were submitted to the Wellbeing Economy Alliance,
 - Updated Research Evidence Register track X-08 to **Draft findings**. This does not mean the evidence review is complete.
 - The review is not a systematic review, independent review, local service assessment, stakeholder consultation, tabletop exercise, or pilot. No LCSP model is claimed to be proven or adopted.
 - Next steps: source-level checking; expert and affected-community review; local service and ecological data; and revision of sector plans where evidence warrants it.
+
+
+## Evidence-to-design audit for four essential services — 2026-12-29
+
+- Added [Evidence-to-Design Audit: What the Four Essential-Service Plans Must Prove](EVIDENCE_TO_DESIGN_AUDIT_FOUR_ESSENTIAL_SERVICES.md).
+- The audit adds research on socio-technical rural water failures, limits of consolidation, resilience countermeasure trade-offs, Oregon's varied water-supply risks, crop-diversification evidence gaps, health-system resilience, and systematic evidence on mini-grid service quality and renewable microgrid reliability.
+- Converted evidence into explicit failure-mode questions and a common audit matrix covering actual service outcomes, equity, workforce, maintenance, common-cause dependencies, ecology, governance, privacy, affordability, evidence quality, and recovery.
+- Added a local evidence dossier requirement and cautious evidence classifications so that one successful case study is not mistaken for universal proof.
+- Updated research track X-08 to reflect the audit while retaining its draft status.
+- This remains preliminary desk research. No independent specialist review, affected-community review, local data collection, tabletop exercise, or pilot is claimed.
