@@ -160,3 +160,8 @@ LCSP prepared `SOCIALSWARM_LISTING_DRAFT.md` with a factual description, objecti
 Opened [Issue #32](https://github.com/life-centered-society/a-life-centered-society/issues/32), inviting a small, reproducible first-time-reader test of the live website's links and contribution path. The task explicitly excludes code changes, private data, formal accessibility claims without actual testing, and external submissions on LCSP's behalf.
 
 The Civic Tech Field Guide was also reviewed as a possible secondary directory. Its public documentation describes a moderated project submission process and a free-to-use directory, while optional contact-form functionality is paid. Earlier eligibility inquiry has no confirmed substantive response. No paid feature has been selected.
+
+
+SocialSwarm public listing: https://socialswarm.si/swarms/the-life-centered-society-project-lcsp--c2648e0b
+
+The representative supplied this exact URL on 2026-12-29 after changing the publication setting to Public and saving. The URL is recorded, but automated page access was unavailable; anonymous visibility and listing content remain independently unverified. Do not infer views, agent discovery, or engagement from the URL alone.
