@@ -62,3 +62,12 @@ The current repository connection can create and verify source files, but it has
 - At the time of this check, the repository's Actions runs endpoint returned zero workflow runs. No deployment has therefore been confirmed, and no live URL is being claimed.
 - The workflow requires a successful run with the repository's actual Actions permissions and Pages enablement. If it does not trigger automatically, a repository administrator must run it manually from the Actions tab or use the repository settings.
 - Verified that the landing page's referenced `CONTRIBUTING.md` file exists. Further deployed-site link, mobile, keyboard, and screen-reader checks remain outstanding.
+
+### Deployment diagnostic — Actions run 52627289567
+
+- The workflow did trigger. Its build job succeeded and uploaded the static-site artifact.
+- The deploy job failed at `actions/configure-pages@v5`: GitHub returned `Resource not accessible by integration` when the workflow attempted to create the Pages site. The linked GitHub integration does not have the required repository administration permission to enable Pages.
+- This is a permissions/configuration boundary, not a site-build failure. No live site was deployed.
+- Required repository-owner action: open **Settings → Pages** for this repository and select **GitHub Actions** as the Build and deployment source (or otherwise enable Pages for this repository). Save the setting.
+- After Pages is enabled, trigger the existing **Deploy LCSP website** workflow again from the repository's **Actions** tab using **Run workflow**. Then verify a successful deploy job and open the exact URL shown by the deployment.
+- Do not purchase a domain or enable any paid service; the intended initial hosting is GitHub Pages at no cost.
