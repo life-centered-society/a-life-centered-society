@@ -27,7 +27,13 @@ LCSP explores a society in which:
 - Technology and AI serve people and the living world, under meaningful human rights, oversight, and accountability.
 - We prevent avoidable harm, repair damage where possible, and leave better conditions for those who come after us.
 
-These are guiding commitments to examine and develop—not claims that every practical question has already been solved.
+These are foundational commitments that guide and constrain the project. They are not a rigid blueprint for every community, and they do not mean that every practical question has already been solved. The methods and proposals used to uphold them remain open to evidence, criticism, safe testing, local adaptation, and revision.
+
+## A cooperative engagement, not a manifesto
+
+LCSP is not asking people to adopt a doctrine or follow one prescribed social model. It invites people and communities to work together: to identify problems, share knowledge, question assumptions, develop and compare possibilities, test them responsibly, and correct course when something causes harm or does not work. No founder, contributor, institution, expert, or AI system has final authority over this shared work.
+
+Its ethical commitments are not optional: preserve and protect life; prevent avoidable harm and suffering; leave it better than you found it; understand humanity as part of and dependent on the living world; prevent the consolidation of power; reject exploitation and coercion; respect dignity, rights, consent, and community agency; and remain truthful, accountable, and open to correction. Where duties or impacts conflict, make the conflict visible and deliberate with those affected rather than concealing trade-offs or imposing an answer. “Harm to none” is a firm ethical direction: prevent avoidable harm, take precaution, reduce unavoidable harm, and repair damage—not a false promise that complex decisions can always be guaranteed to have zero impact.
 
 ## We do not need to have all the answers
 
