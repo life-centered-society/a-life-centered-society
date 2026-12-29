@@ -374,4 +374,10 @@ The inquiry references the Alliance's published Portland One Water account and t
 - External review or adoption has not been claimed.
 
 - Public independent review issue #27: [Decision-rights and accountability matrix](https://github.com/life-centered-society/a-life-centered-society/issues/27) — opened 2026-12-29. Invites bounded criticism of the proposed matrix; no endorsement, substantial unpaid work, or representation claims requested. No external review or response claimed at creation.
-\n\n## Decision-rights tabletop exercise pack — 2026-12-29\n\n- Published [Decision-Rights Tabletop Exercises](DECISION_RIGHTS_TABLETOP_EXERCISES.md), adding four hypothetical stress tests to the matrix work: local exclusion; coercive regional resource allocation and inaccurate inventories; compromised independent review; and emergency authority with incomplete AI recommendations.\n- The pack is linked from the README and project status. It has not yet been run; no exercise participants, findings, external review, or operational validation are claimed.\n- Issue #27 remains the public invitation for bounded review of the matrix and related operationalization.\n
+
+
+## Decision-rights tabletop exercise pack — 2026-12-29
+
+- Published [Decision-Rights Tabletop Exercises](DECISION_RIGHTS_TABLETOP_EXERCISES.md), adding four hypothetical stress tests to the matrix work: local exclusion; coercive regional resource allocation and inaccurate inventories; compromised independent review; and emergency authority with incomplete AI recommendations.
+- The pack is linked from the README and project status. It has not yet been run; no exercise participants, findings, external review, or operational validation are claimed.
+- Issue #27 remains the public invitation for bounded review of the matrix and related operationalization.
