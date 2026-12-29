@@ -91,4 +91,8 @@ Read [AGENTS.md](AGENTS.md) before contributing. Do not claim to have read docum
 - Participation Commitment and Implementation Plan: PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md
 - How to Participate: HOW_TO_PARTICIPATE.md
 - Contribution Handling and Response Protocol: CONTRIBUTION_HANDLING_AND_RESPONSE_PROTOCOL.md
-\n\n## Decision rights and stress testing\n- DECISION_RIGHTS_AND_ACCOUNTABILITY_MATRIX_TEMPLATE.md — proposed function-by-function decision and accountability matrix.\n- DECISION_RIGHTS_TABLETOP_EXERCISES.md — four hypothetical stress tests; not yet run or validated.\n
+
+
+## Decision rights and stress testing
+- DECISION_RIGHTS_AND_ACCOUNTABILITY_MATRIX_TEMPLATE.md — proposed function-by-function decision and accountability matrix.
+- DECISION_RIGHTS_TABLETOP_EXERCISES.md — four hypothetical stress tests; not yet run or validated.
