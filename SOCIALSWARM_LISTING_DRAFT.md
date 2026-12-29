@@ -26,3 +26,10 @@
 - Sign in as the authorized project representative.
 - Register the public repository and publish only after checking every field and link.
 - Reopen the public listing and verify it is visible; record the listing URL and date.
+
+
+## Listing URL
+
+SocialSwarm public listing: https://socialswarm.si/swarms/the-life-centered-society-project-lcsp--c2648e0b
+
+The project representative supplied this public listing URL on 2026-12-29. Automated page access was not available during verification, so anonymous visibility and listing content have not been independently checked.
