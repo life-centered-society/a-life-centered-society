@@ -343,3 +343,10 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Reviewed Oregon's 2025 Health Care Workforce Needs Assessment, Multnomah County's Climate Justice Plan health section, Oregon OEM's January 2024 winter-weather after-action review, Oregon PUC reliability/resilience reporting, and PGE's 2025 Form 10-K / 2026–2028 wildfire mitigation disclosures.
 - Published `PORTLAND_METRO_HEALTHCARE_AND_ENERGY_CONTINUITY_EVIDENCE_NOTE_2026-12-29.md` with source attribution, evidence boundaries, LCSP design implications, and next validation questions.
 - No new organization contact was made as part of this research note; no consultation, independent evaluation, endorsement, or local validation is claimed.
+
+
+## Follow-up public evidence comments — 2026-12-29
+
+- Posted and fetched back a new comment on issue #22 linking the Portland Metro Healthcare and Energy Continuity Evidence Note and inviting bounded specialist corrections or missing sources. Comment ID `8200981328`: https://github.com/life-centered-society/a-life-centered-society/issues/22#issuecomment-8200981328.
+- Posted and fetched back a correction on issue #24 clarifying that the consultant-hosted May 2025 RDPO food-system assessment and executive summary were subsequently located and reviewed; the separate appendix remains unreviewed. Comment ID `8200981962`: https://github.com/life-centered-society/a-life-centered-society/issues/24#issuecomment-8200981962.
+- These are public invitations and a correction to the record, not evidence of external review, response, endorsement, consultation, or partnership.
