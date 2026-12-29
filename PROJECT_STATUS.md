@@ -233,3 +233,15 @@ A further four outreach emails were submitted to the Wellbeing Economy Alliance,
 - Opened [Issue #22](https://github.com/life-centered-society/a-life-centered-society/issues/22), inviting independent specialist and affected-community review of the four-sector evidence synthesis, evidence-to-design audit, and continuity plans.
 - The invitation requests specific source corrections, counterexamples, failure modes, safety and rights concerns, measurable indicators, and better documented cases. It explicitly welcomes disagreement and does not request endorsement.
 - No reviewer, comment, independent validation, or partnership is claimed at the time of opening.
+
+
+## Local evidence and community validation pathway — 2026-12-29
+
+- Added [Local Evidence Dossier Template](LOCAL_EVIDENCE_DOSSIER_TEMPLATE.md), a structured, privacy-respecting template for documenting local service access and outcomes, asset condition, maintenance, workforce, supply dependencies, hazards, ecological limits, rights, governance, privacy, continuity, options, independent review, and stop rules.
+- The template distinguishes observed facts, reports, interpretations, forecasts, and proposals; requires source scope and limitations; and instructs contributors to mark unsupported thresholds as **not yet established** rather than inventing numerical guarantees.
+- Opened [Issue #23](https://github.com/life-centered-society/a-life-centered-society/issues/23), inviting public non-sensitive local evidence, corrections, counterexamples, and suggestions for independently assessing real-world service questions.
+- The invitation includes privacy and infrastructure-security safeguards and makes clear that a submission is not a review, endorsement, pilot, partnership, or proof of feasibility.
+- The dossier file was fetched after creation and its core sections verified. README and project status links are being maintained.
+- No local service assessment, community consultation, tabletop exercise, or pilot is claimed.
+
+**Next priorities:** seek independent local feedback on the dossier's usefulness and burden; identify public regional evidence sources; and invite appropriate community resilience and service practitioners to critique the template without implying their participation.
