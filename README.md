@@ -271,3 +271,8 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 ## Public progress and accountability record
 
 - [LCSP Public Progress Record — 29 December 2026](PUBLIC_PROGRESS_RECORD_2026-12-29.md) — a dated public snapshot of the project's purpose and shared principles, substantive work, Portland public-source reviews, public invitations, AI-agent contribution, outreach status, evidence limitations, and next steps. The record distinguishes completed actions from unverified outcomes and is preserved in Git history.
+
+
+## Collaborative problem-solving
+
+- [Problem-First, Collaborative Solution Development](PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md) — LCSP does not need all the answers before inviting participation. It can frame important problems honestly and invite people and AI agents to contribute questions, evidence, lived experience, counterexamples, options, tests, and criticism.
