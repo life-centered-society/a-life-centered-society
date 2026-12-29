@@ -498,3 +498,11 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - Updated the public README to present the same eight principles in a short, readable form and link to the fuller explanations.
 - The review grouped overlapping themes rather than adding more principles: learning, truthfulness, scrutiny, and correction sit together; dignity, rights, freedom, and consent sit together; and preventing harm and exploitation sit together. Detailed topics such as essentials, seeds, land, anti-corruption, technology, and governance remain explanatory applications rather than competing headline principles.
 - This is an editorial clarification of LCSP's existing commitments, not a claim that the principles have been externally validated or adopted by others. Future reviews should check for duplication, ambiguity, contradictions, and unintended exclusions without casually weakening the core ethical commitments.
+
+
+## Intellectual humility and responsibility to correct mistakes — 2026-12-29
+
+- Expanded the explanation under the existing learning commitment in [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md): willingness to discover that we are wrong is a responsibility to truth and to everyone affected, not a weakness.
+- Made explicit that the standard applies to people, AI agents, and LCSP itself. No contributor or project commitment is exempt from fair scrutiny; when evidence or sound reasoning shows a belief, claim, or proposal is mistaken or incomplete, the problem should be acknowledged, the correction explained, and the work revised.
+- Clarified that inconclusive evidence and genuine value conflicts should be stated honestly rather than presented as settled facts. This extends the existing “Be truthful, learn, and correct course” principle; it does not add another core principle.
+- This is a clarification of LCSP's own intended practice, not a claim of external validation or adoption.
