@@ -129,3 +129,23 @@ A local plan must identify the watershed and service boundaries; current water b
 **Open questions:** How should climate uncertainty be incorporated into source and reserve planning? Which decentralized systems can be safely maintained over time? How can ecological flows, Indigenous rights, and essential human needs be protected together in specific basins? What independent review arrangements work in small or remote communities?
 
 **Foundational test:** Water must remain safe, accessible, ecologically sustainable, and accountable—especially when it is scarce.
+
+
+## 13. Asset-condition confidence, maintenance debt, and delivery capacity
+
+**Evidence-informed addition — 2026-12-29.** Portland's 2025–26 Citywide Assets Report illustrates why a water continuity plan must distinguish measured asset condition from inferred condition and must treat maintenance capacity as a core service dependency. The City reports that approximately 23% of Bureau of Environmental Services assets lack condition information, with age used as an interim proxy for some asset classes; the report explicitly notes that age alone is not a reliable predictor of asset health. The Portland Water Bureau reports that nearly half of the value of assets it classifies as poor or very poor is associated with small service connections assessed using age-based estimates with lower confidence than measured condition. These are local reported estimates, not universal assumptions or an independent engineering audit.
+
+A complete local water plan should therefore add the following records:
+
+- **Condition provenance:** for each critical asset class, distinguish direct inspection, instrument measurement, operational inference, model estimate, age proxy, and unknown condition.
+- **Confidence and coverage:** report the share of assets assessed, assessment date, method, sampling coverage, uncertainty, and which groups or areas remain unassessed.
+- **Risk is not condition alone:** assess failure likelihood, consequence, criticality, redundancy, recovery time, and who bears the consequences. A low-confidence estimate must not be silently treated as a measured fact.
+- **Maintenance debt:** record deferred preventive maintenance, corrective backlog, replacement needs, parts obsolescence, and the service or ecological consequences of deferral.
+- **Lifecycle affordability:** show capital, operations, maintenance, energy, staffing, renewal, and end-of-life costs together. Do not approve new capacity without a credible long-term operating and maintenance pathway.
+- **Delivery capacity:** test whether qualified staff, procurement, suppliers, engineering, construction, permits, and outage windows can deliver the plan. A funding appropriation alone does not establish that delivery capacity exists.
+- **Equitable prioritization:** compare service gaps and consequences across neighborhoods and user groups, not merely complaint counts or asset value. Protect privacy and avoid publishing sensitive infrastructure vulnerabilities.
+- **Public performance:** pair technical indicators (condition confidence, maintenance completion, outage duration, response and restoration) with lived-service indicators (safe access, affordability, quality, unmet need, and unequal burden).
+
+A local plan should explicitly state **unknown** where data are missing and identify a safe path to improve knowledge. It must not imply that every asset can or should be replaced immediately; priorities require transparent risk, ecological, rights, affordability, and lifecycle analysis. Nor may a maintenance backlog be used to justify withdrawing essential access from people who are already underserved.
+
+**Design constraint:** no essential-service commitment is credible unless the people, skills, materials, funding, and maintenance capacity required to sustain it are identified. Where they are not yet available, state the gap, the interim safeguards, and what must be resolved before the commitment is represented as deliverable.
