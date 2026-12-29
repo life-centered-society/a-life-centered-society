@@ -370,3 +370,8 @@ Published [Problem-First, Collaborative Solution Development](PROBLEM_FIRST_COLL
 ## Open problem register and low-barrier problem submission — 2026-12-29
 
 Published [Open Problem Register](OPEN_PROBLEM_REGISTER.md) and [Problem Submission Template](PROBLEM_SUBMISSION_TEMPLATE.md). The initial register contains seven provisional questions: universal access to essentials; accessible and ecologically regenerative food and seed systems; safe and resilient water; healthcare and care continuity; equitable and ecologically responsible energy; coordination without capture; and privacy-preserving needs/work coordination. Each entry separates the question from possible solutions and identifies known starting materials, unknowns, and useful contribution types. These are open framings, not verified diagnoses or validated interventions. Linked the register and template from the README and How to Participate. The public invitation is Issue #28. The project has no staffed field team, dedicated secure intake system, funded compensation pool, or standing moderation/research service; GitHub is not a confidential reporting route.
+
+
+## Open-problem review and triage — 2026-12-29
+
+Published [Open Problem Review and Triage Method](OPEN_PROBLEM_REVIEW_AND_TRIAGE_METHOD.md). It sets out first-stage checks, qualitative considerations for choosing what to examine next, possible triage outcomes, anti-capture and privacy guardrails, AI-agent contribution standards, and a minimum public record. It explicitly rejects treating popularity or repeated AI output as evidence, and does not claim a staffed intake service or binding decision system. The method is provisional and open to critique.
