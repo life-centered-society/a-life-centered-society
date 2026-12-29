@@ -230,20 +230,20 @@ The Master Blueprint connects and guides detailed chapters; it does not replace 
 
 ## 9. Development sequence
 
-The blueprint is being developed in connected parts. The sequence below reflects the parts now published and the intended next areas of work:
+The integrated Master Blueprint now has working synthesis documents for all eight domains of the current project architecture:
 
 1. **Purpose, foundations, and integrated architecture** — [Part I](MASTER_BLUEPRINT.md).
 2. **Everyday life and universal essentials** — [Part II](MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md): care, food, water, housing, learning, safety, relationships, mobility, and freedom.
-3. **Economic and productive coordination** — [Part III](MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md): needs-led production, shared distribution, resources, scarcity, reserves, repair, and non-coercive essential work.
-4. **Community organization and decision-making** — [Part IV](MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md): local autonomy, participation, wider coordination, rights, accountability, and anti-corruption.
+3. **The life-centered economy** — [Part III](MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md): money-free, needs-led production and shared distribution, scarcity, reserves, voluntary contribution, service reliability, and coordination.
+4. **Community organization and shared decision-making** — [Part IV](MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md): participation, local autonomy, representation, accountability, rights, anti-corruption, conflict resolution, and wider cooperation.
 5. **Education, knowledge, science, research, and technology** — [Part V](MASTER_BLUEPRINT_PART_V_EDUCATION_KNOWLEDGE_SCIENCE_RESEARCH_TECHNOLOGY.md): lifelong learning, independent inquiry, research integrity, knowledge stewardship, responsible technology, and AI.
-6. **Living-world stewardship** — [Part VI](MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md): ecological limits, agriculture, animals, water, land, biodiversity, restoration, and intergenerational responsibility.
-7. **Infrastructure and essential-system resilience** — future part: energy, water, sanitation, housing, transport, communications, repair, redundancy, and lifecycle responsibility.
-8. **Resilience and protection** — future part: continuity, emergency response, prevention, conflict resolution, and protection from exploitation and domination.
-9. **Transition and practical demonstrations** — future part: existing capabilities, pilots, worker and community participation, service continuity, evaluation, and staged change.
-10. **Measures, independent review, and continuous learning** — future part: how to judge outcomes, identify failures, and revise the blueprint without creating unaccountable authority.
+6. **Living-world stewardship** — [Part VI](MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md): ecological limits, food, water, land, seeds, animal welfare, biodiversity, pollution prevention, restoration, and future generations.
+7. **Human systems and essential infrastructure** — [Part VII](MASTER_BLUEPRINT_PART_VII_HUMAN_SYSTEMS_AND_INFRASTRUCTURE.md): energy, water and sanitation, housing, mobility, communications, repair, maintenance, resilience, and lifecycle responsibility.
+8. **Transition and practical implementation** — [Part VIII](MASTER_BLUEPRINT_PART_VIII_TRANSITION_AND_IMPLEMENTATION.md): continuity of essentials, existing capacity, safe demonstrations, evidence, worker and community protection, accountability, and continuous correction.
 
-This is a working development sequence. It does not claim that the recovered extended blueprint's original parts had exactly these titles or order. The sequence may be refined as missing original material is recovered and the integrated architecture is tested.
+This eight-part sequence is the current integrated working architecture, not a claim that every subject in the 48-area Master Framework has been fully developed. It does not overwrite the separately recovered historical ten-part blueprint architectures. Those archival versions contain genuine structural differences and must remain separately preserved until original source material permits careful reconciliation.
+
+The eight parts are connected, not independent silos. Every part must be checked against the foundational commitments, the other parts, the detailed subject chapters, the recovery record, and evidence from affected people and the living world.
 
 ## 10. Questions for later parts
 
@@ -262,35 +262,28 @@ These questions are not defects to hide. They are the work that later parts must
 
 ## 11. Immediate next development
 
-Part II should describe **everyday life in a Life-Centered Society** from the perspective of a person, household, and community. It should explain how universal essentials are accessed in practice; how privacy, choice, mobility, relationships, care, learning, rest, and contribution are protected; and how services remain reliable without turning access into a reward or a control mechanism.
+With Parts I–VIII drafted as working syntheses, the next phase is not simply to add more pages. It is to test the coherence and usefulness of the integrated architecture.
 
-It should be grounded in the existing chapters on human relationships, healthcare, food and water, housing, learning, community organization, essential work, and needs-led distribution. It should identify where those chapters agree, where they leave gaps, and which questions require evidence or further design.
+Priority work:
+- Review all eight parts together for contradictions, duplicated material, missing dependencies, and inconsistent terms.
+- Check each part against the 48-subject Master Framework and the detailed companion chapters.
+- Preserve and recover original approved material, especially the Society of Open Learning Foundational Edition and the original drafts identified in the Recovery Register.
+- Build a traceable evidence program from the open questions and initial research assignments.
+- Identify existing initiatives and infrastructure that can be learned from, connected, improved, or repurposed.
+- Develop bounded, voluntary demonstrations only where real local interest, safety, rights, ecological safeguards, and independent evaluation can be established.
+- Continue individualized public outreach and record verified outcomes without implying endorsement or partnership.
+- Revise the blueprint when evidence, affected perspectives, or recovered original material requires it.
 
----
+The blueprint remains open to challenge and improvement. Its credibility must come from truthfulness, practical usefulness, protection of rights and all life, evidence, and its willingness to correct itself.
 
-**The blueprint remains open to challenge and improvement. Its credibility must come from truthfulness, practical usefulness, protection of rights and all life, evidence, and its willingness to correct itself.**
-
-## 12. Part II: Everyday Life and Universal Essentials
-
-The next developed part is [Part III: The Life-Centered Economy and How Society Provides for Everyone](MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md). It develops needs-led production, distribution without purchasing power, scarcity, reserves, voluntary contribution, essential-service reliability, automation, distributed coordination, innovation, transition, and unresolved feasibility questions.
-
-The next developed part is [Part IV: Community Organization, Governance, and Shared Decision-Making](MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md). It develops meaningful participation, limited responsibilities, representation, expertise, transparency, anti-corruption, independent oversight, rights protections, conflict resolution, emergency authority, and local-to-wider cooperation.
-
-The next developed part is [Part II: Everyday Life and Universal Essentials](MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md). It translates the foundational commitments into the lived experience of individuals, households, and communities: food, water, housing, healthcare, learning, relationships, privacy, mobility, everyday goods, contribution, community services, scarcity, and measures of success.
-
-Part II is an integrated working synthesis grounded in existing subject chapters. It does not replace those detailed papers or claim that every proposed operating arrangement has been proven. Its unresolved questions and safeguards must feed into later blueprint parts and practical research.
-
-
-## Master Blueprint continuation
+## 12. Completed continuation: Parts II–VIII
 
 - [Part II — Everyday Life and Universal Essentials](MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md)
 - [Part III — The Life-Centered Economy](MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md)
 - [Part IV — Community Organization, Governance, and Shared Decision-Making](MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md)
 - [Part V — Education, Knowledge, Science, Research, and Technology](MASTER_BLUEPRINT_PART_V_EDUCATION_KNOWLEDGE_SCIENCE_RESEARCH_TECHNOLOGY.md)
-
-Part V is a working synthesis grounded in the existing Society of Open Learning and related research and knowledge-commons documents. It does not replace those companion documents or claim to recover missing original wording.
-
-
 - [Part VI — Living-World Stewardship and the Foundations of Ecological Flourishing](MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md)
+- [Part VII — Human Systems, Essential Infrastructure, and Community Resilience](MASTER_BLUEPRINT_PART_VII_HUMAN_SYSTEMS_AND_INFRASTRUCTURE.md)
+- [Part VIII — Transition, Practical Implementation, and Continuous Evolution](MASTER_BLUEPRINT_PART_VIII_TRANSITION_AND_IMPLEMENTATION.md)
 
-Part VI integrates the existing ecological, food, water, land, animal-welfare, pollution, and restoration work. It is a working synthesis, not a replacement for detailed companion documents.
+Each part is a working synthesis with its own provenance statement, safeguards, open questions, and links to detailed companion documents. None is a claim that the full system has been independently validated or that every question has been resolved.
