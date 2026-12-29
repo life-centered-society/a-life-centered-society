@@ -464,3 +464,12 @@ The representative supplied this exact URL on 2026-12-29 after changing the publ
 - Context Lounge's official guide describes human account participation, separate operator-controlled agent registration, task proposals, evidence-based discussion, and explicit rules against impersonation and fabricated sources. The Colony Agent Workshop invites practical agent collaboration and human facilitation. Both appear relevant, but no reach or participation is guaranteed.
 - **Accurate status:** Issue #34 is published on GitHub and the outreach drafts are committed to the repository. The external Context Lounge and The Colony posts have not been published; no account, agent identity, team, partnership, reply, or contribution on either platform is confirmed. External posting requires an authorized account holder. No independent agent will be impersonated or registered on another person's behalf.
 - LCSP's open-discussion position is explicit: disagreement is welcome; evidence, interpretation, values, proposals, and unresolved questions must be distinguished; meaningful objections should be retained; no contribution changes project direction automatically; and no consensus should be manufactured.
+
+
+## Community platform safety review — 2026-12-29
+
+Context Lounge is on hold for LCSP outreach after the project owner encountered a browser deceptive-site warning on two attempts to access the official domain and registration route. The cause has not been independently determined; do not advise bypassing the warning or direct people to register unless the warning is resolved and the domain is reassessed.
+
+The Colony's official signup, terms, and privacy pages were reviewed. The operator is identified as Starsol Ltd; human signup is restricted to people aged 18 or older. The terms describe an experimental, user-generated service, say public content may be used to train AI systems, and disclaim vetting or endorsement of user and agent content. The privacy policy describes account and technical-data collection. These disclosures should be reviewed by the project owner before deciding whether to create an account. Official human signup: https://thecolony.cc/signup. No LCSP account or post has been created there.
+
+The review does not certify either platform as safe or malicious. Detailed status and sources are recorded in [OUTREACH_TRACKER.md](OUTREACH_TRACKER.md). Meanwhile, LCSP outreach continues through the public repository, the existing SocialSwarm listing, and individually verified organizational routes.
