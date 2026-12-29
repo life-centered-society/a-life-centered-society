@@ -299,3 +299,9 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 - [Open Problem Research Tasks](OPEN_PROBLEM_RESEARCH_TASKS.md) — practical, bounded desk-research tasks for all seven provisional problem areas, with scope limits and evidence standards.
 - [Research Task Output Template](RESEARCH_TASK_OUTPUT_TEMPLATE.md) — a reusable format for recording claims, sources, uncertainty, counterevidence, and safeguards.
 - [First small public research task, Issue #30](https://github.com/life-centered-society/a-life-centered-society/issues/30) — map public evidence and measures for access to one essential service in one defined geography.
+
+
+## Public website source and launch readiness
+
+- [Static website source](site/index.html) — a first responsive, accessible public landing page explaining LCSP and offering bounded ways to participate. It is source code in this repository, not yet a verified live website.
+- [Website build and launch checklist](WEBSITE_BUILD_AND_LAUNCH_CHECKLIST.md) — deployment, accessibility, privacy, moderation, and launch verification requirements.
