@@ -139,3 +139,11 @@ This is a recovery-status update, not a claim that all original chats or source 
 - This is a design proposal, not a final privacy policy or legal compliance certification. Service-specific privacy/security review and affected-person participation remain required.
 
 **Next priority:** create sector-specific continuity templates, beginning with water, food, healthcare, and energy, and test their interaction with the scarcity protocol and scenario suite.
+
+
+## Reusable essential-service continuity template — 2026-12-28
+
+- Added [Essential-Service Continuity Plan Template](ESSENTIAL_SERVICE_CONTINUITY_PLAN_TEMPLATE.md).
+- Provides a common structure for service definition, criticality, measurable service requirements, access, capacity/dependencies, non-coercive staffing, fallback arrangements, scarcity, accountability, privacy, ecological lifecycle, testing, stop rules, and review.
+- Includes sector supplements for water/sanitation, food/seeds, healthcare/care, energy, shelter/housing, communications/transport, and education/knowledge.
+- This is a blank planning tool, not a completed service plan or source of authority. Each completed plan requires sector expertise, affected participation, evidence, and independent review.
