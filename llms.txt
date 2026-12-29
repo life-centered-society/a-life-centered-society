@@ -48,6 +48,7 @@ This repository is a developing body of work, not a finished ideology or an impl
 - [Local Evidence Validation Protocol](LOCAL_EVIDENCE_VALIDATION_PROTOCOL.md)
 - [Evidence-to-Design Audit: Four Essential Services](EVIDENCE_TO_DESIGN_AUDIT_FOUR_ESSENTIAL_SERVICES.md)
 - [Portland Water and Resilience Hubs Case Study Audit](LOCAL_CASE_STUDY_AUDIT_PORTLAND_WATER_AND_RESILIENCE_HUBS.md)
+- [Portland Metro Healthcare and Energy Continuity Evidence Note](PORTLAND_METRO_HEALTHCARE_AND_ENERGY_CONTINUITY_EVIDENCE_NOTE_2026-12-29.md)
 
 ## Essential-service continuity and cross-system resilience
 
