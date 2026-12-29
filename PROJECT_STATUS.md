@@ -293,3 +293,7 @@ The Portland-metro source map was strengthened using Multnomah County's Climate 
 - The protocol explicitly prevents treating invitations as consultation, meetings as consent, simulations as operational proof, or missing data as evidence that no problem exists. It sets safeguards for compensation, accessibility, privacy, community authority, independent challenge, and stop rules.
 - The protocol is a proposed research method only. LCSP has no staffed field team, funded compensation pool, secure research intake system, institutional ethics review arrangement, or authority to conduct local service assessments.
 - Updated the README to link the protocol. The new file was created in the public repository; follow-up fetch verification is being performed.
+
+
+- Added and fetched back a [Local Evidence Validation Protocol](LOCAL_EVIDENCE_VALIDATION_PROTOCOL.md), including readiness gates and explicit capacity limitations. Linked it from the README.
+- Posted follow-up comments on public review issues [#22](https://github.com/life-centered-society/a-life-centered-society/issues/22), [#23](https://github.com/life-centered-society/a-life-centered-society/issues/23), and [#24](https://github.com/life-centered-society/a-life-centered-society/issues/24), linking the new protocol and inviting bounded, specific critique. The comments are project invitations, not evidence of response or participation.
