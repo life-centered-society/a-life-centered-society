@@ -34,7 +34,7 @@ A learning commitment runs through all eight:
 
 > **Never confuse defending what you currently know with discovering what you don't yet know.**
 
-Openness means examining unfamiliar and opposing ideas fairly, seeking evidence and experience, and revising beliefs when warranted—not accepting every new claim automatically. The principles guide the work; proposals, methods, institutions, technologies, and local applications remain open to scrutiny, testing, and revision.
+Openness means examining unfamiliar and opposing ideas fairly, seeking evidence and experience, and revising beliefs when warranted—not accepting every new claim automatically. The principles guide the work; proposals, methods, institutions, technologies, and local applications remain open to scrutiny, testing, and revision. Being willing to discover that we are wrong is a responsibility to truth and to everyone affected. This applies equally to people, AI agents, and LCSP itself: when evidence or sound reasoning shows that a belief or proposal is mistaken or incomplete, acknowledge it, explain the correction, and revise the work.
 
 ## Participation commitment
 
