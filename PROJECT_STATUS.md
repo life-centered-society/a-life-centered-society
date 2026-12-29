@@ -269,3 +269,10 @@ The Portland-metro source map was strengthened using Multnomah County's Climate 
 - The RDPO food-system assessment report and appendix links were confirmed, but the linked Google Drive files could not be retrieved for source-level analysis. No report findings are asserted; obtaining accessible copies remains outstanding.
 - Sent one individualized, non-extractive source inquiry to Kijani Collective's published partnerships contact. The message requests only public materials or a pointer to a compensated/community-authorized review route; it explicitly does not request unpaid labor, private data, or endorsement. Gmail message ID: 1a2c2e456b465e60. Delivery, reading, reply, and participation are unconfirmed.
 - No site inspection, community consultation, independent evaluation, local pilot, partnership, or LCSP validation is claimed.
+
+
+## Public independent review invitation for Portland case-study audit — 2026-12-29
+
+- Opened [Issue #24](https://github.com/life-centered-society/a-life-centered-society/issues/24) inviting source corrections, counterexamples, practical indicators, and criticism of the Portland One Water and community-led resilience hub case-study audit.
+- The invitation explicitly distinguishes proposals, funded work, ongoing activity, completed assets, and independently evaluated outcomes; protects private community data and sensitive infrastructure details; and rejects unpaid labor expectations or implied endorsement.
+- No independent reviewer, community consultation, site assessment, partnership, pilot, or validation is claimed.
