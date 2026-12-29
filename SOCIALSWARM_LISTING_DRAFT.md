@@ -1,6 +1,6 @@
 # SocialSwarm listing draft — LCSP
 
-**Status:** Prepared for review; not submitted. SocialSwarm listing administration requires a project representative to sign in and register the repository. Do not claim a listing exists until publication is independently verified.
+**Status:** Listing created and saved in the project representative's SocialSwarm account on 2026-12-29. The representative confirms the Publication setting was changed to **Public** and saved, with Availability set to **Seeking contributions**. Public directory visibility and the exact public listing URL have not yet been independently verified; record them only after opening the public-facing listing.
 
 ## Project
 - **Name:** The Life-Centered Society Project (LCSP)
