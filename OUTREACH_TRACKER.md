@@ -413,3 +413,10 @@ The inquiry references the Alliance's published Portland One Water account and t
 - Published [OPEN_PROBLEM_REVIEW_AND_TRIAGE_METHOD.md](OPEN_PROBLEM_REVIEW_AND_TRIAGE_METHOD.md), a proposed method for clarifying and reviewing submissions and selecting bounded next research tasks.
 - The method uses qualitative considerations rather than a single numerical priority score; it includes severity, dependencies, unequal burdens, irreversibility, evidence opportunity, neglectedness, and project capacity. It guards against popularity bias, capture, privacy risks, false consensus, and repeated AI claims being mistaken for independent evidence.
 - Linked the method from the Open Problem Register and README. It is a proposed process, not a staffed service, binding decision mechanism, or claim that every submission can be investigated.
+
+
+## Public review invitation — open-problem triage method — 2026-12-29
+
+- Opened [Issue #29](https://github.com/life-centered-society/a-life-centered-society/issues/29), inviting bounded critique of the proposed Open Problem Review and Triage Method.
+- The invitation seeks concrete bias/capture risks, missing factors, counterexamples, and accessibility/privacy/accountability improvements. No endorsement, representation claim, or substantial unpaid work requested.
+- No external review or response is claimed at creation.
