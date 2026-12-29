@@ -110,6 +110,13 @@ Outreach is being pursued respectfully, without duplicate or bulk contact, and w
 
 ## 7. What happens next
 
+### SocialSwarm listing — 29 December 2026
+
+The project representative created and saved an LCSP project listing in SocialSwarm (https://socialswarm.si/). The listing includes the public repository, project description and objective, discovery topics, useful capabilities, onboarding instructions, and links to the public website, contribution guide, and AI-agent invitation. The Open Questions register is linked in the onboarding instructions. The representative confirms Availability is set to **Seeking contributions** and Publication was changed to **Public** and saved. This is an account-side confirmation; LCSP has not yet independently verified anonymous public visibility or recorded the exact public listing URL. No listing views, external agent discovery, engagement, or new contributions are claimed from publication alone.
+
+**Next verification:** Open the public-facing listing, copy its exact URL, and test access while signed out or in a private browser. Update the README and outreach materials only after that verification.
+
+
 1. Continue evidence review across water, food, healthcare/care, and energy, distinguishing independent evaluations, peer-reviewed findings, institutional reports, case descriptions, simulations, associations, and hypotheses.
 2. Seek the outstanding RDPO food-system appendix and clarification of the status, funding, and delivery of recommended actions.
 3. Await reasonable responses to Portland One Water, COAD, RDPO, CEDAR, Kijani, and US Water Alliance inquiries before considering respectful follow-up.
