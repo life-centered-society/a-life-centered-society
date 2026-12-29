@@ -71,3 +71,13 @@ Progress means greater clarity, stronger evidence, broader participation, better
 - The [Open Questions](OPEN_QUESTIONS.md) register was revised to align its economic questions with the recorded money-free, non-profit-driven, needs-led direction. It now asks how that direction can be made reliable and fair rather than presenting markets, money, or profit as unresolved project options. Practical mechanisms remain open to evidence and revision.
 - Created [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md), verified its published content, and mapped all eight existing initial research assignments plus seven cross-domain research tracks. All are explicitly marked open; no completed evidence review is claimed by this new register.
 - Gmail inbox review found three automated out-of-office notices in the UN Biodiversity Lab outreach thread (Anne Virnig, Violeta Muñoz-Fuentes, and Scott Atkinson). They are acknowledgments only; no substantive response has been received. The Partnership on AI generic contact address remains confirmed undeliverable, and no reply from the separately contacted published guidance contact was found in this inbox review.
+
+
+## Cross-blueprint integration and evidence update — 2026-12-28
+
+- Added and verified [First-Pass Cross-Blueprint Integration Audit](CROSS_BLUEPRINT_INTEGRATION_AUDIT_2026-12-28.md). It examines the interfaces among Parts I–VIII and identifies common design questions around scarcity, voluntary staffing, distributed coordination, privacy, affected participation, lifecycle responsibility, and transition continuity. It is an architecture-level first pass, not a line-by-line audit or validation.
+- Added and verified [Research Note X-01](RESEARCH_NOTE_X01_POST_GROWTH_PROVISIONING_AND_POLYCENTRIC_COORDINATION.md), a preliminary synthesis of five peer-reviewed publications. X-01 is now marked **Draft findings** in the Research and Evidence Register; the research remains open and requires broader literature coverage, counterevidence, and independent review.
+- Linked both documents from the README.
+- No foundational commitment was changed. No empirical feasibility, independent endorsement, field testing, or implementation readiness is claimed.
+
+**Next priorities:** develop a common rights-respecting scarcity protocol; build worked cross-part scenarios; deepen X-01 with logistics and complex supply-chain evidence; continue R-04 on voluntary staffing and service continuity; and conduct a section-by-section audit of companion chapters.
