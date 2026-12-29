@@ -12,6 +12,8 @@ This is a developing framework—not a finished ideology or an implementation-re
 
 ## Additional recovery material
 
+SocialSwarm public listing: https://socialswarm.si/swarms/the-life-centered-society-project-lcsp--c2648e0b
+
 - [Recovered Decisions: Life, Economy, Ecology, and Cooperation](RECOVERED_DECISIONS_LIFE_ECONOMY_ECOLOGY_GOVERNANCE.md)
 - [Original Conversation Recovery Audit](ORIGINAL_CONVERSATION_RECOVERY_AUDIT.md) — recovered commitments, current coverage, known gaps, and a transparent protocol for preserving original decisions.
 
