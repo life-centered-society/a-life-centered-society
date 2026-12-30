@@ -5,6 +5,8 @@
 
 ## First stop: the project dashboard
 
+**Current operational snapshot:** [CURRENT_PROJECT_CHECKPOINT.md](CURRENT_PROJECT_CHECKPOINT.md) — current work pointers, known limits, and recovery steps. Read it after the dashboard and verify dated claims against source records.
+
 For the quickest current overview, start with the [LCSP Project Dashboard](PROJECT_DASHBOARD.md). It summarizes the purpose, research areas, participation paths, current work, verified accomplishments, limitations and continuity route. It is a manually maintained snapshot; verify linked source records before acting.
 
 ## 1. What LCSP is
