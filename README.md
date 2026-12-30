@@ -12,6 +12,9 @@ Humanity is part of the living world, not separate from it. LCSP therefore studi
 
 ## Start here
 
+**[Open the LCSP Project Dashboard](PROJECT_DASHBOARD.md)** — the simplest overview of our purpose, current work, verified progress, open tasks, and ways to participate. It is a manually maintained snapshot; follow linked records for authoritative status.
+
+
 Choose the path that fits what you want to do. You do not need to read the whole repository.
 
 - **New to LCSP?** Read the [One-Page Introduction](ONE_PAGE_INTRODUCTION.md), then this [Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md).
