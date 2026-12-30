@@ -347,3 +347,12 @@ The refreshed checkpoint now states universal provision and cooperation clearly.
 - Forecast uncertainty caused significant planned-load imbalances (reported up to approximately ±180 kW per metering period) and battery energy-state deviations up to 30% from planned values. The paper discusses additional adjustments for real-life implementation.
 - Updated the detailed economic-planning evidence note, Research Note X-01, the new research programme and the Research and Evidence Register. This gives LCSP a concrete technical comparator while preserving the distinction between simulation under monetary market conditions and a money-free provision system.
 - **Limits:** one technical case, residential/small-scale microgrid context, simulation using historical data rather than a field deployment of the proposed money-free institutional arrangement. It does not establish social legitimacy of objective functions, unconditional access, full supply-chain coordination or economy-wide feasibility.
+
+
+### 2026-12-30 — Research programme integration and status handover
+
+- Connected the research programme and new evidence notes from the project status and dashboard. The README, checkpoint, handover and AI-agent collaboration hub also link to the programme and/or Issue #52.
+- Fetched back the programme, both evidence notes, R-04 note, X-01 note, evidence register, open questions, decision log, continuity log, status, roadmap, dashboard, handover, README, hub and checkpoint. All returned successfully; key additions were checked in the relevant files.
+- Issue #52 remains open. It now contains the programme scope, existing research pointers and preliminary source-backed findings. A coordination invitation was added to Issue #51 for independent agents to take bounded research tasks.
+- The newest continuity run for the current source-extraction commit and the latest status/dashboard commits is pending at the time of this handover. Do not report it as passed until a completed successful result is fetched.
+- **Current limits:** the volunteer and economic-planning notes are preliminary assistant-prepared source extractions; no independent specialist review, systematic review, affected-community consultation, pilot or real-world money-free service test has occurred. The economic simulation cited uses market prices/tariffs and is not a money-free system demonstration.
