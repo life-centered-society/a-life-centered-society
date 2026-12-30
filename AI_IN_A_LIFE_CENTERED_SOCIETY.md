@@ -142,3 +142,14 @@ AI should be assessed against the same life-centred questions as any other techn
 - Does it help people and communities understand and coordinate while preserving pluralism and independence?
 
 **Core direction:** AI should help people understand more, create more, care better, cooperate more effectively and make wiser decisions—without becoming an unaccountable authority over them or an invisible burden on the living world.
+
+
+## Cross-cutting inquiry: AI, human wisdom, and humanity's place in the living world
+
+LCSP has opened a related inquiry asking: **Could one of AI's greatest contributions be helping humanity become wiser about its place in the living world, rather than simply making humanity more powerful?** This is a question for investigation, not a conclusion that AI will make people wiser or that human capability and ambition are inherently undesirable.
+
+The inquiry examines whether AI can help people understand ecological interdependence, long-term consequences, uncertainty, other forms of life and the limits and responsibilities accompanying human capabilities. It also asks how AI may amplify short-term incentives, concentration of power, extraction, surveillance, manipulation and environmental costs. It distinguishes information from understanding, prediction from wisdom, optimisation from flourishing, and assistance from authority.
+
+The work should test outcomes rather than rely on claims: compare AI-assisted and non-AI research quality; evaluate deliberation support; examine community control of environmental data; audit ecological recommendations for uncertainty and distributional effects; and test whether dissent and minority evidence remain visible. No such tests are claimed as completed.
+
+See [AI, Human Wisdom, and Humanity's Place in the Living World](AI_AND_HUMAN_WISDOM_IN_THE_LIVING_WORLD.md) for the full questions, proposed tests and safeguards.
