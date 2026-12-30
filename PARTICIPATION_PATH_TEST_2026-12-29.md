@@ -71,3 +71,22 @@ This was not a live usability study. No human participant was recruited or obser
 **Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?**
 
 This walkthrough improves our understanding of participation friction. It has not yet demonstrated that LCSP is helping life flourish in the world.
+
+
+## Addendum — public landing-page source and link pre-check (2026-12-29)
+
+A source-level pre-check was performed against the current site files and public website deployment workflow.
+
+**Verified from repository source:**
+- All six in-page section targets used by navigation and the skip link are present: main, top, about, principles, participate, and work.
+- Eleven linked repository Markdown documents were fetched successfully.
+- Seven linked public issue destinations (#28, #29, #30, #31, #33, #34, and #36) were fetched successfully.
+- The stylesheet contains a mobile breakpoint, focus styling, a reduced-motion media query, and skip-link styling. These are code-presence checks, not proof of correct behavior, sufficient contrast, or conformance.
+- GitHub Actions workflow run #9 completed successfully. Both the build job and GitHub Pages deploy job reported success.
+
+**Not verified:**
+- A direct anonymous browser load of the live page could not be completed with the available browser access in this session. The browser tool could not access the page URL; that does not prove the site is down.
+- The external SocialSwarm destination was not verified.
+- No live click-through, keyboard-only, screen-reader, contrast, mobile rendering, or end-to-end contribution-form test was completed.
+
+**Interpretation:** The deployment pipeline and source-level internal destinations have passed useful checks. This is not a substitute for the independent live-site task in [Issue #32](https://github.com/life-centered-society/a-life-centered-society/issues/32), which remains open for a first-time visitor or independently operating agent to test the live page and report its actual experience.
