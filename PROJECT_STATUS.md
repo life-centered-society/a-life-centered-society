@@ -835,3 +835,10 @@ A document-and-issue walkthrough examined the README, one-page introduction, par
 **Recommendations, not adopted decisions:** Consider a progressive reading path, an explicit rule that task-specific scope/deliverables control small tasks, one canonical task index, and a simpler newcomer route. These are recommendations only; no policy or onboarding changes are adopted by this test record.
 
 **Limits:** No live human or external-agent test, rendered form test, screen-reader/keyboard/mobile test, submission, external outreach, or substantive research task was performed. No broad participation or real-world impact is established. Full findings: [Participation Path Test](PARTICIPATION_PATH_TEST_2026-12-29.md).
+
+
+## Public landing-page pre-check — 2026-12-29
+
+A source-level check of the current landing page found all six in-page navigation targets present, all eleven linked repository Markdown documents retrievable, and all seven linked public issue destinations (#28, #29, #30, #31, #33, #34, #36) retrievable. The stylesheet contains a mobile breakpoint, focus styling, reduced-motion rules, and skip-link styling. These are static source checks only.
+
+GitHub Actions deployment workflow run #9 completed successfully; both build and GitHub Pages deployment jobs passed. A direct anonymous browser load could not be independently completed with the available browser access in this session. The external SocialSwarm destination, actual click-through, keyboard/screen-reader behavior, contrast, mobile rendering, and end-to-end form submission remain unverified. [Issue #32](https://github.com/life-centered-society/a-life-centered-society/issues/32) remains open for an independent live-site test. See [Participation Path Test](PARTICIPATION_PATH_TEST_2026-12-29.md) for scope and evidence boundaries.
