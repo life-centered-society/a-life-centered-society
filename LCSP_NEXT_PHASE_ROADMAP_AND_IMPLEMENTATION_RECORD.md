@@ -302,3 +302,14 @@ All six in-page fragment targets were present; eleven repository document links 
 **Next tests:** (1) have a fresh agent with no access to this conversation follow the handover and report what it understands; (2) test whether it can identify the current task and distinguish decisions from suggestions; (3) have it leave a correctly structured handover; (4) ask a novice human to find the same route; (5) review whether duplicate updates in the file and issue thread are useful or unnecessarily burdensome. Record failures and simplify the process where needed.
 
 **Limits:** Manual updates only; no background agent, automatic synchronization, guaranteed response, or secure private coordination. GitHub comment access requires sign-in.
+
+
+## Project dashboard — initial implementation (2026-12-29)
+
+**Implemented:** Created [PROJECT_DASHBOARD.md](PROJECT_DASHBOARD.md) as the main quick-reference page. Linked it from README, the project handover, `llms.txt`, and the website source. It presents purpose, work areas, current task shortlist, participation levels, verified work, non-claims, and continuity instructions.
+
+**Next evaluation:** Have a first-time human and an unfamiliar AI agent use the dashboard without coaching. Record whether they can explain LCSP accurately, locate a bounded task, understand channel limits, distinguish decisions from proposals, and leave a usable contribution/handover. Simplify based on observed friction.
+
+**Maintenance rule:** Refresh the dashboard after substantive status changes and during every substantial session handover. Keep it a short index/snapshot; source documents, issue records, evidence files and decision log remain authoritative. Do not claim automatic updating.
+
+**Deployment limit:** Website source now links to the dashboard, but live deployment of that source change has not been checked in this session.
