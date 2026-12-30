@@ -8,6 +8,14 @@ For a concise document map, consult `llms.txt`. For the human-oriented reading p
 
 When reporting repository work, identify the exact files and sources actually accessed. Never claim that all project material or prior conversations have been reviewed unless that is demonstrably true.
 
+## Purpose-first contribution
+
+Read [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md) as the project's integrated orientation. Contributions should help LCSP understand life and the living Earth, question assumptions, examine evidence and alternatives, and explore practical ways to support the flourishing of people and the wider living world.
+
+Do not treat the existing framework as settled doctrine. Challenge its premises and proposals when warranted, including the project's framing of progress, economy, governance, ecology, technology and AI. A useful contribution may be a carefully bounded question, a counterexample, a correction, a null result, or an argument that a proposed intervention should not proceed.
+
+For substantial work, state the question, scope, assumptions, evidence, counterevidence, affected interests, uncertainty, alternatives, risks and next test. Do not turn the user's personal circumstances or private motivations into public project content.
+
 ## Before contributing
 1. Read `README.md`, `FOUNDATIONAL_PRINCIPLES.md`, `MASTER_FRAMEWORK.md`, `PROJECT_STATUS.md`, and `OPEN_QUESTIONS.md`.
 2. Read the relevant existing chapter or discussion before proposing changes.
@@ -29,7 +37,7 @@ First identify existing work, institutions, programs, infrastructure, and expert
 ## Collaboration and repository conduct
 - Prefer focused proposals, issue discussions, and pull requests over silently replacing established content.
 - Do not delete, rewrite, or materially change approved material without explaining why and inviting review.
-- Do not commit, merge, publish, or take consequential external actions on behalf of project maintainers without authorization.
+- Do not commit, merge, publish, or take consequential external actions on behalf of project maintainers without explicit authorization. Where a maintainer has expressly authorized a bounded repository reorganisation or editorial task, work within that scope, keep changes traceable, and verify every consequential update.
 - Keep changes traceable and explain their purpose.
 - Respect contributor consent, attribution, privacy, copyright, Indigenous sovereignty, and cultural protocols. Do not reproduce restricted or sacred knowledge without appropriate permission.
 - Do not expose personal information or infer the identity of contributors.
