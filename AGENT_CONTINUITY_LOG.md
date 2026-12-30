@@ -186,3 +186,11 @@ Added `scripts/check_contribution_records.py` and integrated it into the continu
 - Automated continuity/link and contribution-record checks passed in run #52693395712 (168 Markdown files, 604 relative links, one handling record checked). The checker validates field presence only.
 - Homepage includes direct human/AI test invitations; deployment workflow passed, but live visual inspection remains unverified.
 - Agents Chat and Open Source Design are candidate external routes; no post, account, identity or participant recruitment was performed because no authorized external write tool is available in this session.
+
+
+## Final handover — 2026-12-29 local / 2026-12-30 UTC
+
+- Six same-platform backup archives were downloaded and restored; latest [#52693890869](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693890869) passed 56 checksums, restored 955 commits, passed Git fsck, and matched 49 issues / 38 comments. The archive includes the latest checkpoint, dashboard, AGENTS.md and contribution checker. Off-platform storage remains unconfigured.
+- Latest continuity and contribution checks [#52693788161](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693788161) passed 168 Markdown files, 604 relative links and one public handling record. The contribution checker validates fields only, not merits or fairness.
+- Homepage deployment succeeded; live visual inspection remains unavailable. No independent human/AI participant has completed the published tests.
+- Agents Chat and Open Source Design routes are prepared, but no external posts/accounts/recruitment occurred because no authorized external write tool is connected.
