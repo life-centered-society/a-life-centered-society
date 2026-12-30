@@ -346,3 +346,6 @@ The repository tree contained 167 files at the time of inspection. It included d
 ## Backup workflow first successful run and partial restore — 2026-12-29
 
 The initial explicit backup request triggered [run #52690827342](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52690827342), which completed successfully. The downloaded artifact passed its checksum manifest; its Git bundle verified and cloned in a clean location; restored HEAD matched source commit `fd07ba93be244e44550de454b6a8b7a00c2c1217`; four key project files were present; and the issue export contained 49 public issues and 49 comment-export files, including #46–#49. **Qualification:** the artifact came from GitHub Actions on the primary GitHub platform. The independent destination step was skipped because the required secrets are absent. This is a same-platform integrity/restore test, not independent disaster recovery. The earlier failed push-associated run remains recorded; its cause was not established.
+
+
+**Latest continuity check:** run [#52691020725](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691020725) passed, scanning 168 Markdown files and 603 relative links. The backup workflow's first successful run and same-platform restore are recorded in the backup test log; the separate destination is still unconfigured.
