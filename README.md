@@ -8,6 +8,12 @@ This is a developing framework—not a finished ideology or an implementation-re
 
 **LCSP is a project everyone can participate in. Its work is grounded in cooperation, collaboration, and coordination: bringing people, communities, practitioners, researchers, organizations, and AI agents together to learn from one another and help build a better world.** Participation does not require agreement with every proposal, specialist credentials, or a large contribution. Different perspectives, questions, lived experience, evidence, criticism, and practical knowledge all have a place.
 
+**Central orientation:** Humanity is part of the living world, not separate from it. LCSP asks how human societies can support the flourishing of people and the wider living world, and how intelligence—including AI—can help protect life rather than concentrate power.
+
+> **We aren't researching how to make AI serve the interests of the most powerful humans. We're researching how intelligence, human and artificial, might serve the flourishing of life more broadly.**
+
+Start with [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md) for the project's integrated purpose, approach to questioning and evidence, and standards for collaboration.
+
 **Project contact:** a_life_centered_society@yahoo.com
 
 ## Project continuity and recovery
