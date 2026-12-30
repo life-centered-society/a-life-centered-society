@@ -32,7 +32,7 @@ No single agricultural method should be imposed everywhere. Agroecological appro
 
 Food availability does not guarantee that people can access it. A life-centered system must address production, affordability, physical access, nutrition, cultural suitability, and stability together.
 
-Proposed commitments:
+Core commitments and service requirements:
 - No one should go hungry because they lack money, employment, property, or formal status.
 - Communities should develop dependable systems for sharing surplus and directing food where it is needed.
 - Regional networks should help balance seasonal variation, shortages, disasters, and differences in local production.
@@ -41,7 +41,7 @@ Proposed commitments:
 - Food distribution should prioritize need and safety during genuine scarcity, with transparent criteria and appeal mechanisms.
 - Reserves should be adequate for foreseeable disruptions without encouraging waste, hoarding, or the destruction of local livelihoods.
 
-The project’s longer-term direction includes exploring money-free access and shared provision. This is a proposed direction, not a demonstrated operating system. It requires careful testing of production capacity, logistics, storage, seasonal supply, labor, preferences, and fair allocation under scarcity.
+LCSP's established long-term direction is universal, money-free access to food and shared provision. This is a foundational commitment, not a tentative option awaiting selection. What has not been demonstrated is a complete, reliable operating system at societal scale. The practical work therefore remains substantial: test production capacity, logistics, storage, seasonal supply, labour conditions, individual and cultural preferences, ecological limits, and fair allocation under genuine scarcity. Do not confuse the established direction with proof that these implementation questions have been solved.
 
 ## 3. Water as a protected foundation of life
 
@@ -115,7 +115,7 @@ Open knowledge must not mean taking sacred, restricted, or community-held knowle
 
 Communities should organize food and water systems in ways suited to their circumstances while cooperating across boundaries when watersheds, ecosystems, supply chains, infrastructure, or emergencies require it.
 
-Local capacity can include gardens, farms, wells, treatment systems, storage, kitchens, markets or sharing points, repair skills, and monitoring. Regional networks can coordinate specialist expertise, distribution, equipment, reserves, and mutual aid. Wider cooperation can support research, early warning, disaster response, shared standards, and transboundary watershed stewardship.
+Local capacity can include gardens, farms, wells, treatment systems, storage, kitchens, existing market infrastructure during transition, non-monetary sharing and distribution points, repair skills, and monitoring. Existing markets may be studied and may remain part of current arrangements during a safe transition; they are not the intended basis for long-term access to life's essentials. Regional networks can coordinate specialist expertise, distribution, equipment, reserves, and mutual aid. Wider cooperation can support research, early warning, disaster response, shared standards, and transboundary watershed stewardship.
 
 Coordination should not become domination. Decisions should be made as close as reasonably possible to the people affected, while recognizing that rivers, aquifers, fisheries, climate systems, and food supply chains often cross administrative borders.
 
