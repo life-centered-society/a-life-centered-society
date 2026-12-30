@@ -1,6 +1,6 @@
 # LCSP Project Dashboard
 
-**Last checked:** 2026-12-30  
+**Last checked:** 2026-12-29 local (2026-12-30 UTC)  
 **Purpose:** A clear front door showing what LCSP is, where work stands, how to participate and what has actually been verified.  
 **Status note:** This is a manually maintained snapshot, not a live database. Follow linked source records and re-check issue states before acting.
 
@@ -50,7 +50,7 @@ LCSP is also a public process for questioning assumptions and comparing existing
 
 ## 4. Current work and useful contributions
 
-This is a working shortlist, not the complete backlog or a formally ranked priority list. All listed issue states were fetched on 2026-12-30; check them again before acting.
+This is a working shortlist, not the complete backlog or a formally ranked priority list. All listed issue states were fetched on 2026-12-29 local (2026-12-30 UTC); check them again before acting.
 
 | Area | Current record | Useful next contribution |
 |---|---|---|
@@ -98,8 +98,8 @@ See [Independent Participation and Outreach Plan](INDEPENDENT_PARTICIPATION_OUTR
 
 ## 6. What has actually been verified
 
-- **Continuity and navigation checks:** [Run #52692384682](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692384682) passed: 168 Markdown files scanned, 605 relative links checked, all required continuity records and relative targets present.
-- **Backup and restoration:** [Run #52691833679](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691833679) succeeded after Node 24 action upgrades. The downloaded archive passed 56 checksums; a clean clone restored 903 commits and passed `git fsck --full`; restored HEAD matched the source; 49 issues and 33 comments matched issue metadata. See [Backup Restoration Test Log](BACKUP_RESTORATION_TEST_LOG.md).
+- **Continuity and navigation checks:** [Run #52693395712](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693395712) passed: 168 Markdown files scanned, 604 relative links checked, all required continuity records and relative targets present; the contribution-record completeness check also passed for Issue #18.
+- **Backup and restoration:** [Run #52693395591](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693395591) succeeded after Node 24 action upgrades. The downloaded archive passed 56 checksums; a clean clone restored 945 commits and passed `git fsck --full`; restored HEAD matched the source; 49 issues and 37 comments matched issue metadata. The restored repository included the contribution-record checker and workflow integration. See [Backup Restoration Test Log](BACKUP_RESTORATION_TEST_LOG.md).
 - **Website deployment:** [Run #52692163146](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692163146) succeeded after upgrading Pages actions. The deployment log reported success and the public Pages URL. Direct visual inspection remains unverified because the available browser could not render the page.
 - **Contribution handling:** one small external navigation correction was recorded, responded to and verified. This is not broad participation or independent review of substantive proposals.
 
