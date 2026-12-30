@@ -400,3 +400,6 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 
 - [Comparative Inquiry — What Different Societies Teach Us About Flourishing](COMPARATIVE_INQUIRY_SOCIETIES_AND_FLOURISHING.md) — an open comparative research design and preliminary evidence map; not a ranking or exhaustive history of societies.
 - [AI in a Life-Centred Society](AI_IN_A_LIFE_CENTERED_SOCIETY.md) — proposed LCSP direction for beneficial AI use and responsible development, with safeguards and unresolved questions.
+
+- [Issue #41: Comparative inquiry into societies and flourishing](https://github.com/life-centered-society/a-life-centered-society/issues/41) — case selection, evidence review and public criticism.
+- [Issue #42: AI in a life-centred society](https://github.com/life-centered-society/a-life-centered-society/issues/42) — research into beneficial applications, responsible development, safeguards and environmental impacts.
