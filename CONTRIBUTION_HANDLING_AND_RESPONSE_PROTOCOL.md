@@ -172,3 +172,18 @@ Keep the path visible without exposing contributors. Respect preferences for att
 Do not turn the record into a leaderboard or popularity metric. Contribution counts do not establish quality, representativeness, consensus, or impact. Recognition must not confer ownership or decision authority. Be candid about backlog, limited capacity, and contributions that cannot yet be addressed.
 
 This protocol remains proposed and capacity-dependent. A visible design standard does not mean a complete tracking system, secure channel, staffed response team, or guaranteed response service is operational.
+
+
+## 14. Authoritative public contribution records — adopted 2026-12-29
+
+**Status:** Formally adopted by the project owner. Initial documentation and index are being implemented; a complete operational service is not yet in place. See [Decision and implementation issue #45](https://github.com/life-centered-society/a-life-centered-society/issues/45) and the [Public Contribution Register](PUBLIC_CONTRIBUTION_REGISTER.md).
+
+LCSP will begin with the existing public GitHub channel (Option A), while designing toward accessible non-GitHub routes and appropriately protected private/confidential channels (Option B) when capacity, responsibility, safeguards, and infrastructure exist.
+
+For each public contribution, the relevant GitHub issue thread is the authoritative public record. Its body is the current summary: contribution summary, current status, last-updated date, what was checked or considered, outcome and reasons, unresolved questions, and links to resulting research, decisions, or changes. Dated comments preserve the handling history. When a contribution appears inside a broader discussion, link directly to the relevant comment. Use a dedicated issue for a distinct contribution when that improves traceability without creating unnecessary duplication.
+
+Update the issue body when status or outcome changes and add a dated comment explaining the change. The register is an index only; it does not supersede issue records. If the two differ, correct the index against the issue record. Existing labels may describe topic but do not constitute authoritative status; use plain-language status text in the issue body. Do not imply automated workflows exist.
+
+A contribution that is merely received or acknowledged must not be presented as reviewed. Unanswered contributions remain unanswered. Link substantive changes to their source contribution and record reasons for deferral or non-adoption where practicable. Do not silently turn contributor wording into LCSP policy.
+
+This implementation is manual and capacity-dependent. Public GitHub is not secure intake. The decision does not create staffed triage, guaranteed replies, secure channels, formal appeals, or complete non-GitHub access. See the issue and register for current limits and unresolved work.
