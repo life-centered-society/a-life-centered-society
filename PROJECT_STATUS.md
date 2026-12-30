@@ -1023,3 +1023,6 @@ Extended the targeted foundational-direction scan from 29 to 54 distinct documen
 ## 2026-12-30 — Low-barrier first-contribution route
 
 Added [Small First Contributions](SMALL_FIRST_CONTRIBUTIONS.md) and public invitation [Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50). The guide makes five small contribution types explicit and says that one question, source, correction, counterexample, or access observation can be complete. Linked from README, How to Participate and the dashboard. This is a public invitation and a testable process experiment; it is not evidence of participation, representativeness, or response capacity. External walkthrough and AI cold-start tests remain outstanding.
+
+
+**Small-contribution route check (2026-12-30):** An internal desk simulation found that Issue #50 was missing from the Public Contribution Register and that the structured form did not point to the simpler short-contribution route. Both gaps were corrected: Issue #50 is now indexed, and the form links to the short guide and direct-comment alternative. This was not independent user testing; rendered form behavior, mobile usability, sign-in friction and end-to-end submission remain untested.
