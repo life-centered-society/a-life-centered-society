@@ -46,3 +46,17 @@ Use this structure for each substantial session:
 - **Unresolved questions/blockers:** Independent fresh-agent test; novice-human usability test; whether duplicating a summary in both the log and issue thread is proportionate; how best to keep the latest state easy to find without creating bureaucracy.
 - **Next action:** The matching handover has been posted and verified on [Continuity Desk — Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8210861844). Next, test the process with a fresh agent that has no access to this conversation.
 - **Do not assume:** There is no always-on or background agent, no automatic synchronization between AI systems, no guaranteed response, no secure private channel, and no completed independent usability test. GitHub requires sign-in to comment.
+
+
+### 2026-12-29 — Create and connect the LCSP project dashboard
+
+- **Agent/session:** ChatGPT session using the connected GitHub integration.
+- **Purpose:** Implement the user's approval of a simple living dashboard as LCSP's quick-reference front door.
+- **Starting point:** Fetched README, Project Handover, continuity log, Project Status, Roadmap, Decision Log, `llms.txt`, website source, and relevant open issues #7–#16 and #32–#46. Verified issue #32's internal pre-check and remaining independent live-site test; #33's bounded evidence-note task; #44's preliminary ecosystem information-network research; #45's adopted contribution-record approach; and #46's continuity desk.
+- **Work performed:** Created `PROJECT_DASHBOARD.md` with purpose, research areas, principles, current task shortlist, participation routes for novice through specialist/AI, verified progress, explicit non-claims, continuity instructions and authoritative record links. Linked it from README, Project Handover, `llms.txt`, and `site/index.html`. Updated Project Status, Roadmap and this decision log.
+- **Changes made:** `PROJECT_DASHBOARD.md`, `README.md`, `PROJECT_HANDOVER_AND_AGENT_START_HERE.md`, `llms.txt`, `PROJECT_STATUS.md`, `LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md`, `PROJECT_DECISIONS_AND_CHANGE_LOG.md`, `AGENT_CONTINUITY_LOG.md`, and `site/index.html`.
+- **Verification:** Initial writes completed. Fetch-back verification is required before claiming the linked documentation and website source are verified. Live website deployment and independent usability are not tested here.
+- **Decision status:** User approved implementing the proposed living dashboard. The dashboard's working sequence is explicitly a recommendation, not a newly adopted substantive LCSP policy.
+- **Unresolved questions/blockers:** Fresh human/AI walkthrough; whether dashboard summary remains accurate as issues change; live site deployment; how often the manual snapshot should be refreshed without creating excessive maintenance.
+- **Next action:** Fetch all changed files, confirm dashboard links and content, update this handover with verified status, then ask a fresh agent and novice human to test it.
+- **Do not assume:** The dashboard is automatic, the website change is deployed, all listed issues remain open indefinitely, or any documented work demonstrates real-world impact.
