@@ -220,3 +220,16 @@ Added `scripts/check_contribution_records.py` and integrated it into the continu
 - Latest continuity/contribution check [#52695123551](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52695123551) passed 168 Markdown files, 604 relative links and one handling record.
 - Human and AI test invitations are published on the homepage; no independent participant has completed either test. Live visual inspection remains unverified.
 - Dropbox/Box and TinyFish are not connected. Off-platform storage upload and external forum posting remain blocked pending user connection. No external post/account/agent identity has been created.
+
+
+## 2026-12-30 — Align LCSP's front-door and agent guidance with its foundational direction
+
+- **Purpose:** Make the project's established commitment to universal provision and cooperation unmistakable to new human and AI participants, without suggesting that its practical implementation is already solved.
+- **Sources checked:** Current README, One-Page Introduction, Foundational Principles, Purpose/Scope/Working Method, AGENTS.md, Project Dashboard, llms.txt, Project Status, Roadmap, Decision Log, and this continuity log.
+- **Finding:** The detailed Foundational Principles already state that essentials are freely and equitably accessible without purchase, employment, wealth or competition. However, some front-door summaries described the economic direction more tentatively as something to “explore” or “examine,” which could make the foundational commitment appear undecided.
+- **Changes made:** Strengthened and aligned the foundational statement in the principles, README, one-page introduction, purpose document, agent instructions, dashboard, machine-readable project map, status and roadmap. Added a dated entry to the Decisions and Change Log distinguishing the established principle from unresolved implementation questions.
+- **Decision status:** User-confirmed foundational direction, recorded as such; the alignment work is editorial implementation. No complete operating model is claimed or newly adopted.
+- **Verification:** Fetch-back verification of all changed files is pending. A repository-wide scan for remaining inconsistent historical or specialist wording is still required; this pass does not claim full-document consistency.
+- **Unresolved:** Review historical and specialist documents for wording that may contradict or unintentionally weaken the principle; test whether first-time visitors understand the distinction between the commitment and its practical design.
+- **Next action:** Fetch every changed file, inspect the rendered diff/content, run the continuity checker, then conduct a bounded cross-repository consistency scan and correct only clear contradictions or ambiguity.
+- **Do not assume:** Editorial alignment proves the model feasible, proves broad public agreement, removes all forms of competition, or demonstrates real-world outcomes.
