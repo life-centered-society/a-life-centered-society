@@ -38,11 +38,11 @@ One early push-associated run [#52689596761](https://github.com/life-centered-so
 - **Downloaded ZIP:** `lcsp-backup-20261230T055823Z.zip`
 - **Downloaded ZIP SHA-256:** `081e0e63bde72a4eb45dd3f5c89060e4d82e4e559e6e1c9afe885e5fb036db82`
 - **Inner archive:** `lcsp-backup-20261230T055833Z.tar.gz`
-- **Checksums:** all 51? archive manifest entries checked with `sha256sum -c SHA256SUMS.txt`; all passed.
+- **Checksums:** all 52 archive manifest entries checked with `sha256sum -c SHA256SUMS.txt`; all passed.
 - **Git bundle:** `git bundle verify` passed in a clean initialized repository; the bundle reported complete history and refs for `main`, `origin/main` and `HEAD`.
 - **Restore:** `git clone repository.bundle restored-repository` succeeded. Restored HEAD matched the source commit above.
 - **Key files:** `README.md`, `AGENTS.md`, `CURRENT_PROJECT_CHECKPOINT.md`, and `PROJECT_DECISIONS_AND_CHANGE_LOG.md` were present and non-empty.
-- **Issue export:** 49 public issues exported; 49 per-issue comment JSON files created. Issues #46, #47, #48 and #49 were present.
+- **Issue export:** 49 public issues exported; 49 per-issue comment JSON files created; all 49 JSON files parsed successfully and contained 28 comment records in total. Issues #46, #47, #48 and #49 were present.
 - **Failures:** none in the checksum, bundle verification, clone, key-file or representative issue-presence checks.
 - **Important limitation:** This archive was retrieved from GitHub Actions storage on the same primary GitHub platform. The external-destination step was skipped because the destination secrets are not configured. This does **not** prove off-platform disaster recovery.
 - **Overall result:** **Partial pass — same-platform artifact integrity and Git repository restoration verified; independent backup and restoration remain untested.**
