@@ -21,7 +21,7 @@ Record actual backup and restore tests. Do not mark a test successful until the 
 
 ## Current status — 2026-12-29
 
-A same-platform GitHub Actions artifact has now been downloaded, checksum-verified and restored successfully. This validates the archive package and Git bundle restore path, but it is not an independent backup test. No separately controlled destination has been configured.
+A same-platform GitHub Actions artifact has been downloaded, all archive checksums verified, the Git bundle verified in a clean bare repository, and the repository cloned into a clean directory. The restored repository passed `git fsck --full`, contained 862 commits, and its HEAD matched the source commit. The public issue export contains 49 unique issues and 49 per-issue comment files; all 28 exported comments match the comment counts in the issue records. This validates the package and local restore path, but it is not an independent backup test. No separately controlled destination has been configured.
 
 
 ## Backup workflow validation note — 2026-12-29
@@ -45,5 +45,5 @@ One early push-associated run [#52689596761](https://github.com/life-centered-so
 - **Issue export:** 49 public issues exported; 49 per-issue comment JSON files created; all 49 JSON files parsed successfully and contained 28 comment records in total. Issues #46, #47, #48 and #49 were present.
 - **Failures:** none in the checksum, bundle verification, clone, key-file or representative issue-presence checks.
 - **Important limitation:** This archive was retrieved from GitHub Actions storage on the same primary GitHub platform. The external-destination step was skipped because the destination secrets are not configured. This does **not** prove off-platform disaster recovery.
-- **Overall result:** **Partial pass — same-platform artifact integrity and Git repository restoration verified; independent backup and restoration remain untested.**
+- **Overall result:** **Partial pass — same-platform artifact integrity, issue/comment export consistency and Git repository restoration verified; independent backup and restoration remain untested.**
 - **Next action:** configure a separately controlled destination, run the workflow again, retrieve the archive from that destination and repeat the restore test. Also decide how to export and restore non-issue pull-request review metadata and platform configuration.
