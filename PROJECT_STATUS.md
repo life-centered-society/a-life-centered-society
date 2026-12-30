@@ -884,3 +884,10 @@ GitHub Actions deployment workflow run #9 completed successfully; both build and
 - The website source now links to `PROJECT_DASHBOARD.md` from the landing-page hero and current-work section.
 - GitHub Actions deployment workflow run [#10](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52686168547), triggered by the website-source commit, completed with conclusion **success**.
 - This confirms the workflow run succeeded. Direct visual inspection of the live page was not completed in this session, and the independent first-time visitor/usability/accessibility test in Issue #32 remains open.
+
+
+## Participation-path follow-up — bounded task clarity (2026-12-29)
+
+A second desk-based check examined starter task [Issue #33](https://github.com/life-centered-society/a-life-centered-society/issues/33) alongside `AGENTS.md`, the research output template, and the AI invitation. The original task pointed contributors to a comparatively extensive template without clearly stating that the template was optional or that the task's shorter deliverable controlled. Issue #33 has now been updated with a human/AI quick-start distinction, explicit task-specific precedence, an optional-template statement, and a limit against searching the whole repository indefinitely. The updated issue was fetched again and its wording verified.
+
+**Scope:** This is an editorial correction based on desk testing, not an independent participant test. It does not establish successful task completion, source quality, live form usability, independent AI-agent performance, or real-world benefit. The human and unfamiliar-agent walkthroughs remain outstanding.
