@@ -17,3 +17,6 @@ A commit changing this file on the `main` branch triggers the repository and pub
 
 
 **Contribution-record automation backup request — 2026-12-30 UTC:** Create a fresh archive after adding the read-only public contribution status/outcome completeness checker and its workflow integration. Confirm that the new script and workflow are present in the restored repository.
+
+
+**Final continuity-checker and agent-instructions archive request — 2026-12-30 UTC:** Create a fresh archive after the contribution-record checker passed, the checkpoint date was normalized for automated validation, and AGENTS.md was updated to explain the new checks and backup scope. Verify these files exist in the clean restore.
