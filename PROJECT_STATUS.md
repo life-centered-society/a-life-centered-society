@@ -27,6 +27,14 @@ A Life-Centered Society is a developing framework. Some foundational principles 
 - Publication, completion of a task, or growth of the repository is not by itself evidence of progress or real-world benefit. The project must be willing to acknowledge weak or mistaken work and to correct, simplify, pause, or stop it.
 - This is a reciprocal standard, not a claim that all contributions have already been evaluated or that LCSP has demonstrated real-world impact. Future reviews should state what was examined, what evidence supports the assessment, and what remains unknown.
 
+## Safeguard against attachment to LCSP's own work — 2026-12-29
+
+- Established the explicit safeguard: **“LCSP must never become so attached to its own work that it stops asking whether that work is actually any good.”**
+- It applies to all project material and activity, including principles, frameworks, research, proposals, governance, methods, publications, tools, and past decisions, as well as to founders, maintainers, contributors, reviewers, and AI assistants.
+- LCSP should actively seek independent criticism, counterevidence, failure evidence, unintended harms, and better alternatives. It must be willing to correct, replace, simplify, withdraw, pause, or abandon work when justified, and explain significant changes.
+- Criticism is not automatically correct; it must be assessed fairly and proportionately. But it must not be dismissed to protect project identity, reputation, cohesion, or prior effort.
+- This records an adopted safeguard, not proof that every existing project component has already been scrutinised or that all weaknesses have been found.
+
 ## Areas with substantial foundational development
 - Essential Work and Shared Responsibility.
 - Life-Centered Economy.
