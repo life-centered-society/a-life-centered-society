@@ -54,6 +54,17 @@ The project's recorded direction is a money-free, non-profit-driven economy in w
 - What arrangements can sustain long-term maintenance, reserves, emergency response, and complex supply chains without creating unaccountable centers of control?
 - What evidence and practical demonstrations would be sufficient to assess reliability at larger scales?
 
+### Additional gaps identified for dedicated investigation
+
+- How should LCSP define and periodically revise the boundary of “necessity,” including changing needs and finite ecological capacity, and who participates in decisions and appeals?
+- How would a money-free system sustain enduring relationships with money-based economies, including imports, specialist goods, technology, trade, external supply shocks and transition dependencies, without creating permanent two-tier access?
+- What does the commitment to the flourishing of all life require in practice for habitats, ecological processes, animals, plants, fungi and microbial life, and how should conflicts with human needs be assessed?
+- How can competing uses of labour, materials, land, energy and time be compared without money prices, and what information, knowledge and governance does each proposed method require?
+- What proportionate remedies are available for repeated hoarding, deliberate damage or harmful conduct without withdrawing necessities, imposing collective punishment or creating unreviewable enforcement power?
+- What evidence, process and explicit revision criteria could justify changing a foundational commitment, as distinct from revising a practical mechanism?
+
+These questions were added after a second-model critique of the full Foundational Principles and Open Questions documents. Their identification is not proof that LCSP has solved the other questions already listed. The first two research priorities are documented in [Essential Work and Money-Free Coordination: Research Programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md).
+
 ## Governance, rights, and accountability
 
 - What decision-making arrangements best combine local autonomy, meaningful participation, fundamental rights, and coordination across regions?
