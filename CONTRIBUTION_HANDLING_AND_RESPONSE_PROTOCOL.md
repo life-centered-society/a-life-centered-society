@@ -158,3 +158,17 @@ This protocol is itself open to correction. Contributors are invited to identify
 At the time of publication, LCSP has public GitHub issues, repository documentation, and a published project email address. It does not yet have a staffed moderation team, guaranteed response service, formal appeal body, dedicated secure intake system, established translation service, or complete offline participation network. Do not imply otherwise.
 
 **The standard is simple:** make it possible to contribute in small or large ways, consider contributions fairly, protect people and knowledge, explain what happened, and be honest about what the project can and cannot yet do.
+
+## 13. Visible contribution path and project-wide transparency
+
+**Agreed project direction (2026-12-29):** Transparency with reasonable safeguards applies across every aspect of LCSP. For contributions, this means a visible path from submission through consideration to outcome wherever practicable. It also means being clear about what was received, what was checked, what remains uncertain, what changed, what was deferred or not adopted, and why.
+
+Use handling labels only when they accurately describe the work completed. A practical set may include: received; acknowledged; awaiting clarification; under review; incorporated; partly incorporated; deferred; referred; not adopted; and closed. A contribution may move between statuses, and the record should not imply that every contribution receives a full formal review. Acknowledgment is not substantive consideration; consideration is not independent validation; review is not adoption.
+
+For substantive contributions, preserve a traceable link to resulting document revisions or decisions where feasible. If a contribution is not adopted or is deferred, give a concise reason when capacity and context permit. Record unresolved disagreement fairly. Do not silently turn a contributor's words into a project position, and distinguish quotation, paraphrase, synthesis, and new proposal.
+
+Keep the path visible without exposing contributors. Respect preferences for attribution, pseudonymity, or anonymity within the real capabilities of the channel. Remove or avoid unnecessary personal information; redact, aggregate, or summarize sensitive content when appropriate. Obtain consent before publishing identifiable experience or community knowledge. Protect confidential, safety-sensitive, culturally restricted, or otherwise legitimately protected information. Public GitHub issues and ordinary email must not be described as secure confidential intake.
+
+Do not turn the record into a leaderboard or popularity metric. Contribution counts do not establish quality, representativeness, consensus, or impact. Recognition must not confer ownership or decision authority. Be candid about backlog, limited capacity, and contributions that cannot yet be addressed.
+
+This protocol remains proposed and capacity-dependent. A visible design standard does not mean a complete tracking system, secure channel, staffed response team, or guaranteed response service is operational.
