@@ -187,3 +187,20 @@ The following commitments are recorded in the project's Recovery Register and fo
 **Qualification:** Openness to scrutiny does not mean accepting every criticism as correct. Criticisms and project claims alike must be examined fairly and proportionately against evidence, rights, context, and consequences.
 
 **Limit:** This safeguard does not establish that all existing LCSP work has already been reviewed or that all weaknesses have been identified. It sets a continuing requirement for scrutiny and correction.
+
+
+## 2026-12-29 — Next-phase roadmap and initial Phase 1 review-process agreement
+
+**Status:** User-agreed discussion directions and proposed roadmap; the review process is not yet fully designed or operational.
+
+**Roadmap:** Added [LCSP Next-Phase Roadmap and Implementation Record](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md), setting out five proposed phases: establish how LCSP thinks and works; examine existing LCSP work; connect understanding with practical action; make participation real; and introduce regular accountability. The roadmap is a planning record, not a claim that the phases are adopted in full or completed.
+
+**Phase 1 — review, feedback, and challenge:** The user agreed to broaden the proposed independent challenge process into an **Independent Review, Feedback and Challenge Process**. LCSP should actively welcome praise, criticism, constructive suggestions, and alternative approaches. Each can provide useful information, but neither praise nor criticism proves quality or correctness. Substantive feedback should be considered fairly in light of its reasoning, evidence, context, and implications. Positive feedback may identify what works and deserves preservation or development; critical feedback may expose errors, weaknesses, harms, missing perspectives, and better alternatives.
+
+**Review model:** The user agreed to combine internal LCSP reviews, independent human reviews, and AI-assisted reviews. Internal reviewers bring continuity and project familiarity; independent humans can contribute fresh and specialist perspectives; AI can assist with systematic comparisons and alternative analysis. None is automatically unbiased or reliable. AI outputs are not independent validation, scientific peer review, public consent, lived experience, or moral authority; identify AI involvement and verify factual claims and sources.
+
+**Transparency:** The user agreed that findings, feedback, disagreements, and unresolved criticisms should be publicly accessible as part of LCSP's durable record, subject to appropriate protections for privacy, confidentiality, safety, consent, cultural authority, and legitimate research restrictions. Publishing a criticism means it is visible for fair consideration, not that LCSP accepts it. Record responses and reasons where appropriate. Contributions should be assessed on their merits, not whether they agree with LCSP.
+
+**Still unresolved:** Reviewer independence and conflicts of interest; review scope and methods; triage and assessment; response and evidence standards; records and access; privacy and safety procedures; AI disclosure and verification; reconsideration; and how review findings inform project decisions.
+
+**Implementation boundary:** This records discussion agreements and proposed directions only. It does not claim that a functioning review process exists, external reviewers or AI agents have participated, an evidence and claims register has been implemented, the repository has undergone a comprehensive audit, or real-world benefit has been demonstrated.
