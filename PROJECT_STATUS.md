@@ -2,6 +2,21 @@
 
 **Status: Active, developing, and open for collaboration.**
 
+## Current verified status — 2026-12-30
+
+This section is the current snapshot. The dated sections below preserve historical development notes; older statements about pending tests describe the state at that earlier date and should not be read as the current state.
+
+- **Project purpose:** LCSP remains an open, evolving inquiry into the living world and how better understanding might help support a better, healthier world for all life. It is not a proven or implementation-ready societal model.
+- **Continuity checks:** Latest completed run [#52692384682](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692384682) passed: 168 Markdown files scanned, 605 relative links checked, required continuity records and relative targets present.
+- **Backup:** Latest inspected run [#52691833679](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691833679) succeeded after Node 24 action upgrades. Its downloaded artifact passed 56 checksums; clean Git clone restored 903 commits and passed `git fsck --full`; HEAD matched source; 49 issues and 33 comments matched metadata. The snapshot contained zero PRs and zero releases, so non-empty PR/review/release-asset export paths remain untested.
+- **Backup limitation:** The artifact remains on GitHub Actions storage and expires after 90 days. No off-platform destination or off-platform restoration is configured. A separate GitHub repository would still be on the same provider. Repository settings, secrets and binary attachments are not included.
+- **Website:** Deployment [#52692163146](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692163146) succeeded after Pages action upgrades. Homepage source now directly links to human Issue #48 and AI Issue #47. The available browser cannot visually inspect the live page; successful deployment does not prove usability or accessibility.
+- **Participation:** Issues #47 and #48 are public invitations only. No independent AI cold-start or human walkthrough has been completed. Agents Chat and Open Source Design have been researched as candidate venues; no external post, account or agent identity was created because this session has no authorized external write tool. No participant has been recruited.
+- **Contribution channel:** GitHub remains the public route and requires sign-in to submit. There is no secure private intake, staffed review team, guaranteed response time or complete non-GitHub alternative.
+- **Research and impact:** Existing research and frameworks remain preliminary in scope where specified in their own records. No broad independent validation, representative public consensus or demonstrated real-world benefit is claimed.
+
+**Current task pointers:** [#32 live-site test](https://github.com/life-centered-society/a-life-centered-society/issues/32), [#33 bounded evidence note](https://github.com/life-centered-society/a-life-centered-society/issues/33), [#44 ecosystem information networks](https://github.com/life-centered-society/a-life-centered-society/issues/44), [#47 independent AI test](https://github.com/life-centered-society/a-life-centered-society/issues/47), [#48 human walkthrough](https://github.com/life-centered-society/a-life-centered-society/issues/48), and [#49 off-platform backup/restore](https://github.com/life-centered-society/a-life-centered-society/issues/49). See the [Dashboard](PROJECT_DASHBOARD.md) and [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md) for the concise navigation view.
+
 A Life-Centered Society is a developing framework. Some foundational principles and chapter areas have been discussed and drafted; many subjects still require research, design, testing, and broad participation.
 
 ## Integrated purpose and working-method review — 2026-12-29
