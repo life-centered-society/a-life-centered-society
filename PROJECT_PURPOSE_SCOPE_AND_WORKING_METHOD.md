@@ -104,6 +104,22 @@ Changes should be documented with rationale and links. Preserve prior versions a
 
 ## 9. How to judge progress
 
+> **Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?**
+
+This is a standing accountability question for LCSP. Ask it throughout the project: when setting priorities, conducting research, drafting or revising principles, developing proposals, reviewing governance, inviting participation, and evaluating outcomes. It is not rhetorical decoration or a demand that every inquiry immediately demonstrate impact. It is a reminder to distinguish intellectual activity from practical benefit and to keep a credible path from questions and evidence to learning, responsible action, and evaluation.
+
+At each substantial review, ask:
+- What, if anything, has changed in the real world because of this work? What evidence supports that claim?
+- If no practical benefit has yet been demonstrated, what has been learned, what remains uncertain, and what is the next proportionate step toward testing relevance or usefulness?
+- Are the people and other life affected better off, worse off, or not yet known to be affected? Who benefits, who bears costs, and whose experience is missing?
+- Are proposed benefits measurable without reducing wellbeing or ecological integrity to a misleading single score?
+- Are we prioritising useful learning and outcomes, or rewarding document production, activity, visibility, technical novelty, or institutional growth?
+- Should this work be continued, changed, tested, paused, simplified, or stopped?
+
+Do not claim impact merely because a document was published, a meeting held, a tool built, an invitation issued, or a proposal appears persuasive. Equally, do not dismiss foundational research or careful questioning because its benefits are indirect or long-term. State honestly what stage the work has reached and what evidence would justify the next claim.
+
+Do not measure progress mainly by agreement, attention, funding, document count, technical novelty, or institutional endorsement.
+
 Do not measure progress mainly by agreement, attention, funding, document count, technical novelty, or institutional endorsement.
 
 Assess whether LCSP is becoming more accurate, understandable, accessible, useful, evidence-based, open to challenge, and capable of identifying and correcting its own errors. For practical proposals, examine actual effects on wellbeing, rights, distribution, ecological integrity, resilience, and the people and other life affected.
