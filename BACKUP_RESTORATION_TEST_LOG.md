@@ -52,3 +52,17 @@ One early push-associated run [#52689596761](https://github.com/life-centered-so
 ## Expanded export scope — pending validation
 
 On 2026-12-30 UTC, the workflow was extended to include repository metadata, pull-request records, PR comments, reviews, inline review comments, PR commit lists, release metadata and downloadable release assets where available. This change has not yet been exercised in a successful backup run. Do not mark these categories backed up until the next artifact is inspected and counts/records are validated.
+
+
+## Test 2 — expanded export package and clean restore (2026-12-30 UTC)
+
+- **Workflow:** [Backup run 52691521817](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691521817) — completed successfully; external destination copy was skipped because destination secrets are not configured.
+- **Source commit:** `d3400a18131335dfd4f399da963a9b5346a65f03`.
+- **Artifact:** `lcsp-backup-52691521817`, artifact ID `18216705834`, 1,421,558 bytes, expires 2027-03-30.
+- **Downloaded ZIP:** `lcsp-backup-52691521817.zip`; SHA-256 `777f169d46fd5906eeb672c31392702acc18abb9c51b10a712e088dd9e378b19`.
+- **Inner archive:** `lcsp-backup-20261230T060351Z.tar.gz`; all 56 SHA-256 manifest entries passed.
+- **Git bundle:** verified in a clean bare repository; clean clone restored 892 commits; `git fsck --full` passed; restored HEAD matched source commit above.
+- **Issue export:** 49 unique issues; 49 per-issue comment files; 32 comments total. Each issue's exported comment count matched its issue metadata.
+- **New categories:** repository metadata file present and parsed. Pull-request export returned zero PRs; release export returned zero releases. Therefore the empty PR/release paths completed, but non-empty PR review/comment and release-asset export has not been exercised against actual records.
+- **Not present / not covered:** no PRs or releases existed in this snapshot; no PR review threads or release assets were available to test. Repository settings, secrets, uploaded issue/PR attachments and permission-restricted configuration remain excluded.
+- **Overall result:** **Partial pass — expanded archive and Git/issue restore verified on the same GitHub platform; independent storage and off-platform restore remain untested.**
