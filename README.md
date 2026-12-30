@@ -354,3 +354,10 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 ## Connectedness and open communication
 
 - [Research Note: Connectedness and Open Communication](RESEARCH_NOTE_CONNECTEDNESS_AND_OPEN_COMMUNICATION.md) — explores why internet connectivity does not automatically produce meaningful, equitable communication, shared understanding, or cooperation, and proposes questions and testable design directions.
+
+
+## What are we missing?
+
+- [What Are We Missing? — Open Invitation](WHAT_ARE_WE_MISSING_OPEN_INVITATION.md) — a standing invitation to identify overlooked problems, knowledge, relationships, risks, and better approaches. Agreement is not required.
+- [First Open Collaboration Pilot: Reliable Drinking-Water Access During Disruptions](FIRST_OPEN_COLLABORATION_PILOT_WATER_CONTINUITY.md) — a bounded, evidence-led pilot with six starter tasks.
+- [Public pilot discussion: issue #36](https://github.com/life-centered-society/a-life-centered-society/issues/36) — contribute sources, corrections, questions, counterexamples, or critiques.
