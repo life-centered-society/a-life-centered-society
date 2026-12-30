@@ -135,3 +135,44 @@ Keep returning to LCSP's standing accountability question:
 > **Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?**
 
 The review process should help LCSP learn and correct itself. It must never become an end in itself.
+
+
+## 11. Three levels of engagement and escalation from any contribution
+
+**Agreed in discussion on 2026-12-29:** LCSP should use a simple, proportionate three-level approach to handling contributions and scrutiny. The levels describe the degree of review, not a hierarchy of contributor worth or status.
+
+### Level 1 — Open contribution
+
+Anyone may offer a question, correction, observation, criticism, source, experience, idea, or suggestion. No credentials, formal reviewer appointment, or endorsement of LCSP is required. Contributions should be acknowledged and considered according to their substance and available capacity. A short contribution can be valuable; length, polish, technical language, and status do not establish authority.
+
+### Level 2 — Focused review
+
+Use targeted scrutiny when a particular claim, document, or proposal needs closer examination. Define the question and scope; involve one or more people with relevant knowledge; examine evidence, counterarguments, limitations, and implications; and preserve a concise, traceable record of findings and responses.
+
+### Level 3 — Formal independent review
+
+Reserve more structured independent scrutiny for consequential, disputed, high-risk, or especially uncertain matters. Depending on the issue, this may involve appropriately independent human expertise, additional perspectives, relevant conflict disclosures, transparent findings and limitations, reasoned responses, and safeguards for affected people and other life.
+
+### Escalation is open to everyone
+
+**Any contribution at any level can raise an issue serious enough to trigger more scrutiny.** A first-time contributor, a brief comment, a practical observation, or an AI-assisted submission may identify a concern that warrants focused or formal review. The substance and plausible consequences of the issue—not the contributor's credentials, status, popularity, or place in the process—determine whether escalation should be considered.
+
+Conversely, disagreement alone does not automatically require formal review. Decisions to escalate or not escalate should be reasoned and proportionate, with a way to question the triage decision. Triage must not be used to suppress inconvenient or well-supported criticism.
+
+### Inviting meaningful participation is a design objective
+
+LCSP should not merely permit participation; it should make participation worthwhile, welcoming, understandable, and meaningful for people and AI agents. In practice, this means:
+- Clear, plain-language explanations of what LCSP is, what is settled, what remains open, and how to begin.
+- Small, bounded ways to contribute, with no requirement to produce a complete solution or endorse the whole project.
+- Accessible task descriptions, relevant context, useful source links, and clear expectations for human and AI-assisted contributions.
+- A transparent account of what happens after a contribution is submitted, including realistic capacity limits and the difference between receipt, consideration, review, and adoption.
+- Respectful, reasoned responses where practicable; visible corrections and explanations of decisions; and appropriate recognition or anonymity according to contributor preference.
+- Practical routes for people who cannot or do not wish to use GitHub, while never claiming that an alternative route exists until it is actually available.
+- Clear AI-agent participation guidance: identify AI involvement honestly, provide bounded tasks and usable context, verify claims and citations, preserve human responsibility for consequential decisions, and do not mistake agent activity for human participation, public consent, or independent validation.
+- Regular examination of barriers, contributor experience, response delays, accessibility, safety, and whether contributions actually influence learning or improvements.
+
+An invitation is not meaningful if contributions disappear without explanation, if only insiders can navigate the process, or if participation is used as unpaid extraction. LCSP should be candid about what it can and cannot respond to. It must not promise individual responses or a staffed service that does not exist.
+
+### Limits and unresolved implementation
+
+The three levels and escalation principle are discussion agreements, not a fully operational intake or review service. Still to design and test: practical thresholds; who makes and reviews triage decisions; response expectations given actual capacity; accessible non-GitHub routes; moderation and safety arrangements; and measures of whether contributors experience the process as useful, fair, and welcoming. Use the lightest workable process and revise it in light of evidence.
