@@ -34,8 +34,8 @@ Each entry has:
 
 - **Scope:** deep and open ocean, coasts, reefs, hydrothermal vents, seeps, polar seas, rivers, lakes, wetlands, groundwater; sensory ecology, chemical ecology, microbial systems, food webs and biogeochemical cycles.
 - **Current project material:** `GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md`; `RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md`; `MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md`; `WATER_PROTECTION_RESTORATION_AND_UNIVERSAL_WATER_SECURITY.md`.
-- **Evidence state:** research scope is established; a focused, source-checked deep-sea sensory and chemical-information synthesis is not yet recorded in this register.
-- **Next bounded action:** investigate chemical cues and signals, bioluminescence, sound/particle motion, and observation-method disturbance in a small number of well-studied deep-sea systems. Separate demonstrated communication from incidental cues and ecological dependence.
+- **Evidence state:** a preliminary, source-checked desk synthesis is now recorded in [Research Note — Deep-Sea Sensory Ecology and Chemical Information Networks](RESEARCH_NOTE_DEEP_SEA_SENSORY_ECOLOGY_AND_CHEMICAL_INFORMATION.md). It covers hydrothermal shrimp chemoreception/thermosensation, bioluminescence, particle motion and invertebrate acoustics, and deep-ocean observation needs. It is not a systematic review or independent specialist review.
+- **Next bounded action:** check the cited primary studies in full; extract methods, species, sample sizes and experimental conditions; add claim-level evidence records; seek independent specialist criticism; and expand beyond hydrothermal vents to abyssal scavengers, pelagic animals and cold seeps.
 
 ### SOCIETY-01 — Human societies, histories, and knowledge traditions
 
