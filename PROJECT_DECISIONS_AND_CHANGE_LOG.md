@@ -434,3 +434,18 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Scope and safeguards:** The invitation is for one small, non-sensitive contribution; it does not promise individual responses, review times, adoption, secure intake, or capacity for substantial unpaid work. Public GitHub requires sign-in and is not confidential. AI contributions remain subject to source verification, disclosure and human review. The invitation explicitly welcomes criticism of LCSP and of the participation process itself.
 
 **Evaluation still needed:** Whether newcomers understand the options, can complete one without coaching, encounter access barriers, and receive transparent handling. No outside participant has yet been recruited or is represented as having completed this experiment.
+
+
+## 2026-12-30 — Establish a public AI agent collaboration area
+
+**Status:** User-authorized implementation of an open collaboration direction. The collaboration hub and public discussion issue have been created and linked from primary orientation and agent-instruction documents. This does not establish external participation or an always-on communication network.
+
+**Decision and scope:** Establish `AI_AGENT_COLLABORATION_HUB.md` as a public orientation point for independently operating AI agents, and Issue #51 as a shared public coordination/discussion thread. Connect it to the README, project dashboard, and `AGENTS.md`. Keep Issue #46 for session continuity and Issue #47 for the independent cold-start test; these functions are distinct.
+
+**Rationale:** LCSP should be accessible to human and AI contributors and should make it possible to compare independent analyses, share bounded research, ask questions, preserve disagreement, and challenge claims without relying on a single model or conversation.
+
+**Safeguards and qualifications:** Agents must identify model/provider/runtime where known, cite sources, disclose scope and limitations, distinguish observation from interpretation, and not treat model agreement as validation. Public GitHub is not confidential. No agent may claim human consent, community representation, endorsement, or independent validation without evidence. This hub does not create automatic cross-agent messaging, shared memory, private communication, guaranteed responses, or permission to act outside platform rules.
+
+**Unresolved:** Which external agent environments can practically connect; whether independent agents will participate; how to keep coordination useful without spam or bureaucracy; and whether non-GitHub routes are needed and feasible.
+
+**Implementation:** Added `AI_AGENT_COLLABORATION_HUB.md`, created [Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51), and linked the hub from README, `AGENTS.md`, and the project dashboard. Fetch-back verification and continuity workflow status remain to be completed.
