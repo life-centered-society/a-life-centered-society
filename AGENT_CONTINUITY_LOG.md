@@ -327,3 +327,14 @@ The refreshed checkpoint now states universal provision and cooperation clearly.
 - **Verification:** New file and Issue #51 were created successfully. Fetch-back of every changed file and the next continuity workflow result are still pending.
 - **Next action:** Fetch and verify all updated files, run/check the continuity workflow, then prepare a simple first-agent onboarding route that does not require the user to configure technical infrastructure.
 - **Do not assume:** An invitation is recruitment; a public issue is live agent-to-agent messaging; or creation of the hub means any external agent has joined, reviewed, or endorsed LCSP.
+
+
+## 2026-12-30 — Launch bounded research on essential work and money-free coordination
+
+- Responding to the user's instruction to proceed, created ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md and public research coordination Issue #52.
+- The programme prioritises (1) reliable essential work without compulsion and (2) coordination without money prices/profit as organising purposes. It also covers necessity boundaries, scarcity/remedies, external money-economy relationships, practical implications of provision for all life, and revisability criteria.
+- Updated OPEN_QUESTIONS.md to add the gaps identified by the second-model critique. Existing questions on staffing, scarcity allocation, administrative power, transition and stopping pilots remain recognised; the update does not imply they are solved.
+- Initial evidence map includes Forner et al. (2024) volunteer-turnover meta-analysis and Sorg & Groos (2025) review of economic planning debates, with limitations explicitly stated. This is not a systematic review or completed substantive evidence synthesis.
+- No pilot was authorised, no numerical thresholds were adopted, and no mechanism was represented as proven. Any future test must protect necessities, rights, safety, livelihoods and ecological stability and have context-specific criteria, independent oversight and a reversal plan.
+- Next: conduct source-backed evidence extraction for the two priorities; compare mechanisms on equivalent criteria; update the research programme/evidence register with findings, counterevidence and uncertainty. Seek affected-community and independent specialist input before designing any practical test.
+- Limits: repository edits and desk research do not demonstrate real-world benefit, broad participation, model feasibility or independent validation.
