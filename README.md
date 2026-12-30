@@ -33,7 +33,7 @@ LCSP is also a public process for questioning assumptions—including assumption
 
 - Protect and support life, including human dignity and the wellbeing of other living beings.
 - Respect rights, freedom, autonomy, privacy, consent, and safety.
-- Ensure fair access to life's essentials without using survival as leverage.
+- Explore a needs-led economy in line with LCSP's recorded direction toward provision and distribution without money or profit as organizing purposes, and free contribution and receipt. The practical questions of coordination, scarcity, quality, specialist work, innovation, reserves, and transition remain unresolved and must be examined honestly.
 - Prevent exploitation, coercion, discrimination, corruption, and concentrated power.
 - Care for ecosystems, biodiversity, animals, and the Earth systems that sustain life.
 - Preserve freedom to learn, question, create, research, and disagree.
