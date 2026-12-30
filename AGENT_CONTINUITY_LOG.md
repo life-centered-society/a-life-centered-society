@@ -73,3 +73,16 @@ Use this structure for each substantial session:
 - **Unresolved:** No novice human has completed a live walkthrough. No unfamiliar independent AI agent has completed and submitted the task. The GitHub form has not been tested in its rendered interface. The public website could not be opened with the available browser tool. Accessibility beyond static source indicators remains untested.
 - **Next action:** Seek an actual human and an independently operating agent to complete the journey. Do not represent this desk review as independent usability testing.
 - **Do not assume:** A documentation correction proves participation works; a successful deployment workflow proves live rendering; GitHub access is anonymous; or any of this demonstrates real-world benefit.
+
+
+## Session handover — direct research-task links and shelter-plan gap (2026-12-29)
+
+- **Purpose:** Continue testing whether the dashboard's first bounded task is findable and realistically startable.
+- **Sources inspected:** Complete recursive repository tree (167 files); Issue #33; water, food, healthcare and energy continuity plans; water case-study audit; water pilot; Portland-metro healthcare/energy evidence note; Portland-metro public evidence leads; housing chapter; recovered housing questions; research register and plan template.
+- **Friction found:** Issue #33 asked contributors to locate relevant plans and existing notes without direct links.
+- **Correction made:** Added a service-to-document table to Issue #33 for all five service choices, with direct links to relevant LCSP starting material and existing notes. These are explicitly optional orientation links, not required reading lists. Fetched the issue after update and verified the new section and caveat.
+- **Coverage finding:** Four dedicated plans exist (water, food, healthcare, energy). No dedicated shelter/housing continuity plan appears in the complete repository tree at the time checked. The issue now discloses this gap and links the housing chapter only as LCSP framing, not external evidence.
+- **Records updated:** Participation-path test, Project Status, roadmap, dashboard, and this continuity log; fetch-back verification required and completed before handover. Continuity Desk comment records the session.
+- **Decision status:** No new substantive policy decision. Editorial test correction within existing authorization.
+- **Still outstanding:** First-time human completion; independent AI agent completing and submitting the task; rendered form and end-to-end submission; live-site and accessibility testing; substantive review of continuity-plan adequacy.
+- **Do not assume:** A linked LCSP document is independent evidence; the housing chapter is a service plan; or navigation improvements prove actual participation or real-world benefit.
