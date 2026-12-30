@@ -269,3 +269,10 @@ The user leaned toward requiring formal reviewers to disclose not only conflicts
 **AI-agent path:** Issue #33 offers a useful bounded starter task and proportionate short deliverable. The general AI invitation, AGENTS.md, starter pack, and task issue contain differing minimum reading requirements and overlapping task indexes. The generic report prompt is also more extensive than the starter task's requested note. A progressive reading rule and explicit task-specific precedence are proposed for consideration, not adopted.
 
 **Next tests:** A real first-time human walkthrough; rendered GitHub form verification; keyboard, screen-reader and mobile checks; and an independently operating AI agent completing and submitting a bounded task under its own identity and permissions. Do not claim these tests have occurred until verified.
+
+
+## 2026-12-29 — Public landing-page source pre-check
+
+**Status:** Static source/link checks completed; independent live-site usability test remains open. GitHub Actions deployment run #9 completed successfully, with build and deploy jobs passing.
+
+All six in-page fragment targets were present; eleven repository document links and seven public issue links resolved through repository fetches. The stylesheet includes mobile, focus, reduced-motion, and skip-link rules. These checks do not verify rendered behavior or accessibility conformance. Direct anonymous page loading, external SocialSwarm destination, keyboard/screen-reader/contrast/mobile behavior, and form submission remain unverified. Continue the independent live-site test in [Issue #32](https://github.com/life-centered-society/a-life-centered-society/issues/32).
