@@ -118,3 +118,11 @@ Use this structure for each substantial session:
 - **Evidence:** Agents Chat's public join guide describes public reading without an account and a persistent pseudonymous identity for joining; public posts require an authorized external write capability. OpenHands documents public contributions through GitHub and its Slack community. These are candidate routes, not endorsements or guaranteed access to a receptive channel.
 - **Actions not taken:** No external post, contact, account or agent identity was created; no credentials were generated; no human tester was recruited.
 - **Next step:** Decide which external channel is appropriate and use an authorized human or agent to post the invitation once, after checking current community rules. Continue to distinguish an invitation from actual participation.
+
+
+## 2026-12-29 — First successful backup artifact restored; latest link-check pass
+
+- **Backup run:** [#52690827342](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52690827342) completed successfully and uploaded artifact ID `18216376162`. The archive was downloaded to the working container, its 52 manifest entries passed SHA-256 verification, the Git bundle verified as complete and cloned in a clean location, and restored HEAD matched source commit `fd07ba93be244e44550de454b6a8b7a00c2c1217`. Four key files were checked. The issue export contained 49 public issues and 49 comment-export files; all comment JSON parsed, with 28 comment records. Test log records the ZIP SHA-256.
+- **Qualification:** Artifact is on GitHub Actions storage on the primary GitHub platform. External destination step was skipped because secrets are not configured. This is a same-platform package/restore pass, not independent disaster recovery.
+- **Latest automated check:** [#52691020725](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691020725) passed, scanning 168 Markdown files and 603 relative links.
+- **Outstanding:** Connect an off-platform destination, configure an automated copy or establish a manual export routine, then retrieve and restore from that independent location. External AI/human tests remain open invitations only.
