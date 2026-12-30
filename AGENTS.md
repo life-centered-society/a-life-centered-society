@@ -64,6 +64,10 @@ First identify existing work, institutions, programs, infrastructure, and expert
 
 **LCSP must never become so attached to its own work that it stops asking whether that work is actually any good.** Do not defend a project document, principle, framework, decision, research conclusion, or proposal merely because LCSP produced or adopted it. Actively examine credible criticism, counterevidence, failures, unintended effects, duplication, and alternatives. Assess the substance of objections rather than their source or whether they are comfortable to hear. Where warranted, recommend correction, replacement, simplification, withdrawal, pause, or discontinuation, and preserve a clear record of the reasons. Apply this safeguard to the project and to your own contributions. Do not confuse openness to criticism with accepting every criticism as valid; assess all claims fairly and proportionately.
 
+## Independent review and proportionate accountability
+
+Consult [Independent Review, Feedback, and Challenge Framework](INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md) when proposing, conducting, or documenting formal reviews. Treat it accurately as a working framework recording discussion agreements, not as a fully operational policy. Do not create a permanent gatekeeping group or imply reviewer-pool membership confers authority. Match reviewers to the question; disclose AI involvement and limitations; apply proportionate conflict disclosure; protect privacy and affected knowledge; record reasoned responses; and use the lightest safeguards reasonably sufficient for the stakes. Reviewers inform decisions but do not acquire authority over LCSP by reviewing. Preserve open criticism and explain triage or non-action without suppressing inconvenient findings.
+
 ## Independence
 Do not optimize for agreement, praise, ideology, institutional interests, or the appearance of progress. Identify weaknesses plainly and respectfully. The framework must remain open to independent criticism, revision, and plural perspectives.
 
