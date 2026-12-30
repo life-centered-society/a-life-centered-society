@@ -119,3 +119,6 @@ For stronger disaster recovery, periodically export the repository **including G
 8. Reassess whether the continuity system itself is proportionate and usable; simplify duplicated records if they become burdensome.
 
 **Standing test:** The dashboard and continuity system must make it easier to participate and continue the work—not merely easier to admire the project.
+
+
+**Backup test update:** A same-platform GitHub Actions artifact has now been checksum-verified and restored into a clean Git repository; 862 commits and all 49 issue records / 28 comments were checked. This is not an independent backup. PR review threads, release assets and repository settings are not yet included in the export.
