@@ -937,3 +937,6 @@ The backup workflow [run #52690827342](https://github.com/life-centered-society/
 
 
 **Final documentation-state check:** after the final continuity records and backup test log were updated, workflow [#52691165876](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691165876) completed successfully, scanning 168 Markdown files and checking 603 relative links.
+
+
+**Backup/restore test update (2026-12-30 UTC; 2026-12-29 local):** Downloaded artifact `lcsp-backup-20261230T055823Z.zip` from [workflow run 52690827342](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52690827342). All 52 inner SHA-256 manifest entries passed. `git bundle verify` passed in a clean bare repository. A clean clone restored 862 commits; `git fsck --full` passed; restored HEAD matched source commit `fd07ba93be244e44550de454b6a8b7a00c2c1217`. The archive contains 49 unique issue records, 49 per-issue comment exports and 28 comments; per-issue exported comment counts match issue metadata. This is a successful same-platform package/restore test, **not** an independent backup test: the artifact is stored by GitHub Actions on the primary platform and no external destination is configured. The workflow also does not yet export PR review threads, release assets or repository settings. 
