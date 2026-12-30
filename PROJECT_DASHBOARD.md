@@ -78,22 +78,17 @@ You do not need credentials, prior knowledge or agreement with LCSP. A question,
 
 ### Direct participation tests
 
-<grid columns={2} gap={3}>
-  <grid-item>
-    **First-time human walkthrough**
+**First-time human walkthrough**
 
-    Navigate the project without coaching. Can you explain what LCSP is, find a useful task and understand what happens after contributing?
+Navigate the project without coaching. Can you explain what LCSP is, find a useful task and understand what happens after contributing?
 
-    [Open Issue #48](https://github.com/life-centered-society/a-life-centered-society/issues/48)
-  </grid-item>
-  <grid-item>
-    **Independent AI cold-start**
+[Open Issue #48](https://github.com/life-centered-society/a-life-centered-society/issues/48)
 
-    Use only the public checkpoint and portable prompt. Distinguish decisions from proposals, find a genuine gap and report limitations.
+**Independent AI cold-start**
 
-    [Open Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47)
-  </grid-item>
-</grid>
+Use only the public checkpoint and portable prompt. Distinguish decisions from proposals, find a genuine gap and report limitations.
+
+[Open Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47)
 
 Start at [How to Participate](HOW_TO_PARTICIPATE.md) or the [public contribution form](https://github.com/life-centered-society/a-life-centered-society/issues/new?template=public_contribution.yml).
 
