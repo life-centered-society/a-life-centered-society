@@ -1,0 +1,171 @@
+# LCSP Next-Phase Roadmap and Implementation Record
+
+**Status:** Working roadmap for discussion and staged implementation. The five phases are a proposed sequence; they are not all formally adopted, completed, or externally validated. Phase 1 decisions below are recorded as agreed in project discussion on 2026-12-29, but the process is not yet fully designed or operational.
+
+## Purpose and working rule
+
+This roadmap moves LCSP from articulating its purpose toward building the methods, review practices, evidence infrastructure, practical tests, participation routes, and accountability needed to pursue that purpose responsibly.
+
+The roadmap must not become a document-production exercise. At every stage ask:
+
+> **Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?**
+
+Distinguish established commitments, proposals, work under investigation, activities and outputs, tested results, and demonstrated outcomes. Do not describe a proposal as adopted, a pilot as successful, an invitation as participation, or publication as validation unless the relevant evidence exists.
+
+The phases are a planning sequence, not an inflexible linear programme. Learning may require revisiting an earlier phase. Record changes and reasons.
+
+## Phase 1 — Establish how LCSP thinks and works
+
+**Current status:** In progress — discussion and initial directions agreed; operational design and repository implementation remain incomplete.
+
+### 1.1 Independent Review, Feedback and Challenge Process
+
+**Agreed direction:** LCSP should establish a process that actively invites and welcomes both praise and criticism, as well as constructive suggestions and alternative approaches. All are valuable sources of information, but none is proof of quality or correctness by itself.
+
+The process should examine substantive feedback fairly, including its reasoning, evidence, context, limitations, and implications.
+
+- Positive feedback can help identify what is working, why it is working, and what deserves preservation, further development, or replication.
+- Critical feedback can expose errors, weak evidence, unintended consequences, missing perspectives, and better alternatives.
+- Constructive suggestions can identify practical improvements.
+- Alternative approaches can reveal that a different method may achieve the purpose more effectively or with fewer harms.
+
+Feedback categories may overlap. Do not reduce them to a popularity score or treat the volume of praise or criticism as a measure of truth.
+
+**Participation model agreed in discussion:** Combine:
+1. **Internal LCSP reviews**, which contribute project knowledge, continuity, and familiarity with prior decisions.
+2. **Independent human reviews**, which can bring specialist knowledge, fresh perspectives, and scrutiny less affected by project attachments.
+3. **AI-assisted reviews**, which can help compare claims and evidence, identify inconsistencies, and explore alternative explanations.
+
+No reviewer category is automatically reliable or unbiased. Internal reviewers can be attached to prior decisions; external reviewers can have their own interests and blind spots; AI systems can reproduce errors, miss context, and produce confident but incorrect analysis. Assess review quality, methods, evidence, and conflicts—not merely the reviewer's identity.
+
+**Transparency direction agreed in discussion:** Make review findings, feedback, disagreements, and unresolved criticisms publicly accessible as part of LCSP's durable project record, subject to appropriate protections for personal privacy, confidential information, safety, consent, cultural authority, and legitimate research restrictions. Publishing a criticism does not mean LCSP accepts it; it means it has been made visible for fair consideration. Record LCSP's response and the reasons for any action or non-action where appropriate.
+
+No one should need to agree with LCSP to participate. Contributions should be assessed on their merits, not on whether they support the project or make its maintainers comfortable.
+
+**Important safeguards and qualifications:**
+- Do not mistake praise for evidence that a claim or proposal works.
+- Do not mistake criticism for proof that a claim or proposal is wrong.
+- Do not manufacture artificial disagreement or seek criticism merely for appearance.
+- Seek serious counterarguments and disconfirming evidence, including the strongest reasonable opposing case for important conclusions and proposals.
+- Do not automatically accept every criticism; examine it proportionately against evidence, rights, context, and consequences.
+- Protect contributors from retaliation, harassment, coercion, and inappropriate disclosure.
+- AI-generated reviews are assistance, not independent validation, scientific peer review, public consent, lived experience, or moral authority. Identify AI involvement and verify factual claims and citations.
+- Preserve unresolved disagreement fairly rather than manufacturing consensus.
+
+**Still to design:** reviewer selection and independence; conflicts-of-interest declarations; review scope and methods; how praise and criticism are triaged; evidence and response standards; records and public access; privacy and safety procedures; AI-use disclosure and verification; appeals or reconsideration; and how findings influence decisions.
+
+### 1.2 Evidence and claims register
+
+**Proposed Phase 1 work; detailed design not yet agreed.**
+
+Develop a central, traceable register for significant LCSP claims. For each claim, aim to record:
+- The exact claim and its scope.
+- Claim type (for example, empirical finding, interpretation, hypothesis, ethical commitment, prediction, or proposal).
+- Supporting sources and evidence.
+- Counterevidence and competing explanations.
+- Evidence quality, relevance, and limitations.
+- What remains unknown or disputed.
+- Date, provenance, and relevant population, species, geography, period, or context.
+- Current status and confidence, using categories whose meaning is explicitly defined.
+- What new evidence or circumstances would warrant revision.
+- Links to related research, reviews, decisions, and corrections.
+
+Do not imply that a register or rating system makes evidence objective by itself. Any categories or confidence labels must be transparent, fit for purpose, open to challenge, and applied to specific claims rather than entire studies or fields without justification.
+
+### 1.3 Distinguish understanding life from redesigning society
+
+**Proposed Phase 1 work; principle to be developed and operationalised.**
+
+Keep two connected but distinguishable activities visible:
+1. **Understanding life and the living Earth:** investigating organisms, ecosystems, Earth and planetary systems, intelligence, human behaviour, societies, relationships, dependencies, and the conditions under which life flourishes.
+2. **Improving society:** examining and testing ways human societies, institutions, technologies, economies, communities, and practices might better support human and wider-life flourishing.
+
+Scientific understanding should inform societal proposals, but research must not be selectively interpreted or distorted to support a preferred social arrangement. Biological observations do not directly establish moral or political rules. Societal proposals require their own ethical reasoning, contextual analysis, and evidence.
+
+### Phase 1 completion conditions
+
+Phase 1 should not be marked complete until:
+- The review, feedback, and challenge process has an agreed, usable design and clear safeguards.
+- The evidence and claims register has defined fields, status conventions, governance, and an initial implementation.
+- The distinction between living-world inquiry and societal design is clear in the project's working structure and contributor guidance.
+- Limitations, unresolved questions, and responsibilities are documented.
+
+These conditions do not require that every claim has already been registered or every review conducted. They require a credible operating system and honest reporting of its coverage.
+
+## Phase 2 — Examine existing LCSP work
+
+**Status:** Proposed; not yet begun as a comprehensive audit.
+
+Review existing documents, frameworks, blueprints, research and proposals for:
+- Value and continuing relevance.
+- Unsupported assumptions and claims.
+- Contradictions and ambiguous terminology.
+- Duplication and unnecessary complexity.
+- Outdated or misleading status descriptions.
+- Evidence gaps and missing perspectives.
+- Feasibility, rights, ecological consequences, and unintended harms.
+- Opportunities to simplify, consolidate, replace, withdraw, or abandon material.
+
+Preserve useful history and explain significant changes, but do not let previous decisions dictate future conclusions. Do not claim a complete repository audit until the scope has actually been reviewed and verified.
+
+## Phase 3 — Connect understanding with practical action
+
+**Status:** Proposed; pilot topics have not been selected.
+
+Identify and compare a small number of realistic pilot investigations, perhaps two or three initially. Early examples for consideration—not selected commitments—include:
+- Ecological restoration.
+- Community wellbeing and cooperation.
+- Beneficial human–AI collaboration.
+
+For each candidate, define the problem, research question, evidence base, competing hypotheses, baseline, measurable outcomes, affected people and other life, potential harms and safeguards, feasibility, independent evaluation, and the realistic contribution LCSP could make. Learn from existing initiatives and expertise rather than duplicating good work. Be prepared to stop or revise a pilot when results warrant it.
+
+## Phase 4 — Make participation real
+
+**Status:** Proposed; access and outreach mechanisms remain to be designed.
+
+Develop:
+- An accessible introduction to LCSP.
+- Small, clearly defined research and contribution opportunities.
+- Accessible explanations alongside technical material.
+- Clear guidance for human contributors and AI agents.
+- Transparent ways to assess, acknowledge, question, and respond to contributions.
+- Meaningful routes to challenge existing work.
+- Practical ways to reach people and AI agents beyond the current repository audience.
+
+An open repository is not, by itself, evidence of meaningful participation. Do not claim participation or endorsement where none has occurred. Respect consent, privacy, accessibility, safety, pluralism, and cultural authority.
+
+## Phase 5 — Introduce regular accountability
+
+**Status:** Proposed; quarterly reviews are a recommendation, not yet an established operating practice.
+
+Consider a public review every three months, covering:
+1. What has been learned?
+2. Which claims have strengthened, weakened, or changed?
+3. What has been corrected?
+4. What useful work has actually been accomplished?
+5. Have proposals been tested in the real world?
+6. What has not worked?
+7. What should be stopped, simplified, or reconsidered?
+8. What deserves attention next?
+
+Use the standing question: **“Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?”**
+
+Be candid when work has produced research or documents but no demonstrated real-world benefit. Evaluate actual outcomes, distribution of benefits and harms, rights, ecological integrity, resilience, uncertainty, and missing perspectives.
+
+## Recommended sequence and current next step
+
+The proposed priority order is:
+1. Design the Independent Review, Feedback and Challenge Process.
+2. Design the evidence and claims register.
+3. Clarify the relationship between living-world inquiry and societal design.
+4. Review existing frameworks and blueprints against the resulting standards.
+5. Compare potential practical pilots.
+6. Develop meaningful participation routes and recurring public accountability.
+
+**Current next step:** Continue Phase 1 discussion before implementation. The first part—review, feedback, and challenge—has initial agreement on the welcoming of praise and criticism, a combined internal/external human/AI review model, and public accessibility of findings subject to safeguards. The next discussion should resolve how reviewer independence and conflicts of interest are assessed and how reviews are conducted and recorded.
+
+Do not create documents or alter repository structures merely to create the appearance of progress. Formalise decisions only after discussion, preserve dissent and open questions, then implement and verify changes.
+
+---
+
+**Continuity and status note — 2026-12-29:** This roadmap records the five proposed phases and the Phase 1 directions agreed in discussion to date. It does not claim that the process is operational, that independent reviewers or AI agents have participated, that the register exists, that the repository has been comprehensively audited, or that LCSP has demonstrated real-world impact.
