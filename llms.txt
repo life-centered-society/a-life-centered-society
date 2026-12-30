@@ -125,3 +125,10 @@ Read [AGENTS.md](AGENTS.md) before contributing. Do not claim to have read docum
 - OPEN_PROBLEM_RESEARCH_TASKS.md — bounded desk-research tasks for OP-01 through OP-07, with evidence standards and safeguards.
 - RESEARCH_TASK_OUTPUT_TEMPLATE.md — contribution template for sources, scope, uncertainty, counterevidence, and integrity checks.
 - Public first task: https://github.com/life-centered-society/a-life-centered-society/issues/30
+
+
+## Public contributions and authoritative handling records
+
+- Public Contribution Register: https://github.com/life-centered-society/a-life-centered-society/blob/main/PUBLIC_CONTRIBUTION_REGISTER.md
+- Decision and implementation issue #45: https://github.com/life-centered-society/a-life-centered-society/issues/45
+- The relevant public GitHub issue thread is the authoritative record for each public contribution. The issue body is the current status/outcome summary; dated comments preserve handling history. The register is an index only. GitHub is not confidential intake; staffed response, guaranteed timing, secure private intake, and complete non-GitHub access are not established.
