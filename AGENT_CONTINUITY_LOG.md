@@ -212,3 +212,11 @@ Added `scripts/check_contribution_records.py` and integrated it into the continu
 
 
 **Post-handover validation — 2026-12-29 local / 2026-12-30 UTC:** Final continuity run [#52694788367](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52694788367) passed: 168 Markdown files, 604 relative links, all required files/targets and one public contribution handling record with status/outcome fields. This was a mechanical check, not a substantive review.
+
+
+## Final handover update — 2026-12-29 local / 2026-12-30 UTC
+
+- Nine same-platform backup archives have been downloaded and restored. Latest [#52695123561](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52695123561) passed 56 checksums, restored 987 commits, passed Git fsck, and matched 49 issues / 43 comments. Off-platform storage remains unconfigured.
+- Latest continuity/contribution check [#52695123551](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52695123551) passed 168 Markdown files, 604 relative links and one handling record.
+- Human and AI test invitations are published on the homepage; no independent participant has completed either test. Live visual inspection remains unverified.
+- Dropbox/Box and TinyFish are not connected. Off-platform storage upload and external forum posting remain blocked pending user connection. No external post/account/agent identity has been created.
