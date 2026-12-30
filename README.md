@@ -410,3 +410,8 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 
 - [AI, Human Wisdom, and Humanity's Place in the Living World](AI_AND_HUMAN_WISDOM_IN_THE_LIVING_WORLD.md) — an open cross-cutting inquiry into whether AI can help humanity understand ecological interdependence and make wiser collective decisions, with proposed tests and safeguards. This is a research question, not a conclusion.
 - [Issue #43: Can AI help humanity become wiser about its place in the living world?](https://github.com/life-centered-society/a-life-centered-society/issues/43) — public invitation to examine the question, contribute evidence and counterexamples, and challenge the framing.
+
+
+## Ecosystem information networks — comparative case maps
+
+- [Marine Reef and Microbial–Fungal Information Network Case Maps](MARINE_REEF_AND_MICROBIAL_FUNGAL_INFORMATION_NETWORK_CASE_MAPS.md) — preliminary source-based maps of coral-reef settlement cues, soundscape and chemical context, microbial quorum sensing, and evidence limits around fungal/mycorrhizal networks. Distinguishes demonstrated pathways from unresolved mechanisms.
