@@ -12,6 +12,7 @@ on:
     paths:
       - "**/*.md"
       - "scripts/check_continuity.py"
+      - "scripts/check_contribution_records.py"
       - ".github/workflows/continuity-checks.yml"
   schedule:
     - cron: "17 9 * * 1"
