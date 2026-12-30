@@ -527,3 +527,12 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - It sets out seven bounded starter tasks, evidence standards, and safeguards for animal welfare, Indigenous and community knowledge, sensitive species locations, privacy, and human verification of AI outputs.
 - It explicitly warns against romanticizing nature or treating biological behavior as automatic justification for human institutions. Cooperation and resilience must be studied alongside predation, competition, disease, exclusion, and collapse.
 - **Status:** Research agenda created. No systematic review, independent review, fieldwork, community consultation, or ecological assessment is claimed. The next step is a traceable, bounded evidence synthesis with counterevidence and limitations.
+
+
+## Mycorrhizal networks preliminary research — 2026-12-29
+
+- Added [Research Note: Mycorrhizal Relationships and Common Mycorrhizal Networks](RESEARCH_NOTE_MYCORRHIZAL_NETWORKS.md), a preliminary synthesis of reviews, a 2024 perspective, a systematic mapping, and a 2025 meta-analysis.
+- Added cross-domain research track X-11 to the Research and Evidence Register and linked the note from the README.
+- The note distinguishes the well-established plant–fungus symbiosis from more contested claims about how often shared networks connect plants in natural forests and whether transfers reliably improve recipient plant fitness.
+- It records evidence gaps, methodological confounders (including soil and root pathways), context dependence, and research questions for field studies and independent specialist critique.
+- **Status:** Preliminary literature synthesis only. It is not an LCSP systematic review, independent peer review, fieldwork, or forest-management recommendation. The evidence base remains contested and incomplete.
