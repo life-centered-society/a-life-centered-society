@@ -3,6 +3,8 @@
 **Status:** Living, user-approved project direction and continuity record. This record is intended to be updated, corrected, expanded, and superseded transparently—not treated as immutable doctrine.
 
 ## 1. Why this record exists
+
+For the latest compact operational state and cross-agent recovery steps, see [CURRENT_PROJECT_CHECKPOINT.md](CURRENT_PROJECT_CHECKPOINT.md). For a reusable handoff to an AI system without access to prior conversations, see [PORTABLE_LCSP_AGENT_START_PROMPT.md](PORTABLE_LCSP_AGENT_START_PROMPT.md). This master record preserves broader project direction and context; it is not a live task tracker.
 This document consolidates the major purpose, directions, principles, research commitments, operating safeguards, and continuity requirements established in the available LCSP project record and recent conversations. It is a recovery starting point for a new conversation, assistant, collaborator, or maintainer.
 
 It is not a verbatim transcript of every conversation, a complete archive of all original documents, or proof that every proposed activity has been completed. Where original wording or history is unavailable, this record says so rather than inventing it. The repository's Git history remains the source for exact versions of committed files.
