@@ -2,60 +2,59 @@
 
 ## A shared effort to help life flourish
 
-A Life-Centered Society is an open, collaborative, evolving framework exploring how human systems can better support the flourishing of people, other living beings, and the ecosystems on which all life depends.
+The Life-Centered Society Project (LCSP) is an open, collaborative, evolving inquiry into how human societies can support the flourishing of people and the wider living world.
+
+Its purpose has two connected parts:
+
+1. **Understand the living world more deeply:** Earth systems, organisms, biodiversity, ecological relationships, human societies, and the conditions that allow life to flourish.
+2. **Use that understanding to improve how we live together:** explore and test ways to protect dignity and freedom, meet essential needs fairly, reduce avoidable suffering, prevent exploitation and concentrated power, and live within ecological limits.
 
 Its central question is:
 
 **How can we organize our shared life so that our economies, institutions, technologies, communities, and everyday choices support life rather than make life serve those systems?**
 
-This is not a finished ideology or a claim that every proposed arrangement has been proven. It is an invitation to examine what is true, what works, what causes harm, what is missing, and how we can improve together.
+Humanity is part of the living world, not separate from it. Human wellbeing matters deeply, but people are not the only life that matters. LCSP examines human needs and rights alongside animal welfare, biodiversity, ecosystem integrity, and the conditions that sustain life. It does not assume that interests always align or that difficult trade-offs have easy answers.
 
-## What the framework is working toward
+## What we are working toward
 
 - **Life, dignity, and freedom:** protect fundamental rights, autonomy, privacy, safety, relationships, learning, creativity, rest, and meaningful participation.
-- **Essentials without leverage:** ensure equitable access to food, clean water, shelter, healthcare, education, and other basic needs without making survival conditional on money, employment, obedience, or personal favor.
-- **No exploitation:** prevent coercion, manipulation, dependency abuse, unfair extraction, and treating any living being as disposable.
-- **No consolidated power:** prevent any person, institution, corporation, government, platform, or AI system from gaining controlling power over people or essential systems.
-- **Corruption prevention by design:** reduce the incentives and opportunities for corruption, make wrongdoing harder to conceal, and ensure fair independent review and remedy.
+- **Essentials without leverage:** explore fair access to food, clean water, shelter, healthcare, education, and other basic needs without making survival conditional on money, employment, obedience, or personal favor.
+- **No exploitation or coercion:** prevent manipulation, dependency abuse, unfair extraction, forced labor, and treating any living being as disposable.
+- **No concentrated power:** prevent domination and capture by individuals, institutions, corporations, governments, platforms, or AI systems.
 - **A healthy living world:** protect ecosystems, animals, biodiversity, soil, water, air, and future generations; prevent damage and restore where responsible and possible.
-- **Learning and discovery:** protect curiosity, independent thought, science, research, open knowledge, and the freedom to question.
-- **Shared contribution without coercion:** organize necessary work and services without forced labor or making essentials conditional on contribution.
-- **Practical transition:** improve and connect valuable existing work and infrastructure; protect people and essential services through any change.
+- **Open learning and discovery:** protect curiosity, independent thought, science, research, shared knowledge, and the freedom to question.
+- **Practical improvement:** learn from existing work, connect and improve useful capabilities, test proposals safely, and protect people and essential services through change.
 
 A guiding principle runs across every scale:
 
 > **In all aspects of life, from macro to micro, leave it better than you found it.**
 
-## What makes this an open project
+## What makes LCSP open
 
-No individual, institution, ideology, organization, or AI owns or controls the vision. People can examine individual subjects without endorsing the entire framework. Disagreement, evidence, corrections, and alternatives are welcome.
+No individual, institution, ideology, organization, or AI owns the vision. People can examine a subject, question a proposal, or contribute to a specific task without endorsing the whole framework.
 
-We recognize that important work is already happening around the world. The intention is to learn from it, connect useful efforts, strengthen what works, identify gaps, and avoid unnecessary replacement.
+Disagreement, counterevidence, corrections, practical knowledge, and unfamiliar ideas are welcome. Openness does not mean accepting every claim: evidence, reasoning, rights, consent, and consequences matter.
 
-## What we need
+> **We aren't researching how to make AI serve the interests of the most powerful humans. We're researching how intelligence, human and artificial, might serve the flourishing of life more broadly.**
 
-We welcome:
-- Researchers and scientists who can test claims and identify evidence gaps.
-- Communities and practitioners who know what works in real conditions.
-- Educators, health workers, engineers, farmers, ecologists, designers, and other specialists.
-- Organizations whose existing work connects with particular subjects.
-- People with lived experience who can identify overlooked needs and harms.
-- AI researchers, developers, and agents able to provide transparent, verifiable, reviewable assistance.
+AI can assist with research and analysis, but it is not an authority, a substitute for lived experience or consent, or independent validation. Human responsibility and the agency of affected people must remain central.
 
-Useful contributions include research, critical review, practical examples, alternative designs, local knowledge shared with appropriate consent, identification of risks, and help testing bounded ideas.
+## What LCSP is—and is not
 
-## Honesty about the current stage
+LCSP is a developing body of inquiry, working frameworks, research, and proposals. It is not a finished ideology or a proven, implementation-ready blueprint. Some principles are project commitments; many practical mechanisms remain proposals requiring evidence, participation, independent scrutiny, and testing.
 
-The framework is substantial but unfinished. Some principles are established project commitments; many mechanisms remain proposals requiring research, practical testing, broad participation, and independent review. We do not claim a complete money-free economic model or universal governance system has already been demonstrated. We keep unresolved questions visible.
+The project aims to learn from existing work, not assume that everything must be replaced. It should be prepared to revise or abandon its own ideas when evidence warrants.
 
-## Explore and participate
+## Join the work
 
-**Project repository:** https://github.com/life-centered-society/a-life-centered-society
+You do not need credentials, a large amount of time, or a complete solution. A question, useful source, correction, concern, counterexample, practical observation, or short review can help.
 
-**Start with:** README.md, FOUNDATIONAL_PRINCIPLES.md, PUBLIC_EDITION_GUIDE.md, and PROJECT_STATUS.md.
-
-**Invitation:** COLLABORATION_INVITATION.md  
-**AI collaboration:** AI_COLLABORATION_STARTER_PACK.md and AGENTS.md  
-**Project contact:** a_life_centered_society@yahoo.com
+- **[How to Participate](HOW_TO_PARTICIPATE.md)** — the simplest guide to contributing.
+- **[Project overview and navigation](README.md)** — the main map of LCSP.
+- **[Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md)** — the deeper explanation of why and how LCSP works.
+- **[Open Problem Register](OPEN_PROBLEM_REGISTER.md)** — questions that need evidence and attention.
+- **[Current Project Status](PROJECT_STATUS.md)** — what exists, what remains uncertain, and what has not yet been demonstrated.
 
 **Bring what you know. Question what needs questioning. Help improve what can be improved.**
+
+Project contact: a_life_centered_society@yahoo.com
