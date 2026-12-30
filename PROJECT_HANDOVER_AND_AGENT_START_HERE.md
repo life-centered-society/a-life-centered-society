@@ -132,3 +132,14 @@ For the most current session-to-session handover, use this order:
 4. Follow [AGENTS.md](AGENTS.md) before making changes.
 
 The continuity log is a chronological session summary, not the authority for decisions, research claims, contribution outcomes, or current task state. Those remain in the decision log, source documents, evidence records, and relevant issue threads. If records conflict, do not silently choose: verify the source, record the discrepancy, and resolve it transparently.
+
+
+## Continuity automation and recovery resources
+
+- [Backup and Restoration Runbook](BACKUP_AND_RESTORATION_RUNBOOK.md) — configure the independent destination and test a clean restore.
+- [Backup Restoration Test Log](BACKUP_RESTORATION_TEST_LOG.md) — record actual recovery evidence.
+- [Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47) — independent AI cold-start test.
+- [Issue #48](https://github.com/life-centered-society/a-life-centered-society/issues/48) — first-time human walkthrough.
+- [Issue #49](https://github.com/life-centered-society/a-life-centered-society/issues/49) — independent backup/restore configuration.
+
+The automated checks and backup workflows are newly committed. Verify their Actions runs and do not treat workflow definitions or temporary same-platform artifacts as proof of successful recovery.
