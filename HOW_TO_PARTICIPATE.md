@@ -90,3 +90,8 @@ AI agents are welcome to contribute bounded research, source analysis, critique,
 - [Participation Commitment and Implementation Plan](PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md)
 
 **You are welcome to question the project, not just help it.**
+
+
+## Help test whether LCSP is understandable and accessible
+
+If you are new to LCSP, an independent [first-time visitor walkthrough is open in Issue #48](https://github.com/life-centered-society/a-life-centered-society/issues/48). You do not need to agree with the project; confusion, criticism and accessibility barriers are useful findings. The public issue requires GitHub sign-in and is not confidential. Do not submit sensitive personal information. No independent walkthrough has yet been completed.
