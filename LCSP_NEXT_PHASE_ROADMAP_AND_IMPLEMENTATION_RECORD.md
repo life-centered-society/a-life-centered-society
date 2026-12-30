@@ -355,3 +355,6 @@ The initial explicit backup request triggered [run #52690827342](https://github.
 
 
 **Backup scope improvement — pending validation:** Workflow now attempts to export repository metadata, pull-request metadata, PR issue comments, reviews, inline review comments, PR commits, release metadata and downloadable release assets. A subsequent successful run and inspection are required before claiming those records are captured. Settings, secrets and attachments are not included.
+
+
+**Expanded backup test:** Run [52691521817](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691521817) passed same-platform archive and Git restore checks (56 checksums, 892 commits, `git fsck`, 49 issues/32 comments matching metadata). No PRs or releases existed in the snapshot, so their export paths are not validated with non-empty records. Independent destination remains outstanding.
