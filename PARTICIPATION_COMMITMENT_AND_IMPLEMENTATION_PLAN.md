@@ -140,3 +140,14 @@ The default is meaningful transparency. It is not indiscriminate disclosure. Pro
 The record should respect contributor choices about attribution, pseudonymity, and anonymity to the extent the chosen channel can genuinely protect them. Do not create contributor rankings, popularity measures, or leaderboards. Do not equate contribution counts with quality, representativeness, or project success. Protect sensitive material through omission, redaction, aggregation, or appropriately restricted handling. Public GitHub issues and ordinary email are not secure confidential intake channels.
 
 **Implementation boundary:** This is an approved working design direction, not evidence that a complete contribution-tracking system, secure intake channel, staffed response service, or guaranteed individual-response process exists. The practical format, responsibilities, status updates, retention rules, and capacity limits remain to be implemented and tested. See the Contribution Handling and Response Protocol and Independent Review, Feedback, and Challenge Framework.
+
+
+## 10. Authoritative public contribution record — formally adopted 2026-12-29
+
+**Decision:** Begin with Option A, using the existing public GitHub contribution channel, while designing toward Option B, including accessible non-GitHub routes and appropriately protected private/confidential channels when real capacity, responsibility, safeguards, and infrastructure exist.
+
+**Authoritative record:** For each public contribution, the relevant GitHub issue thread is the authoritative public record of its handling. The issue body is the current status/outcome summary; dated comments preserve the handling history. Direct comment links identify contributions within broader threads. The issue record should link to research, decisions, and changes produced, or explain deferral/non-adoption where practicable. The [Public Contribution Register](PUBLIC_CONTRIBUTION_REGISTER.md) is an index, not a separate database or substitute for issue records. See [Issue #45](https://github.com/life-centered-society/a-life-centered-society/issues/45).
+
+**Initial method:** Manual, plain-language status in issue bodies. Labels may describe topic but are not the authoritative status. Update the issue body and add a dated comment when handling changes. Avoid duplicate issues. Do not imply automation, guaranteed response, staffed triage, secure intake, or alternative routes that do not exist.
+
+**Unresolved implementation work:** Test the minimum record fields and status vocabulary; determine practical responsibility for triage and updates; make backlog and unaddressed contributions visible without implying they were reviewed; establish safe correction and privacy-handling practices; evaluate accessibility barriers; and design alternative routes without promising unavailable services. The process must remain proportionate to actual capacity.
