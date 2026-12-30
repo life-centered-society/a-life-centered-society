@@ -4,6 +4,8 @@
 
 ## Current verified status — 2026-12-30
 
+**Initial source extraction — 2026-12-30:** Two evidence notes have been added and linked through the Research and Evidence Register. The volunteer-retention meta-analysis covers 117 studies/55,335 volunteers but is limited by predominantly cross-sectional designs and few actual-turnover measures; it does not establish society-wide essential staffing. The economic-planning note maps contemporary planning models and a decentralized money-free energy proposal. It also examines a separate cooperative energy-scheduling simulation using real historical data, which improved a modelled grid objective but retained tariffs/market remuneration and showed forecast-related imbalances. These are preliminary source extractions, not independent reviews or validation. Existing R-04/X-02 and X-01 research has been extended rather than replaced.
+
 **Research programme update — 2026-12-30:** The [Essential Work and Money-Free Coordination Research Programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md) and public [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52) have been created. The first priorities are reliable essential work without compulsion and coordination without money prices/profit as organising purposes. Additional gaps have been added to OPEN_QUESTIONS.md. This is a research launch, not a completed review, validated mechanism, authorised pilot or evidence of real-world benefit.
 
 ## Earlier verified status — 2026-12-30
