@@ -13,6 +13,18 @@ Making uncertainty visible is essential to responsible development. These are pr
 - How can independent oversight, conflict-of-interest rules, safe reporting, due process, and remedies work without creating new centers of unchecked power or intrusive surveillance?
 - How can service quality, continuity, and people's lived experience be assessed without reducing well-being to a single score?
 
+## Human behaviour, security, and cooperation
+
+- How do material security and insecurity shape stress, trust, social relationships, risk-taking, cooperation, conflict, and people's ability to plan for the future?
+- Which aspects of human behaviour commonly described as competitive or self-interested appear across different conditions, and which vary with institutions, incentives, culture, education, inequality, and lived experience?
+- What can history, anthropology, psychology, sociology, economics, biology, and community experience tell us about the conditions that enable cooperation, reciprocity, care, autonomy, creativity, and meaningful contribution?
+- How do separation from nature, loss of community connection, long working hours, and dependence on wages for necessities affect wellbeing and people's relationship with the living world?
+- What evidence would distinguish the effects of genuine material scarcity from scarcity created or intensified by institutional arrangements, unequal access, monopoly, or avoidable waste?
+- Which existing and historical communities have organised important parts of life around shared provision and cooperation, what actually happened, and what failures, exclusions, trade-offs, and contextual limits must be considered?
+- What carefully designed, ethical and participatory studies could test whether greater security and unconditional access to essentials enable more voluntary cooperation, without assuming the outcome in advance?
+
+These are open research questions, not settled claims that all competition is learned or that people will always cooperate when basic needs are met. LCSP should investigate competing explanations and counterexamples while taking its foundational commitment to universal provision and cooperation as the direction for societal design.
+
 ## Work, contribution, and service reliability
 
 - How can essential work be staffed reliably while protecting everyone's freedom not to work and keeping access to necessities independent of contribution?
