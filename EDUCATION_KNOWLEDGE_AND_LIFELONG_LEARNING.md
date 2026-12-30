@@ -38,7 +38,7 @@ Formal education has an important role, but it is one part of a much wider livin
 
 ## 2. Equitable access without gatekeeping
 
-Access to education and learning must not depend on wealth, employment, social status, geography, disability, age, credentials, language, or personal favor.
+Access to essential education and lifelong learning must be freely available to everyone and must not depend on money, purchasing power, wealth, employment, social status, geography, disability, age, credentials, language, or personal favor. This is part of LCSP's established commitment to universal provision; it is not a promise that every optional service or resource has unlimited capacity. Practical arrangements must protect equal access, accessibility, learner choice, and quality.
 
 Remove barriers such as:
 - Fees and material costs that exclude people.
@@ -85,7 +85,7 @@ Improve access through:
 - Mobile libraries, workshops, laboratories, and teaching resources.
 - Reliable transport and safe routes to learning facilities.
 - Regional cooperation to share specialist teachers, equipment, and facilities.
-- Affordable and reliable internet where appropriate.
+- Reliable internet and essential connectivity without ability to pay becoming a barrier; during transition, existing paid services may continue, but essential access must be protected.
 - Offline materials and local access points when digital connectivity is unavailable.
 - Accessible facilities for rural, remote, island, and underserved communities.
 - Partnerships that bring learning opportunities to people rather than requiring everyone to travel long distances.
@@ -269,7 +269,7 @@ Evaluate programs by whether they genuinely expand freedom, access, understandin
 ## 17. Measures of success
 
 Use multiple measures, interpreted with context:
-- Access to free or affordable learning throughout life.
+- Free access to essential education and lifelong learning opportunities, with no purchasing-power barrier to participation.
 - Geographic, disability, language, and socioeconomic equity.
 - Availability and accessibility of libraries, learning spaces, teachers, mentors, and materials.
 - Learner-reported agency, curiosity, confidence, belonging, and safety.
