@@ -772,3 +772,12 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - Disclosure is intended to prompt proportionate consideration, not automatic exclusion. Possible responses range from recording a minor or remote interest, to adding an independent reviewer, to excluding a seriously conflicted person from leading or deciding a particular review.
 - Avoid exhaustive or speculative personal disclosure. Protect privacy and record reasons for safeguards without exposing unnecessary personal information.
 - **Status and limits:** This is a discussion agreement. Practical definitions, thresholds, assessment responsibilities, and procedures remain to be designed; the review process is not yet operational.
+
+
+## Independent review, feedback, and challenge framework — 2026-12-29
+
+- Added [Independent Review, Feedback, and Challenge Framework](INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md) as a consolidated, accessible account of Phase 1 discussion agreements and unresolved design work.
+- Discussion agreements now cover welcoming praise, criticism, suggestions and alternatives; complementary internal, independent human and AI-assisted review; public visibility of findings subject to privacy, safety, consent and cultural protections; proportionate conflict disclosure; and a broad, open reviewer pool without permanent authority.
+- The user agreed that no individual, committee, institution, contributor group or AI system should have exclusive authority over what LCSP investigates, which criticisms may be considered, or which conclusions must be accepted. Reviewer authority is limited to the task and informs rather than owns project decisions.
+- The user also agreed to a proportionate process: use the lightest safeguards reasonably sufficient for the stakes; do not impose formal review, multiple reviewers, recusal or appeal on every interaction; simplify or remove requirements whose burdens exceed their value.
+- **Status and limits:** This is a consolidated discussion framework, not a fully operational review process. Reviewer-pool procedures, selection criteria, detailed conflict thresholds, review methods, triage, response and reconsideration procedures, and implementation remain to be designed. No independent reviewer participation or resulting real-world benefit is claimed.
