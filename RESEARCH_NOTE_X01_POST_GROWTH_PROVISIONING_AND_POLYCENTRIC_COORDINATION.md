@@ -111,3 +111,8 @@ The evidence base reviewed here is still selective and not systematic. Some revi
 ## 7. Status and provenance
 
 This note is an assistant-prepared preliminary synthesis of the cited publications, not an independently reviewed project conclusion. The project’s money-free direction remains a recorded foundational commitment; the mechanisms for reliable needs-and-capabilities coordination remain open research questions. No foundational principle is changed by this note.
+
+
+## 2026-12-30 — Extend the planning literature map
+
+Added [Economic Planning, Knowledge Coordination, and Money-Free Proposals Evidence Note](EVIDENCE_NOTE_ECONOMIC_PLANNING_AND_MONEY_FREE_PROPOSALS_2026-12-30.md), based on Sorg and Groos (2025) and Nardelli et al. (2025). The review maps competing calculation/knowledge arguments and planning models; importantly, some participatory or negotiated models retain price mechanisms, so “planning” must not be conflated with LCSP's money-free direction. Nardelli et al. provide a concrete cyber-physical proposal for decentralized money-free coordination of shared infrastructure, illustrated through energy systems. The paper itself identifies important limits, including the residential/small-commercial focus and the need to address wider production, materials and industrial systems. It is a proposal informed by algorithmic and simulation work, not evidence of a fully deployed money-free grid or society-wide model. X-01 remains draft findings and open research.
