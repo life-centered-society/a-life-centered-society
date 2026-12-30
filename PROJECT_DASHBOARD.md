@@ -67,6 +67,10 @@ This is a working shortlist, not the complete backlog or a formally ranked prior
 
 Other active work includes subject-specific reviews (#11–#16), measuring flourishing (#7) and AI contribution/accountability (#8). Follow the [Roadmap](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md) and [Open Questions](OPEN_QUESTIONS.md) for more.
 
+### Start with one small contribution
+
+A first contribution does not need to be a research report. One useful question, public source, correction, counterexample, or navigation/accessibility observation can be enough. See the [Small First Contributions guide](SMALL_FIRST_CONTRIBUTIONS.md) and [open invitation in Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50). This is an invitation and a test of the participation process, not evidence of broad engagement or guaranteed response capacity.
+
 ## 5. How to participate
 
 You do not need credentials, prior knowledge or agreement with LCSP. A question, correction or useful source can be a complete contribution.
