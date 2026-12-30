@@ -86,3 +86,16 @@ The following commitments are recorded in the project's Recovery Register and fo
 **Safeguards:** Questioning does not mean accepting every claim as equally supported. Maintain evidence standards, represent competing explanations fairly, protect consent, privacy, safety and cultural authority, and record unresolved disagreement. When a question changes a principle, proposal, or priority, preserve the previous version and explain the change.
 
 **Recorded document:** [Questioning, Dissent, and Exploration in LCSP](QUESTIONING_DISSENT_AND_EXPLORATION.md).
+
+
+## 2026-12-29 — Six connected investigations and living within nature
+
+**Status:** User-approved research direction; inquiry document published.
+
+**Decision:** Continue all five original exploratory investigations and add a sixth: the science of flourishing and living within nature. Adopt the question “What if one of humanity's greatest opportunities is not to become more powerful over nature, but to become much better at understanding how to live within it?” as a cross-cutting research question for all LCSP workstreams.
+
+**Related sub-investigation:** Examine cooperation and competition across ecological and human systems without presuming either is universally better. Biological observations may inspire hypotheses but cannot directly justify social rules; human proposals require their own evidence and ethical reasoning.
+
+**Safeguards:** Preserve human rights, autonomy, pluralism, Indigenous rights and knowledge authority, species-specific distinctions, evidence discipline, and openness to challenge. Flourishing must not be reduced to a single score or defined only from a human perspective.
+
+**Recorded document:** [Inquiry 06 — The Science of Flourishing and Living Within Nature](INQUIRY_06_SCIENCE_OF_FLOURISHING_AND_LIVING_WITHIN_NATURE.md).
