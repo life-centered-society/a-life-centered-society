@@ -251,3 +251,18 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Consolidation:** Added `INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md`, bringing together this agreement and prior Phase 1 discussion agreements on feedback, combined review, transparency, conflicts of interest, privacy, AI limitations, and unresolved procedures.
 
 **Unresolved:** Reviewer-pool operation and selection; competence and independence criteria; conflict thresholds and safeguards; review methods and triage; evidence and response standards; public records and protections; AI disclosure and verification; reconsideration routes; and implementation/evaluation. This is not a fully operational policy or a claim that independent reviews have occurred.
+
+
+## 2026-12-29 — Three levels of scrutiny and meaningful participation for people and AI agents
+
+**Status:** User-approved discussion agreement; recorded in the consolidated framework and participation guidance. Not yet operational.
+
+**Decision:** Use a proportionate three-level working approach: open contribution (anyone can submit questions, corrections, observations, criticism, evidence, experience, ideas, or suggestions); focused review (targeted examination of a defined claim, document, or proposal); and formal independent review (more structured scrutiny for consequential, disputed, high-risk, or especially uncertain matters). The levels describe scrutiny, not contributor rank.
+
+**Escalation safeguard:** Any contribution at any level can raise an issue serious enough to trigger more scrutiny. A first-time participant, short comment, practical observation, or AI-assisted contribution may surface an important risk. The substance and plausible consequences—not status, credentials, popularity, or length—determine whether escalation should be considered. Disagreement alone does not automatically trigger formal review. Triage decisions should be reasoned, proportionate, and open to challenge.
+
+**Participation objective:** The user wants LCSP to be inviting to people and AI agents and to be something they choose to participate in. It should not merely permit contributions; it should make participation worthwhile, welcoming, understandable, accessible, and meaningful. This requires clear orientation, bounded tasks, transparent expectations and handling, realistic capacity statements, reasoned responses where practicable, visible corrections and outcomes, respect for attribution and anonymity preferences, accessible routes, honest AI disclosure and verification, and attention to barriers and contributor experience.
+
+**Rationale:** Formal openness is insufficient if the project is confusing, inaccessible, unresponsive, extractive, or effectively controlled by insiders. Scrutiny should be proportionate to consequences and actual capacity.
+
+**Qualifications and unresolved questions:** These are discussion agreements and design objectives, not an operational intake/review service. Practical thresholds, triage responsibilities and reconsideration, response expectations, non-GitHub routes, moderation and safety arrangements, and evaluation measures remain to be designed. Do not promise channels, staffing, or response times that do not exist.
