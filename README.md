@@ -14,7 +14,7 @@ This is a developing framework—not a finished ideology or an implementation-re
 
 Start with [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md) for the project's integrated purpose, approach to questioning and evidence, and standards for collaboration.
 
-See [LCSP Next-Phase Roadmap and Implementation Record](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md) for the proposed five-phase programme and the Phase 1 directions agreed in discussion.
+See [LCSP Next-Phase Roadmap and Implementation Record](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md) for the proposed five-phase programme and the Phase 1 directions agreed in discussion. The [Independent Review, Feedback, and Challenge Framework](INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md) explains the emerging review model, including proportionate scrutiny and open participation for people and AI agents.
 
 **Project contact:** a_life_centered_society@yahoo.com
 
