@@ -192,3 +192,16 @@ This is a living record. Add new decisions and findings with dates and provenanc
 Every aspect of LCSP—including its purpose, principles, evidence, assumptions, priorities, governance, proposals, and claimed outcomes—must remain open to fair scrutiny. Agreement is not a condition of participation. Preserve competing explanations and unresolved disagreements honestly; distinguish questions from evidence and hypotheses from findings. Protect consent, privacy, safety, cultural authority, and ecological safeguards while enabling open inquiry. When questioning changes the work, record what changed and why, preserving prior versions.
 
 See [Questioning, Dissent, and Exploration in LCSP](QUESTIONING_DISSENT_AND_EXPLORATION.md) for the operational commitment and question-to-learning cycle. This commitment applies to LCSP itself and to all people, institutions, experts, and AI collaborators; no one has unquestionable authority.
+
+
+## 15. Six connected exploratory investigations and the question of living within nature
+
+**User-approved direction, 2026-12-29:** Continue all five exploratory investigations—intelligence beyond the human brain; the hidden conversations of nature; the ocean's unsolved mysteries; the untapped potential of human minds; and nature's hidden relationships—and add a sixth connected investigation: the science of flourishing and living within nature.
+
+The sixth investigation asks what enables different forms of life, communities, ecosystems and planetary systems to flourish, and how human societies can live well within Earth's life-support systems. The question **“What if one of humanity's greatest opportunities is not to become more powerful over nature, but to become much better at understanding how to live within it?”** is adopted as a cross-cutting research question, not a settled conclusion or rejection of science, technology or human ambition.
+
+A focused sub-investigation will examine cooperation and competition across ecological and human systems. Neither is presumed universally superior. Research must ask under what conditions, for whom, at what scale and with what consequences each occurs. Biological observations may generate hypotheses for societal research but must not be turned directly into social rules or moral justifications.
+
+The inquiry must preserve human rights, autonomy, pluralism, Indigenous rights and knowledge authority, evidence standards, ecological safeguards, and the right to question the framing itself. It must distinguish species-specific flourishing from human concepts of happiness and avoid projecting human experiences onto all life.
+
+See [Inquiry 06 — The Science of Flourishing and Living Within Nature](INQUIRY_06_SCIENCE_OF_FLOURISHING_AND_LIVING_WITHIN_NATURE.md). The five original investigations remain active; this addition connects rather than replaces them. The research tasks are proposed and bounded; no comprehensive review or practical outcome is claimed.
