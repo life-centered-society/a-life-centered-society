@@ -68,7 +68,7 @@ jobs:
             cd backup-destination
             git config user.name "LCSP Backup Automation"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            # Keep the latest 12 archives in the current tree. Git history may retain older blobs.
+            # No automated retention cleanup is enabled; define and test a retention policy separately.
             git add -A snapshots/
             git commit -m "Add LCSP backup $BACKUP_STAMP"
             git push
