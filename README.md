@@ -83,6 +83,11 @@ The repository is large because the questions span many connected subjects. Thes
 
 ## How participation works today
 
+### A small first step
+
+You do not need to read the whole repository or prepare a research report. One useful question, public source, correction, counterexample, or navigation problem can be a complete contribution. Start with [Small First Contributions](SMALL_FIRST_CONTRIBUTIONS.md) or the [public invitation in Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50).
+
+
 The initial public contribution route is GitHub. The relevant public issue thread is the authoritative record of a contribution's handling and outcome. GitHub requires an account to post; public issues are not confidential. Email can be used to ask whether another route is possible, but it is not an established secure or alternative submission service.
 
 LCSP is not a staffed research or response service. Do not assume a guaranteed reply, response time, secure private intake, or completed non-GitHub route. See [How to Participate](HOW_TO_PARTICIPATE.md) for the current limits and practical instructions.
