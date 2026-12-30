@@ -8,6 +8,9 @@ Core AI commitment: “We aren't researching how to make AI serve the interests 
 
 ## Choose an entry point
 
+- [CURRENT_PROJECT_CHECKPOINT.md](CURRENT_PROJECT_CHECKPOINT.md) — compact operational state, task pointers, known limits, and cold-start recovery.
+- [PORTABLE_LCSP_AGENT_START_PROMPT.md](PORTABLE_LCSP_AGENT_START_PROMPT.md) — reusable prompt for transferring context to another AI system.
+
 - [PROJECT_DASHBOARD.md](PROJECT_DASHBOARD.md) — current project overview, work areas, verified progress, open tasks, participation routes, and continuity instructions. Manually maintained; verify linked source records.
 
 - [README.md](README.md) — main project overview and navigation map.
