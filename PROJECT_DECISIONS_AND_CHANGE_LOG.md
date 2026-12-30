@@ -395,3 +395,17 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Safeguards:** No single score for flourishing; no implication that document production equals real-world benefit; no claim of live automatic updates; preserve uncertainty, counterevidence, disagreement, privacy and channel limits. Dashboard status must be reconciled against live issues/files before being relied upon. The deployment workflow completed successfully, but direct live rendering and visitor experience remain unverified.
 
 **Next tests:** Independent novice-human walkthrough; unfamiliar AI-agent walkthrough; accuracy check against source records; verify live website deployment separately; simplify if the dashboard becomes another layer of bureaucracy.
+
+## 2026-12-30 — Conduct a bounded consistency scan of the foundational economic direction
+
+**Status:** Audit completed and recorded; no substantive contradiction identified in the selected passages. This is a documented review result, not a new change to the foundational commitment.
+
+**Scope:** A targeted scan of 29 relevant documents selected from a repository containing 168 Markdown files, covering economic organisation, universal essentials, work, community cooperation, transition, recovered decisions and Master Blueprint material. The method and findings are in [Foundational Direction Consistency Audit](FOUNDATIONAL_DIRECTION_CONSISTENCY_AUDIT_2026-12-30.md).
+
+**Finding:** Core economic and blueprint documents generally preserve universal provision, cooperation and the intended money-free, non-profit-driven direction. References to markets are comparative research; existing money, budgets, compensation and plural providers are discussed in transition or current-system contexts; recovered formulations remain qualified by their archival provenance. These are not, in the inspected passages, demonstrated reversals of the established direction.
+
+**Rationale:** Preserve legitimate historical evidence, comparative inquiry and transition realism without allowing them to blur the current foundational commitment. Equally, do not rewrite or delete material merely because it discusses existing arrangements or alternative systems.
+
+**Unresolved:** This was not a line-by-line review of all 29 documents or a complete content audit of all 168 Markdown files. Independent specialist review and practical validation remain outstanding. Further audits should extend to sector plans, older blueprint chapters, research notes and archived drafts.
+
+**Implementation:** Added the dated audit record and linked it from current status, roadmap and continuity records. No substantive source document was altered by this scan.
