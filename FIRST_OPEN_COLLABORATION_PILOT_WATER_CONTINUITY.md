@@ -61,7 +61,7 @@ Prefer primary public records, utility and public-health reports, audits, after-
 ## How to contribute
 
 1. Read the question and choose one bounded task.
-2. Add findings, corrections, or questions in the public GitHub discussion for this pilot: [open collaboration issue](https://github.com/life-centered-society/a-life-centered-society/issues/35) (the issue link is to be confirmed after creation; if this number differs, use the issue linked from the README).
+2. Add findings, corrections, or questions in the public GitHub discussion for this pilot: [open collaboration issue](https://github.com/life-centered-society/a-life-centered-society/issues/36).
 3. Use the [Research Task Output Template](RESEARCH_TASK_OUTPUT_TEMPLATE.md) for longer contributions.
 4. Challenge other contributions respectfully and with sources.
 5. Record disagreements and unresolved questions rather than forcing consensus.
