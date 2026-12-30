@@ -120,3 +120,6 @@ Start with the [Project Handover](PROJECT_HANDOVER_AND_AGENT_START_HERE.md), the
 - [Independent AI cold-start test — Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47)
 - [First-time human walkthrough — Issue #48](https://github.com/life-centered-society/a-life-centered-society/issues/48)
 - [Independent backup and restore — Issue #49](https://github.com/life-centered-society/a-life-centered-society/issues/49)
+
+
+Current research: [Essential Work and Money-Free Coordination Research Programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md) · [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52).
