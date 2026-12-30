@@ -99,3 +99,12 @@ The following commitments are recorded in the project's Recovery Register and fo
 **Safeguards:** Preserve human rights, autonomy, pluralism, Indigenous rights and knowledge authority, species-specific distinctions, evidence discipline, and openness to challenge. Flourishing must not be reduced to a single score or defined only from a human perspective.
 
 **Recorded document:** [Inquiry 06 — The Science of Flourishing and Living Within Nature](INQUIRY_06_SCIENCE_OF_FLOURISHING_AND_LIVING_WITHIN_NATURE.md).
+
+
+## 2026-12-29 — Comparative societies inquiry and AI direction
+
+**Decision:** Begin a comparative inquiry into how historical and contemporary societies have met needs and supported or undermined flourishing, including health, care, learning, governance, rights, social relationships, economic organisation, ecological relationships and resilience. Avoid simplistic rankings and universal prescriptions. Record context, source provenance, whose perspectives are missing, counterevidence and transferability limits.
+
+**Decision:** Establish an LCSP research direction for AI: use it to expand capabilities, knowledge, science, care, accessibility, education, public-interest participation and ecological understanding, while protecting human agency, rights, privacy, pluralism, accountability, contestability and environmental responsibility. Do not anthropomorphise current AI or assume subjective experience. Treat the direction as open to criticism and revision.
+
+**Documents:** [Comparative Inquiry](COMPARATIVE_INQUIRY_SOCIETIES_AND_FLOURISHING.md); [AI in a Life-Centred Society](AI_IN_A_LIFE_CENTERED_SOCIETY.md).
