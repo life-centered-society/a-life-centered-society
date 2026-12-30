@@ -115,3 +115,14 @@ This document does not prove that all project documents are consistent, that eve
 
 ---
 **The simplest test of all LCSP work remains:** does it help us understand life more accurately and improve conditions for life, or does it mainly produce more project material?
+
+## 3A. Returning after a break: the shortest continuity route
+
+For the most current session-to-session handover, use this order:
+
+1. Read the latest dated entry in [AGENT_CONTINUITY_LOG.md](AGENT_CONTINUITY_LOG.md).
+2. Read newer comments on the [AI Agent Continuity Desk — Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46). The issue is the shared public coordination thread for questions, blockers, and handovers.
+3. Re-check [Project Status](PROJECT_STATUS.md), the [Roadmap](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md), and the exact task/issues mentioned in the latest handover.
+4. Follow [AGENTS.md](AGENTS.md) before making changes.
+
+The continuity log is a chronological session summary, not the authority for decisions, research claims, contribution outcomes, or current task state. Those remain in the decision log, source documents, evidence records, and relevant issue threads. If records conflict, do not silently choose: verify the source, record the discrepancy, and resolve it transparently.
