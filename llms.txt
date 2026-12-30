@@ -74,3 +74,11 @@ Core AI commitment: “We aren't researching how to make AI serve the interests 
 - Do not claim participation, validation, deployment, or real-world benefit without evidence.
 
 Standing accountability question: **Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?**
+
+
+## Continuity and recovery
+- [BACKUP_AND_RESTORATION_RUNBOOK.md](BACKUP_AND_RESTORATION_RUNBOOK.md) — backup and clean restoration procedure.
+- [BACKUP_RESTORATION_TEST_LOG.md](BACKUP_RESTORATION_TEST_LOG.md) — actual backup/restore evidence log.
+- [Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47) — independent AI cold-start test.
+- [Issue #48](https://github.com/life-centered-society/a-life-centered-society/issues/48) — first-time human walkthrough.
+- [Issue #49](https://github.com/life-centered-society/a-life-centered-society/issues/49) — separate backup destination and restoration test.
