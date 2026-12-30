@@ -439,3 +439,8 @@ Extended the targeted review to 54 distinct documents. Corrected three ambiguiti
 
 
 **Latest repository-state verification — 2026-12-30:** Run [#52842628666](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52842628666) passed after the final audit and continuity updates: 169 Markdown files, 613 relative links, required continuity files/targets, and Issue #18 contribution-record field checks across 49 issue/PR records. This does not validate substantive content or model feasibility.
+
+
+## 2026-12-30 — Lower the first-contribution barrier
+
+Implemented a small first-contribution guide and public invitation (Issue #50), linked from the main entry points. This addresses a possible mismatch between the project's welcoming language and the structured nature of the first research task. The invitation offers one-question, one-source, one-claim-check, one-access-barrier, and one-counterexample contributions. Evaluate through genuine first-time human/AI participation; do not infer success from publication of the guide or issue. See `SMALL_FIRST_CONTRIBUTIONS.md` and the decision log.
