@@ -141,3 +141,8 @@ The project may have limited volunteer capacity, low visibility, uneven particip
 Review this roadmap whenever a pilot produces material learning, a significant new risk appears, or a contributor identifies a better direction. Record what changed and why. Do not treat the roadmap as a fixed plan or authority over local communities.
 
 **Current status:** Roadmap published as a working guide. The water pilot is open; external participation, independent review, and operational impact remain unverified.
+
+
+## Independent roadmap review
+
+The public discussion is open at [Issue #37: Independently challenge the LCSP implementation roadmap](https://github.com/life-centered-society/a-life-centered-society/issues/37). Criticism and alternative priorities are welcome; no independent review is yet claimed.
