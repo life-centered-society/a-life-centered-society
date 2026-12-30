@@ -10,6 +10,12 @@ This is a developing framework—not a finished ideology or an implementation-re
 
 **Project contact:** a_life_centered_society@yahoo.com
 
+## Project continuity and recovery
+
+- [Project Continuity, History, and Recovery Protocol](PROJECT_CONTINUITY_AND_RECOVERY_PROTOCOL.md) — how to reconstruct LCSP after a reset, preserve decisions and changes of direction, distinguish verified progress from plans, and maintain independent backups.
+- [Project Status](PROJECT_STATUS.md) — current state, priorities, verified work, and limitations.
+- [Recovery Register](RECOVERY_REGISTER.md) — recovered commitments, provenance labels, and known gaps.
+
 ## Additional recovery material
 
 SocialSwarm public listing: https://socialswarm.si/swarms/the-life-centered-society-project-lcsp--c2648e0b
