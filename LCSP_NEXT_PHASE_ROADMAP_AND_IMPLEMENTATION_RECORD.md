@@ -323,3 +323,12 @@ All six in-page fragment targets were present; eleven repository document links 
 A desk-based review of the bounded starter task found that its reference to the full research output template could make a short contribution appear more burdensome than intended. Issue #33 was updated and fetch-back verified to clarify the separate human and AI-agent routes, state that the five-item task deliverable is complete, make the long template optional, confirm task-specific scope precedence, and limit preliminary reading to relevant plans and notes.
 
 **Status:** Small test-driven editorial correction completed. It is not an independent human or AI-agent usability test, and no research note was submitted. Next: obtain an actual first-time human walkthrough and an unfamiliar agent's independent task attempt; record observed completion, confusion, and blockers rather than infer usability from document review.
+
+
+## Participation testing follow-up — direct links and service-plan coverage (2026-12-29)
+
+A complete recursive repository-tree check and targeted document inspection identified a task-navigation gap: Issue #33 told contributors to find the relevant plan and existing notes but supplied no direct links. The issue now includes direct, optional starting documents for each of its five service choices and related LCSP material.
+
+The repository tree contained 167 files at the time of inspection. It included dedicated water, food, healthcare, and energy continuity plans, but no dedicated shelter/housing continuity plan. The task now makes that absence explicit and treats it as an open gap; the housing chapter is linked only to explain LCSP's current framing, not to stand in for external evidence.
+
+**Status:** Task navigation correction completed and fetched back. This is not an independent human/AI walkthrough, not a review of the adequacy of the plans, and not proof of task completion or practical impact.
