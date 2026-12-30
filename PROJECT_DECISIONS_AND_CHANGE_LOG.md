@@ -321,3 +321,18 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Findings:** The landing page has all six in-page navigation targets; eleven linked repository documents and seven linked public issues were successfully retrieved. The stylesheet contains a mobile breakpoint, focus styling, reduced-motion rules, and skip-link styling. GitHub Actions deployment run #9 completed successfully, with both build and deployment jobs passing.
 
 **Limits:** A direct anonymous browser load could not be completed with the available browser access in this session. External SocialSwarm navigation, actual browser click-through, keyboard/screen-reader/contrast/mobile behavior, and end-to-end form submission remain unverified. Static code presence does not establish accessibility conformance or a successful visitor experience. The independent live-site test remains open under Issue #32.
+
+
+## 2026-12-29 — Consolidate and simplify LCSP navigation and onboarding
+
+**Status:** User-requested editorial direction; implementation recorded as verified only after post-update fetch.
+
+**Decision:** Consolidate the public navigation and contributor onboarding so LCSP is easier to understand and enter without losing its central purpose, research scope, ethical commitments, historical record, or substantive work. Use the README as the concise project map; make the one-page introduction lead directly to participation; align human and AI contribution guidance; and make `llms.txt` mirror the same structure.
+
+**Instruction hierarchy:** Repository-wide safeguards apply to all agent work. The specific task or issue controls its scope, deliverable, and constraints. Read only the documents needed for the task; broader orientation is required for substantive or consequential work. General prompts and templates must not silently expand a bounded task. If instructions conflict, identify the conflict and ask for clarification.
+
+**Rationale:** The previous README was an exhaustive catalogue, and human/AI onboarding repeated material while prescribing inconsistent reading lists. This created unnecessary navigation work and risked discouraging small contributions. A progressive structure makes entry easier while retaining depth for people who need it.
+
+**Scope and safeguards:** This is editorial and navigational, not a change to LCSP's central purpose, guiding commitments, research programme, substantive proposals, or evidence status. Detailed chapters, research notes, historical records, and specialist indexes are retained. Do not describe the framework as finished, validated, or more widely participated in because navigation has improved.
+
+**Unresolved:** Whether the new structure works for first-time visitors in practice; whether all links work in the rendered website and GitHub interface; accessibility across devices and assistive technologies; and whether a genuinely independent AI agent can follow the simplified task path. These require further testing.
