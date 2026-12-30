@@ -83,6 +83,17 @@ Investigate:
 - Which commitments are ethical directions, which are institutional/economic design choices, and what explicit process could reconsider either?
 - How can the project remain genuinely open to scrutiny without disguising an established commitment as an undecided question?
 
+## Existing LCSP research to integrate first
+
+This programme consolidates and extends existing work; it is not a claim that LCSP has never examined these questions.
+
+- [Unfilled Essential Roles: Evidence, Options, and the Limits of Non-Coercion](UNFILLED_ESSENTIAL_ROLES_RESEARCH_AND_OPTIONS.md) already sets out the central staffing conflict, a non-coercive sequence for reducing vacancies, contingency cases, safeguards and the honest limit when no qualified volunteer is available. R-04 and X-02 in the [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md) classify this as draft findings, not a completed solution.
+- [Research Note X-01](RESEARCH_NOTE_X01_POST_GROWTH_PROVISIONING_AND_POLYCENTRIC_COORDINATION.md) already surveys post-growth welfare, physical input-output accounting, public-service supply chains, inventory resilience and commons-scale matching. It explicitly says that no reviewed source demonstrates a complete money-free society or reliable economy-wide coordination without prices.
+- The new [Volunteer Retention Evidence Note](EVIDENCE_NOTE_VOLUNTEER_RETENTION_2026-12-30.md) extends R-04/X-02 with a 117-study meta-analysis and explains why the evidence does not establish continuous essential-service staffing.
+- The new [Economic Planning and Money-Free Proposals Evidence Note](EVIDENCE_NOTE_ECONOMIC_PLANNING_AND_MONEY_FREE_PROPOSALS_2026-12-30.md) adds a recent review of the calculation debate and a concrete cyber-physical money-free energy-planning proposal. The proposal is a research object, not a validated society-wide mechanism.
+
+The immediate task is to critically integrate these sources, identify what is genuinely new, and fill the evidence gaps. Do not duplicate the existing research notes or relabel draft findings as completed research.
+
 ## Comparative design
 
 Do not compare idealised versions of one model with poor versions of another. For each mechanism, specify the actual institutional design and assess:
@@ -130,8 +141,8 @@ Predetermine conditions for continuation, modification, pause, reversal and stop
 
 ## Initial research sequence
 
-1. Build an evidence map for voluntary essential work, starting with systematic reviews and sector-specific longitudinal evidence. Identify what is known and where the evidence does not generalise.
-2. Build a balanced map of the economic calculation/knowledge debate and contemporary planning proposals. Include strongest critiques and proponents' replies.
+1. Extend the existing R-04/X-02 evidence note with systematic reviews and sector-specific longitudinal evidence. Start with the new volunteer-retention meta-analysis, then identify what is known and where the evidence does not generalise.
+2. Extend X-01 using the new economic-planning review and money-free cyber-physical energy proposal. Build a balanced map of the calculation/knowledge debate and contemporary mechanisms, including strongest critiques and proponents' replies.
 3. Specify two or three concrete coordination mechanisms in enough detail to compare their information, governance and resource requirements.
 4. Map the necessity boundary, scarcity/remedy, external-economy and all-life questions into dedicated research tasks.
 5. Identify existing service settings where safe observational learning or a reversible improvement could answer a narrow question without pretending to test the whole economy.
