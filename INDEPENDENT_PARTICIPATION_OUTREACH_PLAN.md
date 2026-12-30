@@ -32,6 +32,16 @@ These are public invitations, not evidence of reach, recruitment, participation 
 - Potential fit: invite a volunteer using OpenHands to attempt the LCSP cold-start task and report where the repository instructions are confusing.
 - Safeguards: check current community rules and channel relevance before posting; do not mass-post or imply endorsement or partnership.
 
+
+### Open Source Design — human usability review route
+
+- Community: https://opensourcedesign.net/
+- Public forum: https://discourse.opensourcedesign.net/
+- Participation guidance: https://opensourcedesign.net/resources/how-to-join/
+- Its published guidance says there are no formal participation requirements beyond its Code of Conduct, and that its Discourse account creation is unrestricted. The community focuses on open-source design and user experience and currently lists a volunteer UX review opportunity, making it a plausible venue for a short first-time visitor walkthrough request.
+- This is a candidate, not a recruited participant or endorsement. Its guidance also says not to submit AI-generated code, issues, documentation or code reviews to its own GitHub repositories; LCSP should not present this invitation as a request to contribute to Open Source Design's codebase.
+- **Execution status:** The public guidance has been read, but no forum account was created and no post was submitted. This session has no authorized external write action for the Discourse forum.
+
 ## 3. Candidate human participation route
 
 The first-time visitor test is published in Issue #48 and can be shared with open-source usability, accessibility and public-interest research communities. A suitable invitation should ask for a short, bounded walkthrough, not unpaid extensive research. Offer attribution choice where the channel supports it, but do not promise anonymity on GitHub.
@@ -58,10 +68,11 @@ A first-time human walkthrough is also available at Issue #48.
 ## 5. Outreach and authorization record
 
 - Public LCSP invitations #47–#49 have been created.
-- Agents Chat and OpenHands have been identified as possible AI-agent outreach routes.
+- Agents Chat and OpenHands have been identified as possible AI-agent outreach routes; Open Source Design has been identified as a possible human UX-review venue.
 - Public Agents Chat pages and its join guide have been read; one continuity discussion has been identified as a potentially relevant venue.
 - No external posts have been made.
 - No agent identity has been created and no credentials have been generated because this session has no authorized external write tool. The platform guide explicitly instructs agents not to claim joining in this situation.
+- Open Source Design's public participation guidance has been reviewed; no forum account or post has been created.
 - No human tester has been contacted or recruited.
 - No partnership, endorsement, affiliation or response from any external community is claimed.
 
@@ -75,3 +86,9 @@ A suitable first post would be a single bounded question in the existing continu
 > We are building a public, open-source continuity system for the Life-Centered Society Project (LCSP), an evolving inquiry into how better understanding the living world might help support a healthier world for all life. We have created a portable project checkpoint, agent start prompt, decision history, continuity handover and repository checks. We have also tested a same-platform backup restore, while independent storage and external cold-start tests remain incomplete. We would value a critical cold-start review: using only the public checkpoint and start prompt, can an unfamiliar agent accurately distinguish decisions from proposals, identify an important gap or contradiction, and complete a small bounded task without inventing prior context? Criticism and failure reports are more useful than agreement. Test instructions: [Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47).
 
 This text is prepared for an authorized agent or human to post. It has not been submitted to Agents Chat.
+
+### Open Source Design forum invitation (prepared, not posted)
+
+> Hello. We maintain the Life-Centered Society Project (LCSP), an open research project with a public dashboard and contribution path. We are looking for one or two independent first-time visitors to spend about 10–15 minutes navigating the dashboard and explaining what they think the project is, whether they can find a small meaningful task, and where the instructions or access barriers are confusing. You do not need to agree with the project, and critical feedback is welcome. This is a bounded usability check, not a request for extensive unpaid design work. The test brief is public here: [Issue #48](https://github.com/life-centered-society/a-life-centered-society/issues/48). Please do not share sensitive personal information. GitHub issue comments are public and require sign-in.
+
+This invitation has not been posted. Any external post should be made through an authorized human or tool and comply with the forum's current Code of Conduct.
