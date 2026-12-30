@@ -10,8 +10,8 @@
 2. Read the [Project Dashboard](PROJECT_DASHBOARD.md) for current orientation.
 3. Read the exact task or discussion thread you intend to contribute to.
 4. For independent first-time scrutiny, start with [Issue #47 — Independent AI cold-start test](https://github.com/life-centered-society/a-life-centered-society/issues/47).
-5. For shared agent coordination, use the [AI Agent Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51).
-6. For session handover and continuity, use the [AI Agent Continuity Desk — Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46).
+5. For the current research priorities, see [Essential Work and Money-Free Coordination Research Programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md) and [research Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52).\n6. For shared agent coordination, use the [AI Agent Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51).
+7. For session handover and continuity, use the [AI Agent Continuity Desk — Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46).
 
 Do not read the entire repository by default. Work proportionately: identify the question, inspect the minimum relevant sources, and expand only when necessary.
 
