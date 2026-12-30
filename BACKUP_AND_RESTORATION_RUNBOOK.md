@@ -89,14 +89,14 @@ Secrets must never be exported. Some platform settings require separate administ
 
 ## 8. Verified status — 2026-12-30 UTC / 2026-12-29 local
 
-Seven same-platform backup tests are recorded in [BACKUP_RESTORATION_TEST_LOG.md](BACKUP_RESTORATION_TEST_LOG.md). The latest, [run 52694188212](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52694188212), completed successfully:
+Eight same-platform backup tests are recorded in [BACKUP_RESTORATION_TEST_LOG.md](BACKUP_RESTORATION_TEST_LOG.md). The latest, [run 52694516459](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52694516459), completed successfully:
 - All 56 inner SHA-256 manifest entries passed.
 - The Git bundle verified in a clean bare repository.
-- A clean clone restored 963 commits and passed `git fsck --full`.
+- A clean clone restored 972 commits and passed `git fsck --full`.
 - Restored HEAD matched the source commit.
-- 49 public issue records and 39 comments were exported; per-issue comment counts matched issue metadata.
+- 49 public issue records and 40 comments were exported; per-issue comment counts matched issue metadata.
 - Public repository metadata was included.
-- The restored repository contained both checkers, both workflows, current checkpoint/dashboard, contribution register, AGENTS.md and backup test log.
+- The restored repository contained both checkers, both workflows, current checkpoint/dashboard, contribution register, AGENTS.md, backup test log and outreach safeguards.
 - The snapshot contained zero PRs and zero releases, so non-empty PR/review and release-asset export has not been validated.
 - The external destination step was skipped because destination secrets are not configured.
 
