@@ -138,3 +138,8 @@ Use this structure for each substantial session:
 - 49 unique public issues and 49 per-issue comment files were exported; all 28 comments match the comment counts in issue metadata.
 - This verifies package integrity and local restoration from a same-platform GitHub artifact only. No independently controlled backup destination or off-platform disaster recovery has been verified.
 - Export scope still excludes PR review threads, release assets and repository settings. Treat these as known omissions, not silently covered records.
+
+
+## 2026-12-30 UTC — expanded backup export scope
+
+The backup workflow was extended to include public repository metadata, pull-request records and their issue comments, reviews, inline review comments and commit lists, plus release metadata and downloadable release assets where available. The change is committed but not yet validated by a successful artifact inspection. Repository settings, secrets, uploaded attachments and permission-restricted configuration remain out of scope.
