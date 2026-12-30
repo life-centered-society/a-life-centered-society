@@ -614,3 +614,12 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - The synthesis deliberately distinguishes demonstrated behaviour from candidate molecular mechanisms, environmental cues, proposed functions and hypotheses. For example, a 2021 behavioural study of two hydrothermal shrimp species did not demonstrate significant attraction to the tested odours, while warm emissions did attract the shrimp in that experimental context; a 2026 transcriptomic study identifies candidate sensory gene repertoires but does not itself establish behavioural meaning or communication.
 - Added the note to the README and updated the OCEAN-01 entry in the initial atlas register.
 - **Status:** Preliminary desk synthesis only. Full primary-study extraction, independent specialist review, broader taxonomic and habitat coverage, and claim-level evidence registration remain outstanding. No systematic review or field research is claimed.
+
+
+## Continuity and recovery update — 2026-12-29
+
+- Added [Project Continuity, History, and Recovery Protocol](PROJECT_CONTINUITY_AND_RECOVERY_PROTOCOL.md), defining the recovery sequence, provenance standards, decision-history requirements, and independent-backup policy.
+- Added [Project Decisions and Change Log](PROJECT_DECISIONS_AND_CHANGE_LOG.md), seeding the record with recovered foundational commitments, the user-approved Global Living-World Knowledge Atlas direction, the immediate focus on nature's hidden communication networks, and the continuity requirement.
+- Linked both records from the README.
+- The repository's Git history preserves tracked file revisions and commits. However, an independently stored full repository backup and a successful restore test have **not** yet been verified. GitHub alone cannot guarantee preservation against every failure mode.
+- Current scope assessment: the living-world research programme is aligned with LCSP's purpose, but its scope is much larger than can be completed as one project phase. Keep the long-term research map broad and active priorities bounded; do not equate the agenda with completed research.
