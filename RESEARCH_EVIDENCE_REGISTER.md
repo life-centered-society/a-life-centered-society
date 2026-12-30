@@ -136,3 +136,13 @@ Added [Evidence-to-Design Audit: What the Four Essential-Service Plans Must Prov
 It translates findings into explicit sector failure-mode questions, a cross-sector audit matrix, a local evidence dossier, and cautious categories for describing practices (demonstrated in context, promising but under-evaluated, context-dependent, not yet established, or not suitable without redesign).
 
 **Status:** Preliminary desk research and design instrument only. It is not independent review, local validation, a systematic review conducted by LCSP, or authorization for implementation. X-08 remains open.
+
+
+## Evidence update — 2026-12-30: essential work and economic coordination
+
+The [Essential Work and Money-Free Coordination Research Programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md) consolidates existing R-04/X-02 and X-01 work and sets the next research sequence. Two source-extraction notes have been added:
+
+- [Volunteer Retention and the Limits of Extrapolation to Essential Services](EVIDENCE_NOTE_VOLUNTEER_RETENTION_2026-12-30.md): Forner et al. (2024), 117 studies, 55,335 volunteer workers. Useful correlates for retention and role design; 92% of studies were cross-sectional and only three reported correlations with actual turnover behaviour. Does not establish that volunteers can staff all essential services. R-04/X-02 remain **Draft findings**.
+- [Economic Planning, Knowledge Coordination, and Money-Free Proposals](EVIDENCE_NOTE_ECONOMIC_PLANNING_AND_MONEY_FREE_PROPOSALS_2026-12-30.md): Sorg & Groos (2025) review of planning debates and Nardelli et al. (2025) cyber-physical decentralized planning proposal. Identifies distinct models and a concrete money-free energy proposal; does not establish an economy-wide working model or field deployment at scale. X-01 remains **Draft findings**.
+
+These notes are assistant-prepared preliminary extractions from publisher full texts, not independent reviews or systematic reviews conducted by LCSP. They must be challenged and extended with primary studies, counterevidence, affected perspectives and independent specialist review. No pilot is authorised.
