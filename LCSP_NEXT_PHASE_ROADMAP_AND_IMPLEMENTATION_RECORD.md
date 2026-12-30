@@ -197,3 +197,18 @@ The user leaned toward requiring formal reviewers to disclose not only conflicts
 **Boundary:** Do not demand disclosure of every personal connection or speculative possibility. The relevant question is whether a circumstance could reasonably affect, or appear to affect, the fairness, independence, or credibility of the review. This is a proportionate accountability safeguard, not a requirement for exhaustive personal disclosure or an elaborate approval system.
 
 **Still to design:** practical examples and thresholds for different reviewer types, how reasonable-person concerns can be raised and assessed, who determines appropriate safeguards, and how to record decisions while protecting privacy.
+
+
+## 2026-12-29 — Three-level scrutiny and inviting meaningful participation
+
+**Status:** User-approved discussion agreement; incorporated into the consolidated review framework and participation guidance. Not yet an operational service.
+
+**Decision:** Adopt as a working design direction a three-level approach: (1) open contribution, available to anyone without credentials or formal appointment; (2) focused review of a defined claim, document, or proposal; and (3) formal independent review for consequential, disputed, high-risk, or especially uncertain matters. These are levels of scrutiny, not rankings of contributors.
+
+**Escalation safeguard:** Any contribution at any level can raise an issue serious enough to trigger more scrutiny. A first-time contributor, short comment, practical observation, or AI-assisted contribution may surface a serious concern. Escalation should depend on the substance and plausible consequences, not contributor status. Disagreement alone does not automatically require formal review; triage decisions should be reasoned, proportionate, and open to challenge.
+
+**Participation objective:** The user explicitly wants LCSP to be inviting to people and AI agents and to be something they choose to participate in. LCSP should not merely permit participation; it should make it understandable, worthwhile, welcoming, accessible, and meaningful. This calls for plain-language orientation, bounded entry tasks, clear expectations, transparent handling and realistic capacity statements, respectful responses, visible corrections and outcomes, accessible routes, honest AI disclosure and verification, and continuing attention to barriers and contributor experience. Do not promise responses or channels that are not actually available.
+
+**Rationale:** A process that is technically open but confusing, inaccessible, unresponsive, extractive, or controlled by insiders is not meaningfully open. At the same time, review effort should be proportionate to risk and capacity.
+
+**Unresolved:** Operational thresholds, triage roles and reconsideration, response expectations, alternative participation routes, moderation and safety, and evaluation measures. The agreement does not establish that a complete staffed service or alternative non-GitHub channel exists.
