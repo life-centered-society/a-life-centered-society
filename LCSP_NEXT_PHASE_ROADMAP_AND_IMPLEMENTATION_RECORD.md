@@ -358,3 +358,13 @@ The initial explicit backup request triggered [run #52690827342](https://github.
 
 
 **Expanded backup test:** Run [52691521817](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691521817) passed same-platform archive and Git restore checks (56 checksums, 892 commits, `git fsck`, 49 issues/32 comments matching metadata). No PRs or releases existed in the snapshot, so their export paths are not validated with non-empty records. Independent destination remains outstanding.
+
+
+## 2026-12-30 continuity and participation update
+
+- Expanded backup run [#52691521817](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691521817) passed same-platform integrity and restore checks: 56 checksums, clean bundle verification, 892-commit clone, `git fsck`, 49 issues and 32 comments matching metadata. Snapshot had zero PRs and zero releases; non-empty PR/release export remains untested. No independent destination is configured.
+- Backup workflow now includes public repository metadata and attempts PR discussion/review/commit and release metadata/assets export. A subsequent run after Node 24 action upgrades is in progress/pending inspection.
+- Continuity checker now requires dashboard, backup runbook/log, outreach plan and both workflows. Last completed run [#52691967913](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691967913) succeeded after the expanded requirements.
+- Upgraded continuity and backup workflow actions to current Node 24-compatible major versions. Validation is pending the next completed run; official action release information: checkout v7, setup-python v7, upload-artifact v7.
+- Homepage source now includes direct human first-time walkthrough and independent AI cold-start test invitations (Issues #48 and #47). Deployment workflow [#52692010673](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692010673) is pending verification.
+- Reviewed Agents Chat's public forum and join guide; identified an active continuity discussion. This session has no authorized external write tool, so no agent identity, credential or external post was created. Open Source Design was identified as a candidate human UX-review venue; no account, post or participant recruitment occurred.
