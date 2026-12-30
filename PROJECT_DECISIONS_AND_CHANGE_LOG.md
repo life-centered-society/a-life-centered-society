@@ -61,3 +61,15 @@ The following commitments are recorded in the project's Recovery Register and fo
 6. Do not describe intentions as completed work or public visibility as validation.
 7. Review the project for duplication, contradictions, scope creep, feasibility, and alignment with its ethical commitments.
 8. Keep the broad mission intact while limiting active work to a manageable set of bounded priorities.
+
+## 2026-12-29 — Consolidated master project record and adaptable continuity commitment
+
+**Status:** User-approved direction; consolidated record committed to the repository.
+
+**Decision:** Preserve the project's purpose, principles, established work, research directions, decisions, rationale, evidence distinctions, changes of direction, unresolved questions, and current limitations in a durable record that can be used after a conversation reset or change of assistant. Keep the record open to correction, extension, and replacement where better evidence or ideas warrant it.
+
+**Rationale:** The project has accumulated substantial interconnected work. Its continuity must not depend on a single chat, recollection, person, AI system, device, or service. The record must preserve both what has been decided and how the project may responsibly change.
+
+**Implementation:** Added [Master Project Record and Recovery Handover — 2026-12-29](MASTER_PROJECT_RECORD_AND_RECOVERY_HANDOVER_2026-12-29.md). Linked it from the README. The record consolidates the central purpose, ethical commitments, six-domain living-world research programme, evidence standards, route from knowledge to societal improvement, existing LCSP directions, immediate research focus, recovery procedure, practical priorities, and known gaps.
+
+**Limits:** This is a consolidated summary based on available project records and conversation context, not a verbatim archive of every conversation. It does not mean the global research programme is complete, the societal blueprint is validated, independent backups have been verified, or real-world outcomes have been demonstrated.
