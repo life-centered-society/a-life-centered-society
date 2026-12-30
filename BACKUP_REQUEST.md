@@ -26,3 +26,6 @@ A commit changing this file on the `main` branch triggers the repository and pub
 
 
 **External outreach safeguards archive request — 2026-12-30 UTC:** Capture the latest external posting/identity safeguards in the outreach plan alongside the current checkpoint, dashboard, backup runbook and contribution checker.
+
+
+**Final post-test-8 backup request — 2026-12-30 UTC / 2026-12-29 local:** Capture the latest Test 8 result, runbook, issue handling record, checkpoint/dashboard/status and continuity handover. This remains a same-platform export until an off-platform provider is connected.
