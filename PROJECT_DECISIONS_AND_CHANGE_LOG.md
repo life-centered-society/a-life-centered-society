@@ -348,3 +348,18 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Scope and qualifications:** The handover is a navigation and continuity synthesis, not a replacement for source documents, research evidence, decision history, or issue records. It cannot guarantee that a future ChatGPT session automatically retains conversation context or that an agent has read the repository. Returning agents must re-check current state and verify before acting. No claim is made that all historical conversation content has been captured or that outstanding tests are complete.
 
 **Implementation:** Created PROJECT_HANDOVER_AND_AGENT_START_HERE.md; add README and AGENTS entry-point instructions; record corresponding status and roadmap notes. Fetch each changed file after writing and verify the content.
+
+
+## 2026-12-29 — Establish a shared AI-agent continuity desk and session handover protocol
+
+**Status:** User-approved direction; public coordination issue created and initial continuity protocol committed. Ongoing operation and independent usability remain to be tested.
+
+**Decision:** Make continuity between ChatGPT sessions and different human/AI contributors as simple and reliable as practicable. Establish a durable chronological agent session log in the repository and a public AI Agent Continuity Desk issue for handovers, questions, blockers, and coordination.
+
+**Rationale:** Project continuity should not depend on a single conversation, model, memory system, or a person reconstructing prior decisions. A future agent should be able to identify the project's purpose, authoritative records, current state, completed work, limitations, unresolved questions, and next tasks quickly.
+
+**Operating design:** The [Agent Continuity Log](AGENT_CONTINUITY_LOG.md) stores dated session summaries. [Continuity Desk — Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46) provides a shared comment thread for handovers and coordination. Every substantial session should update both. The handover document and `AGENTS.md` direct returning agents to consult these records. The log is not authoritative for formal decisions, research claims, or contribution outcomes; the relevant source documents, evidence records, decision log, and contribution issue threads retain authority.
+
+**Safeguards:** Agent comments are not project decisions. Distinguish facts, inferences, recommendations, discussion, adopted decisions, implementation, and verified outcomes. Never infer consent from silence. Do not publish private conversation material, personal information about the project owner, confidential data, or restricted knowledge. Issue #46 is public, not secure. No always-on agent, automatic cross-agent synchronization, background monitoring, or guaranteed response is created by this system.
+
+**Unresolved tests:** Whether an unfamiliar agent can follow the process without prior chat access; whether maintaining both records is proportionate; how to avoid stale or contradictory summaries; whether a compact latest-state snapshot would improve usability. Review and simplify if the process becomes burdensome.
