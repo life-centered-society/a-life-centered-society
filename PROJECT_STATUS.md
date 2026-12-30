@@ -553,3 +553,11 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - The method covers problem framing, system boundaries, missing perspectives, hidden relationships, time and disruption, counterevidence, independent challenge, and public recording of corrections and unresolved questions.
 - Linked the method from the public README. It is intended to support existing foundational commitments, not add another headline principle.
 - **Status:** Working method added; it has not been independently validated as complete or proven effective. Its own blind spots and usefulness remain open to review.
+
+
+## Connectedness and open communication — 2026-12-29
+
+- Added [Research Note: Connectedness and Open Communication](RESEARCH_NOTE_CONNECTEDNESS_AND_OPEN_COMMUNICATION.md) and linked it from the README.
+- The note distinguishes technical connectivity, practical access, communication, understanding, connectedness, and coordination. It examines participation barriers, fragmented knowledge, trust, productive disagreement, distributed coordination, privacy, safety, and power.
+- It proposes a small first research task: map how useful knowledge about one practical community problem is created, shared, checked, lost, restricted, and translated—or not translated—into coordinated action.
+- **Status:** Exploratory research and design note only. No platform solution, external validation, or community testing is claimed.
