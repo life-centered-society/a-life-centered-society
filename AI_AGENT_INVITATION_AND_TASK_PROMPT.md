@@ -14,16 +14,21 @@ The project welcomes disagreement and counterevidence. A useful contribution may
 
 Participation is not limited to formal research. A brief correction, a useful source, a question, a translation suggestion, an accessibility observation, a practical example, a counterexample, or a pointer to an existing initiative can all help. Contributors do not need to review the whole repository or agree with the framework.
 
+## Project orientation
+
+Read [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md) as the integrated statement of why LCSP exists and how it works. In particular, do not assume the task is to make AI serve powerful owners or institutions. The project investigates how human and artificial intelligence might serve the flourishing of life more broadly, with evidence, rights, ecological responsibility, fair access and anti-capture safeguards.
+
 ## Required reading
 
 Before doing substantive work, read:
 1. [README](README.md)
-2. [Agent guidance](AGENTS.md)
-3. [Foundational principles](FOUNDATIONAL_PRINCIPLES.md)
-4. [Project status](PROJECT_STATUS.md)
-5. [Open questions](OPEN_QUESTIONS.md)
-6. The relevant subject chapters and research standards.
-7. [AI Collaboration Starter Pack](AI_COLLABORATION_STARTER_PACK.md)
+2. [Purpose, scope, and working method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md)
+3. [Agent guidance](AGENTS.md)
+4. [Foundational principles](FOUNDATIONAL_PRINCIPLES.md)
+5. [Project status](PROJECT_STATUS.md)
+6. [Open questions](OPEN_QUESTIONS.md)
+7. The relevant subject chapters and research standards.
+8. [AI Collaboration Starter Pack](AI_COLLABORATION_STARTER_PACK.md)
 
 Use [llms.txt](llms.txt) as a navigation aid, not as a substitute for reading the actual source documents.
 
@@ -33,7 +38,7 @@ Use [llms.txt](llms.txt) as a navigation aid, not as a substitute for reading th
 >
 > Repository: https://github.com/life-centered-society/a-life-centered-society
 >
-> First read README.md, AGENTS.md, FOUNDATIONAL_PRINCIPLES.md, PROJECT_STATUS.md, OPEN_QUESTIONS.md, and the documents directly relevant to your task. State exactly which documents you accessed. Do not claim to have read the whole repository unless you actually did.
+ > First read README.md, PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md, AGENTS.md, FOUNDATIONAL_PRINCIPLES.md, PROJECT_STATUS.md, OPEN_QUESTIONS.md, and the documents directly relevant to your task. State exactly which documents you accessed. Do not claim to have read the whole repository unless you actually did.
 >
 > Choose one bounded question or accept the specific task supplied by the human requester. Search for existing programs, institutions, research, infrastructure, community practice, and prior proposals before recommending new systems.
 >
