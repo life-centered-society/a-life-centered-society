@@ -66,3 +66,6 @@ GitHub remains primary. The scheduled export workflow has completed one successf
 ## Expanded export scope — implementation pending first successful run
 
 The backup workflow has been extended to export public repository metadata, pull-request metadata, PR issue comments, formal reviews, inline review comments, PR commit lists, release metadata and downloadable release assets where available. These new exports are **not yet verified**; inspect the next workflow artifact before claiming coverage. Uploaded issue/PR attachments referenced by URLs, repository settings not exposed through read permissions, branch protection/rulesets, Actions secrets, and other private configuration are not included. Never export secrets or private contributor data.
+
+
+**Latest test:** The expanded backup run [52691521817](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691521817) succeeded. Its archive passed 56 checksums and clean Git restore (892 commits, `git fsck` pass); 49 issues and 32 comments matched metadata. Repository metadata was included. The repository had zero PRs and zero releases in this snapshot, so non-empty PR review and release asset export remains untested. Independent destination is still not configured.
