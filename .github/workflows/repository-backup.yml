@@ -68,7 +68,7 @@ jobs:
             cd backup-destination
             git config user.name "LCSP Backup Automation"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            find snapshots -maxdepth 1 -type f -name 'lcsp-backup-*.tar.gz' -printf '%T@ %p\\n' | sort -nr | tail -n +13 | cut -d' ' -f2- | while IFS= read -r old; do [ -n "$old" ] && rm -f "$old"; done
+            find snapshots -maxdepth 1 -type f -name 'lcsp-backup-*.tar.gz' -printf '%T@ %p\n' | sort -nr | tail -n +13 | cut -d' ' -f2- | while IFS= read -r old; do [ -n "$old" ] && rm -f "$old"; done
             git add -A snapshots/
             git commit -m "Add LCSP backup $BACKUP_STAMP"
             git push
