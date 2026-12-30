@@ -429,3 +429,8 @@ The user-confirmed commitment to universal provision and cooperation has been ma
 ## 2026-12-30 — Targeted consistency scan
 
 Completed a bounded scan of 29 relevant documents selected from 168 Markdown files. No clear substantive contradiction was identified in the passages reviewed. Historical, comparative and transition references were retained with their context rather than removed. The [audit record](FOUNDATIONAL_DIRECTION_CONSISTENCY_AUDIT_2026-12-30.md) documents scope, findings and limitations. Further content review remains necessary; the next audit should extend to sector plans, older blueprint chapters, research notes and archived drafts. This is not a complete repository audit or validation of the economic model.
+
+
+## 2026-12-30 — Sector-specific consistency corrections
+
+Extended the targeted review to 44 distinct documents. Corrected three ambiguities in the food-and-water, energy-infrastructure and education documents so that the foundational direction is not presented as tentative and existing/transition arrangements are not mistaken for the long-term organising principle. See [Foundational Direction Consistency Audit](FOUNDATIONAL_DIRECTION_CONSISTENCY_AUDIT_2026-12-30.md). The review remains targeted, not a complete audit of all 168 Markdown files. Automated continuity verification of the latest edits remains pending.
