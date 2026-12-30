@@ -409,4 +409,4 @@ The initial explicit backup request triggered [run #52690827342](https://github.
 ## 2026-12-29 local / 2026-12-30 UTC — eighth archive restoration
 
 - Backup run [#52694516459](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52694516459) passed all 56 checksums and clean restore of 972 commits; Git fsck passed; 49 issues / 40 comments matched metadata. The outreach safeguards and current continuity files were included. Off-platform storage remains unconfigured.
-- Continuity/contribution check [#52694516520](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52694516520) passed 168 Markdown files, 604 relative links and one public handling record.
+- Continuity/contribution check [#52694788367](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52694516520) passed 168 Markdown files, 604 relative links and one public handling record.
