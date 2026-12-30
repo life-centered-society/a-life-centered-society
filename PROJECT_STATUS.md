@@ -764,3 +764,11 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - **Agreed in discussion:** Relevant conflict-of-interest disclosure should be mandatory for all formal LCSP reviewers, including internal contributors, independent human reviewers, and AI-assisted reviewers. Disclosure should be proportionate and protect privacy. Having an interest or prior position does not automatically disqualify a reviewer; relevant influences should be visible and managed fairly, with additional independent review where appropriate.
 - The practical definitions, disclosure format, publication/privacy boundaries, and procedures for handling disclosed conflicts remain to be designed. The review process is not yet operational.
 - **Standing user instruction:** Record every substantive LCSP decision from now on in the public repository, with date, status, rationale, scope, qualifications, unresolved questions, and implementation/verification status. Update relevant project records and verify repository changes before reporting completion. Discussion agreements must not be misrepresented as formal adoption.
+
+
+## Proportionate conflict-of-interest disclosure — 2026-12-29
+
+- Agreed in discussion that formal reviewers should disclose both conflicts they recognise and relevant circumstances that a reasonable, independent person could consider a potential conflict.
+- Disclosure is intended to prompt proportionate consideration, not automatic exclusion. Possible responses range from recording a minor or remote interest, to adding an independent reviewer, to excluding a seriously conflicted person from leading or deciding a particular review.
+- Avoid exhaustive or speculative personal disclosure. Protect privacy and record reasons for safeguards without exposing unnecessary personal information.
+- **Status and limits:** This is a discussion agreement. Practical definitions, thresholds, assessment responsibilities, and procedures remain to be designed; the review process is not yet operational.
