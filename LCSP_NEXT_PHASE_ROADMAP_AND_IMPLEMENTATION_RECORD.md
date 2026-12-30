@@ -332,3 +332,12 @@ A complete recursive repository-tree check and targeted document inspection iden
 The repository tree contained 167 files at the time of inspection. It included dedicated water, food, healthcare, and energy continuity plans, but no dedicated shelter/housing continuity plan. The task now makes that absence explicit and treats it as an open gap; the housing chapter is linked only to explain LCSP's current framing, not to stand in for external evidence.
 
 **Status:** Task navigation correction completed and fetched back. This is not an independent human/AI walkthrough, not a review of the adequacy of the plans, and not proof of task completion or practical impact.
+
+
+## Continuity automation and recovery — implementation update (2026-12-29)
+
+**Implemented:** A mechanical continuity/link checker and weekly GitHub Actions workflow; a monthly export workflow for full Git history plus public issue and issue-comment records; checksum generation; a temporary 90-day Actions artifact; optional copy of dated archives to a separately controlled repository with a 12-snapshot rolling retention rule; a backup/restore runbook and test log; and public invitations for an independent AI cold-start test (Issue #47), a first-time human walkthrough (Issue #48), and backup/restore completion (Issue #49).
+
+**Dependencies and limits:** The scheduled workflows have been committed but their successful execution has not yet been observed. The independent destination requires a separate repository and narrowly scoped token to be configured as Actions secrets. The primary-platform artifact alone is not independent disaster recovery. The new issues do not establish that external participants have been recruited or have completed tests. The export does not include all GitHub configuration, secrets, workflow artifacts, private material or every pull-request review record.
+
+**Next verification:** Inspect the first continuity-check workflow run; manually dispatch the backup workflow; configure a genuinely separate destination; retrieve and restore an archive in a clean environment; and record the result. Obtain actual independent AI and human walkthroughs and revise the system based on observed failures.
