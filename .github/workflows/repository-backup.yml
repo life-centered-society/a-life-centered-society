@@ -33,14 +33,39 @@ jobs:
         run: |
           set -euo pipefail
           stamp="$(date -u +%Y%m%dT%H%M%SZ)"
-          mkdir -p "backup-$stamp/issue-comments"
+          mkdir -p "backup-$stamp/issue-comments" "backup-$stamp/pull-request-comments" "backup-$stamp/pull-request-reviews" "backup-$stamp/pull-request-review-comments" "backup-$stamp/pull-request-commits" "backup-$stamp/release-assets"
           git bundle create "backup-$stamp/repository.bundle" --all
+
+          # Repository metadata and public issue records.
+          gh api "repos/$REPOSITORY" > "backup-$stamp/repository-metadata.json"
           gh api --paginate --slurp "repos/$REPOSITORY/issues?state=all&per_page=100" > "backup-$stamp/issues-pages.json"
           jq -r '.[][] | select(has("pull_request") | not) | .number' "backup-$stamp/issues-pages.json" > "backup-$stamp/issue-numbers.txt"
           while IFS= read -r number; do
             [ -n "$number" ] || continue
             gh api --paginate --slurp "repos/$REPOSITORY/issues/$number/comments?per_page=100" > "backup-$stamp/issue-comments/$number.json"
           done < "backup-$stamp/issue-numbers.txt"
+
+          # Pull-request metadata and discussion/review records.
+          gh api --paginate --slurp "repos/$REPOSITORY/pulls?state=all&per_page=100" > "backup-$stamp/pull-requests-pages.json"
+          jq -r '.[][] | .number' "backup-$stamp/pull-requests-pages.json" > "backup-$stamp/pull-request-numbers.txt"
+          while IFS= read -r number; do
+            [ -n "$number" ] || continue
+            gh api --paginate --slurp "repos/$REPOSITORY/issues/$number/comments?per_page=100" > "backup-$stamp/pull-request-comments/$number.json"
+            gh api --paginate --slurp "repos/$REPOSITORY/pulls/$number/reviews?per_page=100" > "backup-$stamp/pull-request-reviews/$number.json"
+            gh api --paginate --slurp "repos/$REPOSITORY/pulls/$number/comments?per_page=100" > "backup-$stamp/pull-request-review-comments/$number.json"
+            gh api --paginate --slurp "repos/$REPOSITORY/pulls/$number/commits?per_page=100" > "backup-$stamp/pull-request-commits/$number.json"
+          done < "backup-$stamp/pull-request-numbers.txt"
+
+          # Release metadata and downloadable release assets (if any).
+          gh api --paginate --slurp "repos/$REPOSITORY/releases?per_page=100" > "backup-$stamp/releases-pages.json"
+          jq -r '.[][] | .tag_name' "backup-$stamp/releases-pages.json" | while IFS= read -r tag; do
+            [ -n "$tag" ] || continue
+            safe_tag="$(printf '%s' "$tag" | tr '/:' '__')"
+            mkdir -p "backup-$stamp/release-assets/$safe_tag"
+            gh release download "$tag" --repo "$REPOSITORY" --dir "backup-$stamp/release-assets/$safe_tag" || {
+              echo "Release asset download unavailable for tag: $tag" >> "backup-$stamp/release-asset-download-warnings.txt"
+            }
+          done
           (
             cd "backup-$stamp"
             find . -type f ! -name SHA256SUMS.txt -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS.txt
