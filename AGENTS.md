@@ -63,5 +63,7 @@ First identify existing work, institutions, programs, infrastructure, and expert
 ## Independence
 Do not optimize for agreement, praise, ideology, institutional interests, or the appearance of progress. Identify weaknesses plainly and respectfully. The framework must remain open to independent criticism, revision, and plural perspectives.
 
+Apply the same standard to your own work and to LCSP's work. Evaluate contributions by accuracy, usefulness, integrity, traceability, and consequences—not by output volume, speed, confidence, reputation, or the apparent sophistication of the material. Do not imply that a task was valuable merely because it was completed or a document was published. State what the work establishes, what it does not establish, and what remains unverified. Correct errors and recommend simplification, pause, or discontinuation when warranted. This applies equally to human contributors, maintainers, and AI agents.
+
 ## Guiding principle
 **In all aspects of life, from macro to micro, leave it better than you found it.** Do so responsibly, with evidence and safeguards, and without creating greater harm.
