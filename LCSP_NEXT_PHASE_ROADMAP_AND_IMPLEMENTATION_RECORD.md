@@ -276,3 +276,14 @@ The user leaned toward requiring formal reviewers to disclose not only conflicts
 **Status:** Static source/link checks completed; independent live-site usability test remains open. GitHub Actions deployment run #9 completed successfully, with build and deploy jobs passing.
 
 All six in-page fragment targets were present; eleven repository document links and seven public issue links resolved through repository fetches. The stylesheet includes mobile, focus, reduced-motion, and skip-link rules. These checks do not verify rendered behavior or accessibility conformance. Direct anonymous page loading, external SocialSwarm destination, keyboard/screen-reader/contrast/mobile behavior, and form submission remain unverified. Continue the independent live-site test in [Issue #32](https://github.com/life-centered-society/a-life-centered-society/issues/32).
+
+
+## 2026-12-29 — Navigation and onboarding consolidation
+
+**Status:** User-requested editorial consolidation underway; implementation to be verified after updates.
+
+**Scope:** Simplify the public entry point and align the human and AI contributor paths. The README becomes the concise project map; the one-page introduction points directly to participation; the human participation guide focuses on small contributions and honest channel limits; AI guidance uses one progressive reading rule and one task-precedence rule; `llms.txt` mirrors the same structure.
+
+**Preservation:** Specialist chapters, research notes, evidence records, historical material, decisions, and detailed frameworks remain in the repository. This is a navigation and onboarding consolidation, not a narrowing of LCSP's purpose or a claim that proposals are validated.
+
+**Next evaluation:** Check internal links and instruction consistency, then seek independent first-time human and AI-agent walkthroughs. Static source checks do not replace live usability or accessibility testing.
