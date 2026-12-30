@@ -415,3 +415,8 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 ## Ecosystem information networks — comparative case maps
 
 - [Marine Reef and Microbial–Fungal Information Network Case Maps](MARINE_REEF_AND_MICROBIAL_FUNGAL_INFORMATION_NETWORK_CASE_MAPS.md) — preliminary source-based maps of coral-reef settlement cues, soundscape and chemical context, microbial quorum sensing, and evidence limits around fungal/mycorrhizal networks. Distinguishes demonstrated pathways from unresolved mechanisms.
+
+
+## Terrestrial plant–herbivore–predator information networks
+
+- [Terrestrial Willow–Herbivore–Predator Information Network Case Map](TERRESTRIAL_WILLOW_HERBIVORE_PREDATOR_INFORMATION_NETWORK_CASE_MAP.md) — source-checked case map of willow chemical responses, predator guilds, bird olfaction, parasitoid host-location cues, and chemical–visual cue interactions. Separates experimental results, correlations, proxy outcomes and open causal tests.
