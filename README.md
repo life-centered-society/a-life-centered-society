@@ -403,3 +403,9 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 
 - [Issue #41: Comparative inquiry into societies and flourishing](https://github.com/life-centered-society/a-life-centered-society/issues/41) — case selection, evidence review and public criticism.
 - [Issue #42: AI in a life-centred society](https://github.com/life-centered-society/a-life-centered-society/issues/42) — research into beneficial applications, responsible development, safeguards and environmental impacts.
+
+
+## AI and humanity's place in the living world
+
+- [AI, Human Wisdom, and Humanity's Place in the Living World](AI_AND_HUMAN_WISDOM_IN_THE_LIVING_WORLD.md) — an open cross-cutting inquiry into whether AI can help humanity understand ecological interdependence and make wiser collective decisions, with proposed tests and safeguards. This is a research question, not a conclusion.
+- [Issue #43: Can AI help humanity become wiser about its place in the living world?](https://github.com/life-centered-society/a-life-centered-society/issues/43) — public invitation to examine the question, contribute evidence and counterexamples, and challenge the framing.
