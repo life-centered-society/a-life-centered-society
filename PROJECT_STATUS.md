@@ -545,3 +545,11 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - Added practical prompts concerning how relationships are detected, what is exchanged, who benefits or is harmed, what happens when connections are disrupted, and which organisms or processes remain underrepresented.
 - Updated the public README and research evidence register so this question is visible and traceable.
 - This is a cross-cutting research lens, not a new foundational principle and not an assumption that unseen relationships are necessarily cooperative or beneficial. No new ecological finding or validation is claimed.
+
+
+## Unknowns and blind-spot review method — 2026-12-29
+
+- Added [Unknowns, Blind Spots, and the Questions We Have Not Thought to Ask](UNKNOWN_UNKNOWNS_AND_BLIND_SPOT_REVIEW.md) as a practical, revisable method for looking beyond questions LCSP already knows to ask.
+- The method covers problem framing, system boundaries, missing perspectives, hidden relationships, time and disruption, counterevidence, independent challenge, and public recording of corrections and unresolved questions.
+- Linked the method from the public README. It is intended to support existing foundational commitments, not add another headline principle.
+- **Status:** Working method added; it has not been independently validated as complete or proven effective. Its own blind spots and usefulness remain open to review.
