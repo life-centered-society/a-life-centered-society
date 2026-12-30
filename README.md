@@ -349,3 +349,8 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 ## Looking for what we do not yet know
 
 - [Unknowns, Blind Spots, and the Questions We Have Not Thought to Ask](UNKNOWN_UNKNOWNS_AND_BLIND_SPOT_REVIEW.md) — a recurring, revisable method for challenging problem framings, finding missing perspectives and hidden relationships, testing assumptions, inviting independent criticism, and recording what changes.
+
+
+## Connectedness and open communication
+
+- [Research Note: Connectedness and Open Communication](RESEARCH_NOTE_CONNECTEDNESS_AND_OPEN_COMMUNICATION.md) — explores why internet connectivity does not automatically produce meaningful, equitable communication, shared understanding, or cooperation, and proposes questions and testable design directions.
