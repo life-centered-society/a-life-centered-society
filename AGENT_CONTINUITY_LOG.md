@@ -86,3 +86,15 @@ Use this structure for each substantial session:
 - **Decision status:** No new substantive policy decision. Editorial test correction within existing authorization.
 - **Still outstanding:** First-time human completion; independent AI agent completing and submitting the task; rendered form and end-to-end submission; live-site and accessibility testing; substantive review of continuity-plan adequacy.
 - **Do not assume:** A linked LCSP document is independent evidence; the housing chapter is a service plan; or navigation improvements prove actual participation or real-world benefit.
+
+
+## 2026-12-29 — Expand continuity into a portable cold-start system
+
+- **Purpose:** Make LCSP easier to resume across lost chats, changed assistants, devices and tools without claiming automatic memory or synchronization.
+- **Starting point:** Re-fetched repository instructions, project handover, continuity protocol, master recovery record, dashboard, status, decision log, README, `llms.txt`, continuity log, and Issues #32–#46. The repository tree contained 171 entries at the time checked. Confirmed an existing continuity protocol, master recovery record, recovery register, dashboard, chronological log and public Issue #46; the missing pieces were a compact operational checkpoint and a portable prompt for agents without this conversation.
+- **Changes made:** Added [CURRENT_PROJECT_CHECKPOINT.md](CURRENT_PROJECT_CHECKPOINT.md), a dated operational snapshot with source-of-truth hierarchy, task pointers, known limits and recovery steps. Added [PORTABLE_LCSP_AGENT_START_PROMPT.md](PORTABLE_LCSP_AGENT_START_PROMPT.md), a reusable cross-agent prompt directing fresh agents to live sources and prohibiting invented memory or unauthorized actions. Linked both from `AGENTS.md`, Project Handover, the continuity protocol, README, dashboard and `llms.txt`; updated Project Status.
+- **Verification:** Fetched current contents and states of Issues #32, #33, #44, #45 and #46. The checkpoint reflects the states checked and preserves their limitations. Fetch-back and repository-tree link verification are required before calling implementation complete.
+- **Decision status:** Implementation of the user's request to build as much continuity as possible. No new substantive LCSP policy or research decision was made.
+- **Unresolved:** Independent cold-start test by an unfamiliar AI agent; novice human walkthrough; direct live-site inspection; end-to-end form test; independent off-GitHub backup and restore; whether duplicating a handover in both log and Issue #46 remains proportionate.
+- **Next action:** Verify writes and links, then post a matching handover to Issue #46. The next continuity test should use only the portable prompt and public repository, without access to this conversation.
+- **Do not assume:** This creates no always-on agent, cross-platform synchronization, background work, secure private channel, independent backup, automatic status refresh, or demonstrated real-world benefit.
