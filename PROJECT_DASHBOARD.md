@@ -10,6 +10,9 @@
 
 ## 1. Start here
 
+- **Resume after a break or transfer to another AI:** [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md).
+- **Use another AI system without this conversation:** [Portable Agent Start Prompt](PORTABLE_LCSP_AGENT_START_PROMPT.md).
+
 - **New to LCSP:** [One-page introduction](ONE_PAGE_INTRODUCTION.md).
 - **Want to help:** [How to participate](HOW_TO_PARTICIPATE.md).
 - **Returning after a break:** [Project handover](PROJECT_HANDOVER_AND_AGENT_START_HERE.md), then the [latest agent continuity log](AGENT_CONTINUITY_LOG.md) and [AI Agent Continuity Desk — Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46).
