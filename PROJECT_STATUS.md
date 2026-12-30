@@ -926,3 +926,8 @@ Created [CURRENT_PROJECT_CHECKPOINT.md](CURRENT_PROJECT_CHECKPOINT.md) as a comp
 ## Independent outreach routes researched — 2026-12-29
 
 Added [INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md](INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md) with candidate AI-agent routes (Agents Chat and OpenHands), a human testing approach, a public invitation draft and explicit outreach/authorization limits. Public test issues #47 and #48 are live. External communities have not been contacted, no agent identity has been created, and no independent participant has been recruited. These remain open tasks, not completed outreach.
+
+
+## Initial backup export and restore test — 2026-12-29
+
+The backup workflow [run #52690827342](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52690827342) completed successfully and created artifact `lcsp-backup-52690827342` (1,401,055 bytes; expires 2027-03-30). The artifact was downloaded, its inner manifest checksums passed, the Git bundle verified and cloned successfully in a clean location, and the restored HEAD matched source commit `fd07ba93be244e44550de454b6a8b7a00c2c1217`. The export contained 49 public issues and 49 comment-export files; issues #46–#49 were present. This is a partial pass for same-platform artifact integrity and repository restoration only. The external-destination step was skipped because secrets are not configured; independent backup and restore remain outstanding. See [Backup Restoration Test Log](BACKUP_RESTORATION_TEST_LOG.md).
