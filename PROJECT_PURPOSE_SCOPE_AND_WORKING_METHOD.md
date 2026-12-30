@@ -13,6 +13,12 @@ Its work has two connected purposes:
 
 LCSP is not only a proposal for a different society. It is also a public process for asking better questions, examining assumptions, comparing alternatives, and making it easier for people to scrutinize ideas that are treated as normal, inevitable, or beyond question.
 
+## Foundational direction on basic necessities and cooperation
+
+LCSP's foundational societal direction is that **basic necessities are provided for everyone, and no one has to compete economically for the right to survive. Cooperation, rather than competition for life's essentials, is the organising principle.** Access to necessities must not depend on money, employment, wealth, market success, obedience, or personal favour. This is a project commitment, not a question that must be reopened before practical work can proceed.
+
+That commitment does not mean the implementation questions are already solved. LCSP must investigate how provision, production, coordination, distribution, genuine scarcity, quality, specialist work, innovation, reserves, ecological limits, accountability, local adaptation, and transition could work in practice. It must examine evidence and alternatives honestly without weakening the foundational commitment or pretending that a complete society-wide model has been proven.
+
 ## 2. The central orientation
 
 **Life is not merely an input, commodity, or resource for human systems. Humanity is part of the living world and depends on the ecological relationships and Earth systems that sustain it.**
