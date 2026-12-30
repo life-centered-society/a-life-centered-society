@@ -22,7 +22,7 @@ In the primary repository's **Settings → Secrets and variables → Actions**, 
 
 The destination must already exist and the token must be able to push. Never put the token in a workflow, issue, commit, or chat message.
 
-Run **Actions → LCSP repository and discussion backup → Run workflow**. Confirm the artifact is created and the dated archive is pushed to the separate destination. Without these secrets, the workflow creates only a temporary artifact on the primary GitHub platform and emits a warning.
+Run **Actions → LCSP repository and discussion backup → Run workflow**, or make a deliberate change to [BACKUP_REQUEST.md](BACKUP_REQUEST.md) on `main` to trigger an export. Confirm the artifact is created and the dated archive is pushed to the separate destination. Without these secrets, the workflow creates only a temporary artifact on the primary GitHub platform and emits a warning.
 
 The destination receives dated compressed archives. It is not a live mirror and does not replace the primary repository.
 
