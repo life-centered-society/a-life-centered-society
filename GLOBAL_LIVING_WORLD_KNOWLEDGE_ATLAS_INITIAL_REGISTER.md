@@ -1,0 +1,105 @@
+# Global Living-World Knowledge Atlas — Initial Register
+
+**Status:** Initial navigation and provenance register. This is not a completed global atlas, systematic review, or independent validation.
+**Purpose:** Make existing LCSP knowledge discoverable, identify where evidence work already exists, and prevent duplicate or overstated research.
+
+## How to read this register
+
+This first version indexes relevant LCSP documents as **project materials**, not as independent scientific evidence. A research note may contain useful source-backed findings, but each empirical claim still needs to be checked against its cited source and limitations. An agenda or blueprint records questions and proposals, not proof that a solution works.
+
+Each entry has:
+- **Atlas ID:** stable topic identifier for cross-referencing.
+- **Scope:** what the topic covers.
+- **Current project material:** existing LCSP documents to connect rather than duplicate.
+- **Evidence state:** what can honestly be claimed from the present project record.
+- **Next bounded action:** a practical next research step.
+
+## Initial topic map
+
+### EARTH-01 — Earth history, Earth-system processes, and planetary intelligence
+
+- **Scope:** Earth's formation and evolution; origins and evolution of life; atmosphere, oceans, climate, geology, water, soils, nutrient and energy cycles; biosphere–planet feedbacks; Gaia-related hypotheses; planetary intelligence.
+- **Current project material:** `GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md`; `MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md`; `RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md`.
+- **Evidence state:** programme scope and research questions are documented. No comprehensive Earth-history or planetary-intelligence review is recorded here. Planetary intelligence remains an open, carefully defined research question; do not infer planetary consciousness.
+- **Next bounded action:** build a source map separating established Earth-system science, debated Gaia hypotheses, and theoretical planetary-intelligence proposals.
+
+### LIFE-01 — Organisms, biodiversity, and ecological relationships
+
+- **Scope:** microbes, archaea, bacteria, fungi, plants, animals; evolution, behaviour, cognition, sentience where supported, symbiosis, competition, predation, parasitism, mutualism, biodiversity and ecosystem function.
+- **Current project material:** `RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md`; `LEARNING_FROM_THE_LIVING_WORLD.md`; `RESEARCH_NOTE_DISTRIBUTED_INTELLIGENCE_LIVING_SYSTEMS.md`; `RESEARCH_NOTE_MYCORRHIZAL_NETWORKS.md`; `ECOLOGICAL_STEWARDSHIP_AND_RESTORATION.md`.
+- **Evidence state:** exploratory research agendas and preliminary desk-research notes exist. The mycorrhizal note explicitly distinguishes established plant–fungus symbiosis from debated claims about common networks and their effects. No comprehensive cross-taxa synthesis is claimed.
+- **Next bounded action:** create an evidence matrix for one ecosystem relationship at a time, including direct evidence, counterevidence, context and limits.
+
+### OCEAN-01 — Oceans, freshwater, and less-observed aquatic life
+
+- **Scope:** deep and open ocean, coasts, reefs, hydrothermal vents, seeps, polar seas, rivers, lakes, wetlands, groundwater; sensory ecology, chemical ecology, microbial systems, food webs and biogeochemical cycles.
+- **Current project material:** `GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md`; `RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md`; `MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md`; `WATER_PROTECTION_RESTORATION_AND_UNIVERSAL_WATER_SECURITY.md`.
+- **Evidence state:** research scope is established; a focused, source-checked deep-sea sensory and chemical-information synthesis is not yet recorded in this register.
+- **Next bounded action:** investigate chemical cues and signals, bioluminescence, sound/particle motion, and observation-method disturbance in a small number of well-studied deep-sea systems. Separate demonstrated communication from incidental cues and ecological dependence.
+
+### SOCIETY-01 — Human societies, histories, and knowledge traditions
+
+- **Scope:** historical and contemporary societies; cultures; Indigenous knowledge systems; governance, law, rights, economics, work, care, education, health, housing, food, water, energy, infrastructure, cooperation, conflict, inequality and social change.
+- **Current project material:** `FOUNDATIONAL_PRINCIPLES.md`; `MASTER_FRAMEWORK.md`; `MASTER_BLUEPRINT.md`; `MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md`; `MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md`; `RESEARCH_EVIDENCE_REGISTER.md`.
+- **Evidence state:** LCSP principles and proposed institutional designs are documented. They are not a comparative global history or evidence that the proposed arrangements are universally effective.
+- **Next bounded action:** select one practical human need (for example, water access, food security, care or conflict resolution) and compare documented arrangements across different contexts, including failures and excluded groups.
+
+### KNOWLEDGE-01 — Intelligence, communication, science, learning, and AI
+
+- **Scope:** human and nonhuman cognition; collective and distributed intelligence; communication across species and ecological networks; scientific practice; knowledge access; AI capability, accountability, privacy and physical/ecological impacts.
+- **Current project material:** `RESEARCH_NOTE_DISTRIBUTED_INTELLIGENCE_LIVING_SYSTEMS.md`; `RESEARCH_NOTE_CONNECTEDNESS_AND_OPEN_COMMUNICATION.md`; `MASTER_BLUEPRINT_PART_V_EDUCATION_KNOWLEDGE_SCIENCE_RESEARCH_TECHNOLOGY.md`; `AI_AGENT_INVITATION_AND_TASK_PROMPT.md`.
+- **Evidence state:** exploratory research and design documents exist. No comprehensive comparison of intelligence or communication across life, nor full AI lifecycle assessment, is claimed.
+- **Next bounded action:** develop a common evidence vocabulary for signal, cue, by-product, inference, learning, coordination and intelligence; apply it to one ecological case and one human/AI case without assuming equivalence.
+
+### SOCIETAL-01 — Conditions for flourishing and practical societal design
+
+- **Scope:** physical and mental health, dignity, rights, freedom, privacy, safety, equality, social connection, education, essential services, economic arrangements, infrastructure, technology, ecological limits and future generations.
+- **Current project material:** `FOUNDATIONAL_PRINCIPLES.md`; `MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md`; `MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md`; `MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md`; `MASTER_BLUEPRINT_PART_VIII_TRANSITION_AND_IMPLEMENTATION.md`; `RESEARCH_EVIDENCE_REGISTER.md`.
+- **Evidence state:** a developing framework and candidate mechanisms exist. They must not be represented as a proven or implementation-ready societal model.
+- **Next bounded action:** connect each societal proposal to the needs it is intended to meet, affected groups and species, evidence, distribution of benefits and burdens, failure modes, safeguards and measurable outcomes.
+
+## Cross-cutting atlas dimensions
+
+Every substantial entry should connect to relevant dimensions:
+
+1. **Needs and flourishing:** what the organisms, people or communities need; how this is known; where definitions differ.
+2. **Relationships and dependencies:** material exchanges, ecological interactions, information flows, feedbacks and infrastructure dependencies.
+3. **Place and time:** geography, habitat, population, season, historical period and relevant timescale.
+4. **Power and distribution:** who decides, who benefits, who bears costs, and whose knowledge or experience is absent.
+5. **Evidence and uncertainty:** methods, source quality, direct versus inferred claims, counterevidence, limitations and confidence.
+6. **Ethics and permissions:** rights, consent, privacy, animal welfare, Indigenous authority, cultural protocols and sensitive ecological information.
+7. **Change and consequences:** short- and long-term effects, resilience, reversibility, unintended outcomes and intergenerational implications.
+8. **Societal relevance:** whether and how findings may inform a human practice or institution; do not assume biological analogies transfer directly.
+
+## Reusable atlas entry template
+
+### [ATLAS-ID] — [Descriptive title]
+
+- **Status:** Proposed / collecting sources / draft synthesis / independently reviewed / updated from evidence / paused.
+- **Question:** One clear, bounded question.
+- **Scope:** Species, ecosystem, population, institution, geography and time period.
+- **Needs or functions examined:**
+- **Relationships and dependencies:**
+- **Evidence summary:** What sources directly establish.
+- **Evidence type and methods:** Primary study / systematic review / dataset / historical record / legal text / community knowledge / other.
+- **Sources:** Full title, author or institution, date, stable URL or identifier.
+- **Counterevidence and disagreement:**
+- **Limitations and uncertainty:**
+- **Affected perspectives represented or missing:**
+- **Ethical, cultural, privacy and ecological safeguards:**
+- **Potential societal relevance:** Clearly label interpretation and proposals; state where analogy may fail.
+- **Open questions and next tests:**
+- **Review history and contributors:**
+
+## First implementation sequence
+
+1. Validate this navigation map against the existing repository and remove duplicate or stale links.
+2. Add traceable evidence entries only after checking the underlying sources; do not turn existing LCSP summaries into independent validation.
+3. Begin with one bounded aquatic research synthesis already identified in the project conversation: deep-sea sensory ecology and chemical information networks.
+4. In parallel, select one human-society comparison question tied to a documented essential need.
+5. Invite independent contributors through the existing public issue and record substantive responses, corrections and disagreements.
+6. Periodically audit underrepresented organisms, habitats, regions, communities and knowledge traditions.
+
+## Integrity statement
+
+This register is an initial navigation layer and work plan. It does not mean every document listed has been re-read in full for this update, that the underlying evidence has been independently revalidated, or that the global research programme is complete. Update statuses only when the corresponding work has actually been performed and can be traced.
