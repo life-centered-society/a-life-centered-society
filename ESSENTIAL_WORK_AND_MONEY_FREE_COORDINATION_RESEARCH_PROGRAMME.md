@@ -168,3 +168,6 @@ Progress is not the number of documents, mechanisms or citations produced. It is
 - transparent correction, including abandonment when warranted.
 
 **Standing accountability question:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?
+
+
+The programme's energy-coordination starting point now includes Mashlakov et al. (2021), a simulation using real historical data for decentralized cooperative scheduling of residential solar-and-battery prosumers. The model reported an 83% reduction in collective peak-shaving costs at the optimal cooperation level alongside a 28% increase in local prosumer costs compared with non-cooperative scheduling. It used tariffs and market remuneration, and forecast uncertainty caused significant imbalances. This is a technical comparator for cooperative scheduling, not evidence of money-free provision. See the detailed [Economic Planning and Money-Free Proposals Evidence Note](EVIDENCE_NOTE_ECONOMIC_PLANNING_AND_MONEY_FREE_PROPOSALS_2026-12-30.md).
