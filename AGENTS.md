@@ -109,7 +109,7 @@ At session start, identify the latest handover and explicitly reconcile it with 
 
 ## Automated continuity and backup checks
 
-- The repository's `continuity-checks.yml` workflow checks required continuity files, relative Markdown links and checkpoint age. Treat it as a mechanical check only, not a content or evidence review.
-- The `repository-backup.yml` workflow exports Git history and public issue/comment records monthly. The default Actions artifact is temporary and stored on the primary GitHub platform; it is not independent disaster recovery.
+- The repository's `continuity-checks.yml` workflow checks required continuity files, relative Markdown links, checkpoint age, and the presence of current status/outcome fields in public contribution handling records. The contribution checker inspects all issue/PR records returned by the GitHub API and only evaluates records with the documented handling-record marker. Treat all these checks as mechanical completeness checks, not content, evidence, fairness or outcome-quality reviews.
+- The `repository-backup.yml` workflow exports Git history, public repository metadata, issues/comments, pull-request metadata/comments/reviews/inline review comments/commit lists, release metadata/assets where available, and checksums. The default Actions artifact is temporary and stored on the primary GitHub platform; it is not independent disaster recovery. Non-empty PR/release export paths remain untested because inspected snapshots contained zero PRs and zero releases.
 - Before claiming backup resilience, verify the workflow run, separately controlled destination, archive retrieval, checksums and a clean restoration test. Follow [BACKUP_AND_RESTORATION_RUNBOOK.md](BACKUP_AND_RESTORATION_RUNBOOK.md).
 - Record actual recovery evidence in [BACKUP_RESTORATION_TEST_LOG.md](BACKUP_RESTORATION_TEST_LOG.md).
