@@ -100,6 +100,18 @@ Seeds, plant varieties, breeding knowledge, water, soil-building materials, tool
 
 Land must be cared for in ways that protect the living systems, communities, and future generations that depend on it. No person, corporation, institution, or government should accumulate or exercise controlling power over land in ways that deny essential access, enable exploitation, or make communities dependent on arbitrary permission. People and communities should have fair, secure opportunities to grow food where ecologically suitable, while respecting existing rights, homes, livelihoods, Indigenous sovereignty, and ecological limits. No single ownership or tenure model should be imposed everywhere; stewardship arrangements must be transparent, distributed, accountable, and open to independent review. Changes to land arrangements must prevent displacement and avoid creating new domination or harm. Land access must never make food, shelter, healthcare, education, or other essentials conditional on labor, wealth, obedience, or personal favor.
 
+## Responsible action and restraint
+
+The ability to act does not by itself mean that action is beneficial or justified. Before intervening, consider the likely consequences of acting and not acting, including effects on people, other living things, and the wider environment. Take uncertainty seriously, avoid unnecessary or disproportionate harm, and recognise that restraint may sometimes be the wisest and most responsible course. Where action is necessary, seek to minimise harm, monitor consequences, and remain willing to change course.
+
+Restraint must not become an excuse for ignoring preventable suffering, abandoning people or living beings who need help, or protecting the interests of those with power. Inaction also has consequences and must be examined rather than treated as neutral. Consider urgency, rights, consent, the severity and reversibility of possible harms, who bears the risks, and whether less harmful alternatives exist. The appropriate response depends on evidence and context; this guidance is not a rigid presumption for either action or inaction.
+
+A recurring practical question is:
+
+> **Would acting make things better than not acting, and how do we know?**
+
+This question requires comparison with realistic alternatives, attention to uncertainty and missing perspectives, and a clear account of what evidence could change the decision. Good intentions, technical capability, popularity, or the absence of immediate visible harm are not proof that an intervention is beneficial.
+
 ## Level 3 — Applying the principles
 For every proposal, ask who benefits and who bears costs; what evidence supports it; what remains uncertain; what existing work could be improved; what rights, cultures, animals, or ecosystems may be affected; what could go wrong; and what safeguards, independent review, and correction mechanisms are needed.
 
