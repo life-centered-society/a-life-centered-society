@@ -172,3 +172,18 @@ The following commitments are recorded in the project's Recovery Register and fo
 **Implementation:** Updated [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md), [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md), [Research, Testing, and Practical Implementation](RESEARCH_TESTING_AND_PRACTICAL_IMPLEMENTATION.md), [Contributing](CONTRIBUTING.md), [AI Agent Instructions](AGENTS.md), and this status/change record.
 
 **Limits:** This commitment does not certify that all existing contributions have been assessed against the standard, nor that LCSP has demonstrated real-world benefit. It establishes the standard for ongoing review.
+
+
+## 2026-12-29 — Safeguard against attachment to LCSP's own work
+
+**Status:** User-approved safeguard; incorporated into the central purpose document, foundational principles, and AI-agent instructions, and recorded in Project Status.
+
+**Safeguard:** “LCSP must never become so attached to its own work that it stops asking whether that work is actually any good.”
+
+**Scope:** Applies to every part of LCSP, including its purpose statements, principles, frameworks, research, proposals, governance, methods, publications, tools, and past decisions. It applies equally to founders, maintainers, contributors, reviewers, institutions, and AI assistants.
+
+**Required practice:** Actively seek independent criticism, counterevidence, failure evidence, unintended harms, duplication, and better alternatives. Assess objections on their merits rather than dismissing them because they are uncomfortable or threaten project identity, reputation, cohesion, or prior effort. Be prepared to correct, replace, simplify, withdraw, pause, or abandon work when warranted. Preserve a transparent record of significant changes and reasons, without allowing historical decisions to become immune to revision.
+
+**Qualification:** Openness to scrutiny does not mean accepting every criticism as correct. Criticisms and project claims alike must be examined fairly and proportionately against evidence, rights, context, and consequences.
+
+**Limit:** This safeguard does not establish that all existing LCSP work has already been reviewed or that all weaknesses have been identified. It sets a continuing requirement for scrutiny and correction.
