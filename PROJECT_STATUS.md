@@ -536,3 +536,12 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - The note distinguishes the well-established plant–fungus symbiosis from more contested claims about how often shared networks connect plants in natural forests and whether transfers reliably improve recipient plant fitness.
 - It records evidence gaps, methodological confounders (including soil and root pathways), context dependence, and research questions for field studies and independent specialist critique.
 - **Status:** Preliminary literature synthesis only. It is not an LCSP systematic review, independent peer review, fieldwork, or forest-management recommendation. The evidence base remains contested and incomplete.
+
+
+## Cross-cutting ecological inquiry: relationships we cannot readily see — 2026-12-29
+
+- Added a recurring question to the [Learning from Living Systems research agenda](RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md): **“What important relationships are we overlooking because we cannot easily see them?”**
+- The question directs research beyond individual organisms and visible components toward interactions, dependencies, exchanges, signals, feedback loops, and enabling conditions. It includes both beneficial and harmful relationships, and requires researchers to distinguish direct observation, experimental evidence, inference, correlation, and unresolved hypotheses.
+- Added practical prompts concerning how relationships are detected, what is exchanged, who benefits or is harmed, what happens when connections are disrupted, and which organisms or processes remain underrepresented.
+- Updated the public README and research evidence register so this question is visible and traceable.
+- This is a cross-cutting research lens, not a new foundational principle and not an assumption that unseen relationships are necessarily cooperative or beneficial. No new ecological finding or validation is claimed.
