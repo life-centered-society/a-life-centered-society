@@ -569,3 +569,12 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - The additions distinguish technical connectivity from meaningful connectedness; call for accessible, reciprocal knowledge exchange, interoperability, portability, preserved context and corrections; and recognize communication infrastructure and information visibility as forms of power.
 - The additions also preserve safeguards for privacy, consent, community-held knowledge, security, pluralism, independent participation, and the right to disagree. They do not create a new headline principle or prescribe one universal platform.
 - **Status:** Text committed. This is a normative design direction and set of questions, not a validated technical architecture or proof that any existing platform meets the commitments.
+
+
+## From framework development to open collaboration — 2026-12-29
+
+- Added [What Are We Missing? — An Open LCSP Invitation](WHAT_ARE_WE_MISSING_OPEN_INVITATION.md), a standing invitation for overlooked problems, knowledge, relationships, counterexamples, and better approaches. It explicitly welcomes disagreement and does not require endorsement or personal disclosure.
+- Added [First Open Collaboration Pilot: Reliable Drinking-Water Access During Disruptions](FIRST_OPEN_COLLABORATION_PILOT_WATER_CONTINUITY.md), using existing LCSP water-continuity work as a starting point for six bounded, source-backed tasks.
+- Opened [public GitHub issue #36](https://github.com/life-centered-society/a-life-centered-society/issues/36) for discussion and contributions.
+- The pilot is a research and collaboration exercise, not an emergency service, engineering design, water-quality certification, or operational instruction.
+- **Status:** The invitation, pilot scope, and public discussion issue are published. No external participation, independent review, community consultation, or operational testing is claimed.
