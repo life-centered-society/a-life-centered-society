@@ -177,3 +177,13 @@ The inquiry should examine at least five connected dimensions:
 The research must also investigate failure and counterevidence: AI may intensify extraction, inequality, surveillance, manipulation, labour insecurity, dependency, environmental burdens or concentration of power. Benefits cannot be inferred from capability, adoption, efficiency claims or good intentions. Compare outcomes with non-AI alternatives; assess who benefits and who is harmed; publish uncertainty, limitations and failures; and do not treat AI outputs as lived experience, public consent, independent validation or moral authority.
 
 **Status:** User-approved research direction, integrated into the existing LCSP AI workstream on 2026-12-29. This is a commitment to investigate, not evidence that the proposed outcomes have been achieved.
+
+## Central framing commitment: intelligence in service of the flourishing of life
+
+LCSP adopts the following statement as a key framing commitment for this research:
+
+> **We aren't researching how to make AI serve the interests of the most powerful humans. We're researching how intelligence, human and artificial, might serve the flourishing of life more broadly.**
+
+This statement should guide the questions LCSP asks about AI's purpose, ownership, development, governance, access and consequences. It directs attention beyond the interests of technology owners, funders or powerful institutions to the wellbeing of humans and other life, ecological integrity, fair access to knowledge and capabilities, and the distribution of benefits, risks and decision-making power.
+
+It is a guiding commitment, not a claim that any particular governance model or technical approach will achieve these aims. Its meaning and practical implications remain open to evidence, criticism, disagreement and revision. LCSP should test proposed approaches against real outcomes, identify whose interests are served or neglected, and preserve the rights and agency of affected people and communities.
