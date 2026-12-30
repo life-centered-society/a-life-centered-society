@@ -122,3 +122,6 @@ For stronger disaster recovery, periodically export the repository **including G
 
 
 **Backup test update:** A same-platform GitHub Actions artifact has now been checksum-verified and restored into a clean Git repository; 862 commits and all 49 issue records / 28 comments were checked. This is not an independent backup. PR review threads, release assets and repository settings are not yet included in the export.
+
+
+**Latest backup check:** Expanded archive run #52691521817 passed 56 checksums and clean Git restore (892 commits; `git fsck` passed). 49 issue records and 32 comments matched metadata. Repository metadata included. Zero PRs and zero releases were present, so non-empty PR/release export remains untested. No independent destination is configured.
