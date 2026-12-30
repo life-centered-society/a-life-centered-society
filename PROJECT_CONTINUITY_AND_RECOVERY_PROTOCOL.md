@@ -26,6 +26,8 @@ Maintain and cross-link these records:
 
 - **README.md:** concise entry point and links to the authoritative project documents.
 - **PROJECT_STATUS.md:** current state, completed and verified work, active priorities, blockers, and limitations.
+- **CURRENT_PROJECT_CHECKPOINT.md:** compact operational snapshot for cold starts; dated and reconciled, but subordinate to canonical decisions, source evidence, and current repository state.
+- **PORTABLE_LCSP_AGENT_START_PROMPT.md:** reusable prompt for transferring LCSP context to another AI system without assuming access to this conversation.
 - **RECOVERY_REGISTER.md:** recovered historical commitments, provenance labels, missing original material, and recovery gaps.
 - **PROJECT_DECISIONS_AND_CHANGE_LOG.md:** dated decisions, user-approved direction changes, rationale, alternatives considered, consequences, status, and links to affected documents/commits.
 - **RESEARCH_EVIDENCE_REGISTER.md and atlas registers:** research questions, sources, claims, evidence quality, counterevidence, uncertainty, and review status.
@@ -65,15 +67,14 @@ Never describe a document as published, deployed, verified, tested, accepted by 
 
 A new assistant, collaborator, or project maintainer should:
 
-1. Open the repository README and this protocol.
-2. Read PROJECT_STATUS.md and RECOVERY_REGISTER.md.
-3. Read PROJECT_DECISIONS_AND_CHANGE_LOG.md.
-4. Read the current foundational principles and relevant Master Blueprint sections.
-5. Read the Global Living-World Knowledge Atlas programme and its initial register.
-6. Review the Research and Evidence Register and the latest dated session handover.
-7. Check the repository's recent commits and open issues before claiming what is current.
-8. Confirm the current branch, deployment state, and any external platform status rather than relying on older summaries.
-9. Continue only from verified state; list uncertainties and missing records explicitly.
+1. Open CURRENT_PROJECT_CHECKPOINT.md, the repository README, and this protocol.
+2. Read PROJECT_HANDOVER_AND_AGENT_START_HERE.md, AGENTS.md, PROJECT_STATUS.md, and RECOVERY_REGISTER.md.
+3. Read PROJECT_DECISIONS_AND_CHANGE_LOG.md and relevant current foundational principles.
+4. Read only the Master Blueprint sections and research/evidence registers relevant to the task; a bounded task does not require a full-repository read.
+5. Review the latest dated session handover and newer comments on Continuity Desk Issue #46.
+6. Check recent commits and the exact issue/task before claiming what is current.
+7. Confirm branch, deployment state, and external platform status if the task depends on them.
+8. Continue only from verified state; list uncertainties, stale records, conflicts and missing records explicitly.
 
 A concise handover should include: project purpose; current approved principles; current architecture; verified repository and deployment state; decisions made since the last handover; active research; open questions; blockers; next bounded tasks; and links to the relevant files and commits.
 
