@@ -1,6 +1,10 @@
 name: LCSP repository and discussion backup
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "BACKUP_REQUEST.md"
   schedule:
     - cron: "41 4 1 * *"
   workflow_dispatch:
