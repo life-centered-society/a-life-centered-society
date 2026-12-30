@@ -13,6 +13,9 @@ REQUIRED = [
     "PROJECT_HANDOVER_AND_AGENT_START_HERE.md", "AGENTS.md",
     "PROJECT_CONTINUITY_AND_RECOVERY_PROTOCOL.md", "AGENT_CONTINUITY_LOG.md",
     "PROJECT_DECISIONS_AND_CHANGE_LOG.md", "PROJECT_STATUS.md", "RECOVERY_REGISTER.md",
+    "PROJECT_DASHBOARD.md", "BACKUP_AND_RESTORATION_RUNBOOK.md",
+    "BACKUP_RESTORATION_TEST_LOG.md", "INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md",
+    ".github/workflows/continuity-checks.yml", ".github/workflows/repository-backup.yml",
 ]
 LINK_RE = re.compile(r"!?\[[^\]]*\]\((?:<([^>]+)>|([^)]+))\)")
 DATE_RE = re.compile(r"^\*\*Checkpoint date:\*\*\s*(\d{4}-\d{2}-\d{2})\s*$", re.MULTILINE)
