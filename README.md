@@ -394,3 +394,9 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 - [Inquiry 06 — The Science of Flourishing and Living Within Nature](INQUIRY_06_SCIENCE_OF_FLOURISHING_AND_LIVING_WITHIN_NATURE.md) — the sixth connected investigation, alongside the five original exploratory investigations. It explores what flourishing means across forms of life, how cooperation and competition operate, and how human societies might live well within Earth's life-support systems. The question of living within nature is a cross-cutting inquiry, open to challenge rather than a predetermined answer.
 
 - [Issue #40: Explore flourishing and what it means to live within nature](https://github.com/life-centered-society/a-life-centered-society/issues/40) — public bounded research tasks and invitation to contribute evidence, criticism and questions.
+
+
+## Societies, flourishing and AI
+
+- [Comparative Inquiry — What Different Societies Teach Us About Flourishing](COMPARATIVE_INQUIRY_SOCIETIES_AND_FLOURISHING.md) — an open comparative research design and preliminary evidence map; not a ranking or exhaustive history of societies.
+- [AI in a Life-Centred Society](AI_IN_A_LIFE_CENTERED_SOCIETY.md) — proposed LCSP direction for beneficial AI use and responsible development, with safeguards and unresolved questions.
