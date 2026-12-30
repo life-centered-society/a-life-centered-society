@@ -52,7 +52,9 @@ No one should need to agree with LCSP to participate. Contributions should be as
 - AI-generated reviews are assistance, not independent validation, scientific peer review, public consent, lived experience, or moral authority. Identify AI involvement and verify factual claims and citations.
 - Preserve unresolved disagreement fairly rather than manufacturing consensus.
 
-**Still to design:** reviewer selection and independence; conflicts-of-interest declarations; review scope and methods; how praise and criticism are triaged; evidence and response standards; records and public access; privacy and safety procedures; AI-use disclosure and verification; appeals or reconsideration; and how findings influence decisions.
+**Agreed direction on conflicts of interest (2026-12-29):** Relevant conflict-of-interest disclosure should be mandatory for everyone conducting a formal LCSP review, including internal contributors, independent human reviewers, and AI-assisted reviewers. Disclosure should be proportionate and subject to sensible privacy protections. Having an interest or prior position does not automatically disqualify a reviewer; the purpose is to make relevant influences visible and manage them fairly. Depending on the circumstances, safeguards may include additional review by someone without the same conflict. For AI-assisted reviews, disclose the AI system or agent's role and relevant limitations; where applicable, disclose known provider, deployment, sponsorship, or other interests, and do not imply that an AI system has human motives or personal interests.
+
+**Still to design:** what counts as a relevant conflict for different reviewer types; proportionate disclosure formats; how disclosures are assessed and published while protecting privacy; reviewer selection and independence; review scope and methods; how praise and criticism are triaged; evidence and response standards; records and public access; privacy and safety procedures; AI-use disclosure and verification; appeals or reconsideration; and how findings influence decisions.
 
 ### 1.2 Evidence and claims register
 
@@ -162,10 +164,15 @@ The proposed priority order is:
 5. Compare potential practical pilots.
 6. Develop meaningful participation routes and recurring public accountability.
 
-**Current next step:** Continue Phase 1 discussion before implementation. The first part—review, feedback, and challenge—has initial agreement on the welcoming of praise and criticism, a combined internal/external human/AI review model, and public accessibility of findings subject to safeguards. The next discussion should resolve how reviewer independence and conflicts of interest are assessed and how reviews are conducted and recorded.
+**Current next step:** Continue Phase 1 discussion before implementation. The first part—review, feedback, and challenge—has initial agreement on the welcoming of praise and criticism, a combined internal/external human/AI review model, and public accessibility of findings subject to safeguards. The next discussion should resolve practical conflict-of-interest definitions and disclosure procedures, then reviewer selection, review methods, and how findings are assessed and recorded.
 
 Do not create documents or alter repository structures merely to create the appearance of progress. Formalise decisions only after discussion, preserve dissent and open questions, then implement and verify changes.
 
 ---
 
 **Continuity and status note — 2026-12-29:** This roadmap records the five proposed phases and the Phase 1 directions agreed in discussion to date. It does not claim that the process is operational, that independent reviewers or AI agents have participated, that the register exists, that the repository has been comprehensively audited, or that LCSP has demonstrated real-world impact.
+
+
+## 2026-12-29 — Standing decision-recording instruction
+
+The user has explicitly requested that **every LCSP decision from this point forward be documented and recorded**. For each substantive decision, maintain a dated record in the public repository, including the decision's status (discussion agreement, formal adoption, proposal, or implementation), rationale, scope, qualifications, unresolved questions, and implementation/verification status. Update relevant roadmap and status documents when appropriate. Fetch and verify repository changes before reporting them as completed. Do not silently promote a discussion agreement to a formal project-wide commitment, and do not claim a decision has been recorded until the repository update is verified. Preserve this instruction as an ongoing contributor and AI-agent working requirement.
