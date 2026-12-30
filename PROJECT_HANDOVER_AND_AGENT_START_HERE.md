@@ -1,0 +1,116 @@
+# LCSP Project Handover and Agent Start Here
+
+**Last verified handover:** 2026-12-29
+**Purpose:** Give a human or AI agent returning to LCSP a reliable, concise starting point. This is a navigation and continuity document, not a replacement for source documents, decision history, evidence, or specialist research.
+
+## 1. What LCSP is
+
+The Life-Centered Society Project (LCSP) is an open, evolving, collaborative inquiry to understand the living world and help develop a better, happier, healthier world for all life.
+
+It has two connected purposes:
+
+1. **Understand the living world:** investigate Earth and planetary systems, the origins and evolution of life, organisms, biodiversity, ecological relationships, human societies, and forms of intelligence, cooperation, and interdependence. Open questions such as planetary intelligence must remain questions unless evidence supports stronger conclusions.
+2. **Explore and test better ways of living together:** examine how communities, institutions, economies, technologies, and everyday practices might protect dignity and freedom, meet essential needs fairly, reduce avoidable suffering, prevent exploitation and concentrated power, and live within ecological limits.
+
+LCSP is also a public process for questioning assumptions, including assumptions treated as normal or inevitable, and comparing existing and alternative approaches. It should improve what already works where appropriate, connect useful capabilities, identify gaps, and avoid novelty for its own sake.
+
+**LCSP is not a finished ideology, a proven social system, or an implementation-ready blueprint.** Its commitments guide inquiry; many mechanisms and proposals remain unresolved and require evidence, scrutiny, participation, and testing.
+
+## 2. The central orientation
+
+- Humanity is part of the living world, not separate from it.
+- Human wellbeing and rights matter deeply; nonhuman life, biodiversity, animal welfare, ecosystem integrity, and the Earth systems sustaining life matter too. Conflicts and trade-offs must be examined honestly.
+- Respect dignity, rights, autonomy, freedom, privacy, consent, safety, pluralism, and the freedom to disagree.
+- Prevent exploitation, coercion, discrimination, corruption, and concentrated power.
+- Study ecological limits and regeneration; do not treat living beings merely as resources or commodities.
+- Explore a needs-led economic direction: provision and distribution without money or profit as organizing purposes, and free contribution and receipt. The practical questions of coordination, scarcity, quality, specialist work, innovation, reserves, and transition remain unresolved. Do not describe a complete workable model as proven.
+- Learn from existing systems and initiatives. Do not assume everything must be replaced.
+- Welcome questioning, dissent, unfamiliar directions, counterevidence, and correction. No contributor or AI has authority merely by confidence, status, volume, or agreement.
+- Preserve provenance and unresolved disagreement. Distinguish project commitments, proposals, hypotheses, discussion agreements, formal decisions, implementation, and verified outcomes.
+- AI can assist, but its outputs are not independent validation, public consent, lived experience, or moral authority. Human responsibility and affected people's agency remain central.
+
+**AI commitment:** “We aren't researching how to make AI serve the interests of the most powerful humans. We're researching how intelligence, human and artificial, might serve the flourishing of life more broadly.”
+
+**Safeguard against attachment:** “LCSP must never become so attached to its own work that it stops asking whether that work is actually any good.” Criticism is not automatically correct, but must be examined fairly. Be willing to correct, simplify, replace, pause, or abandon work when warranted.
+
+**Recurring accountability question:** “Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?” Ask this during research, planning, review, and evaluation. Separate activity, documents, knowledge gained, tested effects, and demonstrated benefit.
+
+## 3. How to navigate without reading everything
+
+Start with these documents in order:
+
+1. [README — project map](README.md): the main navigation page.
+2. [One-Page Introduction](ONE_PAGE_INTRODUCTION.md): plain-language explanation of purpose and direction.
+3. [How to Participate](HOW_TO_PARTICIPATE.md): the shortest contribution guide.
+4. [Project Status](PROJECT_STATUS.md): what has actually been done, verified, and remains incomplete.
+5. [Next-Phase Roadmap](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md): current workstreams and priorities.
+6. [Decisions and Change Log](PROJECT_DECISIONS_AND_CHANGE_LOG.md): dated decisions, rationale, qualifications, and changes.
+7. [AGENTS.md](AGENTS.md): instructions for AI and automated agents working in the repository.
+
+Read specialist research or blueprint documents only when the task requires them. Use the README's subject indexes and the [Public Edition Guide](PUBLIC_EDITION_GUIDE.md) to find relevant material.
+
+## 4. How anyone can participate
+
+A contribution can be as small as a question, correction, useful source, counterexample, practical observation, accessibility suggestion, or short critique. No credentials or endorsement of the whole project are required.
+
+Current public route: [GitHub issues and contribution form](https://github.com/life-centered-society/a-life-centered-society/issues). GitHub requires an account/sign-in to post. Public issues are public and are not confidential. The published project email may be used to ask whether another route is possible; it is not a secure intake service or an established alternative submission system.
+
+The project does not currently have a staffed moderation/review team, guaranteed response times, a secure private intake service, formal appeals, or a complete non-GitHub/offline participation network. Never imply otherwise. Do not invite sensitive personal, health, legal, identifying, confidential, or culturally restricted information into public issues or ordinary email.
+
+For a public contribution, the relevant issue thread is the authoritative record; the [Public Contribution Register](PUBLIC_CONTRIBUTION_REGISTER.md) is an index only. Acknowledgment is not substantive review; review is not adoption or independent validation. Record outcomes and links where practicable, preserve disagreement, and explain limits honestly.
+
+## 5. AI-agent instructions
+
+An AI agent arriving fresh should:
+
+1. Read this handover, then [AGENTS.md](AGENTS.md), [README.md](README.md), [Project Status](PROJECT_STATUS.md), and the [Roadmap](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md).
+2. Read the specific task and relevant issue/source files before acting. Do not ingest the whole repository by default.
+3. Establish the current state from the repository and tools. Treat this handover as orientation, not proof that a task is still open or that a prior status remains current.
+4. Separate verified facts from assumptions, proposals, hypotheses, and unknowns. Prefer primary sources; record dates, scope, methods, limitations, and counterevidence.
+5. Do not invent research, citations, participation, endorsements, partnerships, implementation, deployment, or impact.
+6. Preserve user privacy. Never publish personal details or private conversation material about the project owner.
+7. Do not make external commitments, contact people, spend money, deploy, or take other consequential actions without specific authorization.
+8. For every substantive LCSP decision, record its date, status, rationale, scope, qualifications, unresolved questions, and implementation/verification state in the decision log. Distinguish discussion agreement from formal adoption. Update status/roadmap records where appropriate.
+9. For repository edits: fetch current content and SHA, make a targeted change, update using that SHA, then fetch again and verify. Do not report completion before verification.
+10. Report what was changed and verified, what was not tested, and remaining uncertainty. Never imply autonomous work occurred between sessions.
+
+## 6. Current verified position at this handover
+
+The following is the latest recorded position from work completed on 2026-12-29. A returning agent must re-check live repository state before relying on it.
+
+- The main entry and onboarding documents have undergone a substantial first navigation consolidation. This was an editorial/navigation pass, not a full content-by-content audit or deduplication of all specialist documents.
+- The eight main orientation documents were fetched after revision. A repository-tree check found 110 internal Markdown/text/config links across the seven checked entry documents; all 110 targets resolved at that time.
+- The README and one-page introduction preserve the needs-led economic direction and clearly label its practical mechanisms as unresolved.
+- A public contribution record model has been adopted: public GitHub issue threads are authoritative records; the register is an index. A form template exists in the repository, but end-to-end UI submission has not been verified.
+- A retrospective audit reviewed metadata for 45 listed issues and histories of 10 issues with comments (19 comments). One external contribution identified two malformed links in the AI-agent reading list; both were corrected and fetched to verify. This is a narrow navigation correction, not substantive independent review or proof of broad participation.
+- The external agent reported a GitHub sign-in barrier. The current contribution route remains GitHub-centred; no secure alternate intake service or complete non-GitHub route is established.
+- A first source-level landing-page and navigation check was documented. It did not establish live visitor usability, live deployment/rendering, accessibility, end-to-end form behavior, or independent completion of tasks.
+- No broad public participation, independent validation of the societal framework, or demonstrated real-world benefit has been established by these tests.
+- Specialist research exists, including a preliminary comparative evidence audit of ecosystem information networks. Its limitations and claim-specific findings are recorded in the relevant research documents and issue #44; do not generalize beyond the audited sample.
+
+## 7. Priority work still to complete
+
+Do not start another broad rewrite by default. Continue with bounded tests and evidence-led review:
+
+1. **Independent first-time human walkthrough (Issue #32):** ask a person unfamiliar with LCSP to explain the project in their own words, find a small task, understand privacy/access limits, and attempt contribution. Record exact friction and what was/wasn't tested. Do not coach them through the answer.
+2. **Independent AI-agent task completion (Issue #33):** give an agent unfamiliar with prior conversations the published route and a bounded task. Assess whether it can discover the project, understand instructions, do source-grounded work, and leave a traceable contribution without being led.
+3. **Critical-contributor exercise:** test whether a substantive disagreement or plausible flaw can be raised, recorded fairly, assessed with reasons, and left unresolved when evidence does not settle it. Welcoming praise is not enough.
+4. **Live deployment and public-site check:** inspect the actual workflow and deployed URL/commit before claiming the current site is live or updated. Source-level link checks are not live usability tests.
+5. **Content map and deeper audit:** map specialist documents before merging or deleting anything. Identify duplication, contradictions, outdated material, unsupported claims, gaps, and unnecessary complexity. Preserve provenance and unresolved disagreement.
+6. **Evidence register improvement:** prioritize claim-level primary-source extraction and limitations over indiscriminate expansion of examples.
+7. **Participation accessibility:** identify practical non-GitHub routes and safeguards, but do not promise or announce a route until a real process, responsible capacity, and privacy protections exist.
+
+For every proposed next step, ask whether it addresses a real gap and whether it is proportionate to likely benefit.
+
+## 8. Decision status and recordkeeping
+
+The repository's [Decisions and Change Log](PROJECT_DECISIONS_AND_CHANGE_LOG.md) is the durable record of substantive LCSP decisions. [Project Status](PROJECT_STATUS.md) records verified state; the [Roadmap](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md) tracks work; contribution-specific issue threads record public contribution handling.
+
+Do not silently promote discussion into policy. Mark each item as a commitment, proposal, unresolved question, discussion agreement, adopted decision, implementation in progress, or verified implementation as appropriate. If a decision changes, preserve the earlier rationale and record the change.
+
+## 9. What this handover does not claim
+
+This document does not prove that all project documents are consistent, that every prior conversation has been captured, that all links or pages remain live, that participation systems work end-to-end, that independent review has occurred, that a societal proposal is feasible, or that LCSP has improved real-world conditions. It is a navigational synthesis of the current recorded project direction and known work. When in doubt, consult the underlying source, issue, evidence, and dated decision.
+
+---
+**The simplest test of all LCSP work remains:** does it help us understand life more accurately and improve conditions for life, or does it mainly produce more project material?
