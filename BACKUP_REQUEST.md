@@ -14,3 +14,6 @@ A commit changing this file on the `main` branch triggers the repository and pub
 
 
 **Checkpoint/dashboard consolidation backup request — 2026-12-30 UTC:** Create a fresh dated archive after the latest checkpoint, dashboard, status and test-log updates so this state is captured. This request does not imply off-platform backup; the external destination remains unconfigured.
+
+
+**Contribution-record automation backup request — 2026-12-30 UTC:** Create a fresh archive after adding the read-only public contribution status/outcome completeness checker and its workflow integration. Confirm that the new script and workflow are present in the restored repository.
