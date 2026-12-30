@@ -268,3 +268,13 @@ Added `scripts/check_contribution_records.py` and integrated it into the continu
 ### Final repository-state verification — 2026-12-30
 
 After the final audit and continuity-record updates, run [#52842628666](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52842628666) passed on the then-current commit: 169 Markdown files, 613 relative links, required continuity files/targets, and the actual Issue #18 contribution status/outcome check across 49 issue/PR records. This verifies structure and record-field presence, not substantive accuracy, independent usability, or economic-model feasibility.
+
+
+## 2026-12-30 — Low-barrier participation path
+
+- Reviewed the current participation guide, open problem research tasks, dashboard, README and live issues #33, #47 and #48.
+- Finding: LCSP already says small contributions are welcome, but the primary research starter task is still a structured evidence note. This could make a first contribution look more demanding than necessary.
+- Added `SMALL_FIRST_CONTRIBUTIONS.md` with five bounded options: one question, one public source, one claim check, one navigation/accessibility barrier, or one counterexample. A few sentences are explicitly sufficient; the short format is optional.
+- Opened [Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50) as a public invitation and process experiment. Linked the guide from `HOW_TO_PARTICIPATE.md`, `PROJECT_DASHBOARD.md` and `README.md`.
+- Recorded the rationale, scope, safeguards and evaluation needs in the decision log. This is an implemented invitation, not evidence of external participation or a promise of response capacity.
+- **Next:** Fetch back the changed files, verify links and run the continuity workflow. Then consider a bounded review of whether the public contribution handling route can transparently process small questions and corrections without requiring a full research note. No outside human or AI participant is claimed.
