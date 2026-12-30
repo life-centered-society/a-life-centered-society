@@ -242,3 +242,13 @@ Added `scripts/check_contribution_records.py` and integrated it into the continu
 - Preserved historical and comparative material; no substantive source document was changed. A new [Foundational Direction Consistency Audit](FOUNDATIONAL_DIRECTION_CONSISTENCY_AUDIT_2026-12-30.md) records scope, interpretation, limitations and next steps.
 - **Limitations:** Targeted scan only, not a line-by-line review of all 29 documents or a full audit of all 168 Markdown files. No independent specialist or external AI review; no validation of feasibility or real-world outcomes.
 - **Next:** Extend the audit to sector-specific plans, older blueprint chapters, research notes and archived drafts; then carry out an independent AI cold-start test and seek an actual human walkthrough without implying that either has already occurred.
+
+
+## 2026-12-30 — Sector-specific consistency pass and wording corrections
+
+- Extended the targeted scan to 15 additional sector/service documents covering food, water, energy, education, healthcare, housing, transport and implementation research. The audit now covers 44 distinct documents selected from the 168-Markdown-file tree.
+- Found three wording ambiguities: food/water described money-free access as merely proposed; energy infrastructure listed private providers without clearly identifying the transition/current-system context; education used “free or affordable” and “affordable internet” without explicitly protecting essential access from ability-to-pay barriers.
+- Corrected those passages in `FOOD_WATER_AND_FOUNDATIONS_OF_LIFE.md`, `ENERGY_INFRASTRUCTURE_AND_COMMUNITY_RESILIENCE.md`, and `EDUCATION_KNOWLEDGE_AND_LIFELONG_LEARNING.md`. Clarifications preserve transition realism, capacity limits, and unresolved implementation questions; they do not claim unlimited supply or a validated complete model.
+- Updated the [Foundational Direction Consistency Audit](FOUNDATIONAL_DIRECTION_CONSISTENCY_AUDIT_2026-12-30.md), decision log, status, roadmap, dashboard, and continuity issue. The audit now records 44 documents and the three corrections.
+- **Verification still pending:** GitHub continuity workflow run triggered by the latest file updates is queued. The three corrected source files and audit record must be fetched back and checked; no automated pass is claimed yet.
+- **Next:** Extend the targeted review to remaining older blueprint chapters, research notes, and archived drafts; then seek independent human and AI cold-start testing. No outside participant has completed those tests.
