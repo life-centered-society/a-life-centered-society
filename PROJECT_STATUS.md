@@ -900,3 +900,10 @@ A repository-tree and source-file check found that Issue #33 asked contributors 
 The same check found dedicated continuity plans for water, food, healthcare, and energy, but no dedicated shelter/housing continuity plan in the complete current repository tree (167 files at the time checked). Issue #33 now discloses this gap and links the housing chapter only as LCSP's current framing, not as real-world evidence.
 
 **Scope:** This is a repository navigation and document-coverage check. It is not a substantive audit of service continuity, a systematic evidence review, or an independent participant test. It does not establish successful task completion or real-world benefit.
+
+
+## Expanded continuity and portable cold-start — 2026-12-29
+
+Created [CURRENT_PROJECT_CHECKPOINT.md](CURRENT_PROJECT_CHECKPOINT.md) as a compact, dated operational snapshot for people and AI agents arriving without access to prior conversations. Created [PORTABLE_LCSP_AGENT_START_PROMPT.md](PORTABLE_LCSP_AGENT_START_PROMPT.md) for use with other AI systems. Linked both from the README, dashboard, project handover, repository-wide agent instructions, machine-readable index, and continuity protocol. The checkpoint records current task pointers and explicitly identifies stale-state, privacy, platform, independent-backup, and verification limits.
+
+**Scope and limits:** This strengthens repository-based continuity; it does not create automatic cross-platform memory, an always-on agent, private intake, or a verified independent backup. A cold-start usability test by an unfamiliar agent and an independent human walkthrough remain outstanding. The checkpoint is a summary, not a replacement for canonical decisions, Git history, evidence sources, or contribution issue records.
