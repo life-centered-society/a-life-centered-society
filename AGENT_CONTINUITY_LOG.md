@@ -278,3 +278,13 @@ After the final audit and continuity-record updates, run [#52842628666](https://
 - Opened [Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50) as a public invitation and process experiment. Linked the guide from `HOW_TO_PARTICIPATE.md`, `PROJECT_DASHBOARD.md` and `README.md`.
 - Recorded the rationale, scope, safeguards and evaluation needs in the decision log. This is an implemented invitation, not evidence of external participation or a promise of response capacity.
 - **Next:** Fetch back the changed files, verify links and run the continuity workflow. Then consider a bounded review of whether the public contribution handling route can transparently process small questions and corrections without requiring a full research note. No outside human or AI participant is claimed.
+
+
+## 2026-12-30 — Check the small-contribution route end to end (desk simulation)
+
+- **Method:** Reconstructed a first-time visitor path from the participation guide to the small-contribution guide, Issue #50, the public contribution form, and the Public Contribution Register. This was an internal desk simulation using repository text and issue metadata—not an independent human or AI walkthrough, and not a rendered GitHub form test.
+- **Finding:** The five small contribution types map to the form's contribution categories; only the contribution text, type selection, and public-channel acknowledgement are required. The acknowledgement is a necessary safety notice, not unnecessary friction. A person can also comment directly on Issue #50 without completing the structured form. However, Issue #50 was missing from the register's entry-point index, and the form did not make the short alternative route visible.
+- **Changes:** Added Issue #50 to the Public Contribution Register with an explicit note that it is an invitation, not an already completed contribution. Added a short note in the form linking to the Small First Contributions guide and explaining that a few sentences are enough and that commenting on Issue #50 is an alternative to the structured form.
+- **Verification still required:** Fetch back both edited files and run the continuity checks. The rendered form, mobile experience, sign-in barrier, actual submission and handling of a new question-only contribution remain untested.
+- **Limits:** No outside participant, contribution, response, or increase in engagement is claimed. GitHub sign-in and public exposure remain real access/privacy barriers.
+- **Next:** After structural verification, seek a genuinely independent human walkthrough and AI cold-start test through an authorized route; do not label an internal simulation as independent testing.
