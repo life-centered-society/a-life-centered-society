@@ -907,3 +907,17 @@ The same check found dedicated continuity plans for water, food, healthcare, and
 Created [CURRENT_PROJECT_CHECKPOINT.md](CURRENT_PROJECT_CHECKPOINT.md) as a compact, dated operational snapshot for people and AI agents arriving without access to prior conversations. Created [PORTABLE_LCSP_AGENT_START_PROMPT.md](PORTABLE_LCSP_AGENT_START_PROMPT.md) for use with other AI systems. Linked both from the README, dashboard, project handover, repository-wide agent instructions, machine-readable index, and continuity protocol. The checkpoint records current task pointers and explicitly identifies stale-state, privacy, platform, independent-backup, and verification limits.
 
 **Scope and limits:** This strengthens repository-based continuity; it does not create automatic cross-platform memory, an always-on agent, private intake, or a verified independent backup. A cold-start usability test by an unfamiliar agent and an independent human walkthrough remain outstanding. The checkpoint is a summary, not a replacement for canonical decisions, Git history, evidence sources, or contribution issue records.
+
+
+## Continuity automation, backup export and independent test invitations — 2026-12-29
+
+**Implemented in the repository:**
+- Added `scripts/check_continuity.py` to check required continuity records and relative Markdown link targets, and to warn when the dated checkpoint exceeds its freshness threshold.
+- Added `.github/workflows/continuity-checks.yml` to run the mechanical checks on relevant pushes and pull requests, weekly, and on manual dispatch.
+- Added `.github/workflows/repository-backup.yml` to create a monthly dated Git bundle, public issue export and issue-comment export, checksums, and a 90-day Actions artifact. It can copy the archive to a separately controlled repository when `LCSP_BACKUP_REPOSITORY` and `LCSP_BACKUP_TOKEN` secrets are configured. The workflow keeps the newest 12 dated archives at that destination.
+- Added [Backup and Restoration Runbook](BACKUP_AND_RESTORATION_RUNBOOK.md) and [Backup Restoration Test Log](BACKUP_RESTORATION_TEST_LOG.md).
+- Published independent participation invitations: [Issue #47 — AI cold-start test](https://github.com/life-centered-society/a-life-centered-society/issues/47), [Issue #48 — first-time human walkthrough](https://github.com/life-centered-society/a-life-centered-society/issues/48), and [Issue #49 — independent backup and restoration](https://github.com/life-centered-society/a-life-centered-society/issues/49).
+
+**Not yet verified:** The new workflows have not yet completed a successful run in this session. The backup artifact on the primary GitHub platform is not an independent backup. No separate destination repository or token has been configured, no independent archive has been retrieved, and no restoration test has passed. No independent AI or human participant has yet completed the published tests. The contribution issues are invitations, not evidence of recruitment or participation.
+
+**Scope:** This is infrastructure implementation and publication of test protocols. It is not a new substantive LCSP policy decision, not an external recruitment campaign, and not proof of resilience, usability or real-world benefit.
