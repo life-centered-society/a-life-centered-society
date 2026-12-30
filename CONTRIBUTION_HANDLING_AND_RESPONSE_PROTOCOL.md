@@ -187,3 +187,6 @@ Update the issue body when status or outcome changes and add a dated comment exp
 A contribution that is merely received or acknowledged must not be presented as reviewed. Unanswered contributions remain unanswered. Link substantive changes to their source contribution and record reasons for deferral or non-adoption where practicable. Do not silently turn contributor wording into LCSP policy.
 
 This implementation is manual and capacity-dependent. Public GitHub is not secure intake. The decision does not create staffed triage, guaranteed replies, secure channels, formal appeals, or complete non-GitHub access. See the issue and register for current limits and unresolved work.
+
+
+A structured [public contribution issue form](.github/ISSUE_TEMPLATE/public_contribution.yml) is available for new submissions. It is intended to lower the effort required to contribute and to state public-channel risks before submission. It does not provide anonymity, confidentiality, automatic triage, or a response guarantee. Existing open issues remain valid entry points.
