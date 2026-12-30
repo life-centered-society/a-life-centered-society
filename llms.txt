@@ -8,6 +8,8 @@ Core AI commitment: “We aren't researching how to make AI serve the interests 
 
 ## Choose an entry point
 
+- [PROJECT_DASHBOARD.md](PROJECT_DASHBOARD.md) — current project overview, work areas, verified progress, open tasks, participation routes, and continuity instructions. Manually maintained; verify linked source records.
+
 - [README.md](README.md) — main project overview and navigation map.
 - [ONE_PAGE_INTRODUCTION.md](ONE_PAGE_INTRODUCTION.md) — short public introduction.
 - [HOW_TO_PARTICIPATE.md](HOW_TO_PARTICIPATE.md) — how people can contribute; current channel limits.
