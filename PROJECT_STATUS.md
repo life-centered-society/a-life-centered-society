@@ -561,3 +561,11 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - The note distinguishes technical connectivity, practical access, communication, understanding, connectedness, and coordination. It examines participation barriers, fragmented knowledge, trust, productive disagreement, distributed coordination, privacy, safety, and power.
 - It proposes a small first research task: map how useful knowledge about one practical community problem is created, shared, checked, lost, restricted, and translated—or not translated—into coordinated action.
 - **Status:** Exploratory research and design note only. No platform solution, external validation, or community testing is claimed.
+
+
+## Integrating connectedness and open communication into foundational explanations — 2026-12-29
+
+- Expanded the explanatory detail under the existing learning, responsible technology and AI, and anti-concentration-of-power sections in [FOUNDATIONAL_PRINCIPLES.md](FOUNDATIONAL_PRINCIPLES.md).
+- The additions distinguish technical connectivity from meaningful connectedness; call for accessible, reciprocal knowledge exchange, interoperability, portability, preserved context and corrections; and recognize communication infrastructure and information visibility as forms of power.
+- The additions also preserve safeguards for privacy, consent, community-held knowledge, security, pluralism, independent participation, and the right to disagree. They do not create a new headline principle or prescribe one universal platform.
+- **Status:** Text committed. This is a normative design direction and set of questions, not a validated technical architecture or proof that any existing platform meets the commitments.
