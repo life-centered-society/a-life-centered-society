@@ -623,3 +623,11 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - Linked both records from the README.
 - The repository's Git history preserves tracked file revisions and commits. However, an independently stored full repository backup and a successful restore test have **not** yet been verified. GitHub alone cannot guarantee preservation against every failure mode.
 - Current scope assessment: the living-world research programme is aligned with LCSP's purpose, but its scope is much larger than can be completed as one project phase. Keep the long-term research map broad and active priorities bounded; do not equate the agenda with completed research.
+
+## Consolidated project record and recovery handover — 2026-12-29
+
+- Added [Master Project Record and Recovery Handover — 2026-12-29](MASTER_PROJECT_RECORD_AND_RECOVERY_HANDOVER_2026-12-29.md) as a consolidated, adaptable recovery starting point.
+- It records LCSP's central purpose; ethical commitments; open participation and cooperation; the six-domain Global Living-World Knowledge Atlas; evidence and research standards; the method for moving from knowledge to societal improvement; established project directions; the five exploratory research subjects and the immediate focus on nature's hidden communication; continuity and change-control rules; near-term priorities; and known limitations.
+- The record is explicitly amendable. It preserves provenance distinctions and does not claim to be a verbatim archive of every conversation or a completed research review.
+- The README links the record. Future sessions should use it together with the continuity protocol, current status, recovery register, decisions log, canonical principles, atlas register, evidence register and recent repository history.
+- **Outstanding:** independent full-repository backup and restoration test; ongoing original-conversation recovery; full research programme; independent review; community participation and real-world testing; live website deployment verification where applicable.
