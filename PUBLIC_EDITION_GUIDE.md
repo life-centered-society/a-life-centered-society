@@ -17,12 +17,13 @@ The framework is open to people who agree with only some parts of it. A contribu
 New readers can begin here:
 
 1. [README](README.md) — the project overview and main entry point.
-2. [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md) — the ethical commitments that guide the work.
-3. [Consolidated Working Framework](CONSOLIDATED_WORKING_FRAMEWORK.md) — a broad synthesis of the vision, recovered directions, current working material, and unresolved areas. It explicitly distinguishes recovered decisions from reconstruction and proposals.
-4. [Master Framework](MASTER_FRAMEWORK.md) — the map of 48 connected subject areas.
-5. [Project Status](PROJECT_STATUS.md) — what is developed, what remains open, and current priorities.
-6. [Open Questions](OPEN_QUESTIONS.md) — important questions that must not be presented as settled.
-7. [Collaboration Invitation](COLLABORATION_INVITATION.md) and [Contributing](CONTRIBUTING.md) — how to question, contribute, review, and improve the work.
+2. [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md) — why the project exists, how it questions assumptions, and how it distinguishes evidence, proposals and outcomes.
+3. [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md) — the ethical commitments that guide the work.
+4. [Consolidated Working Framework](CONSOLIDATED_WORKING_FRAMEWORK.md) — a broad synthesis of the vision, recovered directions, current working material, and unresolved areas. It explicitly distinguishes recovered decisions from reconstruction and proposals.
+5. [Master Framework](MASTER_FRAMEWORK.md) — the map of 48 connected subject areas.
+6. [Project Status](PROJECT_STATUS.md) — what is developed, what remains open, and current priorities.
+7. [Open Questions](OPEN_QUESTIONS.md) — important questions that must not be presented as settled.
+8. [Collaboration Invitation](COLLABORATION_INVITATION.md) and [Contributing](CONTRIBUTING.md) — how to question, contribute, review, and improve the work.
 
 AI systems and agents should also read [AGENTS.md](AGENTS.md) before contributing.
 
