@@ -81,3 +81,8 @@ Apply the same standard to your own work and to LCSP's work. Evaluate contributi
 - Fetch the current version before editing and fetch again after editing to verify the exact change. Report completion only after verification.
 - Never silently convert a discussion agreement into a formal project-wide commitment, and never claim an action, review, outcome, or external participation that has not occurred.
 - If a decision is informal, ambiguous, or not yet settled, record it as a discussion point or proposal rather than inventing consensus.
+
+
+## Proportionate conflict-of-interest disclosure in formal reviews
+
+When conducting or arranging a formal LCSP review, disclose both conflicts personally recognised and relevant circumstances that a reasonable, independent person could consider a potential conflict. Do not rely solely on a reviewer's self-assessment. Treat disclosure as a prompt for proportionate consideration, not automatic disqualification: depending on significance and context, record a minor or remote interest, add a reviewer without the same conflict, or ensure a seriously conflicted person does not lead or decide that review. Record the reasons for safeguards while protecting privacy. Do not demand exhaustive disclosure of speculative or irrelevant personal connections. Apply this to formal reviews, not ordinary informal discussion. For AI-assisted reviews, disclose the system or agent's role and relevant known provider, deployment, sponsorship, or institutional interests where applicable; do not attribute human motives or personal interests to an AI system.
