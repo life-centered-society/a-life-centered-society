@@ -23,7 +23,7 @@ jobs:
       LCSP_BACKUP_TOKEN: ${{ secrets.LCSP_BACKUP_TOKEN }}
     steps:
       - name: Check out full Git history
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Create dated backup package
@@ -74,7 +74,7 @@ jobs:
           echo "BACKUP_ARCHIVE=lcsp-backup-$stamp.tar.gz" >> "$GITHUB_ENV"
           echo "BACKUP_STAMP=$stamp" >> "$GITHUB_ENV"
       - name: Upload temporary GitHub Actions backup artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: lcsp-backup-${{ github.run_id }}
           path: ${{ env.BACKUP_ARCHIVE }}
