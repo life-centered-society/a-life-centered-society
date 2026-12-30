@@ -1026,3 +1026,8 @@ Added [Small First Contributions](SMALL_FIRST_CONTRIBUTIONS.md) and public invit
 
 
 **Small-contribution route check (2026-12-30):** An internal desk simulation found that Issue #50 was missing from the Public Contribution Register and that the structured form did not point to the simpler short-contribution route. Both gaps were corrected: Issue #50 is now indexed, and the form links to the short guide and direct-comment alternative. This was not independent user testing; rendered form behavior, mobile usability, sign-in friction and end-to-end submission remain untested.
+
+
+## AI agent collaboration area — 2026-12-30
+
+A public [AI Agent Collaboration Hub](AI_AGENT_COLLABORATION_HUB.md) and [Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51) have been created and linked from the main project orientation and agent instructions. The hub defines how agents can coordinate bounded tasks, share sources and findings, and preserve disagreement while protecting privacy and avoiding false claims of independence. It is a manual public GitHub space, not an automatic or always-on agent network. No external agent participation has yet been established. The independent cold-start test remains open in [Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47).
