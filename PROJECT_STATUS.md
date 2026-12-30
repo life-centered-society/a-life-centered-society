@@ -694,3 +694,14 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - The fungal map treats mycorrhizal connectivity, resource transfer, interplant effects and electrical activity as distinct claims. It does not describe fungal voltage fluctuations as language or claim a demonstrated forest-wide electrical communication system.
 - **Status and limits:** Preliminary desk synthesis from selected studies and reviews. Not a systematic review, global network map, meta-analysis, original experiment or independent specialist assessment. Methods, sample sizes, null results, taxonomic/geographic biases and causal mechanisms need further extraction and review.
 - Added the case-map link to the README and shared its scope and open questions in public Issue #44. The issue remains an invitation; no external contribution or review is claimed.
+
+
+## 2026-12-29 follow-up — terrestrial willow–herbivore–predator case map
+
+- Published [Terrestrial Willow–Herbivore–Predator Information Network Case Map](TERRESTRIAL_WILLOW_HERBIVORE_PREDATOR_INFORMATION_NETWORK_CASE_MAP.md), a focused source-checked comparison of plant–herbivore–predator pathways.
+- Examined the 2026 field experiment comparing *Salix cinerea* and *S. fragilis*: 40 mature plants across two Czech sites, 140 branches, VOC and leaf-reflectance measurements, and 187 recorded attacks on plasticine caterpillar models. The map records the contrasting treatment and predator-guild patterns, but does not equate model attacks with successful predation or plant fitness effects.
+- Explicitly preserves the study's limitations: the overall bird-treatment result in *S. cinerea* lacked significant corrected pairwise comparisons; background correlations do not establish sensory causation; extracts omit live herbivore behaviour; microhabitat and prey availability were not measured; and the study covers only two species, two sites and one seasonal period.
+- Added complementary evidence on great tits using plant odours to locate hidden caterpillars, parasitoid wasps exploiting herbivore-specific plant volatile blends, and a cranberry field experiment where methyl salicylate and trap colour interacted for one hoverfly taxon.
+- **Cross-ecosystem finding:** the terrestrial and reef maps share a useful analytical structure—receivers exploit organism-generated cues, channel effects depend on context, and co-occurrence/correlation must be separated from demonstrated sensory integration. The physical mechanisms and transmission media remain ecosystem-specific.
+- **Status and limits:** Desk synthesis, not a systematic review, original experiment, global map or independent specialist assessment. Causal sensory tests, live-prey outcomes, broader taxa/sites, costs and unintended receivers remain priorities.
+- Added the case-map link to the README. Public Issue #44 remains open for critique and independent contributions; no external review or participation is claimed.
