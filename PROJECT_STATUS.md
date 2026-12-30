@@ -20,6 +20,13 @@ A Life-Centered Society is a developing framework. Some foundational principles 
 - The test requires clear separation of activity, outputs, knowledge gained, tested effects and demonstrated benefit. Where benefit has not been demonstrated, LCSP must say so rather than imply impact.
 - This is an evaluation commitment, not a claim that LCSP has already improved real-world conditions.
 
+## Equal accountability for all contributions — 2026-12-29
+
+- LCSP's standing accountability test applies to the project itself and to everyone contributing, including founders, maintainers, researchers, reviewers, and AI assistants.
+- Contributions are to be assessed by accuracy, usefulness, integrity, traceability, and consequences—not by status, confidence, effort claimed, output volume, or number of documents produced.
+- Publication, completion of a task, or growth of the repository is not by itself evidence of progress or real-world benefit. The project must be willing to acknowledge weak or mistaken work and to correct, simplify, pause, or stop it.
+- This is a reciprocal standard, not a claim that all contributions have already been evaluated or that LCSP has demonstrated real-world impact. Future reviews should state what was examined, what evidence supports the assessment, and what remains unknown.
+
 ## Areas with substantial foundational development
 - Essential Work and Shared Responsibility.
 - Life-Centered Economy.
