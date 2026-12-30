@@ -1,0 +1,73 @@
+name: Public contribution
+description: Submit a question, correction, source, criticism, experience, or idea for LCSP to consider publicly.
+title: "[Contribution]: "
+labels: ["community"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing. This is a **public GitHub issue**. Your GitHub account name and contribution may be visible, indexed, copied, and retained by others. **This is not a confidential or secure channel.** Do not include sensitive personal, health, legal, safety, identifying, or restricted community information. A protected intake route is not currently available.
+  - type: textarea
+    id: contribution
+    attributes:
+      label: What would you like to contribute?
+      description: A question, correction, criticism, source, practical observation, experience, or idea is enough. You do not need a complete proposal.
+      placeholder: Describe the contribution in your own words.
+    validations:
+      required: true
+  - type: dropdown
+    id: contribution_type
+    attributes:
+      label: What kind of contribution is this?
+      options:
+        - Question or discussion
+        - Evidence, source, or research lead
+        - Factual correction
+        - Criticism or alternative explanation
+        - Practical experience or observation
+        - Proposal or possible solution
+        - Safety, rights, privacy, or ecological concern
+        - Accessibility or documentation improvement
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: related_area
+    attributes:
+      label: Related LCSP topic, document, or issue (optional)
+      placeholder: Add a link or title if known.
+    validations:
+      required: false
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources or supporting information (optional)
+      description: Link public sources where possible. Do not upload private records or information about other people without their informed permission.
+    validations:
+      required: false
+  - type: textarea
+    id: questions
+    attributes:
+      label: What should LCSP examine or do next? (optional)
+      description: You may suggest a correction, further research, a comparison, a review, or simply leave this blank.
+    validations:
+      required: false
+  - type: dropdown
+    id: attribution
+    attributes:
+      label: Attribution preference for any later LCSP document (optional)
+      description: This affects project credit only. It does not hide your GitHub account or make this public issue anonymous.
+      options:
+        - No preference stated
+        - Credit me using my GitHub identity
+        - Ask me before adding attribution
+        - Do not add separate attribution in LCSP documents
+    validations:
+      required: false
+  - type: checkboxes
+    id: public_channel
+    attributes:
+      label: Public-channel acknowledgement
+      options:
+        - label: I understand this is public, not confidential or secure, and I have not included sensitive or restricted information.
+          required: true
