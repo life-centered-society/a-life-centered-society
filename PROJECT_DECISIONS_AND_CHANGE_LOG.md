@@ -236,3 +236,18 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Boundary:** Do not require disclosure of every personal connection or speculative possibility. Focus on circumstances that could reasonably affect, or appear to affect, review fairness, independence, or credibility. This applies to formal reviews, not every informal conversation or ordinary contribution.
 
 **Unresolved:** Practical examples and thresholds for different reviewer types; how concerns may be raised and assessed; who determines safeguards; and how to document decisions while protecting privacy.
+
+
+## 2026-12-29 — Open reviewer pool, task-limited authority, and proportionate safeguards
+
+**Status:** User-approved discussion agreement; consolidated framework published. Operational procedures remain to be designed.
+
+**Decision and rationale:** The user agreed to the proposed direction for a broad, open, voluntary pool of potential reviewers, with people able to volunteer or be invited. The pool is a practical way to find relevant knowledge, not an exclusive gatekeeping body. Membership confers no permanent authority, special status, ownership of the process, or control over LCSP. Suitability and independence are considered for each review. Reviewers should be matched to the question and relevant forms of knowledge may include specialist expertise, practical experience, community knowledge, lived experience, ethical and historical understanding, and perspectives of materially affected people. No individual is presumed to speak for an entire community, discipline, species, or affected group.
+
+**Safeguard against concentrated review power:** No individual, committee, institution, contributor group, or AI system should have exclusive authority over what LCSP may investigate, what criticisms may be considered, or which conclusions must be accepted. Review authority is limited to the specific task, informed by relevant competence, open to scrutiny, and subject to reasoned challenge. Reviewers provide assessments and recommendations; reviewing does not itself confer authority to determine LCSP's direction. Maintainers should not dismiss inconvenient findings without explanation. This does not imply that all opinions have equal evidential weight; expertise and evidence matter.
+
+**Proportionality agreement:** Accountability should be meaningful and proportionate, not an administrative obstacle course or endless cycle of checks and balances. Use the lightest process reasonably sufficient for the significance, uncertainty, consequences, and risks involved. Not every comment requires formal review, multiple reviewers, recusal, or appeal. Periodically test whether each requirement is useful and accessible; simplify or remove requirements whose burdens are not justified. Transparent triage must not become a pretext for excluding uncomfortable or well-supported criticism.
+
+**Consolidation:** Added `INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md`, bringing together this agreement and prior Phase 1 discussion agreements on feedback, combined review, transparency, conflicts of interest, privacy, AI limitations, and unresolved procedures.
+
+**Unresolved:** Reviewer-pool operation and selection; competence and independence criteria; conflict thresholds and safeguards; review methods and triage; evidence and response standards; public records and protections; AI disclosure and verification; reconsideration routes; and implementation/evaluation. This is not a fully operational policy or a claim that independent reviews have occurred.
