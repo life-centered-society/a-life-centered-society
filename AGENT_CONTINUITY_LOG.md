@@ -291,3 +291,11 @@ After the final audit and continuity-record updates, run [#52842628666](https://
 
 
 **Final structural verification — 2026-12-30:** Continuity run [#52844159711](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52844159711) completed successfully against the documentation commit containing the register, form, continuity log and status updates. It passed the required-file/relative-link check and contribution-record field check. The final subsequent form-only YAML edit uses an absolute GitHub URL and was fetched back to verify; YAML is outside this workflow's Markdown/link scan. This does not test the rendered form or submission behavior.
+
+
+## 2026-12-30 — Refresh the portable project checkpoint
+
+- Found that `CURRENT_PROJECT_CHECKPOINT.md` still carried a 2026-12-29 date, omitted the new Issue #50 small-contribution invitation, and did not state the foundational universal-provision/cooperation direction as clearly as the current principles and front-door documents.
+- Updated the checkpoint date and live-state framing; added the foundational direction with the distinction between established commitment and unresolved implementation; added Issue #50 to live task pointers; described the small-contribution route and its untested limits; reordered immediate next actions so independent human/AI tests and current research work appear before off-platform backup setup.
+- Fetched the checkpoint back and verified the date, Issue #50, foundational direction and revised next-action section. This is a navigation snapshot update, not a new substantive policy decision.
+- **Limits:** The checkpoint remains a manually maintained snapshot. It does not make external testing happen, establish off-platform backup, or prove the contribution form works in the rendered interface.
