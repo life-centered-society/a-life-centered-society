@@ -12,21 +12,29 @@ It is not a finished ideology, a single prescribed institutional model, or an im
 
 The framework is open to people who agree with only some parts of it. A contribution does not require endorsement of the whole project.
 
-## 2. The shortest useful reading path
+## 2. A progressive reading path
 
-New readers can begin here:
+You do not need to read the entire repository. Choose the level that matches your purpose.
 
-1. [README](README.md) — the project overview and main entry point.
-2. [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md) — why the project exists, how it questions assumptions, and how it distinguishes evidence, proposals and outcomes.
-3. [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md) — the ethical commitments that guide the work.
-4. [Consolidated Working Framework](CONSOLIDATED_WORKING_FRAMEWORK.md) — a broad synthesis of the vision, recovered directions, current working material, and unresolved areas. It explicitly distinguishes recovered decisions from reconstruction and proposals.
-5. [Master Framework](MASTER_FRAMEWORK.md) — the map of 48 connected subject areas.
-6. [Project Status](PROJECT_STATUS.md) — what is developed, what remains open, and current priorities.
-7. [Open Questions](OPEN_QUESTIONS.md) — important questions that must not be presented as settled.
-9. [Independent Review, Feedback, and Challenge Framework](INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md) — how LCSP is developing open, task-limited, proportionate scrutiny without concentrated review power. It records discussion agreements, not a functioning review service.
-8. [Collaboration Invitation](COLLABORATION_INVITATION.md) and [Contributing](CONTRIBUTING.md) — how to question, contribute, review, and improve the work.
+**First-time reader**
+1. [README](README.md) — the main project map.
+2. [One-Page Introduction](ONE_PAGE_INTRODUCTION.md) — the short explanation of the purpose and ambition.
+3. [Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md) — how LCSP approaches evidence, criticism, and practical inquiry.
+4. [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md) — the ethical commitments and safeguards.
 
-AI systems and agents should also read [AGENTS.md](AGENTS.md) before contributing.
+**Contributor or reviewer**
+- [How to Participate](HOW_TO_PARTICIPATE.md) for the current public contribution route and its limits.
+- [Project Status](PROJECT_STATUS.md) and [Open Questions](OPEN_QUESTIONS.md) for what is and is not settled.
+- The exact subject chapter, evidence register, or issue relevant to your contribution.
+- [Independent Review, Feedback, and Challenge Framework](INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md) for the current review direction; it records discussion agreements and is not a fully operational review service.
+
+**Deeper orientation**
+- [Consolidated Working Framework](CONSOLIDATED_WORKING_FRAMEWORK.md) for a broad synthesis of recovered directions, current work, and gaps.
+- [Master Framework](MASTER_FRAMEWORK.md) for the subject map.
+- [Public Edition Guide](PUBLIC_EDITION_GUIDE.md) for the publication-readiness audit and further reading.
+
+**AI assistants and agents**
+- Read [AGENTS.md](AGENTS.md), the exact task, and only the documents needed for that task. See [AI Agent Invitation and Task Prompt](AI_AGENT_INVITATION_AND_TASK_PROMPT.md). Task-specific instructions control the scope and deliverable.
 
 ## 3. The organizing structure
 
