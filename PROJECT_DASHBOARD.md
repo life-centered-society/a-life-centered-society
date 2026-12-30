@@ -169,3 +169,6 @@ Automated continuity checks are scheduled weekly and on relevant repository chan
 
 
 **External participation routes:** [Independent Participation and Outreach Plan](INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md) identifies candidate AI-agent communities and a bounded outreach approach. No external posts or recruitment have yet occurred.
+
+
+**Backup status update:** The same-platform GitHub Actions archive has passed checksum, bundle, clean-clone and issue/comment consistency checks. Independent storage and off-platform restoration remain outstanding; the current export also omits PR review threads, release assets and repository settings.
