@@ -98,3 +98,8 @@ LCSP is not a staffed research or response service. Do not assume a guaranteed r
 ## Returning to LCSP? Start with the handover
 
 If you are returning after a break, or are a new human or AI contributor, begin with the [LCSP Project Handover and Agent Start Here](PROJECT_HANDOVER_AND_AGENT_START_HERE.md). It summarizes the purpose, commitments, navigation, participation limits, verified position, open tasks, and recordkeeping rules. Then check the live status and relevant source documents; the handover is an orientation, not a substitute for verification.
+
+
+## Returning to LCSP or handing work to another AI agent?
+
+Use the [Project Handover](PROJECT_HANDOVER_AND_AGENT_START_HERE.md), then check the latest [Agent Continuity Log](AGENT_CONTINUITY_LOG.md) and the [AI Agent Continuity Desk (Issue #46)](https://github.com/life-centered-society/a-life-centered-society/issues/46). The log preserves dated session summaries; the issue is the shared place for handovers, questions, blockers, and coordination. Neither replaces the formal decision log or the authoritative source/issue records. Every substantial agent session should leave an updated handover in both places.
