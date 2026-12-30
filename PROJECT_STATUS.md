@@ -631,3 +631,13 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - The record is explicitly amendable. It preserves provenance distinctions and does not claim to be a verbatim archive of every conversation or a completed research review.
 - The README links the record. Future sessions should use it together with the continuity protocol, current status, recovery register, decisions log, canonical principles, atlas register, evidence register and recent repository history.
 - **Outstanding:** independent full-repository backup and restoration test; ongoing original-conversation recovery; full research programme; independent review; community participation and real-world testing; live website deployment verification where applicable.
+
+
+## Six connected investigations and living within nature — 2026-12-29
+
+- Added [Inquiry 06 — The Science of Flourishing and Living Within Nature](INQUIRY_06_SCIENCE_OF_FLOURISHING_AND_LIVING_WITHIN_NATURE.md), a user-approved sixth exploratory investigation connected to the five original investigations.
+- Adopted “What if one of humanity's greatest opportunities is not to become more powerful over nature, but to become much better at understanding how to live within it?” as a cross-cutting research question, not a predetermined answer.
+- Added a focused cooperation-and-competition sub-investigation that examines context and outcomes without assuming either is universally superior or turning biological observations directly into social prescriptions.
+- The inquiry includes research questions, evidence foundations, safeguards, a bounded initial work programme and explicit limitations. Its sources are starting points for further checking, not proof of a completed review.
+- Updated the master project record, global research programme, README and decisions/change log.
+- **Status:** Direction and inquiry framework documented. The comparative research, flourishing measures, independent challenge and practical tests remain to be completed. No comprehensive study or societal impact is claimed.
