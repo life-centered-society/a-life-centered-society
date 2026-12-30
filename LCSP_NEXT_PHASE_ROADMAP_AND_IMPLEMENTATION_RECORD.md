@@ -287,3 +287,9 @@ All six in-page fragment targets were present; eleven repository document links 
 **Preservation:** Specialist chapters, research notes, evidence records, historical material, decisions, and detailed frameworks remain in the repository. This is a navigation and onboarding consolidation, not a narrowing of LCSP's purpose or a claim that proposals are validated.
 
 **Next evaluation:** Check internal links and instruction consistency, then seek independent first-time human and AI-agent walkthroughs. Static source checks do not replace live usability or accessibility testing.
+
+## Continuity and handover improvement — 2026-12-29
+
+**Implemented:** [PROJECT_HANDOVER_AND_AGENT_START_HERE.md](PROJECT_HANDOVER_AND_AGENT_START_HERE.md) created as a concise starting point for human and AI contributors returning after a break. README and AGENTS.md point to it. It includes purpose, commitments, participation constraints, current verified position, outstanding tasks, and recordkeeping/verification requirements.
+
+**Still required:** independently test whether a first-time human and an unfamiliar AI agent can use this orientation without coaching; revise it from observed friction. A handover document does not itself establish automatic cross-session ChatGPT memory, live deployment, or completion of outstanding tasks.
