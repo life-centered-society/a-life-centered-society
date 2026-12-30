@@ -71,3 +71,16 @@ body:
       options:
         - label: I understand this is public, not confidential or secure, and I have not included sensitive or restricted information.
           required: true
+  - type: markdown
+    attributes:
+      value: |
+        ---
+        ## LCSP handling record (maintainers update this section)
+        - **Current status:** Received — not yet substantively reviewed.
+        - **Last updated:**
+        - **What was checked or considered:**
+        - **Outcome and reasons:**
+        - **Links to research, decisions, or changes:**
+        - **Unresolved questions or disagreement:**
+        
+        Receipt does not mean the contribution has been reviewed or adopted. Update this section only when the handling status actually changes, and add a dated comment explaining substantive changes.
