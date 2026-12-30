@@ -931,3 +931,6 @@ Added [INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md](INDEPENDENT_PARTICIPATION_OUT
 ## Initial backup export and restore test — 2026-12-29
 
 The backup workflow [run #52690827342](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52690827342) completed successfully and created artifact `lcsp-backup-52690827342` (1,401,055 bytes; expires 2027-03-30). The artifact was downloaded, its inner manifest checksums passed, the Git bundle verified and cloned successfully in a clean location, and the restored HEAD matched source commit `fd07ba93be244e44550de454b6a8b7a00c2c1217`. The export contained 49 public issues and 49 comment-export files; issues #46–#49 were present. This is a partial pass for same-platform artifact integrity and repository restoration only. The external-destination step was skipped because secrets are not configured; independent backup and restore remain outstanding. See [Backup Restoration Test Log](BACKUP_RESTORATION_TEST_LOG.md).
+
+
+**Latest automated continuity check:** [Run #52691020725](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691020725) passed on 2026-12-29 local date, scanning 168 Markdown files and checking 603 relative links. This remains a mechanical check only.
