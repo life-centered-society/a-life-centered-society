@@ -420,3 +420,8 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 ## Terrestrial plant–herbivore–predator information networks
 
 - [Terrestrial Willow–Herbivore–Predator Information Network Case Map](TERRESTRIAL_WILLOW_HERBIVORE_PREDATOR_INFORMATION_NETWORK_CASE_MAP.md) — source-checked case map of willow chemical responses, predator guilds, bird olfaction, parasitoid host-location cues, and chemical–visual cue interactions. Separates experimental results, correlations, proxy outcomes and open causal tests.
+
+
+## Comparative evidence audit — ecosystem information networks
+
+- [Comparative Evidence Audit: Ecosystem Information Networks](COMPARATIVE_EVIDENCE_AUDIT_ECOSYSTEM_INFORMATION_NETWORKS_2026-12-29.md) — claim-level comparison of terrestrial, coral reef, microbial and fungal cases; provisional evidence levels, alternative explanations, null/context-dependent results, and priority causal experiments.
