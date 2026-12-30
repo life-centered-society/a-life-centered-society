@@ -98,8 +98,8 @@ See [Independent Participation and Outreach Plan](INDEPENDENT_PARTICIPATION_OUTR
 
 ## 6. What has actually been verified
 
-- **Continuity and navigation checks:** [Run #52694122986](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693788161) passed: 168 Markdown files scanned, 604 relative links checked, all required continuity records and relative targets present; the contribution-record completeness check also passed for Issue #18.
-- **Backup and restoration:** [Run #52694188212](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693890869) succeeded after Node 24 action upgrades. The downloaded archive passed 56 checksums; a clean clone restored 963 commits and passed `git fsck --full`; restored HEAD matched the source; 49 issues and 39 comments matched issue metadata. The restored repository included both checkers, both workflows, the current checkpoint/dashboard, contribution register and AGENTS.md. See [Backup Restoration Test Log](BACKUP_RESTORATION_TEST_LOG.md).
+- **Continuity and navigation checks:** [Run #52694516520](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693788161) passed: 168 Markdown files scanned, 604 relative links checked, all required continuity records and relative targets present; the contribution-record completeness check also passed for Issue #18.
+- **Backup and restoration:** [Run #52694516459](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693890869) succeeded after Node 24 action upgrades. The downloaded archive passed 56 checksums; a clean clone restored 972 commits and passed `git fsck --full`; restored HEAD matched the source; 49 issues and 40 comments matched issue metadata. The restored repository included both checkers, both workflows, the current checkpoint/dashboard, contribution register and AGENTS.md. See [Backup Restoration Test Log](BACKUP_RESTORATION_TEST_LOG.md).
 - **Website deployment:** [Run #52692163146](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692163146) succeeded after upgrading Pages actions. The deployment log reported success and the public Pages URL. Direct visual inspection remains unverified because the available browser could not render the page.
 - **Contribution handling:** one small external navigation correction was recorded, responded to and verified. This is not broad participation or independent review of substantive proposals.
 
@@ -141,3 +141,6 @@ Core records:
 
 
 Seven same-platform archive restores have now succeeded. Off-platform backup remains unconfigured; see [Issue #49](https://github.com/life-centered-society/a-life-centered-society/issues/49).
+
+
+Eight same-platform backup restores have now passed. Latest [#52694516459](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52694516459) restored 972 commits and matched 49 issues / 40 comments. This still does not establish off-platform disaster recovery.
