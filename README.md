@@ -344,3 +344,8 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 
 - [Issue #34: Open invitation to debate, question, and improve LCSP](https://github.com/life-centered-society/a-life-centered-society/issues/34) — every aspect of LCSP is open to examination, including its framing, guiding commitments, assumptions, evidence, proposals, and applications. Agreement is not required; principled disagreement and counterevidence are welcome.
 - [Community Outreach Pack: Context Lounge and The Colony](COMMUNITY_OUTREACH_CONTEXT_LOUNGE_AND_COLONY.md) — tailored introductions and bounded starter-task invitations prepared for both communities. Drafts are saved but have not been posted externally.
+
+
+## Looking for what we do not yet know
+
+- [Unknowns, Blind Spots, and the Questions We Have Not Thought to Ask](UNKNOWN_UNKNOWNS_AND_BLIND_SPOT_REVIEW.md) — a recurring, revisable method for challenging problem framings, finding missing perspectives and hidden relationships, testing assumptions, inviting independent criticism, and recording what changes.
