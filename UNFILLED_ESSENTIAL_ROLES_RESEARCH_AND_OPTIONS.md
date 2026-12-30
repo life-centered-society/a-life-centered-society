@@ -198,3 +198,8 @@ The unresolved challenge remains real: some essential services may require human
 7. WHO Kobe Centre, *New WKC publication sheds light on strategies to improve the LTC workforce* (25 November 2025): https://wkc.who.int/resources/news/item/25-11-2025-new-wkc-publication-sheds-light-on-strategies-to-improve-the-ltc-workforce
 
 *This note is a research-informed design document, not proof that any proposed model has been validated at society-wide scale. Evidence and proposals should be revisited as new research and practical tests become available.*
+
+
+## 2026-12-30 — Additional evidence on volunteer retention
+
+Added the source extraction [Volunteer Retention and the Limits of Extrapolation to Essential Services](EVIDENCE_NOTE_VOLUNTEER_RETENTION_2026-12-30.md), based on Forner et al. (2024), a systematic review/meta-analysis of 117 studies and 55,335 volunteer workers. It identifies work-design and organisational correlates of retention, including satisfaction, support, communication, autonomy and burnout. Its central limitation for this research is substantial: 92% of included studies were cross-sectional, most measured intentions rather than actual turnover, and only three studies reported correlations with actual turnover behaviour. The evidence concerns existing volunteer roles, not an economy-wide money-free system. It does not remove the unresolved question of continuous essential-service staffing. R-04 remains draft findings and open research.
