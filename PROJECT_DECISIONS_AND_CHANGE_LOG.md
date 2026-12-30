@@ -221,3 +221,18 @@ The user agreed that relevant conflict-of-interest disclosure should be mandator
 **Status:** Ongoing project working instruction, explicitly requested by the user.
 
 From this date forward, every substantive LCSP decision is to be documented in the public repository. Each record should include the date, decision status, rationale, scope, qualifications, unresolved questions, and implementation/verification status. Update the roadmap and status records where appropriate. Fetch and verify repository changes before reporting completion. Keep discussion agreements distinct from formal adoption and implementation; never claim a decision is recorded until its repository update is verified.
+
+
+## 2026-12-29 — Reasonable-person test for potential review conflicts
+
+**Status:** Agreed in discussion; detailed procedure not yet designed or operational.
+
+**Decision:** For formal LCSP reviews, disclosure should cover not only conflicts a reviewer recognises personally, but also relevant circumstances that a reasonable, independent person could consider a potential conflict.
+
+**Rationale:** A disclosure system should not rely exclusively on each reviewer identifying and judging their own possible conflicts. A reasonable-person test provides an additional accountability safeguard while avoiding an assumption that reviewers are perfectly neutral.
+
+**Proportionate application:** Disclosure prompts consideration, not automatic exclusion. Depending on significance and context, a minor or remote interest may simply be recorded; a material potential conflict may call for an additional reviewer; and a serious conflict may mean the person should not lead or decide that particular review. Record reasons for safeguards while protecting private information.
+
+**Boundary:** Do not require disclosure of every personal connection or speculative possibility. Focus on circumstances that could reasonably affect, or appear to affect, review fairness, independence, or credibility. This applies to formal reviews, not every informal conversation or ordinary contribution.
+
+**Unresolved:** Practical examples and thresholds for different reviewer types; how concerns may be raised and assessed; who determines safeguards; and how to document decisions while protecting privacy.
