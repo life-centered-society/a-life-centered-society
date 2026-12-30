@@ -10,6 +10,10 @@ The Life-Centered Society Project (LCSP) is an open, evolving, evidence-responsi
 
 LCSP is not a finished ideology, a proven social system, or an implementation-ready blueprint. Its commitments guide inquiry; mechanisms and proposals remain open to evidence, criticism, affected participation, safe testing, local adaptation and revision.
 
+## Current research priority — 2026-12-30
+
+The active research programme is [Essential Work and Money-Free Coordination](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md), coordinated through [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52). Begin with evidence on reliable essential work without compulsion and coordination without money prices/profit as organising purposes. The programme also records gaps in defining necessity, scarcity remedies, external economic relationships, provision for all life and explicit revision criteria. No systematic review is complete, no pilot is authorised, and no mechanism or whole model is validated.
+
 ## 2. Read these first
 
 1. [Project Dashboard](PROJECT_DASHBOARD.md) — quickest map of current work and participation.
