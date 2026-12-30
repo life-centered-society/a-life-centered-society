@@ -128,3 +128,42 @@ This is a preliminary source-checked synthesis based on the sources listed above
 - Identify non-invasive and long-duration observation methods, and explicitly assess their own effects.
 
 *Prepared for LCSP's evolving research programme. Publication of this note records a preliminary synthesis, not independent validation or a completed review.*
+
+## 9. Focused follow-up — underwater sound, particle motion and overlooked invertebrate senses
+
+A particularly important gap in the hidden-conversations investigation is the sensory ecology of marine invertebrates. Human descriptions of underwater sound often centre on what microphones record as sound pressure. Many aquatic invertebrates, however, are thought to respond mainly to **particle motion**: the oscillation of water or sediment particles. Particle motion contains directional information and can be transmitted through both the water column and seabed. It is not interchangeable with sound pressure, and pressure measurements alone can therefore fail to describe the stimulus an animal actually experiences. [S10, S11]
+
+A 2024 meta-analysis by Davies and colleagues provides a useful quantitative starting point. It synthesised 46 studies from 15 countries, covering 50 species in seven taxonomic groups and 835 extracted data points. The included work spanned four broad sound-exposure categories: anthropogenic noise, environmental sounds, synthetic sounds and music. The authors found overall negative effects of anthropogenic noise and synthetic sounds on invertebrate behaviour and physiology, while environmental sounds had slightly positive effects on behaviour. Defensive behaviours were among the most affected; physiological responses included biochemical, genetic and morphological measures. [S10]
+
+These results should not be overstated. The evidence base was uneven: arthropods and molluscs were comparatively well represented, while annelids and zooplankton had insufficient data for some taxonomic models. Research was geographically biased, and the authors identified methodological differences, laboratory tank sound-field problems, incomplete availability of data, and some indication of publication bias for certain physiological outcomes. Two freshwater species were included; most of the evidence was marine. The meta-analysis demonstrates that many studied invertebrates respond to sound exposure, not that all invertebrates hear in the same way or that all effects are harmful in every setting. [S10]
+
+A 2023 review of marine invertebrate bioacoustics describes multiple sensory structures and pathways. Examples include statocysts in cephalopods and crustaceans, surface mechanoreceptors and segmental sensilla in annelids, and sensory systems that detect water movement or vibration. The review reports tube worms withdrawing into their tubes when low-frequency vibrations stimulate their tentacles. It also identifies annelids and echinoderms as particularly under-investigated groups. These examples show that sensory detection is not limited to organisms with vertebrate-like ears; they do not imply that every vibration response is communication. [S11]
+
+The distinction between **sensing sound**, **producing sound**, and **communicating through sound** is essential:
+- A vibration may be an environmental cue, such as a predator approaching or sediment being disturbed.
+- An animal may detect that cue and alter its behaviour without any sender intending to communicate.
+- A sound may be produced incidentally during movement, feeding or stress.
+- A sound may function as an evolved signal if evidence shows that its production and reception have been shaped by effects on another organism's behaviour.
+- A response to noise pollution is evidence of sensory or physiological impact, not by itself evidence of a natural communication system.
+
+### What this changes in the research plan
+
+1. **Measure the animal's actual sensory environment.** Where relevant, record particle acceleration or velocity in three dimensions, sound pressure, frequency spectrum, substrate vibration, current, temperature and background biological sound. Do not infer particle motion from sound-pressure readings unless the physical conditions justify that conversion.
+2. **Study neglected taxa deliberately.** Prioritise annelids, echinoderms, zooplankton and ecologically important but poorly studied species, while avoiding the assumption that one receptor mechanism applies across invertebrate phyla.
+3. **Separate sensory response from communication.** For each candidate channel, identify source, transmission, receiver, sensory mechanism, response and ecological consequence. Test whether the response occurs at natural exposure levels and in realistic environmental conditions.
+4. **Improve experimental realism.** Tank acoustics can differ substantially from natural underwater sound fields. Calibrate instruments, report particle motion as well as pressure, include controls, and validate laboratory findings in the field where feasible.
+5. **Study natural soundscapes as well as noise.** Biological and geological sounds may provide useful environmental information. Research should not frame all sound as pollution or assume that an acoustically quieter environment is always ecologically better.
+6. **Treat observation itself as a possible intervention.** Instruments, lights, vehicles, moorings and experimental playback can alter the soundscape or animal behaviour. Record these effects and favour passive, long-duration and minimally intrusive methods where practical.
+
+### Revised interpretation
+
+The strongest current conclusion is not that the ocean has a single hidden acoustic language. It is that many marine invertebrates inhabit and respond to vibrational environments that human-centred monitoring has often measured incompletely. Their sensory worlds, the ecological functions of their sounds, and the effects of changing soundscapes remain unevenly understood. This is a concrete example of why LCSP's investigation should ask what information organisms can detect—not merely what humans can record.
+
+### Additional sources
+
+**[S10]** Davies, H. L., Cox, K. D., Murchy, K. A., Shafer, H. M., Looby, A. & Juanes, F. (2024). “Marine and Freshwater Sounds Impact Invertebrate Behavior and Physiology: A Meta-Analysis.” *Global Change Biology*, 30(11), e17593. [DOI: 10.1111/gcb.17593](https://doi.org/10.1111/gcb.17593). Open-access quantitative synthesis of 46 studies, 50 species and 835 data points. The authors explicitly discuss taxonomic, methodological and publication-bias limitations.
+
+**[S11]** Solé, M. et al. (2023). “Marine invertebrates and noise.” *Frontiers in Marine Science*, 10, 1129057. [DOI: 10.3389/fmars.2023.1129057](https://doi.org/10.3389/fmars.2023.1129057). Review of marine invertebrate sound production, reception, particle motion, sensory structures, noise effects and research gaps.
+
+**[S12]** Nedelec, S. L. et al. (2016). “Particle motion: the missing link in underwater acoustic ecology.” *Methods in Ecology and Evolution*. [DOI: 10.1111/2041-210X.12544](https://doi.org/10.1111/2041-210X.12544). Methods paper explaining why particle motion requires direct attention and measurement in aquatic acoustic ecology.
+
