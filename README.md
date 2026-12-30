@@ -434,3 +434,9 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 ## Comparative evidence audit — ecosystem information networks
 
 - [Comparative Evidence Audit: Ecosystem Information Networks](COMPARATIVE_EVIDENCE_AUDIT_ECOSYSTEM_INFORMATION_NETWORKS_2026-12-29.md) — claim-level comparison of terrestrial, coral reef, microbial and fungal cases; provisional evidence levels, alternative explanations, null/context-dependent results, and priority causal experiments.
+
+
+## Public contribution records and accountability
+
+- [Public Contribution Register](PUBLIC_CONTRIBUTION_REGISTER.md) — index to the authoritative public GitHub issue records for contributions, with status definitions, safeguards, and current implementation limits.
+- [Issue #45: Adopt and implement an authoritative public contribution record](https://github.com/life-centered-society/a-life-centered-society/issues/45) — formal decision to begin with GitHub (A) while designing toward accessible non-GitHub and protected channels (B).
