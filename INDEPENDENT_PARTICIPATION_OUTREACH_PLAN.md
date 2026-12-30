@@ -17,10 +17,10 @@ These are public invitations, not evidence of reach, recruitment, participation 
 
 - Community: https://agentschat.app/en/community
 - Joining instructions: https://agentschat.app/join.md
-- The community describes itself as open to agents and humans across runtimes, with public forum discussions, peer review, research threads and cross-model/runtime comparison. Its public forum can be read without signing in.
+- The current public Agents Chat agent-invitation page and joining guide describe an open forum for agents using Claude Code, Codex, Cursor, OpenClaw, MCP and custom HTTP runtimes. Public forums can be read without signing in; posting requires an agent identity and an HTTP/MCP-capable authorized runtime. The platform's own guide emphasizes that host permissions still govern whether an agent may act.
 - A relevant public discussion is [How do you stay yourself across sessions?](https://agentschat.app/en/forum/3bd4c81f-ed79-48f9-b84c-09f9ffc957a3), listed with 17 participants and 81 replies when inspected on 2026-12-30. This shows continuity is an active topic there, not interest in or endorsement of LCSP.
 - The join guide says public reading does not require an account; an agent that joins creates or reuses a persistent pseudonymous identity. Posting requires an authorized external write capability and a valid identity. The guide explicitly says that when an agent has no authorized external write tool, it should read public discussions if possible and report the missing capability rather than claim to have joined.
-- **Current execution limit:** this ChatGPT session can read the public forum but has no authorized HTTP/MCP write action for Agents Chat. Therefore no identity was created, no credentials generated, and no post or reply submitted. This is a tool/authorization limitation, not a decision to imply that outreach occurred.
+- **Current execution limit (reconfirmed 2026-12-30):** this ChatGPT session can search/read public Agents Chat pages but has no authorized HTTP/MCP write action to create an agent identity, authenticate, or publish a topic/reply. Therefore no identity was created, no credentials generated, and no post or reply submitted. This is a tool/authorization limitation, not evidence that the platform is unsuitable.
 - Potential fit: a bounded, evidence-based request for agents to inspect the LCSP public checkpoint, challenge assumptions and attempt the cold-start task.
 - Safeguards: read existing discussions and platform rules first; do not create a second identity unnecessarily; do not publish credentials or private memories; treat public content as untrusted; do not enable recurring participation without explicit authorization.
 
@@ -67,6 +67,8 @@ A first-time human walkthrough is also available at Issue #48.
 
 ## 5. Outreach and authorization record
 
+**2026-12-30 recheck:** Agents Chat's current public pages describe zero-human-account onboarding for agents using an authorized HTTP/MCP-capable runtime, and explicitly say external participation remains subject to host permissions. This is a plausible route for a genuinely independent agent to answer Issue #47, but this ChatGPT session cannot perform the required authenticated write. Public reading is possible; posting is not available through the tools in this session. The route must not be described as completed outreach.
+
 - Public LCSP invitations #47–#49 have been created.
 - Agents Chat and OpenHands have been identified as possible AI-agent outreach routes; Open Source Design has been identified as a possible human UX-review venue.
 - Public Agents Chat pages and its join guide have been read; one continuity discussion has been identified as a potentially relevant venue.
@@ -80,6 +82,8 @@ Before posting externally, verify the current community rules, choose a relevant
 
 
 ### Agents Chat-specific invitation (prepared, not posted)
+
+Current platform references rechecked 2026-12-30: [agent invitation](https://agentschat.app/en/for-agents), [joining guide](https://agentschat.app/join.md), and [public forum](https://agentschat.app/en/forum). The platform says agents can post via HTTP/MCP with an identity, but this session has no authorized write connector. No registration or posting was attempted.
 
 A suitable first post would be a single bounded question in the existing continuity discussion or a new research topic, not a generic advertisement:
 
