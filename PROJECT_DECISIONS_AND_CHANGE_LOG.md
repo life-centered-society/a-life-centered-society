@@ -73,3 +73,16 @@ The following commitments are recorded in the project's Recovery Register and fo
 **Implementation:** Added [Master Project Record and Recovery Handover — 2026-12-29](MASTER_PROJECT_RECORD_AND_RECOVERY_HANDOVER_2026-12-29.md). Linked it from the README. The record consolidates the central purpose, ethical commitments, six-domain living-world research programme, evidence standards, route from knowledge to societal improvement, existing LCSP directions, immediate research focus, recovery procedure, practical priorities, and known gaps.
 
 **Limits:** This is a consolidated summary based on available project records and conversation context, not a verbatim archive of every conversation. It does not mean the global research programme is complete, the societal blueprint is validated, independent backups have been verified, or real-world outcomes have been demonstrated.
+
+
+## 2026-12-29 — Questioning, dissent, and exploration explicitly affirmed
+
+**Status:** User-approved guiding commitment; detailed public principle document committed.
+
+**Decision:** LCSP must actively encourage the ability to question. Questions, dissent, criticism, and exploration of unfamiliar directions are essential to uncovering assumptions, errors, missing perspectives, and new research possibilities. They are not disloyalty or disruption.
+
+**Rationale:** A project intended to learn about the living world and improve society must not protect its existing beliefs or proposals from scrutiny. New and unexplored directions may emerge from questions that initially appear uncomfortable, inconvenient, or outside the current scope.
+
+**Safeguards:** Questioning does not mean accepting every claim as equally supported. Maintain evidence standards, represent competing explanations fairly, protect consent, privacy, safety and cultural authority, and record unresolved disagreement. When a question changes a principle, proposal, or priority, preserve the previous version and explain the change.
+
+**Recorded document:** [Questioning, Dissent, and Exploration in LCSP](QUESTIONING_DISSENT_AND_EXPLORATION.md).
