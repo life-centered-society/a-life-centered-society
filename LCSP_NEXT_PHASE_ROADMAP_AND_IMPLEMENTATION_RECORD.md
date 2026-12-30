@@ -420,3 +420,8 @@ The initial explicit backup request triggered [run #52690827342](https://github.
 
 - Backup run [#52695123561](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52695123561) passed 56 checksums and clean restore of 987 commits; Git fsck passed; 49 issues / 43 comments matched metadata. Test 8 and latest outreach safeguards were included. Off-platform storage remains unconfigured.
 - Continuity/contribution check [#52695123551](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52695123551) passed 168 Markdown files, 604 relative links and one public handling record.
+
+
+## 2026-12-30 — Align foundational direction and improve first-time orientation
+
+The user-confirmed commitment to universal provision and cooperation has been made explicit across the Foundational Principles, README, One-Page Introduction, Purpose/Scope/Working Method, Project Dashboard, AI-agent instructions, and machine-readable project map. The README's duplicate return/handover sections were consolidated. A research direction on human behaviour and the conditions for cooperation was added to the purpose document, with related open questions in OPEN_QUESTIONS.md. The Decision Log and Agent Continuity Log record the work. Fetch-back checks confirmed the intended content. Continuity workflow [#52841219519](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52841219519) passed: 168 Markdown files, 604 relative links, required continuity records and relative targets, and the contribution-record field check. This is a navigation/documentation consistency check, not independent usability testing or validation of the societal model.
