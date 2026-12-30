@@ -114,6 +114,8 @@ The project's approved guiding statement is: **“The future of a life-centered 
 
 ## Learning from the living world
 
+- [Research Agenda: Learning from Living Systems](RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md) — a continuing inquiry into ecology, interdependence, distributed intelligence, cooperation, resilience, restoration, and responsible human learning from the living world. This is a research agenda, not a completed evidence review.
+
 - [Learning from the Living World](LEARNING_FROM_THE_LIVING_WORLD.md) — ecological understanding, direct experience, animal welfare, Indigenous and local knowledge, responsible research, equitable access, and stewardship of all life.
 
 ## Ethics of living together
