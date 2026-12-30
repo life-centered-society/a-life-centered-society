@@ -1,6 +1,6 @@
 # LCSP Current Project Checkpoint
 
-**Checkpoint date:** 2026-12-29 local (2026-12-30 UTC)  
+**Checkpoint date:** 2026-12-29  
 **Live issue states checked:** 2026-12-29 local (2026-12-30 UTC)  
 **Status:** Operational snapshot for humans and AI agents. It is a navigation aid, not the authority for detailed decisions, evidence or contribution outcomes. Re-fetch linked records before acting.
 
