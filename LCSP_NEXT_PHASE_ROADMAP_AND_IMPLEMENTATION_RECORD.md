@@ -212,3 +212,17 @@ The user leaned toward requiring formal reviewers to disclose not only conflicts
 **Rationale:** A process that is technically open but confusing, inaccessible, unresponsive, extractive, or controlled by insiders is not meaningfully open. At the same time, review effort should be proportionate to risk and capacity.
 
 **Unresolved:** Operational thresholds, triage roles and reconsideration, response expectations, alternative participation routes, moderation and safety, and evaluation measures. The agreement does not establish that a complete staffed service or alternative non-GitHub channel exists.
+
+## 2026-12-29 — Project-wide transparency and visible contribution outcomes
+
+**Status:** User-approved discussion agreement and working design direction. Incorporated into the participation, contribution-handling, and review frameworks. Operational implementation remains incomplete.
+
+**Decision:** Apply transparency with reasonable safeguards to every aspect of LCSP, not only reviews or public participation. The intended scope includes purpose and principles; research questions, methods, sources, evidence and uncertainty; proposals and alternatives; governance, roles and decision processes; relevant interests and dependencies; contributions and their handling; decisions and reasons; disagreements; changes, corrections, failures and lessons; outreach and external claims; AI involvement; project status; and outcomes.
+
+**Contribution traceability:** Contributions should have a visible path from submission through consideration to outcome wherever practicable. Record accurate handling statuses (for example received, acknowledged, awaiting clarification, under review, incorporated, partly incorporated, deferred, referred, not adopted, or closed); link substantive contributions to resulting changes or explain non-adoption/deferral where feasible. Acknowledgment is not review, and review is not adoption.
+
+**Safeguards and qualifications:** Protect privacy, consent, confidentiality, safety, contributors from retaliation or harassment, cultural authority and Indigenous rights, legitimate research restrictions, and affected people and other life. Do not publish unnecessary personal or sensitive information; use omission, redaction, aggregation, or safe summaries as appropriate. Respect attribution, pseudonymity and anonymity preferences within the actual limits of available channels. Do not create contributor rankings or popularity measures. Contribution counts are not evidence of quality, representativeness, consensus, or impact. Be transparent about capacity and do not promise responses or secure channels that do not exist.
+
+**Rationale:** Openness is not meaningful if people cannot understand what happened to their contributions or how decisions and claims were reached. At the same time, indiscriminate disclosure can harm people, communities, and protected knowledge. A visible, proportionate record can support accountability without exposing contributors or creating a new bureaucracy.
+
+**Unresolved implementation:** Public contribution-record format; status ownership and update responsibility; privacy and retention rules; consent and attribution controls; safe handling of sensitive submissions; how to link contributions to document changes; response expectations and backlog reporting; and how to evaluate usefulness without ranking contributors. The agreement does not establish a complete tracking system, secure intake service, staffed response team, or guaranteed response times.
