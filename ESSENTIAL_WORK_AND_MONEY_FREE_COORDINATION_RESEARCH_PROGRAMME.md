@@ -83,6 +83,10 @@ Investigate:
 - Which commitments are ethical directions, which are institutional/economic design choices, and what explicit process could reconsider either?
 - How can the project remain genuinely open to scrutiny without disguising an established commitment as an undecided question?
 
+
+
+The first bounded case study is now documented in [Community Energy Coordination: Mechanisms, Governance, and Evidence](COMMUNITY_ENERGY_COORDINATION_MECHANISMS_COMPARATIVE_RESEARCH_2026-12-30.md). It compares centralized, distributed and decentralized technical control; separates technical dispatch from ownership, governance and entitlement; examines Cordova, Upper Blinkwater and Muara Enggelam; and proposes a layered federated architecture only as a hypothesis. The note is preliminary desk research, not a validated design or pilot authorization. Its key conclusion is that community ownership, distributed controls and resilience do not by themselves establish unconditional access or money-free coordination.
+
 ## Existing LCSP research to integrate first
 
 This programme consolidates and extends existing work; it is not a claim that LCSP has never examined these questions.
