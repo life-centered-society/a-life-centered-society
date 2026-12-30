@@ -120,11 +120,11 @@ Do not claim impact merely because a document was published, a meeting held, a t
 
 Do not measure progress mainly by agreement, attention, funding, document count, technical novelty, or institutional endorsement.
 
-Do not measure progress mainly by agreement, attention, funding, document count, technical novelty, or institutional endorsement.
-
 Assess whether LCSP is becoming more accurate, understandable, accessible, useful, evidence-based, open to challenge, and capable of identifying and correcting its own errors. For practical proposals, examine actual effects on wellbeing, rights, distribution, ecological integrity, resilience, and the people and other life affected.
 
 Do not claim societal improvement without evidence of outcomes. Keep aspirations, activities, outputs, tested results, and demonstrated impacts distinct.
+
+**The standard applies to everyone, including LCSP itself.** Founders, maintainers, contributors, researchers, institutions, and AI assistants must be assessed by the usefulness, accuracy, integrity, and consequences of their work—not by status, confidence, effort claimed, volume of output, or number of documents produced. No role or contribution is exempt from scrutiny. This includes the project's own editorial and organisational work: a change is not progress merely because it is extensive or has been published. Credit and appreciation may be appropriate, but they are not substitutes for evaluating quality and effects. When work is weak, mistaken, duplicative, misleading, or unhelpful, say so and correct, simplify, pause, or stop it. Apply the same evidential care to claims about LCSP's achievements as to claims made by anyone else.
 
 ## 10. Relationship to the rest of LCSP
 
