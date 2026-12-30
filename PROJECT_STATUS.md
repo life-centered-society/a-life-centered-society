@@ -677,3 +677,10 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - It sets out tests for genuine multisensory integration, including independent channel manipulation, combined-channel experiments, ecological validation and alternative-hypothesis testing.
 - **Status and limits:** Initial source-checked framework only. It is not a systematic review, a completed ecosystem network map, original fieldwork, or independent specialist review. It does not claim ecosystems possess a unified language or intention. Further case studies, evidence grading, specialist criticism and empirical validation are required.
 - Linked the new framework from the README. Continued priority: develop a few carefully bounded ecosystem case maps rather than claim global coverage.
+
+## 2026-12-29 follow-up — first worked information-network examples
+
+- Extended `ECOSYSTEM_INFORMATION_NETWORKS_AND_MULTISENSORY_INTERACTIONS.md` with three bounded examples: (1) species-specific willow volatile and visual traits associated with different predator guilds in a 2026 field experiment; (2) a 2025 zebrafish experiment in which chemical context delayed responses to weak visual cues without changing response probability, interpreted as more consistent with altered motivation/attention than improved visual perception; and (3) a 1998 plant–herbivore–parasitoid chemical host-discrimination study.
+- These examples illustrate distinct evidence types: field correlations across trophic guilds, experimental cross-modal behavioural effects, and a demonstrated chemical host-location pathway. They are not evidence for one unified ecosystem communication system.
+- The case notes explicitly record limits: correlated traits do not by themselves prove sensory mechanisms; multiple channels present in one system do not establish receiver integration; and a behavioural effect does not by itself establish a signal's evolutionary function.
+- **Next research step:** choose a few ecosystems and develop deeper source-by-source network maps, including primary methods, alternative hypotheses, null results and independent specialist review.
