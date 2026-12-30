@@ -25,6 +25,7 @@ Read [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING
 7. Examine whether the proposal creates dependency, gatekeeping, conflicts of interest, opaque resource allocation, unchecked discretion, monopoly, or incentives and opportunities for corruption.
 8. Explain how people affected can participate, challenge decisions, report concerns safely, and obtain independent review without risking access to essential needs.
 9. Note what remains uncertain and what would need testing.
+10. Be willing to have your own contribution assessed by the same standards. Explain what it adds, what it does not establish, and what evidence could show it is mistaken, unhelpful, or unnecessary.
 
 ## Suggested contribution format
 - **Title**
@@ -46,3 +47,5 @@ Respectful conduct does not require agreement. Criticism should address ideas an
 Credit sources and contributors appropriately. Only submit material you have the right to share. Do not disclose personal or confidential information. Respect Indigenous sovereignty, cultural authority, consent, and restrictions on sharing knowledge.
 
 Contributions are proposals for consideration, not automatic endorsements. Acceptance should depend on clarity, evidence, consistency with fundamental rights and responsibilities, practical scrutiny, and open review.
+
+The same standards apply to everyone, including project founders, maintainers, frequent contributors, reviewers, and AI assistants. Evaluate the work—not the status or identity of its author. The amount of material produced is not a measure of its value. LCSP should be willing to correct, simplify, decline, or remove work that is inaccurate, duplicative, misleading, or not useful, while explaining significant decisions and preserving an honest record.
