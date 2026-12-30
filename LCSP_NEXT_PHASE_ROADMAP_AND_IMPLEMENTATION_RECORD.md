@@ -2,6 +2,10 @@
 
 **Status:** Working roadmap for discussion and staged implementation. The five phases are a proposed sequence; they are not all formally adopted, completed, or externally validated. Phase 1 decisions below are recorded as agreed in project discussion on 2026-12-29, but the process is not yet fully designed or operational.
 
+## Foundational direction carried through every phase
+
+LCSP's established societal direction is that basic necessities are provided for everyone, no one has to compete economically for the right to survive, and cooperation rather than competition for life's essentials is the organising principle. The roadmap must develop and test practical means of honouring this commitment; it must not quietly recast the principle as an undecided option. Coordination, genuine scarcity, quality, specialist work, innovation, reserves, ecological limits, accountability and transition remain open design and evidence questions.
+
 ## Purpose and working rule
 
 This roadmap moves LCSP from articulating its purpose toward building the methods, review practices, evidence infrastructure, practical tests, participation routes, and accountability needed to pursue that purpose responsibly.
