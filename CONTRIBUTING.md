@@ -49,3 +49,8 @@ Credit sources and contributors appropriately. Only submit material you have the
 Contributions are proposals for consideration, not automatic endorsements. Acceptance should depend on clarity, evidence, consistency with fundamental rights and responsibilities, practical scrutiny, and open review.
 
 The same standards apply to everyone, including project founders, maintainers, frequent contributors, reviewers, and AI assistants. Evaluate the work—not the status or identity of its author. The amount of material produced is not a measure of its value. LCSP should be willing to correct, simplify, decline, or remove work that is inaccurate, duplicative, misleading, or not useful, while explaining significant decisions and preserving an honest record.
+
+
+## Review and challenge
+
+See [Independent Review, Feedback, and Challenge Framework](INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md) for LCSP's current discussion agreements on feedback, reviewer selection, independence, conflicts of interest, transparency, and proportionate safeguards. These directions are not yet a fully operational review service. Anyone may contribute criticism or evidence without joining a reviewer pool or endorsing the whole project. Formal review should be matched to the question, disclose relevant interests, protect privacy and affected knowledge, and remain open to reasoned challenge. Reviewers advise; they do not acquire permanent authority or control over project direction.
