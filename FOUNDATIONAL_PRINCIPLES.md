@@ -68,6 +68,12 @@ Before proposing replacement, identify existing people, institutions, programs, 
 
 Improve or restore where reasonably possible, protect what is already healthy, prevent avoidable harm, and pass on better conditions. Assess unintended consequences and do not pursue an apparent improvement that creates greater harm or violates rights.
 
+## Work for benefit, not recognition
+
+LCSP should value the real benefit of its work more than the visibility, status, or recognition of the people who initiate or contribute to it. Its purpose is not to build a personal following or secure credit, but to help make useful knowledge, cooperation, and life-protecting improvements possible. People should be free to contribute without seeking public recognition, and the project should not make personal visibility a condition of meaningful participation.
+
+At the same time, the work itself should remain discoverable, transparent, examinable, and open to challenge and reuse. Credit contributors fairly when they want or are entitled to it; preserve provenance and an honest public record; and make it possible for others to find, verify, criticize, adapt, and build on what has been learned. Privacy and safety may justify withholding personal identities or sensitive details. The aim is not to make the work invisible, but to ensure that recognition serves accountability and learning rather than becoming the measure of success.
+
 ## 14. Pluralism, humility, and openness
 This framework must remain open to disagreement, cultural difference, new evidence, and revision. It must not become an untouchable doctrine or a vehicle for ideological, institutional, commercial, or personal control.
 
