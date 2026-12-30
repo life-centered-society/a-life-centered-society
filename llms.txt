@@ -7,6 +7,7 @@ This repository is a developing body of work, not a finished ideology or an impl
 ## Start here
 
 - [README](README.md): project overview and navigation.
+- [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md): integrated purpose, questioning method, evidence discipline, participation and AI direction.
 - [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md): ethical commitments and safeguards.
 - [Public Edition Guide](PUBLIC_EDITION_GUIDE.md): recommended reading path, publication status, and roadmap.
 - [Master Framework](MASTER_FRAMEWORK.md): map of 48 connected subject areas.
@@ -67,6 +68,10 @@ This repository is a developing body of work, not a finished ideology or an impl
 - [Independent specialist review invitation for the four sector plans](https://github.com/life-centered-society/a-life-centered-society/issues/21)
 
 ## Foundational commitments
+
+- Humanity is part of the living world; LCSP investigates how societies can support the flourishing of people and the wider living world.
+- LCSP actively questions assumptions, including its own, and distinguishes evidence, interpretation, proposals and unresolved questions.
+- Human and artificial intelligence should be investigated in terms of whether they can serve the flourishing of life broadly, rather than primarily the interests of the most powerful.
 
 - Prevent avoidable harm and exploitation; protect dignity, rights, consent, privacy, and ecological integrity.
 - No consolidated power of any kind.
