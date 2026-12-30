@@ -363,3 +363,18 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Safeguards:** Agent comments are not project decisions. Distinguish facts, inferences, recommendations, discussion, adopted decisions, implementation, and verified outcomes. Never infer consent from silence. Do not publish private conversation material, personal information about the project owner, confidential data, or restricted knowledge. Issue #46 is public, not secure. No always-on agent, automatic cross-agent synchronization, background monitoring, or guaranteed response is created by this system.
 
 **Unresolved tests:** Whether an unfamiliar agent can follow the process without prior chat access; whether maintaining both records is proportionate; how to avoid stale or contradictory summaries; whether a compact latest-state snapshot would improve usability. Review and simplify if the process becomes burdensome.
+
+
+## 2026-12-29 — Establish a living project dashboard as the main quick-reference front door
+
+**Status:** User-approved direction; initial dashboard created and linked in repository entry points. Independent usability and live website deployment remain unverified.
+
+**Decision:** Provide one concise dashboard that makes LCSP understandable and actionable for first-time humans, experienced contributors, specialists and AI agents. It should explain what the project is, what it explores, what guides it, what work is current, what has actually been verified, what remains unfinished, how to participate at different experience levels, and how to resume work.
+
+**Rationale:** Continuity and participation should not require reconstructing chat histories or navigating a large repository. New contributors need a simple front door and honest view of the work.
+
+**Design:** `PROJECT_DASHBOARD.md` is a manually maintained overview and index. It links to source-of-truth records rather than replacing them. README, Project Handover, `llms.txt`, and the website source link to it. The dashboard distinguishes working recommendations from adopted decisions and recorded achievements from aspirations or untested claims.
+
+**Safeguards:** No single score for flourishing; no implication that document production equals real-world benefit; no claim of live automatic updates; preserve uncertainty, counterevidence, disagreement, privacy and channel limits. Dashboard status must be reconciled against live issues/files before being relied upon. The website source change is not proof of deployment.
+
+**Next tests:** Independent novice-human walkthrough; unfamiliar AI-agent walkthrough; accuracy check against source records; verify live website deployment separately; simplify if the dashboard becomes another layer of bureaucracy.
