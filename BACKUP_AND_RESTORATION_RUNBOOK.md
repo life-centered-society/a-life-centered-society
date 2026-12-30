@@ -87,15 +87,16 @@ Secrets must never be exported. Some platform settings require separate administ
 - Restoration: at least twice a year and after material backup-process changes.
 - Retention: still to be selected and tested. Prefer storage with explicit retention/deletion semantics.
 
-## 8. Verified status — 2026-12-30 UTC
+## 8. Verified status — 2026-12-30 UTC / 2026-12-29 local
 
-Three same-platform backup tests are recorded in [BACKUP_RESTORATION_TEST_LOG.md](BACKUP_RESTORATION_TEST_LOG.md). The latest, [run 52691833679](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691833679), completed successfully after the Node 24 action upgrade:
+Five same-platform backup tests are recorded in [BACKUP_RESTORATION_TEST_LOG.md](BACKUP_RESTORATION_TEST_LOG.md). The latest, [run 52693395591](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693395591), completed successfully:
 - All 56 inner SHA-256 manifest entries passed.
 - The Git bundle verified in a clean bare repository.
-- A clean clone restored 903 commits and passed `git fsck --full`.
+- A clean clone restored 945 commits and passed `git fsck --full`.
 - Restored HEAD matched the source commit.
-- 49 public issue records and 33 comments were exported; per-issue comment counts matched issue metadata.
-- Repository metadata was included.
+- 49 public issue records and 37 comments were exported; per-issue comment counts matched issue metadata.
+- Public repository metadata was included.
+- The restored repository contained the continuity checker and contribution-record completeness checker.
 - The snapshot contained zero PRs and zero releases, so non-empty PR/review and release-asset export has not been validated.
 - The external destination step was skipped because destination secrets are not configured.
 
