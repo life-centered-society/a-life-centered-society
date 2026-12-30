@@ -299,3 +299,8 @@ After the final audit and continuity-record updates, run [#52842628666](https://
 - Updated the checkpoint date and live-state framing; added the foundational direction with the distinction between established commitment and unresolved implementation; added Issue #50 to live task pointers; described the small-contribution route and its untested limits; reordered immediate next actions so independent human/AI tests and current research work appear before off-platform backup setup.
 - Fetched the checkpoint back and verified the date, Issue #50, foundational direction and revised next-action section. This is a navigation snapshot update, not a new substantive policy decision.
 - **Limits:** The checkpoint remains a manually maintained snapshot. It does not make external testing happen, establish off-platform backup, or prove the contribution form works in the rendered interface.
+
+
+## 2026-12-30 — Carry the foundational societal direction into the portable AI start prompt
+
+The refreshed checkpoint now states universal provision and cooperation clearly. The portable start prompt's short purpose/working requirements section did not repeat this foundational direction, even though it instructed agents to read the checkpoint and AGENTS.md. Added a concise explicit statement: basic necessities for everyone, no economic competition for survival or essentials, cooperation as organising principle, and the recorded money-free/non-profit direction. It also preserves the distinction between the established commitment and unresolved practical design, and does not claim a proven complete operating model. The prompt was fetched back and checked. This is an orientation consistency edit, not a new policy decision or evidence of an independent agent test.
