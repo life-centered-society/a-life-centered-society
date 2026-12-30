@@ -99,3 +99,12 @@ Review new directions against the project's purpose, ethical commitments, eviden
 ## Consolidated recovery starting point — 2026-12-29
 
 The [Master Project Record and Recovery Handover — 2026-12-29](MASTER_PROJECT_RECORD_AND_RECOVERY_HANDOVER_2026-12-29.md) is now the concise consolidated starting point for reconstructing LCSP's purpose, principles, established directions, research programme, evidence standards, active focus, current limitations and priorities. It is a living summary and must be read alongside the canonical source documents listed in this protocol. It does not replace original sources, exact Git history, the detailed Recovery Register, or the Decisions and Change Log. Amend it when the project changes, preserve prior versions through Git, and clearly label provenance and uncertainty.
+
+
+## Automated checks and backup recovery — 2026-12-29
+
+The repository now contains `scripts/check_continuity.py` and a weekly/push/pull-request workflow for required continuity files, relative Markdown links and checkpoint age. A separate monthly workflow exports the Git bundle and public issue/comment records, calculates checksums and uploads a 90-day GitHub Actions artifact. It can copy dated archives to a separately controlled repository when the documented Actions secrets are configured.
+
+See [BACKUP_AND_RESTORATION_RUNBOOK.md](BACKUP_AND_RESTORATION_RUNBOOK.md) and [BACKUP_RESTORATION_TEST_LOG.md](BACKUP_RESTORATION_TEST_LOG.md). The Actions artifact is on the primary GitHub platform and is not an independent backup. Workflow success, independent destination configuration and restoration remain unverified until actual runs and a clean restore are completed.
+
+Independent tests are tracked in [Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47) (AI cold start), [Issue #48](https://github.com/life-centered-society/a-life-centered-society/issues/48) (human walkthrough), and [Issue #49](https://github.com/life-centered-society/a-life-centered-society/issues/49) (backup and restore).
