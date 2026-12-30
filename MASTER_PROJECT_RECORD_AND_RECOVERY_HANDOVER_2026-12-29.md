@@ -222,3 +222,14 @@ See [Comparative Inquiry — What Different Societies Teach Us About Flourishing
 AI should not be treated as an unquestionable authority or a substitute for human responsibility. Do not claim current AI systems have subjective experiences, personal desires or welfare needs. Assess their material dependencies and environmental footprints. Keep open, evidence-led inquiry into possible future machine moral status if credible evidence emerges.
 
 See [AI in a Life-Centred Society](AI_IN_A_LIFE_CENTERED_SOCIETY.md). This is a proposed direction for scrutiny and revision, not a completed policy or claim about model capabilities.
+
+
+## 18. AI, human wisdom, and humanity's place in the living world
+
+**User-approved cross-cutting inquiry, 2026-12-29:** Investigate whether one of AI's greatest contributions could be helping humanity become wiser about its place in the living world, rather than simply more powerful. This is an open research question, not a conclusion about AI's abilities or a rejection of technological progress.
+
+Examine whether AI can improve understanding of ecological interdependence, long-term consequences, uncertainty, nonhuman life and collective judgement, while also investigating how it may amplify extraction, short-term incentives, surveillance, manipulation, environmental costs and concentrated power. Distinguish information from understanding, prediction from wisdom, optimisation from flourishing, and assistance from authority.
+
+Propose and evaluate practical tests, including AI-assisted versus non-AI research quality, public deliberation, community-controlled environmental information, and audits of ecological recommendations. These are proposed tests, not completed experiments. Preserve rights, privacy, pluralism, Indigenous knowledge authority, accountability, independent review and lifecycle environmental assessment.
+
+See [AI, Human Wisdom, and Humanity's Place in the Living World](AI_AND_HUMAN_WISDOM_IN_THE_LIVING_WORLD.md).
