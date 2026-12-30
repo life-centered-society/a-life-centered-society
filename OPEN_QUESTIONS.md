@@ -117,3 +117,16 @@ Contributors should add relevant questions when they identify a genuine gap. Whe
 - a practical method for learning or testing.
 
 Do not erase uncertainty simply to make the framework appear complete. Do not reopen foundational user-stated commitments by presenting superseded assistant proposals as neutral alternatives. Practical mechanisms remain open to evidence, criticism, and revision.
+
+
+## Community energy coordination and physical scarcity — 2026-12-30
+
+- How should essential electricity be defined as a service floor rather than an identical kWh allocation, accounting for medical devices, disability, climate, housing quality, age, household size, water/sanitation, communications and food preservation?
+- Which real-time technical functions require qualified operators or automation, and which allocation/governance choices must remain publicly contestable?
+- Can distributed coordination methods (ADMM, consensus, game-theoretic methods or I-EPOS) operate safely with incomplete, delayed or misleading data, communication outages and conflicting local objectives?
+- Which internal mathematical signals are merely technical coordination variables, and when might they recreate price-like rationing or become an inaccessible substitute currency?
+- How can local microgrids coordinate reserves, emergency assistance, maintenance and shared infrastructure without a single authority controlling all data or withdrawing essential entitlements?
+- What protections prevent technical operators, software vendors, asset owners or local representatives from gaining unreviewable power?
+- What is the real lifecycle dependency on imported batteries, semiconductors, metals, replacement parts, specialist labour, fuel and money-based external suppliers?
+- What measured evidence exists for long-term reliability, equitable access, outage recovery, maintenance, ecological impacts and community control in actual deployments, including failures and discontinued projects?
+- How can an unconditional entitlement be maintained as a right while honestly recognising that physical outages may occur and require emergency alternatives and recovery obligations?
