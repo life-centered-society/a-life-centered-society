@@ -73,7 +73,7 @@ This is not the complete backlog. See the [Dashboard](PROJECT_DASHBOARD.md), [Ro
 - Public contribution form source file and a bounded retrospective test that corrected one externally reported navigation error. The rendered form and end-to-end submission remain untested.
 - Portable checkpoint and start prompt for new AI systems.
 - Continuity/link checker and scheduled GitHub Actions workflow. Verified run [#52694788367](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693788161) passed: 168 Markdown files scanned, 604 relative links checked, required files and targets present; the public contribution-record check also passed for Issue #18.
-- Monthly/manual backup workflow. Latest inspected run [#52694516459](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693890869) succeeded after Node 24 action upgrades. Its archive passed 56 checksums; a clean clone restored 972 commits and passed `git fsck --full`; restored HEAD matched source; 49 issues and 40 comments matched issue metadata. The restored repository included both checkers, both workflows, the current checkpoint/dashboard, contribution register and AGENTS.md.
+- Monthly/manual backup workflow. Latest inspected run [#52695123561](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693890869) succeeded after Node 24 action upgrades. Its archive passed 56 checksums; a clean clone restored 987 commits and passed `git fsck --full`; restored HEAD matched source; 49 issues and 43 comments matched issue metadata. The restored repository included both checkers, both workflows, the current checkpoint/dashboard, contribution register and AGENTS.md.
 - Website deployment [#52692163146](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692163146) succeeded after upgrading Pages actions. Homepage source includes direct links to the human and AI test invitations.
 
 These are records and manual/automated checks. Their existence does not prove consistent practice, independent usability or real-world benefit.
@@ -126,3 +126,6 @@ For stronger disaster recovery, copy dated archives to storage controlled separa
 
 
 **Latest backup:** Eight same-platform restore tests have passed. The latest archive [#52694516459](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52694516459) restored 972 commits, passed all 56 checksums and Git fsck, and matched 49 issues / 40 comments. The archive remains on GitHub; no off-platform destination is configured.
+
+
+**Latest backup:** Nine same-platform restore tests have passed. Latest [#52695123561](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52695123561) restored 987 commits, passed 56 checksums and Git fsck, and matched 49 issues / 43 comments. No off-platform destination is configured.
