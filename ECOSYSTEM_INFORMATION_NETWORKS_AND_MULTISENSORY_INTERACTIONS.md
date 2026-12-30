@@ -150,3 +150,60 @@ No claim is made that ecosystems possess a unified language, consciousness or in
 ---
 
 *Prepared for LCSP's evolving research programme. Publication records a preliminary synthesis and proposed method, not independent validation or completed empirical research.*
+
+## 12. Initial worked examples: information pathways and cross-channel effects
+
+These examples help test the proposed schema. They are deliberately not presented as proof of one universal ecosystem communication network.
+
+### Case A — Willow defence pathways and different predator guilds
+
+A 2026 field experiment studied two willow species, *Salix fragilis* and *Salix cinerea*. Researchers applied insect-derived extracts from beetles and caterpillars, as well as mechanical damage, then measured volatile organic compounds (VOCs), leaf reflectance and predator attacks on plasticine caterpillar models. [S7]
+
+The reported pattern differed between willow species:
+- In *S. fragilis*, treatments induced distinct volatile blends and compounds; one compound, (E)-β-farnesene, was correlated with invertebrate predation.
+- In *S. cinerea*, treatment-specific volatile changes were more limited; background volatile variation influenced bird predation, while leaf reflectance was also correlated with bird predation.
+- The authors interpret these differences as contrasting routes through predator guilds: inducible chemical cues associated with invertebrate predators in one species, and constitutive chemical and visual traits associated with bird predation in the other. [S7]
+
+**Network interpretation:** plant physiological state and species identity influence the available chemical and visual features; different predator guilds are associated with different features and predation patterns. This is a useful field example of channel-specific ecological pathways.
+
+**What it does not establish:** the study does not show that individual predators combine all channels, that birds necessarily use both smell and sight in this particular experiment, or that the observed correlations alone prove a causal sensory mechanism. The plasticine models measure attack patterns, not every aspect of natural prey capture or predator learning. Follow-up experiments would need to manipulate volatile blends and visual traits independently and jointly, while recording predator responses.
+
+### Case B — Chemical context changes a fish's response to a visual cue
+
+A 2025 experiment tested adult zebrafish (*Danio rerio*) with a visual optomotor cue, with or without alanine as a chemical cue associated with foraging. The chemical cue did not change the probability that fish responded to the visual stimulus. It did, however, delay responses when the visual cue was weak. The authors interpret this pattern as more consistent with a change in motivation or attention than a direct improvement in visual perception. [S8]
+
+**Network interpretation:** one sensory channel can alter the behavioural effect of information arriving through another channel, but the mechanism may involve motivation or attentional allocation rather than sensory fusion.
+
+**Why this matters:** a simplistic network map might label this “chemical + visual integration” and stop there. A stronger account records the actual response variable, the cue strength, and the authors' competing mechanistic interpretation. Multisensory interaction can facilitate, inhibit, distract, or have no measurable effect; it need not improve detection.
+
+### Case C — Plant volatile cues and parasitoid host discrimination
+
+A classic 1998 study used chemical and behavioural assays to show that tobacco, cotton and maize plants produced different volatile blends in response to two closely related caterpillar species. The specialist parasitoid wasp *Cardiochiles nigriceps* used these differences to distinguish infestation by its host from infestation by a non-host species. [S9]
+
+**Network interpretation:** herbivore identity affects plant chemistry; a parasitoid detects differences in the emitted blend; the parasitoid uses this information during host location. This is a well-supported chemical information pathway across trophic levels.
+
+**Limit:** this is not evidence that the parasitoid integrates chemical information with sound, vision or vibration in that host-discrimination task. It is a chemical-channel case against which future multimodal experiments can be compared.
+
+### What the examples collectively show
+
+1. Different receiver groups may exploit different features from the same organism or habitat.
+2. A cue from one sensory channel can change how an animal responds to another channel without improving perception itself.
+3. Information can move across trophic levels without the source having evolved the cue for every receiver that exploits it.
+4. Demonstrating multiple channels in a system is not the same as demonstrating that one receiver integrates them.
+5. Mechanism, context, species identity, cue strength and measured outcome must remain visible in the network record.
+
+### Next experimental questions
+
+- In willow systems, do birds and invertebrate predators respond causally to independently manipulated chemical and visual traits, and do the effects vary by willow species?
+- In zebrafish, under which ecological contexts does chemical context alter attention, motivation, perception or decision thresholds for visual information?
+- In parasitoid systems, do host-location decisions change when chemical blends are combined with host movement, substrate vibration or visual features under natural conditions?
+- Which additional channels matter at each stage of detection, approach, recognition, attack and post-contact assessment?
+
+### Additional sources
+
+**[S7]** Mezzomo, P. et al. (2026). “Species-specific scents, targeted enemies: Volatile cues mediate predator attraction in willows.” *Functional Ecology*, 40(4), 1074–1087. [DOI: 10.1111/1365-2435.70289](https://doi.org/10.1111/1365-2435.70289). Field experiment on two willow species, volatile emissions, leaf reflectance and predator attack patterns.
+
+**[S8]** Puffer, G. D., Martins, E. P. & Suriyampola, P. S. (2025). “The Presence of Chemical Cues Likely Alters Motivation, Rather than Perception of Weak Visual Cues.” *Integrative and Comparative Biology*, 65(6), 1302–1311. [DOI: 10.1093/icb/icaf152](https://doi.org/10.1093/icb/icaf152). Experimental study of chemical context and visual-cue responses in adult zebrafish.
+
+**[S9]** De Moraes, C. M. et al. (1998). “Herbivore-infested plants selectively attract parasitoids.” *Nature*, 393, 570–573. [DOI: 10.1038/31219](https://doi.org/10.1038/31219). Chemical and behavioural assays showing herbivore-specific plant volatile blends exploited by a specialist parasitoid wasp.
+
