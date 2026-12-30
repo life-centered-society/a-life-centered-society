@@ -585,3 +585,5 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - Added [LCSP Implementation Roadmap](LCSP_IMPLEMENTATION_ROADMAP.md), translating the six agreed ambitions into workstreams, near-term actions, evidence of progress, risks, and a staged sequence.
 - Updated the website source to link to the What Are We Missing? invitation, the drinking-water pilot and discussion, and the implementation roadmap.
 - **Status:** Source changes are committed. The updated website deployment and live rendering have not yet been verified. The roadmap is a working guide; external participation, independent review, and real-world impact are not claimed.
+
+- Opened [Issue #37](https://github.com/life-centered-society/a-life-centered-society/issues/37) to invite independent criticism of the implementation roadmap. No independent review or response is yet claimed.
