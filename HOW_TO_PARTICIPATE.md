@@ -140,3 +140,8 @@ Please do not put sensitive personal, health, legal, safety, or restricted commu
 
 
 For a new public contribution, you can use the [Public contribution issue form](https://github.com/life-centered-society/a-life-centered-society/issues/new?template=public_contribution.yml). It is optional structure, not a requirement to write a polished proposal. It explains that GitHub is public and not confidential. Your GitHub identity remains visible; an attribution preference only concerns separate credit in LCSP documents.
+
+
+### A practical access limitation
+
+Posting a GitHub issue comment or submitting the public contribution form requires a GitHub account and sign-in. If you do not have an account, cannot use GitHub, or do not wish to create an account, you can email the project contact listed in the README to ask whether another contribution route is possible. This is an inquiry route, not a guarantee that an alternative submission service is available. Ordinary email is not secure or confidential intake; do not send sensitive personal, health, legal, safety, or restricted community information. LCSP is working toward more accessible non-GitHub routes, but must not claim those routes exist until they are actually implemented and tested.
