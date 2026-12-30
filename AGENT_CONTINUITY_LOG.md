@@ -177,3 +177,12 @@ Run [52691833679](https://github.com/life-centered-society/a-life-centered-socie
 ## 2026-12-30 — public contribution record check
 
 Added `scripts/check_contribution_records.py` and integrated it into the continuity workflow with read-only issue access. First run [#52693140749](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693140749) passed: 49 issue/PR records inspected, one public handling record (Issue #18) checked, status and outcome fields present. First run exposed a Markdown label parsing mismatch; the checker was corrected and rerun successfully. It verifies field presence only, not outcome quality, fairness, completeness of contribution indexing or substantive review.
+
+
+## 2026-12-29 local / 2026-12-30 UTC — final handover state
+
+- Current checkpoint and dashboard refreshed; project status snapshot added above the historical log.
+- Five same-platform backup archives tested; latest run #52693395591 restored 945 commits, passed 56 checksums and Git fsck, and matched 49 issue records / 37 comments. Off-platform storage and restore remain untested.
+- Automated continuity/link and contribution-record checks passed in run #52693395712 (168 Markdown files, 604 relative links, one handling record checked). The checker validates field presence only.
+- Homepage includes direct human/AI test invitations; deployment workflow passed, but live visual inspection remains unverified.
+- Agents Chat and Open Source Design are candidate external routes; no post, account, identity or participant recruitment was performed because no authorized external write tool is available in this session.
