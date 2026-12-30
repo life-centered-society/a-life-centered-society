@@ -115,6 +115,9 @@ The project's approved guiding statement is: **“The future of a life-centered 
 
 ## Learning from the living world
 
+- [Global Living-World Knowledge Atlas and Research Programme](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md) — LCSP's approved, ongoing programme to connect research on Earth and all forms of life with the needs, knowledge and experience of human societies, and to develop and test better ways for life to flourish. This is a research mandate, not a completed review or validated societal blueprint.
+
+
 - [Research Agenda: Learning from Living Systems](RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md) — a continuing inquiry into ecology, interdependence, distributed intelligence, cooperation, resilience, restoration, and responsible human learning from the living world. It includes the recurring question: **“What important relationships are we overlooking because we cannot easily see them?”** This is a research agenda, not a completed evidence review.
 
 - [Learning from the Living World](LEARNING_FROM_THE_LIVING_WORLD.md) — ecological understanding, direct experience, animal welfare, Indigenous and local knowledge, responsible research, equitable access, and stewardship of all life.
