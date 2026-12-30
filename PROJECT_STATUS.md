@@ -12,6 +12,14 @@ A Life-Centered Society is a developing framework. Some foundational principles 
 - Updated the README to foreground this orientation and AI-agent instructions to encourage substantive challenge, counterexamples and corrections while preserving provenance and privacy.
 - **Scope and limits:** This is an initial structural and editorial pass over the project's central orientation and selected governance documents. It is not a complete line-by-line audit or rewrite of every repository file. Existing detailed chapters and proposals remain in place pending cross-document review; no new societal model has been validated.
 
+## Standing accountability question — 2026-12-29
+
+- The question **“Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?”** is now a standing LCSP accountability test.
+- It has been added to the central Purpose, Scope, and Working Method document, the application of the Foundational Principles, and the Research, Testing, and Practical Implementation guidance.
+- It is to be asked when setting priorities, conducting research, drafting principles, developing proposals, reviewing governance and participation, and evaluating outcomes.
+- The test requires clear separation of activity, outputs, knowledge gained, tested effects and demonstrated benefit. Where benefit has not been demonstrated, LCSP must say so rather than imply impact.
+- This is an evaluation commitment, not a claim that LCSP has already improved real-world conditions.
+
 ## Areas with substantial foundational development
 - Essential Work and Shared Responsibility.
 - Life-Centered Economy.
