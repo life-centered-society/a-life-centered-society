@@ -108,3 +108,16 @@ The following commitments are recorded in the project's Recovery Register and fo
 **Decision:** Establish an LCSP research direction for AI: use it to expand capabilities, knowledge, science, care, accessibility, education, public-interest participation and ecological understanding, while protecting human agency, rights, privacy, pluralism, accountability, contestability and environmental responsibility. Do not anthropomorphise current AI or assume subjective experience. Treat the direction as open to criticism and revision.
 
 **Documents:** [Comparative Inquiry](COMPARATIVE_INQUIRY_SOCIETIES_AND_FLOURISHING.md); [AI in a Life-Centred Society](AI_IN_A_LIFE_CENTERED_SOCIETY.md).
+
+
+## 2026-12-29 — AI, human wisdom, and humanity's place in the living world
+
+**Status:** User-approved cross-cutting research question; inquiry document published and public discussion opened.
+
+**Decision:** Investigate whether one of AI's greatest contributions could be helping humanity become wiser about its place in the living world, rather than simply more powerful. Do not treat this as a settled claim about AI or as an assumption that greater capability is inherently undesirable.
+
+**Scope:** Examine AI's potential to improve understanding of ecological interdependence, long-term consequences, uncertainty, nonhuman life and collective judgement. Equally examine risks of false authority, short-term optimisation, concentrated power, surveillance, manipulation, exclusion and ecological costs.
+
+**Method and safeguards:** Define observable tests and compare AI-assisted with non-AI approaches. Preserve human agency, rights, privacy, pluralism, Indigenous knowledge authority, transparent evidence, independent review and environmental lifecycle assessment. Distinguish proposed tests from completed research.
+
+**Recorded document:** [AI, Human Wisdom, and Humanity's Place in the Living World](AI_AND_HUMAN_WISDOM_IN_THE_LIVING_WORLD.md).
