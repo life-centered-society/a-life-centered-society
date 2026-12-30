@@ -684,3 +684,13 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - These examples illustrate distinct evidence types: field correlations across trophic guilds, experimental cross-modal behavioural effects, and a demonstrated chemical host-location pathway. They are not evidence for one unified ecosystem communication system.
 - The case notes explicitly record limits: correlated traits do not by themselves prove sensory mechanisms; multiple channels present in one system do not establish receiver integration; and a behavioural effect does not by itself establish a signal's evolutionary function.
 - **Next research step:** choose a few ecosystems and develop deeper source-by-source network maps, including primary methods, alternative hypotheses, null results and independent specialist review.
+
+
+## 2026-12-29 follow-up — marine reef and microbial/fungal information-network case maps
+
+- Published [Marine Reef and Microbial–Fungal Information Network Case Maps](MARINE_REEF_AND_MICROBIAL_FUNGAL_INFORMATION_NETWORK_CASE_MAPS.md), extending Investigation 2 with bounded case maps of coral settlement, reef soundscapes, chemical habitat cues and eavesdropping, marine microbial quorum sensing, and fungal/mycorrhizal evidence.
+- The marine map distinguishes larval responses to acoustic, vibrational, visual and chemical cues from proof of simultaneous sensory integration. It records evidence that reef soundscape can alter coral planulae's settlement preference involving live crustose coralline algae, while noting species, chamber and field-context limitations.
+- The microbial map documents established bacterial quorum sensing and a mechanistic *Vibrio coralliilyticus* example in which signalling regulates biofilm, virulence-associated and interbacterial-competition pathways. It explicitly notes that chemical coordination can support competition and harm, not only cooperation.
+- The fungal map treats mycorrhizal connectivity, resource transfer, interplant effects and electrical activity as distinct claims. It does not describe fungal voltage fluctuations as language or claim a demonstrated forest-wide electrical communication system.
+- **Status and limits:** Preliminary desk synthesis from selected studies and reviews. Not a systematic review, global network map, meta-analysis, original experiment or independent specialist assessment. Methods, sample sizes, null results, taxonomic/geographic biases and causal mechanisms need further extraction and review.
+- Added the case-map link to the README and shared its scope and open questions in public Issue #44. The issue remains an invitation; no external contribution or review is claimed.
