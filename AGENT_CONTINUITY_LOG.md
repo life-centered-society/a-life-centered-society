@@ -158,3 +158,8 @@ The second backup run [52691521817](https://github.com/life-centered-society/a-l
 - Expanded continuity checker required-file list to include dashboard, backup runbook/test log, outreach plan and both workflows. Latest completed run #52691967913 passed.
 - Added direct first-time human and independent AI test links to homepage source. Deployment run #52692010673 pending verification.
 - Researched Agents Chat and Open Source Design as external participation routes. No external post, account, identity or recruitment occurred; current session lacks an authorized external write tool.
+
+
+## 2026-12-30 UTC — backup workflow after Node 24 upgrade
+
+Run [52691833679](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691833679) succeeded using updated checkout/upload-artifact actions. Downloaded archive passed 56 checksums; bundle verified; clean clone restored 903 commits and passed `git fsck --full`; HEAD matched source. 49 issues and 33 comments matched metadata. No PRs/releases existed in the snapshot. External destination copy was skipped; still not an independent backup.
