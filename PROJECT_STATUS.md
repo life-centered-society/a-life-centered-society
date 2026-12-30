@@ -653,3 +653,12 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - **Status:** Initial research framing and source map documented. Detailed case studies, systematic evidence reviews, policy proposals, community consultation and independent criticism remain outstanding. No exhaustive comparative assessment or real-world impact is claimed.
 
 - Opened [Issue #41](https://github.com/life-centered-society/a-life-centered-society/issues/41) for the comparative societies inquiry and [Issue #42](https://github.com/life-centered-society/a-life-centered-society/issues/42) for AI research. These track proposed work and invitations; they do not establish that research tasks are complete or external contributors have joined.
+
+
+## AI, human wisdom, and humanity's place in the living world — 2026-12-29
+
+- Published [AI, Human Wisdom, and Humanity's Place in the Living World](AI_AND_HUMAN_WISDOM_IN_THE_LIVING_WORLD.md), a user-approved cross-cutting inquiry asking whether AI could help humanity become wiser about its place in the living world rather than simply more powerful.
+- The inquiry examines ecological interdependence, long-term consequences, nonhuman life, collective judgement, information versus understanding, prediction versus wisdom, and assistance versus authority.
+- It proposes testable comparisons and audits, including AI-assisted versus non-AI research quality, deliberation support, community control of environmental information, and the visibility of dissent and minority evidence.
+- Updated the AI direction, master project record, decisions log and README. Opened public Issue #43 for bounded research and criticism.
+- **Status:** Inquiry framing and proposed tests documented. No proposed experiment has been conducted and no claim that AI makes people or societies wiser is established. Independent evaluation, affected-community participation and evidence collection remain outstanding.
