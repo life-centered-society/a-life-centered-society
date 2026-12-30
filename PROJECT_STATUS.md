@@ -641,3 +641,5 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - The inquiry includes research questions, evidence foundations, safeguards, a bounded initial work programme and explicit limitations. Its sources are starting points for further checking, not proof of a completed review.
 - Updated the master project record, global research programme, README and decisions/change log.
 - **Status:** Direction and inquiry framework documented. The comparative research, flourishing measures, independent challenge and practical tests remain to be completed. No comprehensive study or societal impact is claimed.
+
+- Opened [Issue #40](https://github.com/life-centered-society/a-life-centered-society/issues/40) to coordinate bounded research tasks and invite independent contributions and criticism. The issue is an invitation and work tracker, not evidence that contributors have joined or tasks have been completed.
