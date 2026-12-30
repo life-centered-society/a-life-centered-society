@@ -74,7 +74,7 @@ def main() -> int:
         if not status_match:
             errors.append(f"#{number}: contribution handling record has no non-empty Current status field.")
             continue
-        status_text = status_match.group(1).strip()
+        status_text = status_match.group(1).strip().strip("*_ ").strip()
         status = re.split(r"\s+[—–-]\s+", status_text, maxsplit=1)[0].strip().lower()
         if status not in RECOGNIZED:
             warnings.append(f"#{number}: unrecognized status '{status_text}'; check the public status vocabulary.")
