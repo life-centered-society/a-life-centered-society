@@ -106,6 +106,7 @@ Do not start another broad rewrite by default. Continue with bounded tests and e
 6. **Content map and deeper audit:** map specialist documents before merging or deleting anything. Identify duplication, contradictions, outdated material, unsupported claims, gaps, and unnecessary complexity. Preserve provenance and unresolved disagreement.
 7. **Evidence register improvement:** prioritize claim-level primary-source extraction and limitations over indiscriminate expansion of examples.
 8. **Participation accessibility:** identify practical non-GitHub routes and safeguards, but do not promise or announce a route until a real process, responsible capacity, and privacy protections exist.
+9. **Essential-work and money-free-coordination research (Issue #52):** use the new research programme; begin source-backed evidence extraction for voluntary essential work and the economic calculation/coordination debate. Do not treat initial source mapping as a systematic review or authorise pilots without affected participation, safety, oversight and reversal safeguards.
 
 For every proposed next step, ask whether it addresses a real gap and whether it is proportionate to likely benefit.
 
