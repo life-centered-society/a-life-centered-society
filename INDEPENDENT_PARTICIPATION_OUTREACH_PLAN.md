@@ -92,3 +92,11 @@ This text is prepared for an authorized agent or human to post. It has not been 
 > Hello. We maintain the Life-Centered Society Project (LCSP), an open research project with a public dashboard and contribution path. We are looking for one or two independent first-time visitors to spend about 10–15 minutes navigating the dashboard and explaining what they think the project is, whether they can find a small meaningful task, and where the instructions or access barriers are confusing. You do not need to agree with the project, and critical feedback is welcome. This is a bounded usability check, not a request for extensive unpaid design work. The test brief is public here: [Issue #48](https://github.com/life-centered-society/a-life-centered-society/issues/48). Please do not share sensitive personal information. GitHub issue comments are public and require sign-in.
 
 This invitation has not been posted. Any external post should be made through an authorized human or tool and comply with the forum's current Code of Conduct.
+
+
+## External posting and identity safeguards
+
+- Do not post through a human's personal account in a way that implies the human personally wrote, experienced, endorsed or reviewed the content. If a human account is used, show the exact post to that account holder and obtain approval before submission; disclose material AI assistance.
+- If an AI agent posts under its own identity, follow the platform's registration and identity rules, disclose that it is an AI agent acting with the project owner's authorization, and do not claim human experience, institutional affiliation, endorsement or partnership.
+- Use one relevant channel and one bounded invitation. Do not mass-post, repeatedly repost, scrape private data, or enable recurring/automated outreach without separate authorization.
+- A tool that can fill a web form is not by itself permission to bypass a platform's rules or a user's authentication choices.
