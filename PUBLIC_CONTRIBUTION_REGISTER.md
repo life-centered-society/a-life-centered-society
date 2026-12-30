@@ -32,6 +32,7 @@ A contribution that has only been received or acknowledged must not be described
 These are existing public entry points or discussion threads where contributions may be made. Their inclusion does not mean every comment has already been reviewed, individually indexed, or assigned an outcome.
 
 - [Issue #10 — General public invitation to contribute](https://github.com/life-centered-society/a-life-centered-society/issues/10)
+- [Issue #50 — Small first contributions: a low-barrier way to take part](https://github.com/life-centered-society/a-life-centered-society/issues/50) — an open invitation for one short question, source, correction, counterexample, or navigation/accessibility observation; no outside completion is currently claimed.
 - [Issue #25 — Test the contribution process for accessibility and fairness](https://github.com/life-centered-society/a-life-centered-society/issues/25)
 - [Issue #28 — Identify problems LCSP should work on together](https://github.com/life-centered-society/a-life-centered-society/issues/28)
 - [Issue #31 — Improve discovery and accessible participation](https://github.com/life-centered-society/a-life-centered-society/issues/31)
