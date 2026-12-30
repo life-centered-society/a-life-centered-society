@@ -662,3 +662,10 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - It proposes testable comparisons and audits, including AI-assisted versus non-AI research quality, deliberation support, community control of environmental information, and the visibility of dissent and minority evidence.
 - Updated the AI direction, master project record, decisions log and README. Opened public Issue #43 for bounded research and criticism.
 - **Status:** Inquiry framing and proposed tests documented. No proposed experiment has been conducted and no claim that AI makes people or societies wiser is established. Independent evaluation, affected-community participation and evidence collection remain outstanding.
+
+## 2026-12-29 update — responsible restraint and hidden nature conversations
+
+- Added **Responsible action and restraint** to `FOUNDATIONAL_PRINCIPLES.md` as Level 2 supporting guidance, with a recurring Level 3 question: “Would acting make things better than not acting, and how do we know?” It is not a new headline principle. The guidance explicitly evaluates both action and inaction and guards against using restraint to excuse preventable suffering.
+- Recorded the user's approval and the rationale in `PROJECT_DECISIONS_AND_CHANGE_LOG.md`.
+- Extended `RESEARCH_NOTE_DEEP_SEA_SENSORY_ECOLOGY_AND_CHEMICAL_INFORMATION.md` with a focused synthesis of aquatic invertebrate bioacoustics and particle motion, including a 2024 meta-analysis (46 studies, 15 countries, 50 species, 835 data points) and a 2023 review of marine invertebrate sound detection and research gaps.
+- **Research status:** This is a source-based desk synthesis, not original fieldwork or independent specialist review. Evidence is uneven across taxa and regions; annelids, echinoderms, zooplankton and other groups remain under-studied. Sensory response, sound production and evolved communication must continue to be distinguished.
