@@ -462,3 +462,18 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Method and safeguards:** Compare actual specified arrangements, include strong counterarguments, distinguish evidence from proposals and normative commitments, protect rights and necessities in any test, and do not treat AI agreement, simulations, documentation or small pilots as proof of a whole model. No pilot is authorised by this record. Context-specific thresholds must be set with affected people and relevant specialists, not copied from illustrative figures.
 
 **Unresolved:** No systematic review is complete; no coordination mechanism has been validated; no pilot has been selected or authorised; no independent specialist panel or affected-community participation has yet been secured. The programme's initial source map is a starting point, not a completed literature review.
+
+
+## 2026-12-30 — Add a bounded community-energy coordination case study
+
+**Status:** Research work initiated; not a formal adoption of the proposed architecture or a pilot decision.
+
+**Action:** Added a comparative research note on community energy coordination, contrasting centralized, distributed and decentralized technical control; separating physical operation, allocation priorities and governance; and examining Cordova, Upper Blinkwater and Muara Enggelam.
+
+**Rationale:** Energy is a concrete bounded case through which LCSP can examine continuous balancing, physical scarcity, storage, critical loads, specialist work, maintenance, local knowledge and regional interdependence.
+
+**Preliminary conclusion:** Existing cases demonstrate useful technical and community-governance practices but remain embedded in monetary systems and rely on paid specialists, tariffs, external finance, vendors or fuel. They do not demonstrate LCSP's money-free direction. A layered/federated model is recorded only as a research hypothesis.
+
+**Unresolved:** Entitlement floor, priority rules, local/regional authority, appeal, operator oversight, cyber/privacy safeguards, physical accounting, external supply chains, long-term adaptation and real-world performance. No pilot is authorised.
+
+**Record:** COMMUNITY_ENERGY_COORDINATION_MECHANISMS_COMPARATIVE_RESEARCH_2026-12-30.md.
