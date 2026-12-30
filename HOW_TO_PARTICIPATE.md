@@ -128,3 +128,12 @@ LCSP's agreed direction is that transparency applies across every aspect of the 
 These statuses must be honest: acknowledgment is not review, review is not adoption, and silence does not mean agreement or rejection. LCSP must be candid about capacity and cannot promise individual responses or response times that are not supported.
 
 Transparency has safeguards. Do not publish private or identifying information without an appropriate basis and consent. Protect confidentiality, safety, cultural authority, Indigenous rights, and sensitive community or ecological knowledge. Contributors may request attribution, pseudonymity, or anonymity, subject to the actual limits of the channel. Public GitHub issues and ordinary email are not secure confidential intake routes. LCSP will not use a public contribution record as a leaderboard or popularity contest; contribution counts do not establish quality or influence.
+
+
+## Where the public record lives
+
+LCSP is beginning with its existing public GitHub channel. For a public contribution, the relevant [GitHub issue thread](https://github.com/life-centered-society/a-life-centered-society/issues) is the authoritative record of what happened: its body should show the current status and outcome, while dated comments show the discussion and handling history. When your contribution is one comment in a larger discussion, the project should link directly to that comment. The [Public Contribution Register](PUBLIC_CONTRIBUTION_REGISTER.md) is an index to records, not a replacement for them. The governing decision and implementation work is tracked in [Issue #45](https://github.com/life-centered-society/a-life-centered-society/issues/45).
+
+A contribution may be received without yet being reviewed. If it is reviewed, deferred, referred, partly or fully incorporated, or not adopted, the record should say so accurately and link to related research, decisions, and changes where practicable. Silence is not agreement, rejection, or evidence of review. LCSP cannot promise an individual response or response time.
+
+Please do not put sensitive personal, health, legal, safety, or restricted community information in a public issue. GitHub is public and is not a secure confidential channel. A dedicated protected intake route is not yet available. LCSP is beginning with GitHub while designing toward more accessible non-GitHub routes and appropriately protected channels; these alternatives must not be described as available until they actually are.
