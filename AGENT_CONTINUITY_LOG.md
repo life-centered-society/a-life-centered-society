@@ -338,3 +338,12 @@ The refreshed checkpoint now states universal provision and cooperation clearly.
 - No pilot was authorised, no numerical thresholds were adopted, and no mechanism was represented as proven. Any future test must protect necessities, rights, safety, livelihoods and ecological stability and have context-specific criteria, independent oversight and a reversal plan.
 - Next: conduct source-backed evidence extraction for the two priorities; compare mechanisms on equivalent criteria; update the research programme/evidence register with findings, counterevidence and uncertainty. Seek affected-community and independent specialist input before designing any practical test.
 - Limits: repository edits and desk research do not demonstrate real-world benefit, broad participation, model feasibility or independent validation.
+
+
+### 2026-12-30 — Deeper source extraction for decentralized energy coordination
+
+- Checked the original Mashlakov et al. (2021) paper in *Applied Energy*, not only the later Nardelli et al. proposal's summary of it.
+- The study uses real historical data in a simulation of residential solar-and-battery prosumers. It reports an 83% reduction in collective peak-shaving costs at the modelled optimal cooperation level, with a 28% increase in local prosumer costs versus non-cooperative scheduling. It includes time-of-use tariffs, battery costs and market remuneration, so it is not a money-free system test.
+- Forecast uncertainty caused significant planned-load imbalances (reported up to approximately ±180 kW per metering period) and battery energy-state deviations up to 30% from planned values. The paper discusses additional adjustments for real-life implementation.
+- Updated the detailed economic-planning evidence note, Research Note X-01, the new research programme and the Research and Evidence Register. This gives LCSP a concrete technical comparator while preserving the distinction between simulation under monetary market conditions and a money-free provision system.
+- **Limits:** one technical case, residential/small-scale microgrid context, simulation using historical data rather than a field deployment of the proposed money-free institutional arrangement. It does not establish social legitimacy of objective functions, unconditional access, full supply-chain coordination or economy-wide feasibility.
