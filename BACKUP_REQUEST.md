@@ -23,3 +23,6 @@ A commit changing this file on the `main` branch triggers the repository and pub
 
 
 **Final current-status snapshot request — 2026-12-30 UTC / 2026-12-29 local:** Archive the final checkpoint, dashboard, status and handover updates following the sixth restore test. Confirm the final repository state can be restored cleanly.
+
+
+**External outreach safeguards archive request — 2026-12-30 UTC:** Capture the latest external posting/identity safeguards in the outreach plan alongside the current checkpoint, dashboard, backup runbook and contribution checker.
