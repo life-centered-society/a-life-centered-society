@@ -1,7 +1,7 @@
 # LCSP Current Project Checkpoint
 
-**Checkpoint date:** 2026-12-30  
-**Live issue states checked:** 2026-12-30  
+**Checkpoint date:** 2026-12-29 local (2026-12-30 UTC)  
+**Live issue states checked:** 2026-12-29 local (2026-12-30 UTC)  
 **Status:** Operational snapshot for humans and AI agents. It is a navigation aid, not the authority for detailed decisions, evidence or contribution outcomes. Re-fetch linked records before acting.
 
 ## 1. The shortest accurate description
@@ -72,8 +72,8 @@ This is not the complete backlog. See the [Dashboard](PROJECT_DASHBOARD.md), [Ro
 - Public contribution handling through GitHub issues; the Public Contribution Register is an index and the relevant issue is authoritative.
 - Public contribution form source file and a bounded retrospective test that corrected one externally reported navigation error. The rendered form and end-to-end submission remain untested.
 - Portable checkpoint and start prompt for new AI systems.
-- Continuity/link checker and scheduled GitHub Actions workflow. Latest completed run [#52692384682](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692384682) passed: 168 Markdown files scanned, 605 relative links checked, required files and targets present.
-- Monthly/manual backup workflow. Latest inspected run [#52691833679](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691833679) succeeded after Node 24 action upgrades. Its archive passed 56 checksums; a clean clone restored 903 commits and passed `git fsck --full`; restored HEAD matched source; 49 issues and 33 comments matched issue metadata.
+- Continuity/link checker and scheduled GitHub Actions workflow. Latest completed run [#52693395712](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693395712) passed: 168 Markdown files scanned, 604 relative links checked, required files and targets present; the public contribution-record check also passed for Issue #18.
+- Monthly/manual backup workflow. Latest inspected run [#52693395591](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693395591) succeeded after Node 24 action upgrades. Its archive passed 56 checksums; a clean clone restored 945 commits and passed `git fsck --full`; restored HEAD matched source; 49 issues and 37 comments matched issue metadata. The restored repository included the contribution-record checker and workflow integration.
 - Website deployment [#52692163146](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692163146) succeeded after upgrading Pages actions. Homepage source includes direct links to the human and AI test invitations.
 
 These are records and manual/automated checks. Their existence does not prove consistent practice, independent usability or real-world benefit.
