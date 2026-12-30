@@ -137,6 +137,10 @@ These commitments are applied together. When they appear to conflict, LCSP must 
 
 Cooperation is therefore both the way LCSP works and part of what it seeks to strengthen. The project should help people coordinate without creating a new center of control, and should make room for disagreement as a contribution to learning rather than treating disagreement as disloyalty.
 
+## Safeguard against attachment to the project's own work
+
+**LCSP must never become so attached to its own work that it stops asking whether that work is actually any good.** No principle, framework, proposal, research conclusion, institution, process, publication, or past decision is protected from scrutiny by its association with LCSP or by the effort invested in it. The project and everyone contributing to it must actively look for weaknesses, contrary evidence, unintended harms, and better alternatives. When warranted, correct, replace, simplify, withdraw, pause, or abandon the work, and explain significant changes openly. Preserve the record of what changed and why without treating past decisions as binding merely because they were once approved. Criticism is not automatically correct, but it must be assessed fairly rather than dismissed to protect the project's identity, reputation, or cohesion.
+
 ## 18. Learn beyond what we currently know
 
 > **Never confuse defending what you currently know with discovering what you don't yet know.**
