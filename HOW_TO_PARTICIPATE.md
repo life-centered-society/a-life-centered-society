@@ -137,3 +137,6 @@ LCSP is beginning with its existing public GitHub channel. For a public contribu
 A contribution may be received without yet being reviewed. If it is reviewed, deferred, referred, partly or fully incorporated, or not adopted, the record should say so accurately and link to related research, decisions, and changes where practicable. Silence is not agreement, rejection, or evidence of review. LCSP cannot promise an individual response or response time.
 
 Please do not put sensitive personal, health, legal, safety, or restricted community information in a public issue. GitHub is public and is not a secure confidential channel. A dedicated protected intake route is not yet available. LCSP is beginning with GitHub while designing toward more accessible non-GitHub routes and appropriately protected channels; these alternatives must not be described as available until they actually are.
+
+
+For a new public contribution, you can use the [Public contribution issue form](https://github.com/life-centered-society/a-life-centered-society/issues/new?template=public_contribution.yml). It is optional structure, not a requirement to write a polished proposal. It explains that GitHub is public and not confidential. Your GitHub identity remains visible; an attribution preference only concerns separate credit in LCSP documents.
