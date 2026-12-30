@@ -293,3 +293,12 @@ All six in-page fragment targets were present; eleven repository document links 
 **Implemented:** [PROJECT_HANDOVER_AND_AGENT_START_HERE.md](PROJECT_HANDOVER_AND_AGENT_START_HERE.md) created as a concise starting point for human and AI contributors returning after a break. README and AGENTS.md point to it. It includes purpose, commitments, participation constraints, current verified position, outstanding tasks, and recordkeeping/verification requirements.
 
 **Still required:** independently test whether a first-time human and an unfamiliar AI agent can use this orientation without coaching; revise it from observed friction. A handover document does not itself establish automatic cross-session ChatGPT memory, live deployment, or completion of outstanding tasks.
+
+
+## Continuity system — next implementation and evaluation steps (2026-12-29)
+
+**Initial system established:** [Agent Continuity Log](AGENT_CONTINUITY_LOG.md) plus [AI Agent Continuity Desk — Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46), linked from the main handover, README, and `AGENTS.md`.
+
+**Next tests:** (1) have a fresh agent with no access to this conversation follow the handover and report what it understands; (2) test whether it can identify the current task and distinguish decisions from suggestions; (3) have it leave a correctly structured handover; (4) ask a novice human to find the same route; (5) review whether duplicate updates in the file and issue thread are useful or unnecessarily burdensome. Record failures and simplify the process where needed.
+
+**Limits:** Manual updates only; no background agent, automatic synchronization, guaranteed response, or secure private coordination. GitHub comment access requires sign-in.
