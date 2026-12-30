@@ -4,6 +4,8 @@
 
 LCSP asks how human societies can support the flourishing of people and the wider living world—and how we can learn, cooperate, and organize differently without creating new forms of exploitation, exclusion, or concentrated power.
 
+> **What if society were organised around helping life flourish—not making people compete for the means to survive?** LCSP begins from the commitment that everyone's basic necessities are provided for, and explores how cooperation can shape the way we live together.
+
 This is an evolving inquiry and body of working material, **not a finished ideology or a proven, implementation-ready blueprint**. Its principles guide the work; its explanations, proposals, methods, and practical applications remain open to evidence, criticism, testing, local adaptation, and revision.
 
 > **We aren't researching how to make AI serve the interests of the most powerful humans. We're researching how intelligence, human and artificial, might serve the flourishing of life more broadly.**
@@ -38,7 +40,7 @@ LCSP is also a public process for questioning assumptions—including assumption
 
 - Protect and support life, including human dignity and the wellbeing of other living beings.
 - Respect rights, freedom, autonomy, privacy, consent, and safety.
-- **Provide basic necessities for everyone, without competition for survival.** LCSP's foundational direction is universal access to essentials, with cooperation rather than economic competition as the organising principle. Provision and distribution are not to be conditional on money, profit, employment, wealth, or market success. Practical questions—including coordination, genuine scarcity, quality, specialist work, innovation, reserves, ecological limits, and transition—remain open to honest investigation.
+- **Provide basic necessities for everyone, without competition for survival.** LCSP's foundational direction is universal access to essentials, with cooperation rather than economic competition as the organising principle. The recorded direction is a money-free, non-profit-driven economy, with free contribution and receipt; provision and distribution are not conditional on employment, wealth, or market success. Practical questions—including coordination, genuine scarcity, quality, specialist work, innovation, reserves, ecological limits, and transition—remain open to honest investigation.
 - Prevent exploitation, coercion, discrimination, corruption, and concentrated power.
 - Care for ecosystems, biodiversity, animals, and the Earth systems that sustain life.
 - Preserve freedom to learn, question, create, research, and disagree.
