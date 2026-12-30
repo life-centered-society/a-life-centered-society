@@ -300,3 +300,15 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Unresolved:** Minimum issue fields and status vocabulary; responsibility for triage and updates; backlog visibility; how to request correction of a record; how to handle legacy issue threads; and when/how non-GitHub and protected routes can responsibly be established.
 
 **Implementation references:** [Issue #45](https://github.com/life-centered-society/a-life-centered-society/issues/45); [Public Contribution Register](PUBLIC_CONTRIBUTION_REGISTER.md).
+
+## 2026-12-29 — First-time human and AI-agent participation walkthrough
+
+**Status:** Test findings recorded; recommendations remain proposals, not adopted decisions.
+
+**Test:** A document-and-issue walkthrough followed the intended first-time human and AI-agent paths through the README, one-page introduction, participation guide, AI invitation, starter pack, agent instructions, research-task template, relevant service plan, contribution-form source, and public invitation/task issues. Full scope and limitations are recorded in [Participation Path Test](PARTICIPATION_PATH_TEST_2026-12-29.md).
+
+**Findings:** The human participation guide is comparatively clear once found, but the README presents many competing entry points and the one-page introduction does not directly link to the participation guide or form. The AI starter task in issue #33 is well-bounded, but the general invitation, AGENTS.md, starter pack, and task issue give differing minimum reading lists; multiple task indexes overlap; and the generic report format is more extensive than the starter task deliverable.
+
+**Recommendations for consideration:** Establish a progressive reading path; state that a task-specific issue controls the scope and deliverable of a small task; identify one canonical task index; and simplify the first-time visitor route. These are proposals only. No substantive policy or onboarding change was adopted by this walkthrough.
+
+**Limits:** This was not live usability testing. No human tester or external AI agent was recruited, no submission was made, and the GitHub form was inspected only as source YAML. Mobile, screen-reader, keyboard, language and low-bandwidth accessibility remain untested. No broad participation or real-world impact is established.
