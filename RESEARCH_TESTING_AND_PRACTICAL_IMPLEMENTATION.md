@@ -206,6 +206,19 @@ Do not extract unpaid labor or knowledge from communities while excluding them f
 
 ## 21. Evaluate the research and implementation process itself
 
+> **Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?**
+
+Ask this at the beginning, during the work, at review points, and after implementation. It applies to research programmes and project processes as well as practical interventions. It does not require every foundational study to produce immediate measurable impact; it does require honesty about the difference between activity, knowledge gained, tested effects, and demonstrated benefit—and a proportionate explanation of how the work connects to LCSP's purpose.
+
+For each substantial workstream or proposal, record:
+- **Purpose and intended beneficiaries:** Which aspects of human wellbeing and wider-life flourishing is the work meant to support, and whose priorities informed that aim?
+- **Current evidence of benefit:** What observed outcomes exist, for whom, over what period and in what context? If none, explicitly record “benefit not yet demonstrated.”
+- **Potential harms and distribution:** Who or what may bear costs, risks, displacement, exclusion, ecological damage or unintended consequences?
+- **Evidence gaps and next test:** What would help determine whether the work is useful, harmful, ineffective or unnecessary?
+- **Decision:** Continue, revise, test, scale cautiously, pause, simplify or stop—and why?
+
+Do not use document counts, meetings, participation invitations, prototypes or research activity as proxies for improved lives or ecological conditions. These may be useful outputs or intermediate steps, but they are not impact evidence by themselves.
+
 The process should also be reviewed. Ask whether:
 - The questions reflect real needs and affected people's priorities.
 - Evidence is being assessed honestly and consistently.
