@@ -232,6 +232,11 @@ The process should also be reviewed. Ask whether:
 
 Change the process when it creates unnecessary barriers, power imbalances, or harm.
 
+### Apply accountability to contributors and the project itself
+
+The same standard applies to every person and system contributing to LCSP, including founders, maintainers, researchers, reviewers, and AI assistants. Assess work by its accuracy, usefulness, integrity, traceability, and consequences—not by seniority, reputation, confidence, effort claimed, speed, or volume of output. No contributor or project decision is exempt from fair scrutiny. Editorial changes, research notes, tools, and publications are outputs, not proof of progress or benefit. Review whether they improve understanding or decisions, introduce errors or burdens, duplicate existing work, or create unintended harm. Acknowledge weak or mistaken work plainly; correct it, simplify it, or recommend pausing or discontinuing it when warranted. Record material corrections and the reasons for them. Do not use this standard to demean contributors: assess the work fairly, preserve due process, and distinguish honest error from misconduct.
+
+
 ## 22. A practical pathway
 
 A responsible pathway for a proposal is:
