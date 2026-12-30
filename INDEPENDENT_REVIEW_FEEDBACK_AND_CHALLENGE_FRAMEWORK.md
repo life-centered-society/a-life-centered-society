@@ -176,3 +176,23 @@ An invitation is not meaningful if contributions disappear without explanation, 
 ### Limits and unresolved implementation
 
 The three levels and escalation principle are discussion agreements, not a fully operational intake or review service. Still to design and test: practical thresholds; who makes and reviews triage decisions; response expectations given actual capacity; accessible non-GitHub routes; moderation and safety arrangements; and measures of whether contributors experience the process as useful, fair, and welcoming. Use the lightest workable process and revise it in light of evidence.
+
+## 12. Project-wide transparency and a visible contribution path — 2026-12-29
+
+**Agreed in discussion:** Transparency with reasonable safeguards applies to every aspect of LCSP, not only reviews or public-facing participation. LCSP should make its work and conduct understandable and traceable across its purpose and principles; research questions, methods, sources, evidence and uncertainty; proposals and alternatives; governance, roles and decision processes; relevant interests and dependencies; contributions and their handling; decisions and reasons; disagreements and unresolved questions; changes, corrections, failures and lessons; outreach and external claims; AI involvement; project status; and reported outcomes.
+
+The default should be meaningful disclosure sufficient for people to understand what LCSP is doing, why, on what basis, with what limitations, and what happened next. Transparency does not mean indiscriminate publication of raw data, private correspondence, personal identities, confidential records, culturally restricted knowledge, security-sensitive details, or information whose disclosure could cause harm.
+
+Apply reasonable safeguards for privacy, informed consent, confidentiality, safety, protection from retaliation or harassment, cultural authority and Indigenous rights, legitimate research restrictions, and the rights and welfare of affected people and other life. Collect and retain only information needed for a legitimate purpose. Where information cannot responsibly be made public, explain the nature of the limitation and the reason at an appropriate level without revealing protected information. Do not use vague claims of confidentiality to conceal avoidable mistakes, conflicts, decisions, or inconvenient criticism.
+
+Record substantive decisions with their date, status, rationale, scope, qualifications, unresolved questions, and implementation/verification status. Distinguish discussion agreement, proposal, formal adoption, and implementation. Preserve disagreement fairly; do not manufacture consensus. Record reasoned responses and reasons for action, deferral, or non-action where appropriate.
+
+### A visible path from contribution to outcome
+
+**Agreed in discussion on 2026-12-29:** Contributions should have a visible, traceable path from submission through consideration to an outcome, subject to privacy and safety safeguards and realistic capacity. Where practicable, contributors and the public should be able to distinguish whether a contribution was received, acknowledged, awaiting clarification, under review, incorporated, partly incorporated, deferred, referred, not adopted, or closed. A status must describe what actually happened; acknowledgment is not review, and review is not adoption.
+
+For substantive contributions, link the contribution to any resulting document or decision change, or explain why no change was made when practicable. Preserve the distinction between contributor wording, project interpretation, and subsequent project proposals. Provide reasoned responses where feasible, but do not promise individual replies or response times that capacity cannot support.
+
+Make the path visible without creating a leaderboard, popularity score, or contributor ranking, or pressuring people to disclose identity. Offer attribution, pseudonymity, or anonymity according to contributor preference and what the channel can genuinely protect. Public records should omit or redact unnecessary personal details and sensitive material; aggregate or summarize where that is safer. Never imply that a public GitHub issue or ordinary email is a secure confidential intake route.
+
+Recognition should be fair and proportionate, without conferring ownership, authority, or status over LCSP. Substantial requested work should not be treated as automatically unpaid; scope, consent, recognition, compensation where relevant, and use of community knowledge should be discussed before soliciting it.
