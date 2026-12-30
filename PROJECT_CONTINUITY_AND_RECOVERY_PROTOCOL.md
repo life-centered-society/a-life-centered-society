@@ -108,3 +108,6 @@ The repository now contains `scripts/check_continuity.py` and a weekly/push/pull
 See [BACKUP_AND_RESTORATION_RUNBOOK.md](BACKUP_AND_RESTORATION_RUNBOOK.md) and [BACKUP_RESTORATION_TEST_LOG.md](BACKUP_RESTORATION_TEST_LOG.md). The Actions artifact is on the primary GitHub platform and is not an independent backup. Workflow success, independent destination configuration and restoration remain unverified until actual runs and a clean restore are completed.
 
 Independent tests are tracked in [Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47) (AI cold start), [Issue #48](https://github.com/life-centered-society/a-life-centered-society/issues/48) (human walkthrough), and [Issue #49](https://github.com/life-centered-society/a-life-centered-society/issues/49) (backup and restore).
+
+
+**First automated check result — 2026-12-29:** The initial continuity-check run [#12](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52689975046) succeeded. It scanned 166 Markdown files and checked 596 relative links; all required continuity files and relative link targets passed. This is a mechanical navigation check only, not an evidence, content, accessibility, usability, or independent recovery test. The monthly backup workflow has not yet been run.
