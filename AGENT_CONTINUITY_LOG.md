@@ -143,3 +143,8 @@ Use this structure for each substantial session:
 ## 2026-12-30 UTC — expanded backup export scope
 
 The backup workflow was extended to include public repository metadata, pull-request records and their issue comments, reviews, inline review comments and commit lists, plus release metadata and downloadable release assets where available. The change is committed but not yet validated by a successful artifact inspection. Repository settings, secrets, uploaded attachments and permission-restricted configuration remain out of scope.
+
+
+## 2026-12-30 UTC — expanded backup archive inspected
+
+The second backup run [52691521817](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691521817) completed successfully. Downloaded archive passed all 56 checksums; bundle verified; clean clone restored 892 commits and passed `git fsck --full`; restored HEAD matched source. 49 issues and 32 comments matched metadata; repository metadata was present. Snapshot contained zero PRs and zero releases, so those non-empty export paths remain untested. The external destination step was skipped; this is still same-platform storage only.
