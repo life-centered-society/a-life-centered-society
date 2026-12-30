@@ -120,3 +120,11 @@ You can contribute by identifying a problem, asking a question, sharing a source
 ## Suggest a problem or question
 
 You do not need a solution. You can identify a situation that deserves attention, share a source, point out an overlooked group or risk, or ask what evidence is missing. See the [Open Problem Register](OPEN_PROBLEM_REGISTER.md) for initial questions and the [Problem Submission Template](PROBLEM_SUBMISSION_TEMPLATE.md) for a simple structure. The public [Issue #28](https://github.com/life-centered-society/a-life-centered-society/issues/28) is available for problem-identification contributions. Please do not post sensitive personal information or confidential records; GitHub is not a secure intake channel.
+
+## A visible path, with privacy and safety protected
+
+LCSP's agreed direction is that transparency applies across every aspect of the project, subject to reasonable safeguards. For contributions, the aim is a visible path from submission to consideration and outcome. Where practicable, the project should show whether a contribution was received, acknowledged, needs clarification, is under review, has been incorporated or partly incorporated, has been deferred or referred, was not adopted, or has been closed. For substantive changes, the record should link to what changed or explain why no change was made when feasible.
+
+These statuses must be honest: acknowledgment is not review, review is not adoption, and silence does not mean agreement or rejection. LCSP must be candid about capacity and cannot promise individual responses or response times that are not supported.
+
+Transparency has safeguards. Do not publish private or identifying information without an appropriate basis and consent. Protect confidentiality, safety, cultural authority, Indigenous rights, and sensitive community or ecological knowledge. Contributors may request attribution, pseudonymity, or anonymity, subject to the actual limits of the channel. Public GitHub issues and ordinary email are not secure confidential intake routes. LCSP will not use a public contribution record as a leaderboard or popularity contest; contribution counts do not establish quality or influence.
