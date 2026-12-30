@@ -71,7 +71,9 @@ The register is not a leaderboard. Counts, comments, reactions, and popularity d
 
 **Implemented in this first step:** governing decision issue created; register created; public contribution issue-form template added; participation and handling guidance aligned; first bounded retrospective contribution test completed and its single external correction recorded.
 
-**Not yet implemented or verified:** automated check for missing/incomplete handling records (being added); rendered form and end-to-end submission; staffed triage; guaranteed response; protected confidential intake; complete alternative access routes; and a systematic retrospective audit of all existing issue threads.
+**Implemented:** a read-only GitHub Actions check verifies that public contribution handling records contain a non-empty current status and, for substantive outcomes, a non-empty outcome field. Its first successful run [#52693140749](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693140749) checked the existing Issue #18 record. This is a field-completeness check only; it does not assess whether the reasoning is correct, whether all contributions have been indexed, or whether an outcome is fair.
+
+**Not yet implemented or verified:** rendered form and end-to-end submission; staffed triage; guaranteed response; protected confidential intake; complete alternative access routes; and a systematic retrospective audit of all existing issue threads.
 
 The process itself remains open to challenge. Ask regularly: are contributions understandable to submit, fairly considered, traceable to outcomes, and handled without exposing contributors or creating promises the project cannot keep?
 
