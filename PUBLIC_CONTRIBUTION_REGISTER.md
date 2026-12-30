@@ -69,9 +69,9 @@ The register is not a leaderboard. Counts, comments, reactions, and popularity d
 
 **Adopted:** GitHub issue records are the initial authoritative public record; this register is the index; the design is to evolve toward accessible non-GitHub and protected private routes.
 
-**Implemented in this first step:** governing decision issue created; register created; documentation and participation guidance being aligned.
+**Implemented in this first step:** governing decision issue created; register created; public contribution issue-form template added; participation and handling guidance aligned; first bounded retrospective contribution test completed and its single external correction recorded.
 
-**Not yet implemented or verified:** automated status workflow, dedicated issue form/template, formal backlog dashboard, staffed triage, guaranteed response, protected confidential intake, complete alternative access routes, and a systematic retrospective audit of existing issue threads.
+**Not yet implemented or verified:** automated check for missing/incomplete handling records (being added); rendered form and end-to-end submission; staffed triage; guaranteed response; protected confidential intake; complete alternative access routes; and a systematic retrospective audit of all existing issue threads.
 
 The process itself remains open to challenge. Ask regularly: are contributions understandable to submit, fairly considered, traceable to outcomes, and handled without exposing contributors or creating promises the project cannot keep?
 
@@ -92,3 +92,6 @@ The first pass reviewed the issue-list metadata (titles, states, and comment cou
 **Access barrier:** The external agent reported that GitHub required sign-in to comment during its signed-out test. The public invitation and participation guide should state this plainly. The project email can be used to ask about another route, but that does not mean a non-GitHub intake service exists. Ordinary email is not secure confidential intake.
 
 **Scope:** This was a first-pass review of issue entries and the threads with comments, not a full audit of all linked documents or a substantive independent review of all project work. Further retrospective record work may be needed as capacity permits.
+
+
+**Form status clarification — 2026-12-30:** The source template exists at `.github/ISSUE_TEMPLATE/public_contribution.yml` and has been fetched/verified. The rendered GitHub form and end-to-end submission have not been tested. The form does not create an automated status workflow or secure intake.
