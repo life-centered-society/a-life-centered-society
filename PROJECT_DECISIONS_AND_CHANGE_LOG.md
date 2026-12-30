@@ -1,0 +1,63 @@
+# LCSP Decisions and Change Log
+
+**Purpose:** Preserve why the project took its present shape, including changes of direction. This is a living chronological record. It is not a substitute for the fuller historical recovery register or original conversations.
+
+**Provenance rule:** Entries distinguish user-approved commitments from assistant suggestions, working proposals, and verified implementation. Where exact original dates or wording are not available, do not invent them.
+
+## Recovered foundational direction
+
+The following commitments are recorded in the project's Recovery Register and foundational documents. They are included here as a navigation summary, not as a claim that this file reproduces every original conversation verbatim.
+
+- LCSP is an open, collaborative project to help develop a society that protects life, human dignity, freedom, essential needs, and the living world.
+- Its work should be open to people, communities, practitioners, researchers, organizations, and AI agents. Participation should welcome evidence, questions, criticism, lived experience, and practical contributions; no single person, institution, ideology, or AI should hold final authority.
+- The project should identify, connect, improve, and repurpose existing institutions, programmes, expertise, infrastructure, and solutions where practical.
+- Essential needs must not be made conditional on compulsory labour. Proposals must protect against coercion, exploitation, concentrated power, and preventable harm.
+- The framework must remain evidence-responsive and revisable. Distinguish ethical commitments, proposals, evidence, interpretation, and speculation. Record uncertainty, risks, unintended consequences, and safeguards.
+- A broad guiding commitment is to leave things better than they were found, while protecting what is already healthy and avoiding improvements that create new harm.
+- The Society of Open Learning is a major established project area, with lifelong learning, freedom to think and question, curiosity, creativity, play, and accessible knowledge as important commitments.
+- The Master Blueprint is being developed as an integrated architecture, not as a finished or validated social system. Its parts and companion documents remain open to challenge and testing.
+
+## 2026-12-29 — Global living-world research becomes a central LCSP workstream
+
+**Status:** User-approved direction; programme documents and initial register exist in the repository. The comprehensive research programme is not complete.
+
+**Decision:** LCSP should undertake a broad, continuing, evidence-based programme to understand the living world in every relevant aspect and use that knowledge to help develop a better, happier, healthier world for all life.
+
+**Scope:** Earth and planetary systems; origins and evolution of life; planetary intelligence as an open research question; microbes, fungi, plants, animals and biodiversity; ecological relationships and communication; oceans and freshwater; human societies and civilisations; knowledge, intelligence, science and AI; and practical societal design.
+
+**Rationale:** Human societies are embedded in the living world. Proposals for a better society should be informed by the needs, dependencies, limits, relationships, and flourishing of life rather than designed from a human-only perspective.
+
+**Safeguards:** Do not claim Earth is conscious or literally an organism as an established scientific fact. Distinguish Earth-system feedbacks from hypotheses about planetary intelligence. Respect Indigenous knowledge rights, authority, consent and restrictions. Do not imply all forms of life have identical needs or that conflicts can always be eliminated. Distinguish a research agenda from completed research and validated solutions.
+
+**Recorded documents:** `GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md`; `GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_INITIAL_REGISTER.md`; related research notes and Master Blueprint Part VI.
+
+## 2026-12-29 — Investigation 2 selected as the immediate research focus
+
+**Status:** User-approved continuation of the assistant-proposed research direction; preliminary research notes exist.
+
+**Decision:** Continue the investigation into hidden communication and information exchange in nature, including chemical, acoustic, vibrational, electrical, visual, light-based and other sensory channels.
+
+**Working focus:** How information moves through ecosystems; distinguish evolved signals, environmental cues, by-products and incidental information; examine receivers, responses, eavesdropping, multimodal perception and ecological consequences.
+
+**Initial case directions:** Marine chemical ecology and deep-sea sensory systems; plant volatile cues and interactions among plants, herbivores and natural enemies; fungal and plant relationships with careful treatment of contested "wood-wide web" claims.
+
+**Evidence safeguards:** Do not infer intentional communication merely because an organism detects or responds to a cue. Do not generalise beyond the species, setting, or experiments studied. Record counterevidence and unknowns.
+
+## 2026-12-29 — Project continuity becomes a formal requirement
+
+**Status:** User explicitly requested preservation of all progress, decisions, and changes of direction so the project can be reconstructed after a reset. A continuity protocol and README link have been committed.
+
+**Decision:** Treat durable project records, not any one chat, as LCSP's institutional memory. Preserve the chronology of decisions, rationale, evidence, changes, and unresolved issues. Use version history and independent backups.
+
+**Implementation status:** `PROJECT_CONTINUITY_AND_RECOVERY_PROTOCOL.md` has been added and linked from `README.md`. This log is the first structured decision/change record. A verified independent off-GitHub backup and restore test are not yet recorded.
+
+## Continuing change-control rules
+
+1. Never silently erase a previous direction; record what superseded it and why.
+2. Label user-approved decisions, assistant proposals, research findings, and unresolved questions distinctly.
+3. Date entries accurately. If the date is unknown, say so.
+4. Link to the affected documents, issues, evidence records, and commits where available.
+5. Record both positive and negative findings, including failed tests and corrections.
+6. Do not describe intentions as completed work or public visibility as validation.
+7. Review the project for duplication, contradictions, scope creep, feasibility, and alignment with its ethical commitments.
+8. Keep the broad mission intact while limiting active work to a manageable set of bounded priorities.
