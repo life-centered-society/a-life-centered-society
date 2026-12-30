@@ -1,7 +1,7 @@
 # LCSP Current Project Checkpoint
 
-**Checkpoint date:** 2026-12-29  
-**Live issue states checked:** 2026-12-29 local (2026-12-30 UTC)  
+**Checkpoint date:** 2026-12-30  
+**Live issue states checked:** 2026-12-30 UTC  
 **Status:** Operational snapshot for humans and AI agents. It is a navigation aid, not the authority for detailed decisions, evidence or contribution outcomes. Re-fetch linked records before acting.
 
 ## 1. The shortest accurate description
@@ -25,6 +25,7 @@ AI agents should also read the latest [Agent Continuity Log](AGENT_CONTINUITY_LO
 ## 3. Non-negotiable orientation and safeguards
 
 - LCSP exists to support the flourishing of people and the wider living world; humanity is part of nature, not separate from it.
+- **Foundational societal direction:** basic necessities are provided for everyone; no one has to compete economically for survival or access to essentials; cooperation rather than competition for life's necessities is the organising principle. LCSP's recorded economic direction is money-free and not organised around profit, with free contribution and receipt. Practical design questions remain open; this is not a claim that a complete operating model is proven.
 - Human rights, dignity, freedom, autonomy, consent, privacy and pluralism matter alongside animal welfare, biodiversity, ecosystem integrity and the conditions sustaining life.
 - Welcome questions, dissent, unfamiliar directions, counterevidence and criticism of LCSP itself.
 - Preserve disagreement and provenance. Distinguish commitments, discussion agreements, formally adopted decisions, hypotheses, evidence, proposals, implementation and verified outcomes.
@@ -62,6 +63,7 @@ All issues below were fetched on 2026-12-30; states can change.
 | [#47](https://github.com/life-centered-society/a-life-centered-society/issues/47) | Independent AI cold-start test | Open invitation. No independent participant or result yet. |
 | [#48](https://github.com/life-centered-society/a-life-centered-society/issues/48) | First-time human walkthrough | Open invitation. No independent human participant or result yet. |
 | [#49](https://github.com/life-centered-society/a-life-centered-society/issues/49) | Off-platform backup and restoration | Open. Same-platform archive and Git restore tests passed; off-platform destination and restore remain outstanding. |
+| [#50](https://github.com/life-centered-society/a-life-centered-society/issues/50) | Small first contributions | Open invitation. Five bounded contribution types; a few sentences are enough. No outside participant or new contribution is claimed. |
 
 This is not the complete backlog. See the [Dashboard](PROJECT_DASHBOARD.md), [Roadmap](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md), [Open Questions](OPEN_QUESTIONS.md) and research registers.
 
@@ -70,6 +72,7 @@ This is not the complete backlog. See the [Dashboard](PROJECT_DASHBOARD.md), [Ro
 - Project dashboard, handover, repository-wide agent instructions, continuity/recovery protocol, master recovery record, recovery register, chronological session log and public Continuity Desk issue #46.
 - Project decision/change log, project status, roadmap, specialist research/evidence registers and source documents.
 - Public contribution handling through GitHub issues; the Public Contribution Register is an index and the relevant issue is authoritative.
+- Small first-contribution guide and invitation (#50), linked from README, How to Participate, dashboard and the public register. The contribution form now points to the short guide and direct-comment alternative. This route has had an internal desk simulation only; independent usability and end-to-end submission remain untested.
 - Public contribution form source file and a bounded retrospective test that corrected one externally reported navigation error. The rendered form and end-to-end submission remain untested.
 - Portable checkpoint and start prompt for new AI systems.
 - Continuity/link checker and scheduled GitHub Actions workflow. Verified run [#52694788367](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693788161) passed: 168 Markdown files scanned, 604 relative links checked, required files and targets present; the public contribution-record check also passed for Issue #18.
@@ -108,12 +111,12 @@ For stronger disaster recovery, copy dated archives to storage controlled separa
 
 ## 10. Immediate next actions
 
-1. Connect an off-platform storage provider (Dropbox or Box are candidates), then create and verify a separate backup copy; configure recurring automation only after secure credentials and retention are designed.
-2. Obtain a true independent AI cold-start test using only the public repository, without access to this conversation.
-3. Obtain a first-time human walkthrough of the deployed site and contribution path without coaching.
-4. Verify the live site visually and test the rendered contribution form end-to-end.
+1. Obtain a genuinely independent AI cold-start test using only the public repository and portable start prompt, without access to prior LCSP conversations. Issue #47 is the test brief; no independent result exists yet.
+2. Obtain a first-time human walkthrough of the dashboard and contribution path without coaching. Issue #48 is the test brief; no independent walkthrough exists yet.
+3. Verify the rendered contribution form and actual submission path, including mobile display and the GitHub sign-in barrier. Source YAML inspection is not an end-to-end test.
+4. Continue Issue #44 by extracting primary-study details and testing alternative explanations rather than indiscriminately adding examples.
 5. Complete the bounded Issue #33 evidence note only after checking existing service evidence to avoid duplication.
-6. Continue Issue #44 by extracting primary-study details and testing alternatives rather than adding examples indiscriminately.
+6. Complete off-platform backup and restoration under Issue #49 after a separately controlled provider and secure credential route are configured. No Dropbox upload integration or off-platform restore is currently established; do not treat the existing same-platform tests as disaster recovery.
 7. Test non-empty PR/review and release-asset backup exports when such records exist or through a safe test fixture.
 8. Review whether the continuity system itself is proportionate and usable; simplify duplicated records if they become burdensome.
 
