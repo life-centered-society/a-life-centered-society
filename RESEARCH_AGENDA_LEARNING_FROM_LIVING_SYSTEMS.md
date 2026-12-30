@@ -1,0 +1,110 @@
+# Learning from Living Systems: Ecology, Intelligence, Cooperation, and Resilience
+
+**Status:** New exploratory research area; not a validated framework or completed evidence review.  
+**Purpose:** Build a continuing, evidence-led inquiry into how living systems function, adapt, cooperate, compete, recover, and fail—and what human societies may responsibly learn from them.
+
+## Why this research area exists
+
+Human societies are embedded in the living world and depend on ecological processes they do not fully understand. Ecosystems are not merely collections of resources or backdrops for human activity: they are dynamic communities of organisms and relationships, shaped by physical conditions, evolutionary histories, disturbance, and change.
+
+Ecology and related sciences already study these systems extensively. The gap this research area seeks to address is not an absence of scientific work. It is the need to connect ecological knowledge more consistently with public decisions, infrastructure, economic arrangements, technology, education, and everyday stewardship—and to make useful research questions accessible to independent contributors.
+
+AI may help organize and compare large, diverse evidence collections, identify patterns and gaps, translate technical material, and generate hypotheses for human researchers to test. AI outputs must remain traceable, contestable, and subordinate to scientific methods, affected communities, and accountable human judgment.
+
+## Guiding research questions
+
+1. **Interdependence:** How do organisms, habitats, soils, water, climate, and other ecological processes depend on and influence one another?
+2. **Distributed sensing and response:** How do living systems detect change, process information locally and across wider networks, and respond without a single central controller?
+3. **Cooperation and conflict:** Under what conditions do mutualism, symbiosis, collective behavior, competition, predation, and conflict arise?
+4. **Resilience and recovery:** Which ecological relationships support resistance, adaptation, recovery, and regeneration after disturbance—and which make systems vulnerable?
+5. **Biodiversity and stability:** What evidence links diversity at genetic, species, and ecosystem levels with function, resilience, and long-term persistence? Where are relationships context-dependent?
+6. **Resource cycles:** How do ecosystems circulate nutrients, water, energy, and organic matter, and what happens when those cycles are disrupted?
+7. **Communication and learning:** How do organisms communicate, learn socially, transmit information across generations, and sometimes spread mistaken or harmful responses?
+8. **Limits and thresholds:** How do cumulative pressures, tipping points, invasive species, pollution, habitat fragmentation, and climate change alter ecosystem function?
+9. **Human relationships:** How can communities meet genuine needs while respecting ecological limits, animal welfare, Indigenous sovereignty, local knowledge, and the rights of affected people?
+10. **Knowledge gaps:** Which organisms, habitats, relationships, regions, and long-term processes remain under-studied, and why?
+
+## Scope
+
+Research may include, but is not limited to:
+
+- forests, grasslands, wetlands, rivers, lakes, estuaries, oceans, soils, and urban ecosystems;
+- plants, fungi, microorganisms, insects, birds, mammals, reptiles, amphibians, and other life;
+- symbiosis, pollination, decomposition, food webs, migration, social learning, collective behavior, and ecosystem engineering;
+- ecological restoration, conservation, environmental monitoring, agroecology, watershed stewardship, and community-led observation;
+- relationships between biodiversity, ecosystem functions, human health, livelihoods, and infrastructure.
+
+The research should not privilege charismatic species or easily measured outcomes. Plants, fungi, microbes, invertebrates, freshwater systems, soil life, and less-studied regions deserve serious attention.
+
+## How to investigate responsibly
+
+- Start with a specific, answerable question and identify the ecosystem, species, geography, and timescale involved.
+- Prefer primary research, systematic reviews, long-term monitoring, transparent datasets, independent evaluations, and relevant local and Indigenous knowledge shared with appropriate permission.
+- Record methods, sample sizes, research duration, geographic scope, funding and conflicts where available, and limitations.
+- Seek contradictory evidence and examples where an apparent pattern does not hold.
+- Distinguish direct observation, experimental evidence, correlation, interpretation, hypothesis, and analogy.
+- Do not infer a universal ecological law from one species, site, or experiment.
+- Respect Indigenous data sovereignty, cultural authority, community consent, privacy, and restrictions on sensitive ecological information, including locations of vulnerable species.
+- Do not disturb wildlife, collect specimens, enter restricted land, or contact communities as part of a task without appropriate permissions and safeguards.
+- Consider individual animal welfare as well as population and ecosystem outcomes.
+- Do not treat AI-generated summaries or hypotheses as verified findings without checking the underlying sources.
+
+## Learning from nature without romanticizing it
+
+Living systems contain cooperation, mutual dependence, distributed coordination, adaptation, and regeneration. They also contain predation, parasitism, competition, disease, exclusion, ecological collapse, and extinction.
+
+Nature is not automatically ethical, fair, peaceful, or desirable as a model for human institutions. Evolution explains how traits and relationships arise under particular conditions; it does not establish what human societies ought to do.
+
+Biological examples can help generate questions and reveal possibilities. They cannot, by themselves, justify human policies or institutional designs. Any proposed human application must be assessed independently against rights, dignity, consent, fairness, ecological consequences, accountability, and evidence from human contexts.
+
+## Connecting ecological inquiry with LCSP
+
+This research area supports the existing LCSP commitment to live within and care for the living world. It may inform questions about:
+
+- protecting and restoring ecosystems rather than treating damage as an acceptable external cost;
+- designing food, water, energy, housing, and infrastructure around ecological relationships and full lifecycle effects;
+- learning from distributed sensing, local knowledge, and coordination while retaining safeguards against misinformation and capture;
+- building community capacity for observation, stewardship, preparedness, and restoration;
+- recognizing that human well-being and ecological health are interdependent, while avoiding the reduction of either to a single score.
+
+No research finding should silently override foundational ethical commitments. Practical proposals remain open to scrutiny, testing, revision, and rejection.
+
+## Initial bounded research tasks
+
+These are proposed tasks, not claims that research or external participation has occurred.
+
+1. **Ecosystem underrepresentation audit:** Identify which habitats, taxa, regions, and ecological processes are least represented in major research and monitoring collections. Record how the audit measured representation and where data are missing.
+2. **Resilience evidence comparison:** Compare evidence for ecological resistance, recovery, and adaptation across at least three different ecosystem types. Identify what cannot be generalized.
+3. **Distributed intelligence case studies:** Compare well-documented examples of local sensing and wider coordination in plants, fungi, insects, birds, and other animals. Distinguish neural, chemical, behavioral, and ecological mechanisms.
+4. **Social learning and information reliability:** Examine how social information spreads in animal populations, including useful learning, misinformation-like effects, conformity, and persistence of outdated responses.
+5. **Restoration outcomes:** Review independently evaluated restoration projects and assess ecological outcomes, timescales, unintended effects, community authority, and maintenance requirements.
+6. **Human-system comparison:** Compare carefully chosen ecological questions with evidence on community-managed commons, polycentric governance, distributed infrastructure, and mutual aid—without treating biological analogy as proof.
+7. **AI for ecological research:** Assess real-world AI applications in biodiversity monitoring and ecological analysis, including accuracy, bias, data gaps, compute and energy costs, privacy, sensitive-location risks, and human verification.
+
+Each task should produce a concise evidence record, counterevidence, limitations, unresolved questions, and a clear statement of what the evidence does and does not support.
+
+## Initial evidence leads
+
+The following sources are starting points, not a comprehensive review:
+
+- IPBES, *Global Assessment Report on Biodiversity and Ecosystem Services* (2019): https://ipbes.net/global-assessment
+- Convention on Biological Diversity, Kunming-Montreal Global Biodiversity Framework (2022): https://www.cbd.int/gbf
+- National Ecological Observatory Network (NEON): https://www.neonscience.org/
+- Global Biodiversity Information Facility (GBIF): https://www.gbif.org/
+- Group on Earth Observations Biodiversity Observation Network (GEO BON): https://geobon.org/
+- Research Note: Distributed Intelligence in Living Systems: RESEARCH_NOTE_DISTRIBUTED_INTELLIGENCE_LIVING_SYSTEMS.md
+
+These sources differ in purpose and authority. Global assessments, policy frameworks, monitoring infrastructure, and individual studies must not be treated as interchangeable evidence.
+
+## Current limitations and next steps
+
+This document establishes a research agenda only. It does not claim that a systematic review, independent review, field study, community consultation, or ecological assessment has been completed.
+
+Next steps:
+1. Add this area to the Research and Evidence Register.
+2. Build an initial bibliography using primary studies and systematic reviews, including evidence that challenges attractive narratives about cooperation and resilience.
+3. Select one small task for a traceable evidence synthesis.
+4. Invite independent researchers, practitioners, communities, and AI agents to challenge the task framing and findings through the public research process.
+5. Record corrections and update related LCSP proposals only when evidence warrants it.
+
+The aim is not to extract simplistic lessons from nature. It is to become better students of the living world, and to make that understanding useful in protecting life.
