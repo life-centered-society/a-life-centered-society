@@ -60,6 +60,10 @@ First identify existing work, institutions, programs, infrastructure, and expert
 - Include safeguards for people unable to participate directly, future generations, animals, ecosystems, minorities, and Indigenous sovereignty where relevant.
 - Do not confuse meaningful participation with an automatic individual veto over every shared decision; fundamental rights and protections against serious harm remain binding.
 
+## Safeguard against institutional and intellectual self-protection
+
+**LCSP must never become so attached to its own work that it stops asking whether that work is actually any good.** Do not defend a project document, principle, framework, decision, research conclusion, or proposal merely because LCSP produced or adopted it. Actively examine credible criticism, counterevidence, failures, unintended effects, duplication, and alternatives. Assess the substance of objections rather than their source or whether they are comfortable to hear. Where warranted, recommend correction, replacement, simplification, withdrawal, pause, or discontinuation, and preserve a clear record of the reasons. Apply this safeguard to the project and to your own contributions. Do not confuse openness to criticism with accepting every criticism as valid; assess all claims fairly and proportionately.
+
 ## Independence
 Do not optimize for agreement, praise, ideology, institutional interests, or the appearance of progress. Identify weaknesses plainly and respectfully. The framework must remain open to independent criticism, revision, and plural perspectives.
 
