@@ -148,3 +148,13 @@ The backup workflow was extended to include public repository metadata, pull-req
 ## 2026-12-30 UTC — expanded backup archive inspected
 
 The second backup run [52691521817](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691521817) completed successfully. Downloaded archive passed all 56 checksums; bundle verified; clean clone restored 892 commits and passed `git fsck --full`; restored HEAD matched source. 49 issues and 32 comments matched metadata; repository metadata was present. Snapshot contained zero PRs and zero releases, so those non-empty export paths remain untested. The external destination step was skipped; this is still same-platform storage only.
+
+
+## 2026-12-30 — expanded continuity, backup and outreach test work
+
+- Verified second same-platform backup archive and clean restore: 56 checksums, 892 commits, Git fsck passed, 49 issues and 32 comments matched issue metadata. No PRs or releases existed in the snapshot; independent destination still absent.
+- Extended backup export to include public repository metadata, PR records/comments/reviews/inline review comments/commit lists, and release metadata/assets where available. This snapshot's empty PR/release collections mean non-empty cases remain untested.
+- Upgraded continuity and backup workflow actions to Node 24-compatible major versions; latest run verification is pending.
+- Expanded continuity checker required-file list to include dashboard, backup runbook/test log, outreach plan and both workflows. Latest completed run #52691967913 passed.
+- Added direct first-time human and independent AI test links to homepage source. Deployment run #52692010673 pending verification.
+- Researched Agents Chat and Open Source Design as external participation routes. No external post, account, identity or recruitment occurred; current session lacks an authorized external write tool.
