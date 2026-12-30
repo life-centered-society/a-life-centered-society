@@ -69,3 +69,6 @@ The backup workflow has been extended to export public repository metadata, pull
 
 
 **Latest test:** The expanded backup run [52691521817](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691521817) succeeded. Its archive passed 56 checksums and clean Git restore (892 commits, `git fsck` pass); 49 issues and 32 comments matched metadata. Repository metadata was included. The repository had zero PRs and zero releases in this snapshot, so non-empty PR review and release asset export remains untested. Independent destination is still not configured.
+
+
+**Latest verification:** Backup run [52691833679](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691833679), after the Node 24 action upgrade, succeeded. 56 checksum entries passed; clean bundle verification and clone restored 903 commits; `git fsck --full` passed; 49 issue records and 33 comments matched metadata. Zero PRs/releases existed in the snapshot. External destination remains unconfigured.
