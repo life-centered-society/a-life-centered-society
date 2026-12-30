@@ -312,3 +312,12 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Recommendations for consideration:** Establish a progressive reading path; state that a task-specific issue controls the scope and deliverable of a small task; identify one canonical task index; and simplify the first-time visitor route. These are proposals only. No substantive policy or onboarding change was adopted by this walkthrough.
 
 **Limits:** This was not live usability testing. No human tester or external AI agent was recruited, no submission was made, and the GitHub form was inspected only as source YAML. Mobile, screen-reader, keyboard, language and low-bandwidth accessibility remain untested. No broad participation or real-world impact is established.
+
+
+## 2026-12-29 — Public landing-page source pre-check
+
+**Status:** Static source/link pre-check completed; live visitor testing remains unverified.
+
+**Findings:** The landing page has all six in-page navigation targets; eleven linked repository documents and seven linked public issues were successfully retrieved. The stylesheet contains a mobile breakpoint, focus styling, reduced-motion rules, and skip-link styling. GitHub Actions deployment run #9 completed successfully, with both build and deployment jobs passing.
+
+**Limits:** A direct anonymous browser load could not be completed with the available browser access in this session. External SocialSwarm navigation, actual browser click-through, keyboard/screen-reader/contrast/mobile behavior, and end-to-end form submission remain unverified. Static code presence does not establish accessibility conformance or a successful visitor experience. The independent live-site test remains open under Issue #32.
