@@ -19,14 +19,14 @@ Record actual backup and restore tests. Do not mark a test successful until the 
 - Overall result: Not run / Failed / Passed
 - Evidence or logs:
 
-## Current status — 2026-12-29
+## Current status — 2026-12-30 UTC
 
-A same-platform GitHub Actions artifact has been downloaded, all archive checksums verified, the Git bundle verified in a clean bare repository, and the repository cloned into a clean directory. The restored repository passed `git fsck --full`, contained 862 commits, and its HEAD matched the source commit. The public issue export contains 49 unique issues and 49 per-issue comment files; all 28 exported comments match the comment counts in the issue records. This validates the package and local restore path, but it is not an independent backup test. No separately controlled destination has been configured.
+Three same-platform GitHub Actions archives have been downloaded and tested. The latest archive (run #52691833679) passed all 56 checksums; its Git bundle verified in a clean bare repository; a clean clone restored 903 commits and passed `git fsck --full`; restored HEAD matched the source. The export contained 49 unique public issues and 33 comments, with per-issue counts matching issue metadata, plus public repository metadata. The snapshot contained zero pull requests and zero releases, so non-empty PR/review/release-asset paths remain untested. This verifies package integrity and Git restoration from GitHub Actions storage only. No off-platform destination or off-platform restore is configured.
 
 
 ## Backup workflow validation note — 2026-12-29
 
-One early push-associated run [#52689596761](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52689596761) ended in failure and the available job listing returned zero jobs. The cause is not established from the accessible run record. The workflow was subsequently revised to evaluate configured secrets through job-level environment variables rather than referencing the secrets context directly in step conditions. No successful backup export is yet verified; run manually after configuring the destination and inspect the result.
+One early push-associated run [#52689596761](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52689596761) ended in failure and the available job listing returned zero jobs. The cause is not established from the accessible run record. The workflow was subsequently revised to evaluate configured secrets through job-level environment variables rather than referencing the secrets context directly in step conditions. At the time this note was written, no successful export had been verified. Later same-platform exports and restores succeeded; see Tests 1–3 below. Off-platform storage and restoration remain outstanding.
 
 
 ## Test 1 — GitHub Actions artifact integrity and repository restore (2026-12-29 local date)
@@ -49,9 +49,9 @@ One early push-associated run [#52689596761](https://github.com/life-centered-so
 - **Next action:** configure a separately controlled destination, run the workflow again, retrieve the archive from that destination and repeat the restore test. Also decide how to export and restore non-issue pull-request review metadata and platform configuration.
 
 
-## Expanded export scope — pending validation
+## Expanded export scope — tested with empty PR/release collections
 
-On 2026-12-30 UTC, the workflow was extended to include repository metadata, pull-request records, PR comments, reviews, inline review comments, PR commit lists, release metadata and downloadable release assets where available. This change has not yet been exercised in a successful backup run. Do not mark these categories backed up until the next artifact is inspected and counts/records are validated.
+The workflow now includes repository metadata, pull-request records, PR comments, reviews, inline review comments, PR commit lists, release metadata and downloadable release assets where available. Successful runs #52691521817 and #52691833679 produced valid archives and clean Git restores. Both inspected snapshots contained zero pull requests and zero releases; therefore non-empty PR/review/release-asset paths remain untested. Repository settings, secrets, uploaded attachments and some permission-restricted configuration remain excluded.
 
 
 ## Test 2 — expanded export package and clean restore (2026-12-30 UTC)
