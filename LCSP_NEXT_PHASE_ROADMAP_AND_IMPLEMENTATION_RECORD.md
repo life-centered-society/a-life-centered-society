@@ -313,3 +313,6 @@ All six in-page fragment targets were present; eleven repository document links 
 **Maintenance rule:** Refresh the dashboard after substantive status changes and during every substantial session handover. Keep it a short index/snapshot; source documents, issue records, evidence files and decision log remain authoritative. Do not claim automatic updating.
 
 **Deployment limit:** Website source now links to the dashboard, but live deployment of that source change has not been checked in this session.
+
+
+**Deployment update — 2026-12-29:** The website-source commit that adds the dashboard link triggered GitHub Actions deployment run [#10](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52686168547), which completed successfully. Direct live-page rendering and visitor usability remain to be checked; Issue #32 stays open.
