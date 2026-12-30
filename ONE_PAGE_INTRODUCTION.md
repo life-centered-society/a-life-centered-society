@@ -18,7 +18,7 @@ Humanity is part of the living world, not separate from it. Human wellbeing matt
 ## What we are working toward
 
 - **Life, dignity, and freedom:** protect fundamental rights, autonomy, privacy, safety, relationships, learning, creativity, rest, and meaningful participation.
-- **A needs-led economy:** examine LCSP's recorded direction toward provision and distribution without money or profit as organizing purposes, and free contribution and receipt. The practical questions of coordination, scarcity, quality, specialist work, innovation, reserves, and transition remain open; this is not a claim that a complete system has been proven.
+- **Basic necessities for everyone:** LCSP's foundational direction is that no one should have to compete economically for food, water, shelter, healthcare, education, energy and other essentials. Cooperation, not competition for survival, should organise their provision. The practical design—including coordination, genuine scarcity, quality, specialist work, innovation, reserves, ecological limits and transition—requires careful investigation; the principle is established, while the operating model is not yet proven.
 - **No exploitation or coercion:** prevent manipulation, dependency abuse, unfair extraction, forced labor, and treating any living being as disposable.
 - **No concentrated power:** prevent domination and capture by individuals, institutions, corporations, governments, platforms, or AI systems.
 - **A healthy living world:** protect ecosystems, animals, biodiversity, soil, water, air, and future generations; prevent damage and restore where responsible and possible.
