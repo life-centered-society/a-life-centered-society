@@ -61,3 +61,8 @@ A backup is not verified until an actual restore succeeds.
 ## Current honest status
 
 GitHub remains primary. The scheduled export workflow has completed one successful run [#52690827342](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52690827342). Its GitHub Actions artifact was downloaded, all manifest checksums passed, the Git bundle verified and cloned in a clean location, and representative issue records were present. This was a same-platform artifact test, not independent disaster recovery. The external destination remains unconfigured. The optional independent destination requires repository and token secrets. No independent off-platform backup or successful restoration is currently claimed.
+
+
+## Expanded export scope — implementation pending first successful run
+
+The backup workflow has been extended to export public repository metadata, pull-request metadata, PR issue comments, formal reviews, inline review comments, PR commit lists, release metadata and downloadable release assets where available. These new exports are **not yet verified**; inspect the next workflow artifact before claiming coverage. Uploaded issue/PR attachments referenced by URLs, repository settings not exposed through read permissions, branch protection/rulesets, Actions secrets, and other private configuration are not included. Never export secrets or private contributor data.
