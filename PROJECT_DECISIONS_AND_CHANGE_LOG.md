@@ -422,3 +422,15 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Scope and safeguards:** Preserved legitimate transition realities, existing infrastructure, provider competence, local variation, and unresolved questions about capacity, quality, staffing, ecology, and implementation. Did not claim unlimited supply or that the full model is validated.
 
 **Record:** See [Foundational Direction Consistency Audit — 2026-12-30](FOUNDATIONAL_DIRECTION_CONSISTENCY_AUDIT_2026-12-30.md).
+
+## 2026-12-30 — Add a low-barrier first-contribution path
+
+**Status:** Implemented as a public invitation and participation experiment; not a claim of successful recruitment or a permanent service commitment.
+
+**Rationale:** Existing participation guidance welcomed small contributions, but the main research task still required choosing a service/geography and preparing a structured evidence note. A newcomer could reasonably conclude that participation requires research expertise or a substantial deliverable. LCSP should make it clear that a single question, source, correction, counterexample, or navigation/accessibility observation can be worthwhile.
+
+**Implementation:** Added [Small First Contributions](SMALL_FIRST_CONTRIBUTIONS.md) and public invitation [Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50). Linked the guide from How to Participate, the Project Dashboard, and README.
+
+**Scope and safeguards:** The invitation is for one small, non-sensitive contribution; it does not promise individual responses, review times, adoption, secure intake, or capacity for substantial unpaid work. Public GitHub requires sign-in and is not confidential. AI contributions remain subject to source verification, disclosure and human review. The invitation explicitly welcomes criticism of LCSP and of the participation process itself.
+
+**Evaluation still needed:** Whether newcomers understand the options, can complete one without coaching, encounter access barriers, and receive transparent handling. No outside participant has yet been recruited or is represented as having completed this experiment.
