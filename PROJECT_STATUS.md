@@ -517,3 +517,13 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - The preliminary research suggests a question worth investigating: how local sensing and action can coexist with wider coordination, and what trade-offs or failure modes arise. It does **not** establish that decentralized human systems are inherently more effective, fair, resilient, or ethical.
 - Next research steps: deepen primary-source review; compare species and mechanisms; investigate counterexamples and limits of biological analogy; then compare the questions with human evidence on polycentric governance, community-managed commons, mutual aid, and distributed infrastructure.
 - This is an exploratory research note, not independent review, fieldwork, or a validated design.
+
+
+## Learning from living systems research agenda — 2026-12-29
+
+- Created [Research Agenda: Learning from Living Systems](RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md), establishing a continuing inquiry into ecology, interdependence, distributed sensing and response, cooperation and conflict, biodiversity, resilience, restoration, and human responsibilities within the living world.
+- Added cross-domain research track X-10 to the Research and Evidence Register and linked the agenda from the public README.
+- The agenda recognizes that ecology is already an extensive scientific field; the project question is how ecological knowledge can be connected more consistently to public decisions, infrastructure, technology, education, and stewardship.
+- It sets out seven bounded starter tasks, evidence standards, and safeguards for animal welfare, Indigenous and community knowledge, sensitive species locations, privacy, and human verification of AI outputs.
+- It explicitly warns against romanticizing nature or treating biological behavior as automatic justification for human institutions. Cooperation and resilience must be studied alongside predation, competition, disease, exclusion, and collapse.
+- **Status:** Research agenda created. No systematic review, independent review, fieldwork, community consultation, or ecological assessment is claimed. The next step is a traceable, bounded evidence synthesis with counterevidence and limitations.
