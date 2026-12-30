@@ -233,3 +233,12 @@ Added `scripts/check_contribution_records.py` and integrated it into the continu
 - **Unresolved:** Review historical and specialist documents for wording that may contradict or unintentionally weaken the principle; test whether first-time visitors understand the distinction between the commitment and its practical design.
 - **Next action:** Conduct a bounded cross-repository consistency scan for older wording that may contradict or unintentionally weaken the foundational direction; then invite independent human and AI cold-start tests.
 - **Do not assume:** Editorial alignment proves the model feasible, proves broad public agreement, removes all forms of competition, or demonstrates real-world outcomes.
+
+## 2026-12-30 — Bounded consistency scan of LCSP's foundational economic direction
+
+- Retrieved the current repository tree (168 Markdown files) and selected 29 documents directly relevant to economic organisation, universal essentials, essential work, community cooperation, transition, recovered decisions and the Master Blueprint.
+- Retrieved the full text of the selected documents and inspected targeted passages concerning money, profit, markets, competition, wages, universal access, necessities and cooperation.
+- **Finding:** No clear substantive contradiction was identified in the passages reviewed. Core economic and blueprint documents preserve universal provision, cooperation and the intended money-free, non-profit-driven direction. Markets appear in comparative inquiry; existing monetary arrangements and provider models are discussed in transition/current-system contexts; archival formulations retain provenance and qualifications.
+- Preserved historical and comparative material; no substantive source document was changed. A new [Foundational Direction Consistency Audit](FOUNDATIONAL_DIRECTION_CONSISTENCY_AUDIT_2026-12-30.md) records scope, interpretation, limitations and next steps.
+- **Limitations:** Targeted scan only, not a line-by-line review of all 29 documents or a full audit of all 168 Markdown files. No independent specialist or external AI review; no validation of feasibility or real-world outcomes.
+- **Next:** Extend the audit to sector-specific plans, older blueprint chapters, research notes and archived drafts; then carry out an independent AI cold-start test and seek an actual human walkthrough without implying that either has already occurred.
