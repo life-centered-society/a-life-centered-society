@@ -14,6 +14,9 @@ jobs:
   export:
     name: Export Git history and public issue records
     runs-on: ubuntu-latest
+    env:
+      LCSP_BACKUP_REPOSITORY: ${{ secrets.LCSP_BACKUP_REPOSITORY }}
+      LCSP_BACKUP_TOKEN: ${{ secrets.LCSP_BACKUP_TOKEN }}
     steps:
       - name: Check out full Git history
         uses: actions/checkout@v4
@@ -49,10 +52,10 @@ jobs:
           retention-days: 90
           if-no-files-found: error
       - name: Copy dated backup to separately controlled repository (when configured)
-        if: ${{ secrets.LCSP_BACKUP_REPOSITORY != '' && secrets.LCSP_BACKUP_TOKEN != '' }}
+        if: ${{ env.LCSP_BACKUP_REPOSITORY != '' && env.LCSP_BACKUP_TOKEN != '' }}
         env:
-          BACKUP_REPOSITORY: ${{ secrets.LCSP_BACKUP_REPOSITORY }}
-          BACKUP_TOKEN: ${{ secrets.LCSP_BACKUP_TOKEN }}
+          BACKUP_REPOSITORY: ${{ env.LCSP_BACKUP_REPOSITORY }}
+          BACKUP_TOKEN: ${{ env.LCSP_BACKUP_TOKEN }}
           BACKUP_ARCHIVE: ${{ env.BACKUP_ARCHIVE }}
           BACKUP_STAMP: ${{ env.BACKUP_STAMP }}
         run: |
@@ -65,11 +68,12 @@ jobs:
             cd backup-destination
             git config user.name "LCSP Backup Automation"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add "snapshots/$BACKUP_ARCHIVE"
+            find snapshots -maxdepth 1 -type f -name 'lcsp-backup-*.tar.gz' -printf '%T@ %p\\n' | sort -nr | tail -n +13 | cut -d' ' -f2- | while IFS= read -r old; do [ -n "$old" ] && rm -f "$old"; done
+            git add -A snapshots/
             git commit -m "Add LCSP backup $BACKUP_STAMP"
             git push
           )
       - name: Explain that the independent destination is not configured
-        if: ${{ secrets.LCSP_BACKUP_REPOSITORY == '' || secrets.LCSP_BACKUP_TOKEN == '' }}
+        if: ${{ env.LCSP_BACKUP_REPOSITORY == '' || env.LCSP_BACKUP_TOKEN == '' }}
         run: |
           echo "::warning::The artifact is stored by GitHub Actions on the primary platform only. Configure LCSP_BACKUP_REPOSITORY and LCSP_BACKUP_TOKEN for a separately controlled destination."
