@@ -153,3 +153,16 @@ The dashboard is an orientation and status snapshot. The decision log, source/ev
 ---
 
 **The test of this project is not how much it writes, how many people agree, or how sophisticated its plans become. It is whether it learns what is true, corrects what is wrong, and helps life flourish in ways that can be responsibly demonstrated.**
+
+
+## 10. Continuity, backup and independent tests
+
+- [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md) — portable operational snapshot.
+- [Portable AI Start Prompt](PORTABLE_LCSP_AGENT_START_PROMPT.md) — handover to an AI system without this conversation.
+- [Backup and Restoration Runbook](BACKUP_AND_RESTORATION_RUNBOOK.md) — backup layers, destination setup and restore procedure.
+- [Backup Restoration Test Log](BACKUP_RESTORATION_TEST_LOG.md) — records actual restore evidence, not intentions.
+- [Issue #47: independent AI cold-start test](https://github.com/life-centered-society/a-life-centered-society/issues/47).
+- [Issue #48: first-time human walkthrough](https://github.com/life-centered-society/a-life-centered-society/issues/48).
+- [Issue #49: independent backup and restoration](https://github.com/life-centered-society/a-life-centered-society/issues/49).
+
+Automated continuity checks are scheduled weekly and on relevant repository changes. Backup exports are scheduled monthly. These workflows are newly committed; their first successful runs have not yet been verified. An Actions artifact stored on GitHub is not an independent backup. No independent participant test or successful restoration is claimed.
