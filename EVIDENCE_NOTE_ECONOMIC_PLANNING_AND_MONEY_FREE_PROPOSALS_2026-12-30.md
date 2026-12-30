@@ -59,6 +59,24 @@ The paper's proposed energy example describes networked microgrids, distributed 
 - Algorithmic optimization cannot decide by itself which needs deserve priority, how rights constrain allocation, or who legitimately sets the objective function.
 - Privacy claims require independent technical and institutional scrutiny; distributed software does not automatically prevent surveillance, coercion or concentrated control.
 
+## Source 3 — Empirical-data simulation of decentralized cooperative energy scheduling
+
+Mashlakov, A., Pournaras, E., Nardelli, P. H. J., and Honkapuro, S. (2021). “Decentralized cooperative scheduling of prosumer flexibility under forecast uncertainties.” *Applied Energy*, 290, 116706. DOI: [10.1016/j.apenergy.2021.116706](https://doi.org/10.1016/j.apenergy.2021.116706). The authors provide the experimental code and historical data in a public [research repository](https://github.com/aleksei-mashlakov/flexibility-scheduling).
+
+This is a useful technical result, but its exact scope matters:
+- The study models a residential community microgrid with households using solar photovoltaic generation and battery storage. It uses real-world historical data in simulation; it is not a field deployment of a money-free energy service.
+- The decentralized scheduling framework coordinates household agents to reduce aggregate peak demand while balancing individual prosumer goals and shared grid constraints.
+- At the reported optimal cooperation level, the model reduces collective peak-shaving costs by 83% compared with uncoordinated scheduling, while average local prosumer costs increase by 28%. This is a trade-off, not a free improvement for every household.
+- The local objective explicitly includes financial expenses from time-of-use tariffs and battery operation, plus remuneration from frequency-containment reserve and feed-in tariffs. The study therefore operates within a monetary electricity-market framework.
+- Forecast uncertainty remains consequential: the authors report planned community net-load imbalances up to approximately ±180 kW per metering period and battery energy-state deviations up to 30% from planned values in some scenarios. They recommend improved uncertainty modelling and adaptive rescheduling.
+- The authors discuss changes needed for real-life implementation, including more personalized objective weights and operational adjustments.
+
+**What this establishes:** A decentralized, privacy-preserving cooperative scheduling method can be evaluated against physical grid constraints using historical data, and cooperation can improve a defined system-level objective while imposing measurable local trade-offs.
+
+**What it does not establish:** It does not test unconditional universal access, non-monetary allocation, elimination of tariffs or market remuneration, full supply-chain coordination, or a whole money-free energy system. The study is a technical and simulation-based comparator for mechanisms, not evidence for LCSP's full economic direction.
+
+This is particularly valuable because it gives LCSP a concrete starting point: examine how the objective function changes when the coordination goal is not financial cost minimisation, who sets the social/ecological priorities, how local sacrifices are identified and appealed, and how forecast uncertainty and physical failures are handled. Do not simply remove price terms and assume the remaining algorithm solves the normative and institutional questions.
+
 ## Implications for LCSP
 
 The paper is a relevant candidate for deeper technical scrutiny, not a solution to adopt. The next step should be to extract its assumptions and compare them with LCSP's requirements:
