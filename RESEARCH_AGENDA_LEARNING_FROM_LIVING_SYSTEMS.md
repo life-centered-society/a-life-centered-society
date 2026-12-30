@@ -24,7 +24,26 @@ AI may help organize and compare large, diverse evidence collections, identify p
 9. **Human relationships:** How can communities meet genuine needs while respecting ecological limits, animal welfare, Indigenous sovereignty, local knowledge, and the rights of affected people?
 10. **Knowledge gaps:** Which organisms, habitats, relationships, regions, and long-term processes remain under-studied, and why?
 
+## Cross-cutting question: relationships we cannot readily see
+
+A recurring question should run through every part of this research agenda:
+
+> **What important relationships are we overlooking because we cannot easily see them?**
+
+This question directs attention beyond individual organisms or visible components to the interactions, dependencies, exchanges, signals, feedback loops, and enabling conditions that connect them. Examples may include soil microbial relationships, fungal–plant associations, pollination, nutrient cycling, chemical communication, host–microbe interactions, food-web dependencies, and less visible links among habitats.
+
+For each case, investigate:
+- which relationships are directly observed, experimentally supported, inferred, or still hypothetical;
+- what methods make them visible (for example, microscopy, tracers, environmental DNA, sensors, long-term observation, or community knowledge);
+- what is exchanged or affected, in which direction, at what scale, and under what conditions;
+- whether the relationship is beneficial, harmful, neutral, or context-dependent for different participants;
+- what happens when the relationship is disrupted, and whether apparent connections are causal or merely correlated;
+- which organisms, communities, or ecological processes remain unseen or underrepresented in the available evidence.
+
+The question is also a methodological reminder for LCSP: a system cannot be understood only by listing its parts. Its relationships and dependencies must also be investigated. This is a research prompt, not an assumption that every hidden relationship is cooperative, beneficial, or even correctly inferred.
+
 ## Scope
+
 
 Research may include, but is not limited to:
 
