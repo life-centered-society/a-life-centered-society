@@ -146,3 +146,14 @@ The following commitments are recorded in the project's Recovery Register and fo
 **Implementation:** Added [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md); updated the README to foreground it; updated AI-agent instructions to encourage purpose-first contributions, scrutiny of LCSP's own assumptions, counterexamples and corrections; and recorded the first-pass scope and limitations in Project Status.
 
 **Editorial safeguards:** Keep personal circumstances and private motivations out of public project material. Distinguish project commitments from editorial interpretations, proposals and empirical findings. Preserve existing detailed work until cross-document review can identify duplication, contradiction, ambiguity, outdated status claims and opportunities for consolidation. Do not imply that the first pass is a complete repository rewrite or external validation.
+
+
+## 2026-12-29 — Standing accountability question: real flourishing versus theory
+
+**User-approved project commitment:** The question “Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?” is a recurring, project-wide accountability test.
+
+**Application:** Ask it when setting priorities, conducting research, drafting or revising principles, developing proposals, reviewing governance and participation, and evaluating outcomes. Distinguish activities and published outputs from knowledge gained, tested effects and demonstrated real-world benefit. Where benefit has not been demonstrated, state that plainly; identify what has been learned and what evidence or proportionate next test could follow. Consider distribution of benefits and harms across people, other living beings and ecological systems. Be willing to revise, simplify, pause or stop work that does not justify continuation.
+
+**Implementation:** Added the question and operational prompts to [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md), [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md), and [Research, Testing, and Practical Implementation](RESEARCH_TESTING_AND_PRACTICAL_IMPLEMENTATION.md); recorded the commitment and its limits in [Project Status](PROJECT_STATUS.md).
+
+**Boundary:** This commitment does not claim LCSP has already produced measurable real-world benefit. It is a standard for honest evaluation, including acknowledgement that some foundational research may have indirect or long-term value without immediate outcomes.
