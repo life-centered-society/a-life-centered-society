@@ -125,3 +125,8 @@ For stronger disaster recovery, periodically export the repository **including G
 
 
 **Latest backup check:** Expanded archive run #52691521817 passed 56 checksums and clean Git restore (892 commits; `git fsck` passed). 49 issue records and 32 comments matched metadata. Repository metadata included. Zero PRs and zero releases were present, so non-empty PR/release export remains untested. No independent destination is configured.
+
+
+**Participation invitations:** The homepage source now links directly to Issues #47 (independent AI cold-start) and #48 (first-time human walkthrough). These are public invitations only; no independent participant has yet completed either test. See [Independent Participation and Outreach Plan](INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md) for candidate external venues and execution limits.
+
+**Backup:** The second same-platform archive restored 892 commits and passed checksums/Git integrity; 49 issues and 32 comments matched metadata. No PRs or releases existed in that snapshot. Independent storage remains outstanding.
