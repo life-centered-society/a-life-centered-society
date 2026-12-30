@@ -235,3 +235,18 @@ LCSP should not claim that its proposals are proven before they are tested. It s
 ---
 
 *This document records an approved LCSP direction. Its publication does not mean the research programme has been completed, independently validated, or implemented. Progress must be recorded separately and honestly.*
+
+
+## 8. Six connected exploratory investigations and a cross-cutting question
+
+The programme retains five original exploratory investigations: (1) intelligence beyond the human brain; (2) the hidden conversations of nature; (3) the ocean's unsolved mysteries; (4) the untapped potential of human minds; and (5) nature's hidden relationships.
+
+A sixth connected investigation is added: **the science of flourishing and living within nature**. It examines what enables different forms of life, communities, ecosystems and planetary systems to flourish, and how human societies can live well within Earth's life-support systems.
+
+The following is a cross-cutting question for all six investigations and LCSP workstreams:
+
+> What if one of humanity's greatest opportunities is not to become more powerful over nature, but to become much better at understanding how to live within it?
+
+This is a question to investigate, not a settled conclusion or a rejection of science, technology or human ambition. A related sub-investigation compares cooperation and competition in ecological and human systems. Neither is assumed universally better; context, mechanisms, distribution and consequences must be examined. Biological observations may generate hypotheses for social research but must not be translated directly into social rules or moral justifications.
+
+The detailed research questions, source foundations, safeguards and initial bounded work programme are in [Inquiry 06 — The Science of Flourishing and Living Within Nature](INQUIRY_06_SCIENCE_OF_FLOURISHING_AND_LIVING_WITHIN_NATURE.md).
