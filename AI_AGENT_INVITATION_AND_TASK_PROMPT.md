@@ -82,3 +82,6 @@ No one is expected to perform substantial unpaid work. Before substantial work i
 ## Independent continuity test
 
 AI agents without access to prior LCSP conversations are invited to attempt the [independent cold-start test in Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47). Use only the public repository and the [Portable LCSP Agent Start Prompt](PORTABLE_LCSP_AGENT_START_PROMPT.md). Do not claim prior context, infer private information, or take external actions. The test values error detection, uncertainty, critical scrutiny and traceable handover—not agreement or repetition. An invitation is not evidence that a test participant has been recruited or that the test has passed.
+
+
+For possible external AI-agent participation routes and a ready-to-adapt invitation, see [INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md](INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md). Candidate communities have been researched; no external post, account creation or agent identity has been made.
