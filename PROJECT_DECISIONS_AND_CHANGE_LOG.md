@@ -204,3 +204,20 @@ The following commitments are recorded in the project's Recovery Register and fo
 **Still unresolved:** Reviewer independence and conflicts of interest; review scope and methods; triage and assessment; response and evidence standards; records and access; privacy and safety procedures; AI disclosure and verification; reconsideration; and how review findings inform project decisions.
 
 **Implementation boundary:** This records discussion agreements and proposed directions only. It does not claim that a functioning review process exists, external reviewers or AI agents have participated, an evidence and claims register has been implemented, the repository has undergone a comprehensive audit, or real-world benefit has been demonstrated.
+
+
+## 2026-12-29 — Formal-review conflict-of-interest disclosure
+
+**Status:** Agreed in discussion; detailed procedure not yet designed or operational.
+
+The user agreed that relevant conflict-of-interest disclosure should be mandatory for everyone conducting a formal LCSP review, including internal LCSP contributors, independent human reviewers, and AI-assisted reviewers. Disclosure should be proportionate and include sensible privacy protections. An interest or prior position does not automatically disqualify a reviewer. Disclosure makes relevant influences visible so they can be assessed and managed; depending on the circumstances, an additional review by someone without the same conflict may be appropriate.
+
+**Rationale:** Review quality should not depend on pretending that reviewers are perfectly neutral. Internal, external, and AI-assisted reviewers can each have different forms of influence, limitations, and blind spots. Transparency and proportionate safeguards are preferable to automatic exclusion or undisclosed influence.
+
+**Scope and qualifications:** This applies to formal reviews, not every informal conversation or ordinary contribution. Practical definitions of relevant conflicts for different reviewer types, disclosure formats, privacy boundaries, and handling procedures remain unresolved. AI systems should not be anthropomorphised; disclose the system/agent's role and relevant known institutional, provider, deployment, sponsorship, or other interests where applicable, while recognising that AI output is not independent validation.
+
+## 2026-12-29 — Standing instruction to record every LCSP decision
+
+**Status:** Ongoing project working instruction, explicitly requested by the user.
+
+From this date forward, every substantive LCSP decision is to be documented in the public repository. Each record should include the date, decision status, rationale, scope, qualifications, unresolved questions, and implementation/verification status. Update the roadmap and status records where appropriate. Fetch and verify repository changes before reporting completion. Keep discussion agreements distinct from formal adoption and implementation; never claim a decision is recorded until its repository update is verified.
