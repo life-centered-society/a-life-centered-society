@@ -118,3 +118,5 @@ For stronger disaster recovery, copy dated archives to storage controlled separa
 8. Review whether the continuity system itself is proportionate and usable; simplify duplicated records if they become burdensome.
 
 **Standing test:** The dashboard and continuity system must make it easier to participate and continue the work—not merely easier to admire the project.
+
+**Contribution-record check:** The weekly/on-change workflow now includes a read-only check of public contribution handling records. First run [#52693140749](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693140749) passed for Issue #18. It checks status/outcome field presence only; it does not judge outcome quality or prove every contribution has been indexed.
