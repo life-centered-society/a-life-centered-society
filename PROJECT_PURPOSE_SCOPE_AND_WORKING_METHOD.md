@@ -27,6 +27,10 @@ Human beings necessarily use materials and energy to live. The question is not w
 
 Human wellbeing matters deeply, but humanity is not the only life that matters. LCSP should examine human needs and rights alongside animal welfare, biodiversity, ecosystem integrity, and the conditions that sustain life, without pretending that all interests are identical or that every conflict has an easy solution.
 
+## Researching human behaviour and the conditions for cooperation
+
+LCSP should investigate how human behaviour is shaped by material security and insecurity, institutions, economic incentives, culture, education, relationships, community life, and people's connection with the living world. A central open question is how much behaviour commonly described as competitive or self-interested reflects enduring human tendencies, and how much is encouraged, constrained, or amplified by the conditions people live under. Research should examine evidence across history, anthropology, psychology, sociology, economics, biology, and contemporary community experience, including counterexamples and alternative explanations. Do not assume humans are naturally cooperative in every circumstance, or that current competitive behaviour is inevitable. Investigate what conditions enable cooperation, autonomy, care, creativity, and meaningful contribution, and what trade-offs or risks remain.
+
 ## 3. A key commitment about intelligence and AI
 
 > **We aren't researching how to make AI serve the interests of the most powerful humans. We're researching how intelligence, human and artificial, might serve the flourishing of life more broadly.**
