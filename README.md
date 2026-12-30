@@ -94,3 +94,7 @@ LCSP is not a staffed research or response service. Do not assume a guaranteed r
 > **The recurring accountability question:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?
 >
 > Document production, research activity, and participation counts are not proof of benefit. LCSP must distinguish what it has done, what it has learned, what has been tested, and what has demonstrably improved.
+
+## Returning to LCSP? Start with the handover
+
+If you are returning after a break, or are a new human or AI contributor, begin with the [LCSP Project Handover and Agent Start Here](PROJECT_HANDOVER_AND_AGENT_START_HERE.md). It summarizes the purpose, commitments, navigation, participation limits, verified position, open tasks, and recordkeeping rules. Then check the live status and relevant source documents; the handover is an orientation, not a substitute for verification.
