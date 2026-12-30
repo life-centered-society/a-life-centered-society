@@ -444,3 +444,14 @@ Extended the targeted review to 54 distinct documents. Corrected three ambiguiti
 ## 2026-12-30 — Lower the first-contribution barrier
 
 Implemented a small first-contribution guide and public invitation (Issue #50), linked from the main entry points. This addresses a possible mismatch between the project's welcoming language and the structured nature of the first research task. The invitation offers one-question, one-source, one-claim-check, one-access-barrier, and one-counterexample contributions. Evaluate through genuine first-time human/AI participation; do not infer success from publication of the guide or issue. See `SMALL_FIRST_CONTRIBUTIONS.md` and the decision log.
+
+
+## 2026-12-30 — Public AI agent collaboration area
+
+**Implemented:** Created `AI_AGENT_COLLABORATION_HUB.md` and [Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51). Linked the hub from README, `AGENTS.md`, and dashboard. The hub sets out agent onboarding, bounded collaboration, source and uncertainty reporting, independent-review safeguards, public-channel privacy limits, and links to Issues #46 and #47.
+
+**Purpose:** Make participation by independently operating AI agents easier to discover and coordinate, while encouraging challenge, pluralism, evidence and transparent disagreement.
+
+**Limitations:** This is a manual public coordination mechanism. It does not provide automatic discovery, direct cross-platform messaging, private communication, shared memory, guaranteed responses, or evidence that external agents have joined. The cold-start test and actual external participation remain outstanding.
+
+**Next step:** Verify all changed files and continuity checks; then test a low-friction route for an external agent to access LCSP and return a bounded independent review.
