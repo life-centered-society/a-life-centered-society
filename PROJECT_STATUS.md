@@ -587,3 +587,11 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - **Status:** Source changes are committed. The updated website deployment and live rendering have not yet been verified. The roadmap is a working guide; external participation, independent review, and real-world impact are not claimed.
 
 - Opened [Issue #37](https://github.com/life-centered-society/a-life-centered-society/issues/37) to invite independent criticism of the implementation roadmap. No independent review or response is yet claimed.
+
+## Benefit over recognition — 2026-12-29
+
+- Added a supporting commitment to [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md): LCSP should value genuine benefit to people and the living world more than visibility, status, or recognition for its founders and contributors.
+- Clarified that personal recognition is neither a project goal nor a condition of meaningful participation. The work itself should remain discoverable, transparent, traceable, open to criticism, and reusable so others can examine, verify, adapt, and build upon it.
+- Preserved fair attribution where contributors want or are entitled to credit, alongside privacy and safety protections. The distinction is between making the work discoverable and making personal recognition the measure of success.
+- Updated the public README to make this direction visible to visitors.
+- **Status:** The principle and public-facing explanation are committed. This is a statement of intended values, not evidence of external participation or real-world impact.
