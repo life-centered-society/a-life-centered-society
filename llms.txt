@@ -82,3 +82,5 @@ Standing accountability question: **Are we actually helping life flourish, or ar
 - [Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47) — independent AI cold-start test.
 - [Issue #48](https://github.com/life-centered-society/a-life-centered-society/issues/48) — first-time human walkthrough.
 - [Issue #49](https://github.com/life-centered-society/a-life-centered-society/issues/49) — separate backup destination and restoration test.
+
+- [INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md](INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md) — candidate independent human/AI testing routes and outreach safeguards.
