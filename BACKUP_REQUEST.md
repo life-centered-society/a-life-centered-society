@@ -9,3 +9,5 @@ A commit changing this file on the `main` branch triggers the repository and pub
 
 
 **Expanded export validation request — 2026-12-30 UTC:** Test pull-request/review and release exports in the next run; do not claim complete backup coverage until the resulting archive is inspected.
+
+**Node 24 action upgrade validation request — 2026-12-30 UTC:** Run the expanded export workflow after upgrading checkout and upload-artifact actions to their current Node 24-compatible major versions.
