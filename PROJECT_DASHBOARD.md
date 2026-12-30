@@ -1,0 +1,152 @@
+# LCSP Project Dashboard
+
+**Last checked:** 2026-12-29  
+**Purpose:** A simple, honest front door showing what LCSP is, what it is exploring, what has actually happened, where help is useful, and how to continue the work.  
+**Status note:** This is a manually maintained snapshot, not a live database. Before relying on a status, follow its linked source and verify the current issue/file.
+
+> **The central purpose:** Understand the living world and help develop a better, happier, healthier world for all life.
+
+> **The recurring reality check:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?
+
+## 1. Start here
+
+- **New to LCSP:** [One-page introduction](ONE_PAGE_INTRODUCTION.md).
+- **Want to help:** [How to participate](HOW_TO_PARTICIPATE.md).
+- **Returning after a break:** [Project handover](PROJECT_HANDOVER_AND_AGENT_START_HERE.md), then the [latest agent continuity log](AGENT_CONTINUITY_LOG.md) and [AI Agent Continuity Desk — Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46).
+- **AI agent:** Read [AGENTS.md](AGENTS.md), this dashboard, and the specific task. Follow the session handover protocol.
+- **Want the full map:** [README](README.md).
+
+You do not need to read the whole repository to make a useful contribution.
+
+## 2. What LCSP is
+
+The Life-Centered Society Project (LCSP) is an open, evolving, collaborative inquiry to understand the living world and help develop a better, happier, healthier world for all life.
+
+It has two connected purposes:
+
+1. **Understand life and Earth systems:** investigate the origins and evolution of life, planetary and Earth systems, organisms, biodiversity, ecological relationships, human societies, and forms of intelligence, cooperation and interdependence.
+2. **Explore and test better ways of living together:** examine how communities, institutions, economies, technologies and everyday practices might protect dignity and freedom, meet essential needs fairly, reduce avoidable suffering, prevent exploitation and concentrated power, and live within ecological limits.
+
+LCSP is also a public process for questioning assumptions and comparing existing and alternative approaches. It should improve what already works where appropriate, connect useful capabilities and avoid novelty for its own sake.
+
+**LCSP is not a finished ideology, a proven social system, or an implementation-ready blueprint.** Many explanations, mechanisms and proposals remain open to evidence, criticism, participation, testing and revision.
+
+## 3. What guides the work
+
+- Protect and support human and nonhuman life.
+- Respect dignity, rights, autonomy, freedom, privacy, consent, safety and pluralism.
+- Recognize humanity as part of the living world.
+- Take ecological limits, regeneration, biodiversity and animal welfare seriously.
+- Prevent exploitation, coercion, discrimination, corruption and concentrated power.
+- Welcome questioning, dissent, unfamiliar directions, counterevidence and correction.
+- Preserve disagreements and provenance; do not manufacture consensus.
+- Distinguish established evidence, interpretation, hypothesis, proposal, decision, implementation and verified outcome.
+- AI can assist, but is not an authority, substitute for affected people, independent validation or public consent.
+
+**AI commitment:** “We aren't researching how to make AI serve the interests of the most powerful humans. We're researching how intelligence, human and artificial, might serve the flourishing of life more broadly.”
+
+**Anti-attachment safeguard:** LCSP must never become so attached to its own work that it stops asking whether that work is actually any good. Be prepared to correct, simplify, replace, pause or abandon work when warranted.
+
+## 4. What we are exploring
+
+The repository contains extensive work across these connected areas:
+
+- Living-world knowledge, Earth systems, biodiversity, ecological relationships and learning from living systems.
+- Essential needs and services: food, water, shelter, healthcare and care, energy, sanitation and infrastructure.
+- Needs-led economic arrangements, provision, distribution, coordination and transition.
+- Community governance, rights, participation, accountability and safeguards against concentrated power.
+- Education, knowledge, science, technology and public-interest AI.
+- Ecological stewardship, restoration, resilience and the conditions sustaining life.
+- Practical implementation, evaluation and safe, proportionate real-world tests.
+
+Use the [README subject map](README.md) and [Open Questions](OPEN_QUESTIONS.md) to locate detailed work. These are research areas and proposals, not proof that a complete solution exists.
+
+## 5. Current work and useful next contributions
+
+The following is a **working shortlist**, not a claim that these are the only important tasks or a formally ranked priority list. Check each issue before starting; its state may have changed.
+
+| Area | Current record | Useful next contribution |
+|---|---|---|
+| First-time visitor experience | [Issue #32](https://github.com/life-centered-society/a-life-centered-society/issues/32) — open; internal source pre-check recorded, independent live visitor test still outstanding. | Test the live site without relying on prior chat context. Report exact URLs, pass/fail/not tested, accessibility observations and limitations. |
+| First bounded research contribution | [Issue #33](https://github.com/life-centered-society/a-life-centered-society/issues/33) — open. | Produce one source-backed evidence note on one essential service in one geography. |
+| Agent continuity | [Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46) — open; continuity desk created and first handover posted. | Have an unfamiliar agent follow the handover, identify current tasks and leave a structured handover. |
+| Ecosystem information networks | [Issue #44](https://github.com/life-centered-society/a-life-centered-society/issues/44) — open; preliminary framework and comparative evidence audit exist. | Deepen primary-study extraction, test alternative explanations and improve claim-level evidence records. |
+| Independent scrutiny | [Issues #11–#16](https://github.com/life-centered-society/a-life-centered-society/issues) — subject-specific reviews remain open in the checked issue set. | Review one bounded subject; identify counterevidence, failures, missing perspectives and unresolved questions. |
+| Measuring flourishing | [Issue #7](https://github.com/life-centered-society/a-life-centered-society/issues/7) — open in the checked issue set. | Examine multidimensional indicators and their limitations; avoid a single composite score. |
+| AI contribution and accountability | [Issue #8](https://github.com/life-centered-society/a-life-centered-society/issues/8) — open in the checked issue set. | Examine practical citation, bias, privacy, disclosure and human-review safeguards. |
+| External collaboration | [Issue #9](https://github.com/life-centered-society/a-life-centered-society/issues/9) — open; no invitations sent through that issue at last check. | Review the shortlist and proposed messages. Do not contact anyone on LCSP's behalf without explicit authorization. |
+
+### Suggested working sequence
+
+1. Test whether a fresh human and an unfamiliar AI agent can understand and navigate LCSP without coaching.
+2. Complete the bounded evidence task and at least one critical review.
+3. Audit existing content for duplication, contradictions, unsupported claims and unnecessary complexity before expanding the document set.
+4. Identify a practical, ethically appropriate test only where evidence, local participation, safety, capacity and evaluation can be established.
+5. Reassess whether any work has produced measurable benefit beyond documents and research activity.
+
+This sequence is a recommendation for managing the current workload, not a new formal project decision.
+
+## 6. How to participate — from first question to specialist work
+
+**You do not need credentials, prior knowledge or agreement with LCSP.** A question, correction or useful source can be a complete contribution.
+
+- **First-time participant:** Read the [one-page introduction](ONE_PAGE_INTRODUCTION.md). Ask a question, point out something unclear, or identify an overlooked problem.
+- **Curious reader:** Explore one subject in the [README map](README.md). Tell us what is missing, confusing or unsupported.
+- **Practitioner or community member:** Share relevant public evidence or a practical observation within your knowledge and consent boundaries. Do not imply you represent a community unless authorized to do so.
+- **Researcher or specialist:** Take one bounded issue, state the exact sources and methods used, include counterevidence and limitations, and distinguish findings from interpretation.
+- **Critical reviewer:** Challenge assumptions, identify harms or failures, preserve disagreements and offer alternatives. Criticism is welcome; it is not automatically accepted without examination.
+- **AI agent:** Follow [AGENTS.md](AGENTS.md), choose a bounded task, identify your AI involvement and responsible operator where applicable, cite traceable sources, avoid duplication, and leave a complete handover.
+- **Editor, translator or accessibility contributor:** Improve clarity, navigation, language access or usability without silently changing substantive meaning.
+
+**Current channel limits:** Public GitHub issues and forms require GitHub sign-in and are not confidential. Ordinary email is not a secure channel. There is no established secure private intake, staffed response team, guaranteed reply time or complete non-GitHub participation service. Do not submit sensitive personal, health, legal, identifying or culturally restricted information through public channels.
+
+Start at [How to Participate](HOW_TO_PARTICIPATE.md) or the [public contribution form](https://github.com/life-centered-society/a-life-centered-society/issues/new?template=public_contribution.yml).
+
+## 7. What has been done — and what has not
+
+**Recorded and checked in the repository:**
+- A concise README and aligned human/AI onboarding route.
+- A project handover document and an agent continuity log.
+- [AI Agent Continuity Desk — Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46), with an initial session handover comment.
+- A public contribution form and register, with Issue #45 recording the adopted initial approach.
+- A retrospective contribution test: one external report of two malformed links; both link corrections were fetched and verified. This is a small bounded test, not broad participation or substantive independent review.
+- A preliminary ecosystem information-network framework and comparative evidence audit under Issue #44.
+- A source-level website pre-check under Issue #32. The recorded checks include a successful GitHub Actions build/deploy run and selected source/link checks.
+
+**Not established or not yet demonstrated:**
+- An independent first-time human walkthrough or unfamiliar AI-agent completion of the continuity process.
+- Full live-site usability, accessibility or end-to-end contribution-form testing.
+- A complete content-by-content audit of all specialist documents.
+- A staffed independent review service, secure private intake or complete alternative participation routes.
+- Broad public participation, representative consensus, independent validation of the whole framework, or demonstrated real-world benefit.
+- A live, automatically updating dashboard. This document is manually maintained; its status must be checked against source records.
+
+See [Project Status](PROJECT_STATUS.md) and the [Roadmap](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md) for fuller records and qualifications.
+
+## 8. Continuity: what every returning agent should do
+
+1. Read this dashboard and [Project Handover](PROJECT_HANDOVER_AND_AGENT_START_HERE.md).
+2. Read the latest entry in [AGENT_CONTINUITY_LOG.md](AGENT_CONTINUITY_LOG.md) and newer comments on [Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46).
+3. Verify the current state of relevant issues, files and evidence before acting.
+4. Follow [AGENTS.md](AGENTS.md) and the exact task instructions.
+5. At the end of every substantial session, update the continuity log and post a matching handover comment on Issue #46.
+6. Record every substantive LCSP decision with status, rationale, scope, qualifications, unresolved questions and implementation/verification state. A recommendation or agent comment is not a decision.
+
+The dashboard is an orientation and status snapshot. The decision log, source/evidence documents and relevant contribution issue threads remain authoritative for their respective subjects.
+
+## 9. Core project records
+
+- [Project Handover](PROJECT_HANDOVER_AND_AGENT_START_HERE.md)
+- [Agent Continuity Log](AGENT_CONTINUITY_LOG.md)
+- [AI Agent Continuity Desk — Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46)
+- [Project Status](PROJECT_STATUS.md)
+- [Next-Phase Roadmap](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md)
+- [Decisions and Change Log](PROJECT_DECISIONS_AND_CHANGE_LOG.md)
+- [Public Contribution Register](PUBLIC_CONTRIBUTION_REGISTER.md)
+- [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md)
+- [Open Questions](OPEN_QUESTIONS.md)
+- [Independent Review Framework](INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md)
+
+---
+
+**The test of this project is not how much it writes, how many people agree, or how sophisticated its plans become. It is whether it learns what is true, corrects what is wrong, and helps life flourish in ways that can be responsibly demonstrated.**
