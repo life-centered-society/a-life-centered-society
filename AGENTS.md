@@ -71,3 +71,13 @@ Apply the same standard to your own work and to LCSP's work. Evaluate contributi
 
 ## Guiding principle
 **In all aspects of life, from macro to micro, leave it better than you found it.** Do so responsibly, with evidence and safeguards, and without creating greater harm.
+
+
+## Record every substantive project decision
+
+- Record every substantive LCSP decision from the date of this instruction onward in the public repository. Do not limit decision records to major milestones.
+- Each entry must identify the date, decision status (for example, discussion agreement, proposal, formal adoption, or implementation), rationale, scope, qualifications, unresolved questions, and implementation/verification status.
+- Update relevant roadmap and project-status documents when appropriate; preserve the chronological decision/change log as the durable history.
+- Fetch the current version before editing and fetch again after editing to verify the exact change. Report completion only after verification.
+- Never silently convert a discussion agreement into a formal project-wide commitment, and never claim an action, review, outcome, or external participation that has not occurred.
+- If a decision is informal, ambiguous, or not yet settled, record it as a discussion point or proposal rather than inventing consensus.
