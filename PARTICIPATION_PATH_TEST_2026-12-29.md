@@ -101,3 +101,16 @@ A source-level pre-check was performed against the current site files and public
 **Correction made and verified:** Issue #33 now has a quick-start route separating the human and AI-agent paths. It states that the task's five deliverable items are complete; the long template is optional; task-specific scope controls; contributors should inspect only directly relevant plans and notes; and they should report missing material rather than search indefinitely. AI agents are still directed to follow common safety and continuity requirements in `AGENTS.md`.
 
 **Interpretation:** This removes one avoidable ambiguity in the task instructions. It does not prove that a new contributor can complete the task, that the sources or service plans are easy to locate, or that the contribution channel works end-to-end. No research contribution was submitted as part of this test.
+
+
+## Addendum — direct starting links and missing shelter-plan discovery (2026-12-29)
+
+**Test performed:** Inspected the complete recursive repository file tree and fetched the service-specific continuity plans, relevant existing case/evidence notes, the housing chapter, and the bounded task issue.
+
+**Friction found:** Issue #33 asked contributors to find the relevant continuity plan and existing notes but did not link them directly. This required newcomers to navigate the repository before beginning the research task.
+
+**Correction made and verified:** Issue #33 now includes a short service-to-document table for water, food, healthcare, energy, and shelter, with direct links to relevant LCSP starting material and existing notes. The task says these are orientation links, not mandatory reading lists.
+
+**Important discovery:** The repository contains dedicated continuity plans for water, food, healthcare, and energy. The complete current repository tree contains no dedicated shelter/housing continuity plan. Issue #33 now states this plainly and treats it as a legitimate research gap, not a contributor failure. The housing chapter is linked only as a description of LCSP's current framing, not evidence of real-world shelter conditions.
+
+**Interpretation:** This reduces avoidable navigation and exposes a genuine documentation asymmetry. It does not establish that the selected external sources are easy to find, that a new contributor can complete the task, or that any service plan is validated. No research contribution was submitted.
