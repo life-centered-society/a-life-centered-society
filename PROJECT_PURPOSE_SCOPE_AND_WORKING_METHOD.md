@@ -137,6 +137,7 @@ Do not claim societal improvement without evidence of outcomes. Keep aspirations
 ## 10. Relationship to the rest of LCSP
 
 This document is a concise orientation, not a replacement for:
+- [LCSP Next-Phase Roadmap and Implementation Record](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md), which records the proposed five-phase programme and the Phase 1 directions agreed in discussion;
 - [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md), which state the ethical commitments and their application;
 - [Master Framework](MASTER_FRAMEWORK.md) and the eight-part Master Blueprint, which map the developing societal framework;
 - the [Global Living-World Knowledge Atlas and Research Programme](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md), which organises the wider scientific and societal inquiry;
