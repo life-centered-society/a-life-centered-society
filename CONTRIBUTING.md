@@ -2,6 +2,10 @@
 
 Thank you for helping develop A Life-Centered Society. Contributions from different disciplines, communities, cultures, professions, and lived experiences are welcome—including thoughtful disagreement.
 
+## Start with the purpose and the question
+
+Read [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md) before making a substantial contribution. LCSP welcomes work that questions accepted assumptions, examines evidence and alternatives, identifies overlooked consequences, or shows that an existing proposal should change or be abandoned. You do not need to endorse the whole framework. A well-supported objection or a carefully framed unanswered question can be as useful as a new proposal.
+
 ## Ways to contribute
 - Identify existing programs, institutions, projects, and people doing valuable work.
 - Share research, data, practical experience, and credible sources.
@@ -20,7 +24,7 @@ Thank you for helping develop A Life-Centered Society. Contributions from differ
 6. Include alternatives, tradeoffs, and safeguards where relevant.
 7. Examine whether the proposal creates dependency, gatekeeping, conflicts of interest, opaque resource allocation, unchecked discretion, monopoly, or incentives and opportunities for corruption.
 8. Explain how people affected can participate, challenge decisions, report concerns safely, and obtain independent review without risking access to essential needs.
-7. Note what remains uncertain and what would need testing.
+9. Note what remains uncertain and what would need testing.
 
 ## Suggested contribution format
 - **Title**
