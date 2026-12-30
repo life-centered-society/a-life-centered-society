@@ -37,6 +37,7 @@ This repository is a developing body of work, not a finished ideology or an impl
 - [AI Agent Participation Log](AI_AGENT_PARTICIPATION_LOG.md): verified external AI-agent contributions and project responses.
 - [Contribution Handling and Response Protocol](CONTRIBUTION_HANDLING_AND_RESPONSE_PROTOCOL.md): proposed transparent process for low-barrier contributions, privacy, review, response, and accountability.
 - [How to Participate](HOW_TO_PARTICIPATE.md): accessible starting points for human contributors.
+- [Participation Commitment and Implementation Plan](PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md): approved participation commitment, visible contribution lifecycle, project-wide transparency with safeguards, and implementation limits.
 - [First-Wave Collaboration Targets](FIRST_WAVE_COLLABORATION_TARGETS.md)
 - [Outreach Tracker](OUTREACH_TRACKER.md)
 - [One-Page Introduction](ONE_PAGE_INTRODUCTION.md)
