@@ -578,3 +578,10 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - Opened [public GitHub issue #36](https://github.com/life-centered-society/a-life-centered-society/issues/36) for discussion and contributions.
 - The pilot is a research and collaboration exercise, not an emergency service, engineering design, water-quality certification, or operational instruction.
 - **Status:** The invitation, pilot scope, and public discussion issue are published. No external participation, independent review, community consultation, or operational testing is claimed.
+
+
+## LCSP implementation roadmap and public entry points — 2026-12-29
+
+- Added [LCSP Implementation Roadmap](LCSP_IMPLEMENTATION_ROADMAP.md), translating the six agreed ambitions into workstreams, near-term actions, evidence of progress, risks, and a staged sequence.
+- Updated the website source to link to the What Are We Missing? invitation, the drinking-water pilot and discussion, and the implementation roadmap.
+- **Status:** Source changes are committed. The updated website deployment and live rendering have not yet been verified. The roadmap is a working guide; external participation, independent review, and real-world impact are not claimed.
