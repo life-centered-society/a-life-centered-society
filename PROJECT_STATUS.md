@@ -781,3 +781,12 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - The user agreed that no individual, committee, institution, contributor group or AI system should have exclusive authority over what LCSP investigates, which criticisms may be considered, or which conclusions must be accepted. Reviewer authority is limited to the task and informs rather than owns project decisions.
 - The user also agreed to a proportionate process: use the lightest safeguards reasonably sufficient for the stakes; do not impose formal review, multiple reviewers, recusal or appeal on every interaction; simplify or remove requirements whose burdens exceed their value.
 - **Status and limits:** This is a consolidated discussion framework, not a fully operational review process. Reviewer-pool procedures, selection criteria, detailed conflict thresholds, review methods, triage, response and reconsideration procedures, and implementation remain to be designed. No independent reviewer participation or resulting real-world benefit is claimed.
+
+
+## Three-level scrutiny and meaningful participation — 2026-12-29
+
+- The user agreed to a three-level working approach: open contribution; focused review; and formal independent review for consequential, disputed, high-risk, or especially uncertain matters.
+- **Escalation safeguard:** any contribution at any level can raise an issue serious enough to trigger more scrutiny. Contributor status, credentials, length, popularity, or technical polish must not determine whether a concern is examined. Disagreement alone does not automatically require formal review.
+- The user explicitly wants LCSP to be inviting to people and AI agents—to be something they choose to participate in. Participation should be understandable, worthwhile, welcoming, accessible, and meaningful, not merely permitted.
+- The framework and participation guidance now emphasize plain-language orientation, bounded entry tasks, clear expectations, transparent handling, realistic capacity statements, reasoned responses where practicable, visible corrections, accessible routes, honest AI disclosure and verification, and attention to barriers and contributor experience.
+- **Limits:** These are discussion agreements and design objectives, not a fully operational intake or review service. Thresholds, triage roles, response expectations, alternative channels, moderation, and evaluation remain to be designed. Do not imply every contribution can receive an immediate individual response.
