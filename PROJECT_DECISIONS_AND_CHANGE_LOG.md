@@ -336,3 +336,15 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Scope and safeguards:** This is editorial and navigational, not a change to LCSP's central purpose, guiding commitments, research programme, substantive proposals, or evidence status. Detailed chapters, research notes, historical records, and specialist indexes are retained. Do not describe the framework as finished, validated, or more widely participated in because navigation has improved.
 
 **Unresolved:** Whether the new structure works for first-time visitors in practice; whether all links work in the rendered website and GitHub interface; accessibility across devices and assistive technologies; and whether a genuinely independent AI agent can follow the simplified task path. These require further testing.
+
+## 2026-12-29 — Create a durable LCSP project handover and agent starting point
+
+**Status:** Adopted and implemented in repository; verify each related entry-point edit before reporting full completion.
+
+**Decision:** Create one concise, dated handover document that makes LCSP understandable and actionable for a novice human, experienced contributor, or AI agent returning without the original conversation. Link it prominently from README and make it a required starting point in AGENTS.md.
+
+**Rationale:** Project continuity should not depend on reconstructing long chat histories or navigating a large repository without guidance. A single entry point should explain the purpose, commitments, participation routes and limitations, verified status, unfinished work, and rules for responsible continuation.
+
+**Scope and qualifications:** The handover is a navigation and continuity synthesis, not a replacement for source documents, research evidence, decision history, or issue records. It cannot guarantee that a future ChatGPT session automatically retains conversation context or that an agent has read the repository. Returning agents must re-check current state and verify before acting. No claim is made that all historical conversation content has been captured or that outstanding tests are complete.
+
+**Implementation:** Created PROJECT_HANDOVER_AND_AGENT_START_HERE.md; add README and AGENTS entry-point instructions; record corresponding status and roadmap notes. Fetch each changed file after writing and verify the content.
