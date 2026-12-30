@@ -96,3 +96,12 @@ A completed task or published document is not proof of benefit. State what the w
 ## Mandatory continuity starting point
 
 Before substantive work, a new or returning agent must read [PROJECT_HANDOVER_AND_AGENT_START_HERE.md](PROJECT_HANDOVER_AND_AGENT_START_HERE.md), then this file, the current [PROJECT_STATUS.md](PROJECT_STATUS.md), and the relevant task/source documents. Re-check the current repository state; the handover is a dated orientation, not proof that old statuses remain current. Preserve the project purpose, safeguards, evidence discipline, privacy, authorization limits, and decision-recording requirements described there.
+
+
+## Session continuity and handover (required)
+
+Before substantive work, read the latest [Agent Continuity Log](AGENT_CONTINUITY_LOG.md) entry and review the [AI Agent Continuity Desk](https://github.com/life-centered-society/a-life-centered-society/issues/46) for newer comments, questions, blockers, or handovers. Then verify the relevant live files/issues; never assume the log is current without checking timestamps and source state.
+
+At the end of every substantial work session, leave a concise dated handover in BOTH places: (1) append a session entry to `AGENT_CONTINUITY_LOG.md`, and (2) comment on the Continuity Desk issue. If repository edits are not authorized or cannot be made, leave the handover comment where permitted and clearly state the missing file update. Include: session purpose; tasks attempted; exact sources/files/issues inspected; changes made and verification performed; outcomes and limitations; decisions (with status); unresolved questions/blockers; next recommended action; and anything the next agent must not assume. Link to exact artifacts. Do not duplicate private conversation content.
+
+At session start, identify the latest handover and explicitly reconcile it with current repository state. At session end, do not claim that another agent has been notified or will act; the durable records are available for the next agent to read.
