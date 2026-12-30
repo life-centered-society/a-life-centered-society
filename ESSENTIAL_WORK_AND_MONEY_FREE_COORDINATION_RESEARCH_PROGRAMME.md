@@ -1,0 +1,159 @@
+# Essential Work and Money-Free Coordination: Research Programme
+
+**Started:** 2026-12-30  
+**Status:** Active research programme; questions and methods are open to scrutiny. This document does not claim that the proposed economic arrangement has been demonstrated to work.
+
+## Purpose
+
+Investigate whether, under what conditions, and by what arrangements a society organised around universal provision of necessities, cooperation, free contribution and free receipt, and a money-free, non-profit-driven economy could reliably meet human needs while protecting other life and ecological systems.
+
+The foundational direction is recorded as an LCSP commitment. This programme does not quietly replace it with a mixed or market economy. It does, however, examine market-based, mixed, public-service, commons, mutual-aid, participatory and other arrangements as comparators, sources of evidence, transition mechanisms, or counterarguments. Comparing an alternative is not adopting it.
+
+The central research test is not whether a mechanism sounds appealing. It is whether it can be specified, compared, tested safely, shown to work under stated conditions, and corrected or stopped when it fails.
+
+## The first two priorities
+
+### Priority 1 — Reliable essential work without compulsion
+
+**Core question:** How can essential services be staffed, maintained and improved reliably while preserving everyone's freedom not to work and keeping access to necessities independent of contribution?
+
+Investigate:
+- the full range of essential work: routine, unpleasant, dangerous, night, emergency, seasonal, emotionally demanding, care, maintenance, cleaning, logistics and highly specialised work;
+- whether work can be prevented, reduced, redesigned, shared, rotated, made safer, automated appropriately or supported by better tools before asking people to undertake it;
+- voluntary motivation, recruitment, retention, training, skill development, continuity, burnout and withdrawal;
+- how to avoid concentrating work in a small core or shifting invisible unpaid work onto women, families, marginalised groups or people with less power;
+- how to respond when voluntary capacity and safe automation remain insufficient, without compulsory labour, threats, or conditional access to necessities;
+- how to protect worker autonomy, safety, voice, rest, accommodation, disability access and the right to refuse or leave.
+
+**Evidence required:** Longitudinal and comparative evidence from relevant services and volunteer organisations; workforce and shift coverage data; retention and burnout; training pipelines; distribution of hours and burdens; service quality and safety; interviews with workers, recipients and people who decline or leave. Distinguish occasional volunteering from continuous, skilled, life-critical service delivery.
+
+**Do not infer:** Evidence that people volunteer for some activities does not prove that all essential work can be staffed voluntarily. Evidence of volunteer shortages does not prove that coercion or wage dependence is necessary; examine working conditions, time pressure, design, support, safety, recognition and social context.
+
+### Priority 2 — Coordination without money, prices or profit as organising purposes
+
+**Core question:** How can dispersed needs, local knowledge, capacities, ecological constraints, competing uses of labour and materials, and changing conditions be coordinated without relying on purchasing power, money prices, profit or a central command authority?
+
+Investigate:
+- how needs are identified, expressed, prioritised and revised without surveillance or gatekeeping;
+- how to compare competing uses of labour, land, energy, materials, time and infrastructure when money prices are not the allocation rule;
+- how local and tacit knowledge is retained while regional and global interdependencies are coordinated;
+- physical accounting, input-output analysis, inventories, capacity mapping, participatory planning, negotiated coordination, federated/polycentric governance, commons institutions and computer-assisted decision support;
+- how quality, durability, repair, innovation, reserves, redundancy, maintenance and emergency response are planned;
+- how to detect shortages, waste, hoarding, informal exchange, black markets, favouritism and hidden rationing without intrusive surveillance;
+- how systems remain understandable, contestable, interoperable and resilient when data are incomplete, delayed, manipulated or unavailable.
+
+**Evidence required:** Explicitly specified mechanisms; transparent assumptions; realistic data and capacity requirements; simulations where appropriate; historical and contemporary case studies; comparisons with actual market, public-service and mixed arrangements; and bounded real-world tests where safe. A simulation is not a real-world validation.
+
+**Do not infer:** More computing power or more data automatically solves coordination. Nor does the existence of knowledge and calculation problems establish that market prices are the only possible solution. Treat both as claims to examine.
+
+## Additional research gaps to add and resolve
+
+### A. Defining necessity and entitlement
+
+- What counts as a necessity, including changing needs across age, disability, health, climate, culture and circumstance?
+- How are contested boundaries decided, reviewed and appealed?
+- How can a definition avoid both arbitrary exclusion and an unbounded promise that ignores finite ecological and material capacity?
+- Who participates in defining the floor, and how are people who are affected but less able to participate represented?
+
+### B. Scarcity, allocation and remedies
+
+- What distinguishes physical/ecological scarcity from scarcity created by monopoly, poor coordination, unequal access, avoidable waste or institutional rules?
+- What allocation rules fit different cases: urgency/need, fair shares, queues, lotteries, rotation, local stewardship or other methods?
+- How are repeated hoarding, deliberate damage, free-riding that causes material harm, and conflicts addressed with due process and proportionate remedies?
+- How can remedies address conduct without withdrawing necessities, creating collective punishment, or establishing unreviewable enforcement power?
+
+### C. External economic relationships and transition
+
+- How would a money-free system obtain imports, specialist goods, technologies and materials from money-based economies?
+- What transitional arrangements would avoid permanent dependency, two-tier access, exploitation, or the reintroduction of money as the internal organising principle?
+- How would foreign exchange, trade agreements, supply disruptions, debt, intellectual property, and cross-border labour be handled during transition and in any enduring external relationship?
+- Which existing public services, cooperatives, commons, mutual-aid networks and infrastructures can be improved or connected without pretending they already demonstrate the whole model?
+
+### D. Provision for all life
+
+- What does a commitment to the flourishing of all life require in practical decisions about habitats, ecological processes, animals, plants, fungi and microbial life?
+- How can human necessities be met while respecting ecological thresholds, other species' needs, animal welfare, habitat continuity and future generations?
+- How should conflicts between human needs and other life be identified, represented, resolved and reviewed?
+- Avoid treating “provision for all life” as a claim that every organism can or should receive identical forms of provision.
+
+### E. Revisability and evidence thresholds
+
+- What observations would count against a proposed mechanism?
+- What results require modification, pause, reversal or abandonment?
+- Which commitments are ethical directions, which are institutional/economic design choices, and what explicit process could reconsider either?
+- How can the project remain genuinely open to scrutiny without disguising an established commitment as an undecided question?
+
+## Comparative design
+
+Do not compare idealised versions of one model with poor versions of another. For each mechanism, specify the actual institutional design and assess:
+
+1. **Reliability:** continuity, coverage, quality, resilience and failure recovery.
+2. **Equity:** distribution of benefits, burdens, waiting times and access across groups and locations.
+3. **Autonomy and rights:** ability to refuse work, exit arrangements, appeal decisions and retain privacy.
+4. **Power:** discretion, capture, dependency, accountability, transparency and independent challenge.
+5. **Information and coordination:** data needs, local knowledge, feedback speed, error correction and complexity.
+6. **Ecology:** material/energy throughput, waste, regeneration, cumulative effects and impacts displaced elsewhere.
+7. **Work:** safety, training, workload, retention, hidden labour and who performs undesirable tasks.
+8. **Resilience and transition:** supply-chain dependencies, external money/labour, adaptability and risks of changing existing services.
+
+Comparators should include, where relevant, universal public services and social guarantees; cooperative and commons arrangements; mutual aid and gift networks; participatory/negotiated planning; computer-assisted physical accounting; market and mixed systems; and actual historical or contemporary cases. Comparators are evidence sources, not automatic endorsements.
+
+## Research method and evidence discipline
+
+For each claim or proposed mechanism:
+- state the question, scope, population/place, time horizon and unit of analysis;
+- distinguish normative commitments from empirical predictions and technical feasibility claims;
+- search for primary studies, systematic reviews, official datasets, historical records and affected-community knowledge;
+- record sources, methods, sample, context, limitations, conflicts of interest and uncertainty;
+- seek counterevidence and alternative explanations, not only supportive examples;
+- distinguish correlation, causal evidence, simulation, case study, expert judgement and proposal;
+- compare like with like and identify where comparisons are not valid;
+- invite independent human and AI critique, but do not treat model agreement as independent confirmation or AI output as lived experience, public consent or peer review;
+- preserve minority findings and unresolved disagreement.
+
+A research register should record claim, evidence, confidence/limitations, counterevidence, affected parties, next test and revision history. Do not assign a single confidence score to an entire complex model.
+
+## Practical tests and safeguards
+
+No pilot should jeopardise access to necessities, rights, livelihoods, safety or ecological stability. Start with observational research, existing-service comparisons and small reversible improvements. Any intervention requires affected people's meaningful participation, consent where applicable, independent oversight, privacy protection, a baseline, comparison strategy, public protocol, and a credible exit/reversal plan.
+
+Before a pilot begins, define context-specific thresholds with affected people and relevant specialists. Do not adopt Claude's illustrative numerical thresholds as universal standards. At minimum measure:
+- unmet need, refusal and exclusion (including whether access was ever conditioned on contribution);
+- service coverage, reliability, waiting time, quality and safety;
+- unfilled shifts, retention, training time, workload, burnout and distribution of hours;
+- who performs hidden, unpaid, dangerous and undesirable work;
+- allocation outcomes, appeals, remedies, error rates and disparities between groups;
+- resource use, material and energy costs, waste, ecological effects and external dependencies;
+- administrative burden, concentration of discretion, user experience and ability to challenge decisions.
+
+Predetermine conditions for continuation, modification, pause, reversal and stopping. A critical denial of an essential service, coercion, serious rights violation, or unacceptable safety/ecological harm should trigger immediate review and protective action, not wait for an aggregate score. Thresholds must be context-specific and cannot override rights.
+
+## Initial research sequence
+
+1. Build an evidence map for voluntary essential work, starting with systematic reviews and sector-specific longitudinal evidence. Identify what is known and where the evidence does not generalise.
+2. Build a balanced map of the economic calculation/knowledge debate and contemporary planning proposals. Include strongest critiques and proponents' replies.
+3. Specify two or three concrete coordination mechanisms in enough detail to compare their information, governance and resource requirements.
+4. Map the necessity boundary, scarcity/remedy, external-economy and all-life questions into dedicated research tasks.
+5. Identify existing service settings where safe observational learning or a reversible improvement could answer a narrow question without pretending to test the whole economy.
+6. Publish findings, unresolved disagreements, and reasons for changing or stopping work.
+
+## Initial source map (starting points, not a completed literature review)
+
+- Forner et al. (2024), “Predictors of turnover amongst volunteers: A systematic review and meta-analysis,” *Journal of Organizational Behavior*, 45(3), 434–458. DOI: [10.1002/job.2729](https://doi.org/10.1002/job.2729). Synthesises 117 studies and 55,335 volunteers. Useful for retention correlates and organisational context; does not establish that volunteer labour can replace a whole essential-services workforce.
+- Sorg and Groos (2025), “Rethinking economic planning,” *Competition & Change*, 29(1). DOI: [10.1177/10245294241273954](https://doi.org/10.1177/10245294241273954). Reviews historical and contemporary planning debates and models. A literature map, not proof that any one planning model works.
+- Hayek (1945), “The Use of Knowledge in Society,” *American Economic Review*, 35(4), 519–530. A foundational statement of dispersed and local knowledge concerns; an argument to assess, not a settled proof that no non-market coordination is possible.
+- “Big Data, Quantum Computing, and the Economic Calculation Debate” (2023), *Journal of Economic Behavior & Organization*, 206, 172–181. DOI: [10.1016/j.jebo.2022.10.018](https://doi.org/10.1016/j.jebo.2022.10.018). Argues that greater information-processing capacity alone does not resolve all calculation problems; examine its argument and assumptions directly.
+- Hager et al. (2024), review of volunteer allocation in disaster management, ISCRAM 2024. Useful for operational issues in volunteer allocation during emergencies; narrow context, not a general economy model.
+
+This source map is deliberately small. It is not a systematic review, and inclusion does not mean endorsement. Each source must be checked in full before substantive conclusions are drawn.
+
+## What would count as progress
+
+Progress is not the number of documents, mechanisms or citations produced. It is:
+- a more accurate map of what is known and unknown;
+- mechanisms specified well enough to expose their assumptions and failure modes;
+- evidence that changes or narrows a claim;
+- safer, fairer and more useful practical learning;
+- transparent correction, including abandonment when warranted.
+
+**Standing accountability question:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?
