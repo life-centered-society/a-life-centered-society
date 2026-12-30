@@ -283,3 +283,20 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Implementation boundary:** The agreement does not establish a complete contribution-tracking system, secure intake service, staffed response team, guaranteed individual response times, or full accessible non-GitHub routes. Status ownership, update responsibilities, retention rules, privacy controls, consent procedures, backlog reporting, and evaluation measures remain to be designed and tested. Do not promise what is not available.
 
 **Repository implementation:** Updated the review framework, participation commitment plan, contribution-handling protocol, participation guide, roadmap, project status, and AI-agent instructions. The updates must be fetched and verified before being reported as complete.
+
+
+## 2026-12-29 — GitHub-first authoritative public contribution record
+
+**Status:** Formally adopted by the project owner. Initial repository implementation begun; operational completeness not yet verified.
+
+**Decision:** Begin with Option A: use the existing public GitHub contribution channel as the initial system. Design toward Option B: accessible non-GitHub routes and appropriately protected private/confidential channels when the project has actual capacity, responsible handling, safeguards, and infrastructure.
+
+**Authoritative record:** The relevant GitHub issue thread is the authoritative public record of what happened to each public contribution. The issue body holds the current status and outcome summary; dated comments preserve the handling history. Use direct comment links when an individual contribution appears within a larger thread. Link substantive outcomes to research, decisions, and changes, or explain deferral/non-adoption where practicable. The Public Contribution Register is an index only and does not replace the issue record.
+
+**Rationale:** A traceable, understandable public record supports accountability without requiring a separate administrative database at the outset. A manual process is more honest than implying automation or response capacity that does not exist.
+
+**Qualifications and safeguards:** Distinguish received, acknowledged, awaiting clarification, under review, incorporated, partly incorporated, deferred, referred, not adopted, and closed. Do not mark work as reviewed unless it was. Silence is not an outcome. Protect privacy, consent, safety, cultural authority and restricted knowledge. Public GitHub is not secure confidential intake. Do not promise response times or individual replies without capacity. Avoid duplicate issues, leaderboards, and treating counts as impact.
+
+**Unresolved:** Minimum issue fields and status vocabulary; responsibility for triage and updates; backlog visibility; how to request correction of a record; how to handle legacy issue threads; and when/how non-GitHub and protected routes can responsibly be established.
+
+**Implementation references:** [Issue #45](https://github.com/life-centered-society/a-life-centered-society/issues/45); [Public Contribution Register](PUBLIC_CONTRIBUTION_REGISTER.md).
