@@ -868,3 +868,12 @@ GitHub Actions deployment workflow run #9 completed successfully; both build and
 - Linked the continuity route from the README and Project Handover, and made the start/read/finish handover steps mandatory in `AGENTS.md` for substantial agent sessions.
 - This is a manual protocol, not an always-on agent or automatic synchronization service. It has not yet been tested by an unfamiliar independent agent. GitHub's sign-in requirement remains a participation barrier for posting comments.
 - Fetch-back verification completed: the new log and all six updated documents were fetched again and the continuity links/instructions were confirmed present. This verifies repository content only, not independent usability or automated behavior.
+
+
+## Project dashboard — 2026-12-29
+
+- Created [PROJECT_DASHBOARD.md](PROJECT_DASHBOARD.md) as a concise front door for newcomers, returning contributors, specialists and AI agents.
+- The dashboard links to the authoritative project, evidence, decision, contribution and continuity records; summarizes the two central purposes; and gives participation routes from novice contributions to specialist and AI-agent tasks.
+- It includes a bounded current-work shortlist with issue links, a distinction between completed/verified work and unfinished tests, channel/privacy limitations, and explicit continuity steps.
+- Linked the dashboard from README, the project handover, the machine-readable `llms.txt`, and the website source.
+- **Status qualification:** the dashboard is a manually maintained snapshot, not an automatically updating service. The website source edit is not evidence that the live website has deployed the change. Independent human/AI usability testing remains outstanding.
