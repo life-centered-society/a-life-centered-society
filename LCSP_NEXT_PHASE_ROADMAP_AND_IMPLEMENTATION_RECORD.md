@@ -176,3 +176,16 @@ Do not create documents or alter repository structures merely to create the appe
 ## 2026-12-29 — Standing decision-recording instruction
 
 The user has explicitly requested that **every LCSP decision from this point forward be documented and recorded**. For each substantive decision, maintain a dated record in the public repository, including the decision's status (discussion agreement, formal adoption, proposal, or implementation), rationale, scope, qualifications, unresolved questions, and implementation/verification status. Update relevant roadmap and status documents when appropriate. Fetch and verify repository changes before reporting them as completed. Do not silently promote a discussion agreement to a formal project-wide commitment, and do not claim a decision has been recorded until the repository update is verified. Preserve this instruction as an ongoing contributor and AI-agent working requirement.
+
+
+## 2026-12-29 — Reasonable-person test for potential conflicts
+
+**Status:** Agreed in discussion; detailed procedure not yet designed or operational.
+
+The user leaned toward requiring formal reviewers to disclose not only conflicts they personally recognise, but also relevant circumstances that a reasonable, independent person could consider a potential conflict. The purpose is to avoid relying solely on a reviewer's own assessment of their impartiality.
+
+**Proportionate application:** Disclosure should prompt consideration, not automatic exclusion. The response should reflect the nature, significance, and context of the circumstance. A minor or remote interest may simply be recorded; a material potential conflict may warrant an additional reviewer; a serious conflict may mean the person should not lead or decide that particular review. Reasons for safeguards should be recorded, while avoiding unnecessary disclosure of private information.
+
+**Boundary:** Do not demand disclosure of every personal connection or speculative possibility. The relevant question is whether a circumstance could reasonably affect, or appear to affect, the fairness, independence, or credibility of the review. This is a proportionate accountability safeguard, not a requirement for exhaustive personal disclosure or an elaborate approval system.
+
+**Still to design:** practical examples and thresholds for different reviewer types, how reasonable-person concerns can be raised and assessed, who determines appropriate safeguards, and how to record decisions while protecting privacy.
