@@ -66,3 +66,17 @@ On 2026-12-30 UTC, the workflow was extended to include repository metadata, pul
 - **New categories:** repository metadata file present and parsed. Pull-request export returned zero PRs; release export returned zero releases. Therefore the empty PR/release paths completed, but non-empty PR review/comment and release-asset export has not been exercised against actual records.
 - **Not present / not covered:** no PRs or releases existed in this snapshot; no PR review threads or release assets were available to test. Repository settings, secrets, uploaded issue/PR attachments and permission-restricted configuration remain excluded.
 - **Overall result:** **Partial pass — expanded archive and Git/issue restore verified on the same GitHub platform; independent storage and off-platform restore remain untested.**
+
+
+## Test 3 — backup workflow after Node 24 action upgrade (2026-12-30 UTC)
+
+- **Workflow:** [Backup run 52691833679](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691833679) — completed successfully after upgrading checkout and upload-artifact actions to Node 24-compatible releases.
+- **Source commit:** `3714cfb05db67071d90522c07ce6cab9d517a098`.
+- **Artifact:** `lcsp-backup-52691833679`, artifact ID `18216621684`, 1,426,161 bytes, expires 2027-03-30.
+- **Downloaded ZIP:** `lcsp-backup-52691833679.zip`; SHA-256 `7a6c872d61566585c14ee0973b4ea2f637060412a9ffd17aa04c2d7626e531b4`.
+- **Inner archive:** `lcsp-backup-20261230T060559Z.tar.gz`; all 56 SHA-256 manifest entries passed.
+- **Git bundle:** verified in a clean bare repository; clean clone restored 903 commits; `git fsck --full` passed; restored HEAD matched source commit above.
+- **Issue export:** 49 unique issues; 49 per-issue comment files; 33 comments total. Every issue's exported comment count matched its issue metadata.
+- **Repository metadata:** included and parsed. Pull-request export returned zero PRs; release export returned zero releases. No non-empty PR/review or release-asset case existed to validate.
+- **Independent destination:** skipped because separate destination secrets are not configured. Artifact remains on GitHub Actions storage.
+- **Overall result:** **Partial pass — backup workflow works after Node 24 action upgrade and same-platform restore verified; independent backup and off-platform recovery remain untested.**
