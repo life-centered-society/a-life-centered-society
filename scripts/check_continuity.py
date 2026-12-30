@@ -15,6 +15,7 @@ REQUIRED = [
     "PROJECT_DECISIONS_AND_CHANGE_LOG.md", "PROJECT_STATUS.md", "RECOVERY_REGISTER.md",
     "PROJECT_DASHBOARD.md", "BACKUP_AND_RESTORATION_RUNBOOK.md",
     "BACKUP_RESTORATION_TEST_LOG.md", "INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md",
+    "PUBLIC_CONTRIBUTION_REGISTER.md", "scripts/check_contribution_records.py",
     ".github/workflows/continuity-checks.yml", ".github/workflows/repository-backup.yml",
 ]
 LINK_RE = re.compile(r"!?\[[^\]]*\]\((?:<([^>]+)>|([^)]+))\)")
