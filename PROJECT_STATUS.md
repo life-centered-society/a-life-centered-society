@@ -943,3 +943,6 @@ The backup workflow [run #52690827342](https://github.com/life-centered-society/
 
 
 The backup workflow has been extended to include public repository metadata, pull-request records and discussions/reviews, PR commits, release metadata and downloadable release assets where available. The expanded export has not yet been tested; repository settings, secrets, PR/issue attachments and some permission-restricted configuration remain outside its scope.
+
+
+The expanded backup workflow has now run successfully [#52691521817](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691521817): 56 checksum entries passed; clean clone restored 892 commits and passed `git fsck --full`; 49 issues and 32 comments matched metadata; repository metadata was included. This snapshot contained zero PRs and zero releases, so those non-empty export paths remain untested. The external destination copy was skipped because secrets are not configured.
