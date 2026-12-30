@@ -215,6 +215,8 @@ Existing efforts matter. The project aims to recognize and connect valuable work
 
 No person, institution, organization, or AI system should own the ideas or control the direction of this framework. Contributions should be transparent, credited appropriately, and open to review.
 
+LCSP values real-world benefit more than visibility or recognition for its founders and contributors. Personal recognition is not a goal or a condition of participation. The work itself should remain discoverable, transparent, traceable, open to criticism, and reusable so others can examine it and build on it. We should measure success by what the work genuinely helps improve—not by who receives credit or how visible the project becomes.
+
 **The goal is not agreement for its own sake. The goal is to learn what is true, what works, what causes harm, and how we can do better together.**
 
 ## Participate and review
