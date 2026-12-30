@@ -325,7 +325,7 @@ From this date forward, every substantive LCSP decision is to be documented in t
 
 ## 2026-12-29 — Consolidate and simplify LCSP navigation and onboarding
 
-**Status:** User-requested editorial direction; implementation recorded as verified only after post-update fetch.
+**Status:** User-requested editorial direction; initial implementation completed and verified by post-update fetch.
 
 **Decision:** Consolidate the public navigation and contributor onboarding so LCSP is easier to understand and enter without losing its central purpose, research scope, ethical commitments, historical record, or substantive work. Use the README as the concise project map; make the one-page introduction lead directly to participation; align human and AI contribution guidance; and make `llms.txt` mirror the same structure.
 
