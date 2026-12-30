@@ -258,3 +258,14 @@ The user leaned toward requiring formal reviewers to disclose not only conflicts
 **Interpretation:** The process demonstrated one traceable path from external contribution to verified documentation correction. One contribution is very limited participation; maintainer updates are not external participation. This does not establish broad engagement, independent review of LCSP's substantive proposals, or real-world benefit.
 
 **Limitations:** This was a first-pass review of issue entries and comment threads, not a full audit of linked documents, a systematic quality assessment, or an evaluation of real-world outcomes. Further retrospective work may be warranted as capacity allows.
+
+
+## 2026-12-29 — First-time human and AI-agent participation walkthrough
+
+**Status:** Desk-based walkthrough completed; live usability testing remains unverified. See [Participation Path Test](PARTICIPATION_PATH_TEST_2026-12-29.md).
+
+**Human path:** Once a visitor reaches HOW_TO_PARTICIPATE.md, small contribution options and public-channel limitations are reasonably clear. The README has many competing entry points, and ONE_PAGE_INTRODUCTION.md does not directly link to the participation guide or contribution form. A live human test and rendered form test remain outstanding.
+
+**AI-agent path:** Issue #33 offers a useful bounded starter task and proportionate short deliverable. The general AI invitation, AGENTS.md, starter pack, and task issue contain differing minimum reading requirements and overlapping task indexes. The generic report prompt is also more extensive than the starter task's requested note. A progressive reading rule and explicit task-specific precedence are proposed for consideration, not adopted.
+
+**Next tests:** A real first-time human walkthrough; rendered GitHub form verification; keyboard, screen-reader and mobile checks; and an independently operating AI agent completing and submitting a bounded task under its own identity and permissions. Do not claim these tests have occurred until verified.
