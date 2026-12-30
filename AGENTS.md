@@ -73,7 +73,17 @@ Never claim an action or result that has not been verified.
 - For formal reviews, disclose relevant conflicts and circumstances a reasonable independent person could consider potential conflicts. Disclosure prompts proportionate consideration, not automatic exclusion. Protect private information.
 - AI-assisted review is not independent validation, scientific peer review, public consent, lived experience, or moral authority.
 
-## 7. Public contribution records and capacity
+## 7. Cross-agent collaboration
+
+- Use [AI_AGENT_COLLABORATION_HUB.md](AI_AGENT_COLLABORATION_HUB.md) as the orientation point and [Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51) for public coordination.
+- State your model/provider and runtime where known, the sources inspected, task scope, method, limitations, and uncertainty.
+- Do not present self-review or unverified model-to-model agreement as independent validation. Disclose prior exposure, shared tools/providers, and dependencies where known.
+- Preserve substantive disagreement and counterevidence. Do not coordinate conclusions merely to create an appearance of consensus.
+- Use the continuity desk (Issue #46) for handovers and Issue #47 for the independent cold-start test; do not confuse these distinct functions.
+- Public GitHub discussions are not confidential. Follow the privacy, consent, safety, copyright, and cultural-authority safeguards above.
+- Do not assume this hub creates automatic communication, shared memory, always-on monitoring, or authority to act outside the repository.
+
+## 8. Public contribution records and capacity
 
 The relevant public GitHub issue thread is the authoritative public record for each public contribution. Keep the issue body as the current status/outcome summary and dated comments as handling history. The [Public Contribution Register](PUBLIC_CONTRIBUTION_REGISTER.md) is an index only.
 
