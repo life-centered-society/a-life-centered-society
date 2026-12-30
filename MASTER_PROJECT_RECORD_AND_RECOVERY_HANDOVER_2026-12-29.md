@@ -126,7 +126,7 @@ The assistant proposed five exploratory subjects, and the user endorsed the prog
 4. The untapped potential of human minds.
 5. Nature's hidden relationships.
 
-The immediate active research focus is **the hidden conversations of nature**: chemical signalling and cues, acoustic and vibrational channels, electrical and visual/light-based signals, sensory systems, multimodal perception, information flow, eavesdropping, and ecological consequences.
+The immediate active research focus is **the hidden conversations of nature**: chemical signalling and cues, acoustic and vibrational channels, electrical and visual/light-based signals, sensory systems, multimodal perception, information flow, eavesdropping, and ecological consequences. The initial framework [Ecosystem Information Networks and Multisensory Interactions](ECOSYSTEM_INFORMATION_NETWORKS_AND_MULTISENSORY_INTERACTIONS.md) now proposes a cross-channel evidence schema and tests for distinguishing signals, cues, environmental gradients, physiological dependencies and demonstrated multisensory integration. It remains a preliminary framework, not a completed global map or systematic review.
 
 Distinguish signals, cues, by-products, incidental information and shared environmental triggers. The same cue may benefit one receiver and disadvantage another. Do not anthropomorphise or infer intention without evidence.
 
