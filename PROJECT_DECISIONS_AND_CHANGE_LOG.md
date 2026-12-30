@@ -133,3 +133,16 @@ The following commitments are recorded in the project's Recovery Register and fo
 **Recurring practical question:** “Would acting make things better than not acting, and how do we know?”
 
 **Recorded in:** [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md), Level 2 supporting detail and Level 3 practical application. This is guidance under the existing principles, not an additional core principle.
+
+
+## 2026-12-29 — Integrated purpose, working method, and AI framing consolidated
+
+**Status:** User-authorized editorial and organisational direction; first-pass implementation committed. This is not a claim that the entire repository has been comprehensively audited.
+
+**Decision:** Rework LCSP so its public structure and contributor instructions clearly express the project's full purpose: understanding life and the living Earth; questioning accepted assumptions; examining how society can support human and wider-life flourishing; and investigating how human and artificial intelligence can contribute without creating new exploitation or concentrated power.
+
+**Key framing commitment:** “We aren't researching how to make AI serve the interests of the most powerful humans. We're researching how intelligence, human and artificial, might serve the flourishing of life more broadly.” This is a guiding orientation for inquiry, not a claim that a particular AI system or governance model already achieves it.
+
+**Implementation:** Added [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md); updated the README to foreground it; updated AI-agent instructions to encourage purpose-first contributions, scrutiny of LCSP's own assumptions, counterexamples and corrections; and recorded the first-pass scope and limitations in Project Status.
+
+**Editorial safeguards:** Keep personal circumstances and private motivations out of public project material. Distinguish project commitments from editorial interpretations, proposals and empirical findings. Preserve existing detailed work until cross-document review can identify duplication, contradiction, ambiguity, outdated status claims and opportunities for consolidation. Do not imply that the first pass is a complete repository rewrite or external validation.
