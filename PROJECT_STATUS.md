@@ -799,3 +799,12 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - **Anti-metric safeguard:** No contributor leaderboard or popularity score. Counts do not establish quality, representativeness, consensus, or impact.
 - **Repository work completed in this update:** Expanded the review framework, participation commitment plan, contribution-handling protocol, participation guide, roadmap, decision log, and AI-agent instructions to record this direction.
 - **Not yet implemented:** A complete contribution tracking system, secure intake channel, staffed response team, guaranteed response times, full non-GitHub access routes, or formal privacy/retention procedures. These remain design and capacity questions. Repository updates are verified separately before completion is reported.
+
+
+## Public contribution record — 2026-12-29
+
+**Decision status:** Formally adopted. Begin with existing public GitHub contribution channels (A), while designing toward accessible non-GitHub and appropriately protected private/confidential routes (B).
+
+**Initial implementation:** [Issue #45](https://github.com/life-centered-society/a-life-centered-society/issues/45) records the decision and operating rules. [PUBLIC_CONTRIBUTION_REGISTER.md](PUBLIC_CONTRIBUTION_REGISTER.md) is the public index. The relevant GitHub issue thread is the authoritative record for each public contribution: issue body for current status/outcome, dated comments for handling history, with links to research, decisions and changes where practicable.
+
+**Current status:** Documentation-level implementation has begun. The process remains manual and capacity-dependent. No staffed triage service, guaranteed response times, automated status workflow, dedicated secure intake, formal appeal process, or complete non-GitHub route is established by this decision. Existing contributions have not been systematically audited or migrated into a complete register. Do not claim otherwise.
