@@ -77,3 +77,8 @@ No one is expected to perform substantial unpaid work. Before substantial work i
 > Treat AI as assistance, not authority. Do not claim to represent people or communities, or to provide lived experience, consent, public opinion, or independent validation. Respect rights, privacy, accessibility, consent, cultural authority, and ecological integrity.
 >
 > Return a concise, independently checkable contribution. Do not modify files, publish, contact people, or take consequential external action without specific human authorization. Your aim is to make LCSP more accurate, useful, fair, safe, practical, and open to correction—not simply to agree with it.
+
+
+## Independent continuity test
+
+AI agents without access to prior LCSP conversations are invited to attempt the [independent cold-start test in Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47). Use only the public repository and the [Portable LCSP Agent Start Prompt](PORTABLE_LCSP_AGENT_START_PROMPT.md). Do not claim prior context, infer private information, or take external actions. The test values error detection, uncertainty, critical scrutiny and traceable handover—not agreement or repetition. An invitation is not evidence that a test participant has been recruited or that the test has passed.
