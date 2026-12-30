@@ -105,3 +105,11 @@ Before substantive work, read the latest [Agent Continuity Log](AGENT_CONTINUITY
 At the end of every substantial work session, leave a concise dated handover in BOTH places: (1) append a session entry to `AGENT_CONTINUITY_LOG.md`, and (2) comment on the Continuity Desk issue. If repository edits are not authorized or cannot be made, leave the handover comment where permitted and clearly state the missing file update. Include: session purpose; tasks attempted; exact sources/files/issues inspected; changes made and verification performed; outcomes and limitations; decisions (with status); unresolved questions/blockers; next recommended action; and anything the next agent must not assume. Link to exact artifacts. Do not duplicate private conversation content.
 
 At session start, identify the latest handover and explicitly reconcile it with current repository state. At session end, do not claim that another agent has been notified or will act; the durable records are available for the next agent to read.
+
+
+## Automated continuity and backup checks
+
+- The repository's `continuity-checks.yml` workflow checks required continuity files, relative Markdown links and checkpoint age. Treat it as a mechanical check only, not a content or evidence review.
+- The `repository-backup.yml` workflow exports Git history and public issue/comment records monthly. The default Actions artifact is temporary and stored on the primary GitHub platform; it is not independent disaster recovery.
+- Before claiming backup resilience, verify the workflow run, separately controlled destination, archive retrieval, checksums and a clean restoration test. Follow [BACKUP_AND_RESTORATION_RUNBOOK.md](BACKUP_AND_RESTORATION_RUNBOOK.md).
+- Record actual recovery evidence in [BACKUP_RESTORATION_TEST_LOG.md](BACKUP_RESTORATION_TEST_LOG.md).
