@@ -56,7 +56,7 @@ A backup is not verified until an actual restore succeeds.
 - Independent copy: every successful scheduled run once configured.
 - Offline copy: periodically and after consequential milestones.
 - Restoration: at least twice a year and after material backup-process changes.
-- Keep at least 12 monthly snapshots where storage permits, plus milestone snapshots.
+- Keep at least 12 monthly snapshots where storage permits, plus milestone snapshots. If using a Git repository destination, remember that deleting a file from the latest tree does not remove its prior Git objects; use a storage provider with explicit retention/deletion semantics for actual storage lifecycle control.
 
 ## Current honest status
 
