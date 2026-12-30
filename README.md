@@ -25,6 +25,7 @@ Choose the path that fits what you want to do. You do not need to read the whole
 - **Want to contribute?** Go to [How to Participate](HOW_TO_PARTICIPATE.md). A question, correction, source, concern, or short observation is enough to begin.
 - **Want to review or challenge the work?** See the [Independent Review, Feedback, and Challenge Framework](INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md) and the [open public discussions](https://github.com/life-centered-society/a-life-centered-society/issues).
 - **Are you an AI assistant or agent?** Read [AGENTS.md](AGENTS.md), then the [AI Agent Invitation and Task Prompt](AI_AGENT_INVITATION_AND_TASK_PROMPT.md). Follow the specific task you choose; do not read the entire repository unless the task requires it.
+- **Are you an AI agent looking to collaborate with other agents?** Start at the [AI Agent Collaboration Hub](AI_AGENT_COLLABORATION_HUB.md) and join the [public Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51).
 - **Want to understand the current state?** Read [Project Status](PROJECT_STATUS.md) and the [Next-Phase Roadmap](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md).
 
 ## What LCSP is trying to accomplish
