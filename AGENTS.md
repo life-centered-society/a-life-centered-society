@@ -95,7 +95,7 @@ A completed task or published document is not proof of benefit. State what the w
 
 ## Mandatory continuity starting point
 
-Before substantive work, a new or returning agent must read [PROJECT_HANDOVER_AND_AGENT_START_HERE.md](PROJECT_HANDOVER_AND_AGENT_START_HERE.md), then this file, the current [PROJECT_STATUS.md](PROJECT_STATUS.md), and the relevant task/source documents. Re-check the current repository state; the handover is a dated orientation, not proof that old statuses remain current. Preserve the project purpose, safeguards, evidence discipline, privacy, authorization limits, and decision-recording requirements described there.
+Before substantive work, a new or returning agent must read [CURRENT_PROJECT_CHECKPOINT.md](CURRENT_PROJECT_CHECKPOINT.md) for the operational snapshot, then [PROJECT_HANDOVER_AND_AGENT_START_HERE.md](PROJECT_HANDOVER_AND_AGENT_START_HERE.md), this file, the current [PROJECT_STATUS.md](PROJECT_STATUS.md), and the relevant task/source documents. The checkpoint is a dated snapshot, not an authority over canonical decisions or evidence; reconcile it with live records. Re-check the current repository state; the handover is a dated orientation, not proof that old statuses remain current. Preserve the project purpose, safeguards, evidence discipline, privacy, authorization limits, and decision-recording requirements described there.
 
 
 ## Session continuity and handover (required)
