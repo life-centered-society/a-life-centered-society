@@ -116,6 +116,13 @@ This question requires comparison with realistic alternatives, attention to unce
 For every proposal, ask who benefits and who bears costs; what evidence supports it; what remains uncertain; what existing work could be improved; what rights, cultures, animals, or ecosystems may be affected; what could go wrong; and what safeguards, independent review, and correction mechanisms are needed.
 
 
+**Standing accountability question:**
+
+> Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?
+
+Ask this throughout LCSP's work—not only after implementation. Distinguish ideas, research activity, published outputs, tested results, and demonstrated real-world effects. Where benefit has not yet been demonstrated, say so plainly, identify what has genuinely been learned, and state what evidence or practical test could come next. Consider who benefits, who bears costs, what happens to other life and ecological systems, and whether the work should be changed, simplified, paused, or stopped. Do not mistake the growth of the project itself for progress towards its purpose.
+
+
 ## Foundational commitments and cooperative engagement
 
 LCSP is not a manifesto, a finished ideology, or a rigid set of instructions for every community. It is a cooperative, evolving engagement through which people and communities can learn, deliberate, investigate problems, develop proposals, test them, identify harms, and improve their work together. No founder, contributor, expert, organization, government, or AI system has final authority over the project or the future it explores.
