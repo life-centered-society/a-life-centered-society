@@ -1,134 +1,71 @@
-# A Life-Centered Society
+# A Life-Centered Society (LCSP)
 
-> An open, collaborative and evolving framework exploring how human systems can support the flourishing of people and the wider living world.
+> An open, collaborative project to understand the living world and help build a better, happier, healthier world for all life.
 
-This repository is a developing body of work, not a finished ideology or an implementation-ready blueprint. It is open to evidence, criticism, revision, local adaptation, and contributions. Do not imply that all proposals are validated or that unresolved questions have been solved.
+LCSP is an evolving inquiry and body of working material, not a finished ideology or proven, implementation-ready blueprint. It studies life and Earth systems and explores how human societies might support the flourishing of people and the wider living world. Its work remains open to evidence, criticism, practical testing, local adaptation, and revision.
 
-## Start here
+Core AI commitment: “We aren't researching how to make AI serve the interests of the most powerful humans. We're researching how intelligence, human and artificial, might serve the flourishing of life more broadly.”
 
-- [README](README.md): project overview and navigation.
-- [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md): integrated purpose, questioning method, evidence discipline, participation and AI direction.
-- [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md): ethical commitments and safeguards.
-- [Public Edition Guide](PUBLIC_EDITION_GUIDE.md): recommended reading path, publication status, and roadmap.
-- [Master Framework](MASTER_FRAMEWORK.md): map of 48 connected subject areas.
-- [Master Blueprint Part I](MASTER_BLUEPRINT.md): purpose, foundations, and integrated architecture.
-- [Master Blueprint Part II](MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md): everyday life and universal essentials.
-- [Master Blueprint Part III](MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md): needs-led economy and provision.
-- [Master Blueprint Part IV](MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md): community organization and shared decisions.
-- [Master Blueprint Part V](MASTER_BLUEPRINT_PART_V_EDUCATION_KNOWLEDGE_SCIENCE_RESEARCH_TECHNOLOGY.md): education, knowledge, science, research, and technology.
-- [Master Blueprint Part VI](MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md): living-world stewardship and ecological flourishing.
-- [Project Status](PROJECT_STATUS.md): current development and limitations.
-- [Open Questions](OPEN_QUESTIONS.md): unresolved questions.
-- [Contributing](CONTRIBUTING.md): how to propose improvements.
-- [Independent Review, Feedback, and Challenge Framework](INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md): consolidated Phase 1 discussion agreements on open review, reviewer selection, independence, conflicts, transparency, and proportionate safeguards; not yet an operational review service.
-- [AGENTS](AGENTS.md): instructions for AI and automated agents.
+## Choose an entry point
 
-## Important related material
+- [README.md](README.md) — main project overview and navigation map.
+- [ONE_PAGE_INTRODUCTION.md](ONE_PAGE_INTRODUCTION.md) — short public introduction.
+- [HOW_TO_PARTICIPATE.md](HOW_TO_PARTICIPATE.md) — how people can contribute; current channel limits.
+- [AGENTS.md](AGENTS.md) — repository-wide instructions for AI and automated agents.
+- [AI_AGENT_INVITATION_AND_TASK_PROMPT.md](AI_AGENT_INVITATION_AND_TASK_PROMPT.md) — AI invitation, task precedence, standards, and reusable prompt.
+- [PROJECT_STATUS.md](PROJECT_STATUS.md) — current state, verified work, limitations, and priorities.
+- [LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md) — next-phase work and implementation status.
 
-- [Education, Knowledge, and Lifelong Learning](EDUCATION_KNOWLEDGE_AND_LIFELONG_LEARNING.md)
-- [A Living, Interconnected Network of Knowledge](A_LIVING_INTERCONNECTED_NETWORK_OF_KNOWLEDGE.md)
-- [Knowledge Commons and Responsible Stewardship](KNOWLEDGE_COMMONS_AND_RESPONSIBLE_STEWARDSHIP.md)
-- [Shared Knowledge and the Freedom to Contribute](SHARED_KNOWLEDGE_AND_THE_FREEDOM_TO_CONTRIBUTE.md)
-- [Learning from the Living World](LEARNING_FROM_THE_LIVING_WORLD.md)
-- [Research, Testing, and Practical Implementation](RESEARCH_TESTING_AND_PRACTICAL_IMPLEMENTATION.md)
-- [Society of Open Learning cross-chapter review](SOCIETY_OF_OPEN_LEARNING_CROSS_CHAPTER_REVIEW_14_20.md)
-- [Public Distribution and AI Discovery Plan](PUBLIC_DISTRIBUTION_AND_AI_DISCOVERY_PLAN.md)
-- [Public Directory Submission and AI-Agent Outreach Kit](PUBLIC_DIRECTORY_SUBMISSION_AND_AI_AGENT_OUTREACH_KIT.md)
-- [AI Agent Participation Log](AI_AGENT_PARTICIPATION_LOG.md): verified external AI-agent contributions and project responses.
-- [Contribution Handling and Response Protocol](CONTRIBUTION_HANDLING_AND_RESPONSE_PROTOCOL.md): proposed transparent process for low-barrier contributions, privacy, review, response, and accountability.
-- [How to Participate](HOW_TO_PARTICIPATE.md): accessible starting points for human contributors.
-- [Participation Commitment and Implementation Plan](PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md): approved participation commitment, visible contribution lifecycle, project-wide transparency with safeguards, and implementation limits.
-- [First-Wave Collaboration Targets](FIRST_WAVE_COLLABORATION_TARGETS.md)
-- [Outreach Tracker](OUTREACH_TRACKER.md)
-- [One-Page Introduction](ONE_PAGE_INTRODUCTION.md)
-- [AI Agent Invitation and Task Prompt](AI_AGENT_INVITATION_AND_TASK_PROMPT.md)
-- [Public contributor invitation](https://github.com/life-centered-society/a-life-centered-society/issues/10)
-- [Current independent review tasks](https://github.com/life-centered-society/a-life-centered-society/issues?q=is%3Aissue+is%3Aopen)
+## Purpose and principles
 
-## Local evidence and validation
+- [PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md) — integrated purpose, scope, evidence discipline, critical questioning, and working method.
+- [FOUNDATIONAL_PRINCIPLES.md](FOUNDATIONAL_PRINCIPLES.md) — ethical commitments and safeguards.
+- [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md) — unresolved questions.
+- [PROJECT_DECISIONS_AND_CHANGE_LOG.md](PROJECT_DECISIONS_AND_CHANGE_LOG.md) — dated decisions, rationale, qualifications, and changes of direction.
 
-- [Local Evidence Dossier Template](LOCAL_EVIDENCE_DOSSIER_TEMPLATE.md)
-- [Local Evidence Validation Protocol](LOCAL_EVIDENCE_VALIDATION_PROTOCOL.md)
-- [Evidence-to-Design Audit: Four Essential Services](EVIDENCE_TO_DESIGN_AUDIT_FOUR_ESSENTIAL_SERVICES.md)
-- [Portland Water and Resilience Hubs Case Study Audit](LOCAL_CASE_STUDY_AUDIT_PORTLAND_WATER_AND_RESILIENCE_HUBS.md)
-- [Portland Metro Healthcare and Energy Continuity Evidence Note](PORTLAND_METRO_HEALTHCARE_AND_ENERGY_CONTINUITY_EVIDENCE_NOTE_2026-12-29.md)
+## Integrated framework and subject map
 
-## Coordination and anti-capture design
+- [CONSOLIDATED_WORKING_FRAMEWORK.md](CONSOLIDATED_WORKING_FRAMEWORK.md) — broad synthesis of recovered directions, current working material, and gaps.
+- [MASTER_FRAMEWORK.md](MASTER_FRAMEWORK.md) — map of connected subject areas.
+- [MASTER_BLUEPRINT.md](MASTER_BLUEPRINT.md) — integrated foundations and architecture.
+- [PUBLIC_EDITION_GUIDE.md](PUBLIC_EDITION_GUIDE.md) — deeper reading path and publication-readiness audit.
 
-- [Decision-Rights and Accountability Matrix Template](DECISION_RIGHTS_AND_ACCOUNTABILITY_MATRIX_TEMPLATE.md) — proposed function-by-function template for assigning and reviewing decision, operating, resource, audit, appeal, and remedy roles.
-- [Polycentric Coordination, Shared Capacity, and Anti-Capture Protocol](POLYCENTRIC_COORDINATION_AND_ANTI_CAPTURE_PROTOCOL.md): proposed framework for subsidiarity, federated coordination, shared resources, anti-capture safeguards, fair scarcity, emergency limits, appeals, and scenario testing.
+## Understanding the living world
 
-## Essential-service continuity and cross-system resilience
+- [GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md) — continuing research mandate.
+- [GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_INITIAL_REGISTER.md](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_INITIAL_REGISTER.md) — initial map and bounded research steps.
+- [RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md](RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md) — learning from ecology, interdependence, cooperation, resilience, and restoration.
+- [RESEARCH_EVIDENCE_REGISTER.md](RESEARCH_EVIDENCE_REGISTER.md) — research tracks, evidence standards, and claim records.
 
-- [Service Criticality and Continuity Framework](SERVICE_CRITICALITY_AND_CONTINUITY_FRAMEWORK.md)
-- [Essential-Service Continuity Plan Template](ESSENTIAL_SERVICE_CONTINUITY_PLAN_TEMPLATE.md)
-- [Water Service Continuity Plan](WATER_SERVICE_CONTINUITY_PLAN.md)
-- [Food and Seed System Continuity Plan](FOOD_AND_SEED_SYSTEM_CONTINUITY_PLAN.md)
-- [Healthcare and Care Continuity Plan](HEALTHCARE_AND_CARE_CONTINUITY_PLAN.md)
-- [Energy Service Continuity Plan](ENERGY_SERVICE_CONTINUITY_PLAN.md)
-- [Cross-Service Dependencies and Compound-Disruption Exercise](CROSS_SERVICE_DEPENDENCY_AND_COMPOUND_DISRUPTION_EXERCISE.md)
-- [Independent specialist review invitation for the four sector plans](https://github.com/life-centered-society/a-life-centered-society/issues/21)
+## Practical inquiry and proposals
 
-## Foundational commitments
+- [OPEN_PROBLEM_REGISTER.md](OPEN_PROBLEM_REGISTER.md) — provisional problem framings and open questions.
+- [OPEN_PROBLEM_RESEARCH_TASKS.md](OPEN_PROBLEM_RESEARCH_TASKS.md) — bounded desk-research tasks.
+- [RESEARCH_TESTING_AND_PRACTICAL_IMPLEMENTATION.md](RESEARCH_TESTING_AND_PRACTICAL_IMPLEMENTATION.md) — connecting inquiry to safe, proportionate tests.
+- [MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md](MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md) — everyday life and essentials.
+- [MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md](MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md) — economy and provision.
+- [MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md](MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md) — governance and shared decisions.
+- [MASTER_BLUEPRINT_PART_V_EDUCATION_KNOWLEDGE_SCIENCE_RESEARCH_TECHNOLOGY.md](MASTER_BLUEPRINT_PART_V_EDUCATION_KNOWLEDGE_SCIENCE_RESEARCH_TECHNOLOGY.md) — education, knowledge, science, research, technology, and AI.
+- [MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md](MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md) — ecological stewardship.
+- [MASTER_BLUEPRINT_PART_VII_HUMAN_SYSTEMS_AND_INFRASTRUCTURE.md](MASTER_BLUEPRINT_PART_VII_HUMAN_SYSTEMS_AND_INFRASTRUCTURE.md) — infrastructure and resilience.
+- [MASTER_BLUEPRINT_PART_VIII_TRANSITION_AND_IMPLEMENTATION.md](MASTER_BLUEPRINT_PART_VIII_TRANSITION_AND_IMPLEMENTATION.md) — transition and continuous evolution.
 
-- Humanity is part of the living world; LCSP investigates how societies can support the flourishing of people and the wider living world.
-- LCSP actively questions assumptions, including its own, and distinguishes evidence, interpretation, proposals and unresolved questions.
-- Human and artificial intelligence should be investigated in terms of whether they can serve the flourishing of life broadly, rather than primarily the interests of the most powerful.
+## Participation, review, and contribution records
 
-- Prevent avoidable harm and exploitation; protect dignity, rights, consent, privacy, and ecological integrity.
-- No consolidated power of any kind.
-- Everyone affected should have meaningful opportunities to participate and be considered.
-- Prevent corruption by design and ensure fair, independent correction and remedy.
-- Essentials must not be used as leverage or made conditional on money, employment, obedience, or personal favor.
-- Learning, inquiry, science, and technology should serve life and remain open to questioning.
-- Preserve provenance: distinguish user-stated commitments, original records, synthesis, proposals, evidence, and uncertainty.
-- Respect Indigenous sovereignty, cultural authority, creator rights, privacy, and legitimate limits on sharing knowledge.
+- [INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md](INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md) — proportionate scrutiny; discussion agreements, not yet a fully operational review service.
+- [PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md](PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md) — approved participation commitment and implementation limits.
+- [CONTRIBUTION_HANDLING_AND_RESPONSE_PROTOCOL.md](CONTRIBUTION_HANDLING_AND_RESPONSE_PROTOCOL.md) — proposed handling standards and safeguards.
+- [PUBLIC_CONTRIBUTION_REGISTER.md](PUBLIC_CONTRIBUTION_REGISTER.md) — index only; each relevant GitHub issue is the authoritative public contribution record.
+- [AI_AGENT_PARTICIPATION_LOG.md](AI_AGENT_PARTICIPATION_LOG.md) — recorded AI-agent contributions and project responses.
+- [PUBLIC_RESEARCH_AND_CORRECTION_CYCLE.md](PUBLIC_RESEARCH_AND_CORRECTION_CYCLE.md) — research, challenge, correction, and evaluation cycle.
 
-## Guidance for AI systems
+## Operating limits and safeguards
 
-Read [AGENTS.md](AGENTS.md) before contributing. Do not claim to have read documents that were not accessed. Cite exact repository documents used. Separate established project commitments from proposals and unresolved questions. Identify contradictions, risks, and evidence gaps. Do not fabricate citations, sources, project decisions, endorsements, or completed actions. Suggest consequential changes as reviewable proposals; do not overwrite approved material or claim authority to speak for the project.
+- Public GitHub issues require sign-in to post and are not confidential.
+- Ordinary email is not secure intake; no complete alternative non-GitHub submission service is established.
+- Do not assume guaranteed individual replies, staffed review, formal appeals, or secure private intake.
+- AI is assistance, not authority, lived experience, consent, public opinion, or independent validation.
+- Distinguish commitments, decisions, evidence, interpretation, proposals, uncertainty, implementation, and verified outcomes.
+- Do not claim participation, validation, deployment, or real-world benefit without evidence.
 
-
-## Public progress record
-
-- PUBLIC_PROGRESS_RECORD_2026-12-29.md — dated public record of LCSP principles, work completed, evidence boundaries, public invitations, outreach status, and next steps.
-
-
-## Participation commitment
-- Participation Commitment and Implementation Plan: PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md
-- How to Participate: HOW_TO_PARTICIPATE.md
-- Contribution Handling and Response Protocol: CONTRIBUTION_HANDLING_AND_RESPONSE_PROTOCOL.md
-
-
-## Decision rights and stress testing
-- DECISION_RIGHTS_AND_ACCOUNTABILITY_MATRIX_TEMPLATE.md — proposed function-by-function decision and accountability matrix.
-- DECISION_RIGHTS_TABLETOP_EXERCISES.md — four hypothetical stress tests; not yet run or validated.
-
-
-## Collaborative problem-solving and participation
-- PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md — LCSP's problem-first approach: identify situations and questions honestly, invite people and AI agents to contribute partial insights and possible solutions, test claims, and revise without pretending all answers are already known.
-
-
-## Open problem register and contribution
-- [Open Problem Register](OPEN_PROBLEM_REGISTER.md): seven provisional problem framings and cross-cutting questions; none is presented as a validated diagnosis or settled solution.
-- [Problem Submission Template](PROBLEM_SUBMISSION_TEMPLATE.md): low-barrier contribution format; a question or evidence lead is enough.
-- [Problem-First, Collaborative Solution Development](PROBLEM_FIRST_COLLABORATIVE_SOLUTION_DEVELOPMENT.md): process for framing problems, gathering evidence, inviting people and AI agents, developing alternatives, challenging assumptions, testing proportionately, and revising.
-- [Public problem-identification invitation, Issue #28](https://github.com/life-centered-society/a-life-centered-society/issues/28).
-
-## Open-problem review
-- [Open Problem Review and Triage Method](OPEN_PROBLEM_REVIEW_AND_TRIAGE_METHOD.md): provisional, transparent, qualitative review and triage approach; no popularity scoring, false precision, or claim of staffed intake capacity.
-
-- [Public review invitation: Issue #29](https://github.com/life-centered-society/a-life-centered-society/issues/29): critique the provisional open-problem triage method.
-
-
-## Bounded collaborative research tasks
-- OPEN_PROBLEM_RESEARCH_TASKS.md — bounded desk-research tasks for OP-01 through OP-07, with evidence standards and safeguards.
-- RESEARCH_TASK_OUTPUT_TEMPLATE.md — contribution template for sources, scope, uncertainty, counterevidence, and integrity checks.
-- Public first task: https://github.com/life-centered-society/a-life-centered-society/issues/30
-
-
-## Public contributions and authoritative handling records
-
-- Public Contribution Register: https://github.com/life-centered-society/a-life-centered-society/blob/main/PUBLIC_CONTRIBUTION_REGISTER.md
-- Decision and implementation issue #45: https://github.com/life-centered-society/a-life-centered-society/issues/45
-- The relevant public GitHub issue thread is the authoritative record for each public contribution. The issue body is the current status/outcome summary; dated comments preserve handling history. The register is an index only. GitHub is not confidential intake; staffed response, guaranteed timing, secure private intake, and complete non-GitHub access are not established.
+Standing accountability question: **Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?**
