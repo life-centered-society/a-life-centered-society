@@ -21,7 +21,7 @@ Record actual backup and restore tests. Do not mark a test successful until the 
 
 ## Current status — 2026-12-30 UTC
 
-Eight same-platform GitHub Actions archives have now been downloaded and tested. The latest archive (run #52694516459) passed all 56 checksums; its Git bundle verified in a clean bare repository; a clean clone restored 972 commits and passed `git fsck --full`; restored HEAD matched the source. The export contained 49 unique public issues and 40 comments, with per-issue counts matching issue metadata, plus public repository metadata. The restored repository included the continuity checker, contribution-record checker, both workflows, current checkpoint/dashboard, contribution register, AGENTS.md, backup test log and outreach identity safeguards. The snapshot contained zero pull requests and zero releases, so non-empty PR/review/release-asset paths remain untested. This verifies package integrity and Git restoration from GitHub Actions storage only. No off-platform destination or off-platform restore is configured.
+Nine same-platform GitHub Actions archives have now been downloaded and tested. The latest archive (run #52695123561) passed all 56 checksums; its Git bundle verified in a clean bare repository; a clean clone restored 987 commits and passed `git fsck --full`; restored HEAD matched the source. The export contained 49 unique public issues and 43 comments, with per-issue counts matching issue metadata, plus public repository metadata. The restored repository included the continuity checker, contribution-record checker, both workflows, current checkpoint/dashboard, contribution register, AGENTS.md, backup test log and outreach identity safeguards. The snapshot contained zero pull requests and zero releases, so non-empty PR/review/release-asset paths remain untested. This verifies package integrity and Git restoration from GitHub Actions storage only. No off-platform destination or off-platform restore is configured.
 
 
 ## Backup workflow validation note — 2026-12-29
@@ -144,3 +144,16 @@ The workflow now includes repository metadata, pull-request records, PR comments
 - **Issue export:** 49 unique public issues and 40 comments across 49 per-issue exports; all per-issue counts matched issue metadata. Zero PRs and zero releases.
 - **Key-file restore:** continuity/contribution scripts, both workflows, checkpoint, dashboard, contribution register, AGENTS.md, backup test log and outreach plan with external identity safeguards were present in the clean clone.
 - **Overall result:** Partial pass — final current repository state and same-platform restore verified. Off-platform storage and restoration remain untested.
+
+
+## Test 9 — final post-Test-8 current-state archive restored (2026-12-30 UTC / 2026-12-29 local)
+
+- **Workflow:** [Backup run 52695123561](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52695123561) — completed successfully.
+- **Source commit:** `0ea8cb712f125e90fec07dfd9a1772c0e1bb8b99`.
+- **Artifact:** `lcsp-backup-52695123561`, artifact ID `18216563898`, 1,483,509 bytes, expires 2027-03-30.
+- **Downloaded ZIP SHA-256:** `c1facee0a2d5471f782b419c718e4c9358a89cfe715cd2c2cc4c56e22a273267`.
+- **Inner archive:** `lcsp-backup-20261230T063020Z.tar.gz`; all 56 manifest entries passed.
+- **Git restore:** bundle verified in a clean bare repository; clean clone restored 987 commits and passed `git fsck --full`; restored HEAD matched source commit above.
+- **Issue export:** 49 unique public issues and 43 comments across 49 per-issue exports; all per-issue counts matched issue metadata. Zero PRs and zero releases.
+- **Key-file restore:** continuity/contribution scripts, both workflows, checkpoint, dashboard, contribution register, AGENTS.md, backup test log and outreach plan with posting/identity safeguards were present in the clean clone.
+- **Overall result:** Partial pass — current repository state and same-platform archive restoration verified. Off-platform storage and restoration remain untested.
