@@ -129,3 +129,12 @@ Use this structure for each substantial session:
 
 
 **Final verification after all session edits:** continuity workflow [#52691165876](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691165876) completed successfully, scanning 168 Markdown files and checking 603 relative links. Backup run #52690827342 succeeded; its artifact checksum and Git bundle restore test passed as documented, but its external destination step was skipped because destination secrets were not configured. Dropbox/off-platform copy and independent restoration remain user-dependent.
+
+
+## 2026-12-30 UTC / 2026-12-29 local — same-platform backup restoration test
+
+- Downloaded and verified the GitHub Actions artifact from run [52690827342](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52690827342).
+- All 52 inner checksum entries passed; Git bundle verified in a clean bare repository; clean clone restored 862 commits and passed `git fsck --full`; restored HEAD matched source.
+- 49 unique public issues and 49 per-issue comment files were exported; all 28 comments match the comment counts in issue metadata.
+- This verifies package integrity and local restoration from a same-platform GitHub artifact only. No independently controlled backup destination or off-platform disaster recovery has been verified.
+- Export scope still excludes PR review threads, release assets and repository settings. Treat these as known omissions, not silently covered records.
