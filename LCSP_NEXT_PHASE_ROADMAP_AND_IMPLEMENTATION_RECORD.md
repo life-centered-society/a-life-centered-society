@@ -226,3 +226,20 @@ The user leaned toward requiring formal reviewers to disclose not only conflicts
 **Rationale:** Openness is not meaningful if people cannot understand what happened to their contributions or how decisions and claims were reached. At the same time, indiscriminate disclosure can harm people, communities, and protected knowledge. A visible, proportionate record can support accountability without exposing contributors or creating a new bureaucracy.
 
 **Unresolved implementation:** Public contribution-record format; status ownership and update responsibility; privacy and retention rules; consent and attribution controls; safe handling of sensitive submissions; how to link contributions to document changes; response expectations and backlog reporting; and how to evaluate usefulness without ranking contributors. The agreement does not establish a complete tracking system, secure intake service, staffed response team, or guaranteed response times.
+
+
+## 2026-12-29 — Public contribution records: GitHub first, designing toward accessible alternatives
+
+**Status:** Formally adopted by the project owner; first documentation implementation underway. Operational completeness is not established.
+
+**Decision:** Begin with Option A: use the existing public GitHub contribution channel as the initial contribution-handling system. Design toward Option B: accessible non-GitHub routes and appropriately protected private/confidential channels, but establish them only when real capacity, responsibility, safeguards, and infrastructure exist.
+
+**Authoritative record:** The relevant GitHub issue thread is the authoritative public record of what happened to each public contribution. Its body is the current status/outcome summary; dated comments preserve the handling history. Link directly to a comment when a contribution is part of a broader discussion. Link outcomes to research, decisions, document changes, or a reasoned explanation of deferral/non-adoption where practicable. The Public Contribution Register is an index, not a separate database or substitute for issue records.
+
+**Rationale:** This provides traceability and accountability without immediately building a separate administrative system. Manual plain-language status fields are preferable to pretending an automated workflow or staffed service exists.
+
+**Scope and safeguards:** Use accurate statuses; distinguish receipt, acknowledgment, review, adoption and outcome. Protect privacy, consent, safety, cultural authority and restricted knowledge. Public GitHub is not confidential or secure intake. Do not promise response times or individual replies unsupported by capacity. Avoid duplicate issues and do not turn activity counts into measures of quality or impact.
+
+**Unresolved:** Minimum issue record fields, status vocabulary refinements, responsibility for triage and updates, backlog visibility, correction requests, retrospective treatment of existing issue threads, and implementation of non-GitHub/protected routes. The initial process is manual and capacity-dependent.
+
+**Implementation record:** [Issue #45](https://github.com/life-centered-society/a-life-centered-society/issues/45); [Public Contribution Register](PUBLIC_CONTRIBUTION_REGISTER.md).
