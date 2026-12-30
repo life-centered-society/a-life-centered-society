@@ -30,7 +30,7 @@ The following documents explicitly preserve unconditional access, the money-free
 - `MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md`
 - `NEEDS_LED_PRODUCTION_AND_SHARED_DISTRIBUTION.md`
 - `WORK_AS_FREE_AND_MEANINGFUL_CONTRIBUTION.md`
-- `ESSENTIAL_WORK_AND_NONCOERCIVE_SERVICE_RELIABILITY.md)
+- `ESSENTIAL_WORK_AND_NONCOERCIVE_SERVICE_RELIABILITY.md`
 
 These documents also acknowledge real constraints: physical scarcity, ecological limits, specialist capacity, quality, maintenance, innovation, staffing, accountability, and the danger of coercion or informal privilege. They do not claim that a complete society-wide operating model has been proven.
 
@@ -41,6 +41,8 @@ These documents also acknowledge real constraints: physical scarcity, ecological
 `SAFE_AND_FAIR_TRANSITION.md` and `MASTER_BLUEPRINT_PART_VIII_TRANSITION_AND_IMPLEMENTATION.md` allow existing monetary, legal, employment, and service arrangements to continue during a careful transition. They explicitly distinguish temporary transition instruments from the intended long-term direction and reject abrupt removal of protections or services.
 
 `COMMUNITY_ORGANIZATION_AND_GLOBAL_COOPERATION.md` discusses current budgets, grants, facilities, and lawful mechanisms in the context of transition and resource dependencies. This is not a proposal to make money or profit the long-term organising principle.
+
+`RESEARCH_NOTE_X01_POST_GROWTH_PROVISIONING_AND_POLYCENTRIC_COORDINATION.md` discusses market mechanisms as part of the literature it reviews and explicitly cautions against importing those assumptions into LCSP's money-free model without scrutiny. `RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md` and the living-world knowledge atlas discuss biological competition, predation, mutualism, and cooperation as subjects of ecological inquiry; these are not recommendations for organising human access to necessities. `OPEN_PROBLEM_RESEARCH_TASKS.md` uses affordability indicators to diagnose present-day service barriers, not to define the intended future basis of essential access.
 
 ### 3. Plural ownership and existing providers require context, not blanket rejection
 
