@@ -1,6 +1,6 @@
 # LCSP Project Handover and Agent Start Here
 
-**Last verified handover:** 2026-12-29
+**Last verified handover:** 2026-12-30
 **Purpose:** Give a human or AI agent returning to LCSP a reliable, concise starting point. This is a navigation and continuity document, not a replacement for source documents, decision history, evidence, or specialist research.
 
 ## First stop: the project dashboard
@@ -29,7 +29,7 @@ LCSP is also a public process for questioning assumptions, including assumptions
 - Respect dignity, rights, autonomy, freedom, privacy, consent, safety, pluralism, and the freedom to disagree.
 - Prevent exploitation, coercion, discrimination, corruption, and concentrated power.
 - Study ecological limits and regeneration; do not treat living beings merely as resources or commodities.
-- Explore a needs-led economic direction: provision and distribution without money or profit as organizing purposes, and free contribution and receipt. The practical questions of coordination, scarcity, quality, specialist work, innovation, reserves, and transition remain unresolved. Do not describe a complete workable model as proven.
+- **Foundational societal direction:** basic necessities are provided for everyone; no one should have to compete economically for survival or access to life's essentials; cooperation rather than competition for necessities is the organising principle. LCSP's recorded economic direction is money-free and not organised around profit, with free contribution and receipt. Treat this as an established commitment, not an undecided proposal. The practical questions of coordination, genuine scarcity, quality, specialist work, innovation, reserves, ecological limits, accountability and transition remain unresolved; do not describe a complete workable model as proven.
 - Learn from existing systems and initiatives. Do not assume everything must be replaced.
 - Welcome questioning, dissent, unfamiliar directions, counterevidence, and correction. No contributor or AI has authority merely by confidence, status, volume, or agreement.
 - Preserve provenance and unresolved disagreement. Distinguish project commitments, proposals, hypotheses, discussion agreements, formal decisions, implementation, and verified outcomes.
@@ -82,16 +82,16 @@ An AI agent arriving fresh should:
 
 ## 6. Current verified position at this handover
 
-The following is the latest recorded position from work completed on 2026-12-29. A returning agent must re-check live repository state before relying on it.
+The following is a dated orientation summary updated on 2026-12-30. It is not live state; a returning agent must re-check repository contents, issues and workflow runs before relying on it.
 
 - The main entry and onboarding documents have undergone a substantial first navigation consolidation. This was an editorial/navigation pass, not a full content-by-content audit or deduplication of all specialist documents.
 - The eight main orientation documents were fetched after revision. A repository-tree check found 110 internal Markdown/text/config links across the seven checked entry documents; all 110 targets resolved at that time.
-- The README and one-page introduction preserve the needs-led economic direction and clearly label its practical mechanisms as unresolved.
+- The README, one-page introduction, foundational principles, AGENTS.md, dashboard, project status, decision log, roadmap and portable AI start prompt now state the foundational commitment to universal provision and cooperation. The intended money-free, non-profit-driven direction is explicit; practical mechanisms remain unresolved. A targeted consistency scan covered 54 distinct documents, not the entire repository.
 - A public contribution record model has been adopted: public GitHub issue threads are authoritative records; the register is an index. A form template exists in the repository, but end-to-end UI submission has not been verified.
 - A retrospective audit reviewed metadata for 45 listed issues and histories of 10 issues with comments (19 comments). One external contribution identified two malformed links in the AI-agent reading list; both were corrected and fetched to verify. This is a narrow navigation correction, not substantive independent review or proof of broad participation.
 - The external agent reported a GitHub sign-in barrier. The current contribution route remains GitHub-centred; no secure alternate intake service or complete non-GitHub route is established.
 - A first source-level landing-page and navigation check was documented. It did not establish live visitor usability, live deployment/rendering, accessibility, end-to-end form behavior, or independent completion of tasks.
-- No broad public participation, independent validation of the societal framework, or demonstrated real-world benefit has been established by these tests.
+- A small first-contribution guide and public invitation exist at [Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50). An internal desk simulation found and corrected two discoverability gaps in the register/form route; this is not independent usability testing. No broad public participation, independent validation of the societal framework, or demonstrated real-world benefit has been established by these tests.
 - Specialist research exists, including a preliminary comparative evidence audit of ecosystem information networks. Its limitations and claim-specific findings are recorded in the relevant research documents and issue #44; do not generalize beyond the audited sample.
 
 ## 7. Priority work still to complete
@@ -100,7 +100,7 @@ Do not start another broad rewrite by default. Continue with bounded tests and e
 
 1. **Independent live-site and first-time visitor test (Issue #32):** the existing issue asks a human or independent AI agent to test the live landing page, navigation links, first-time contribution path, and limited accessibility observations. It is open. It is not yet evidence that the test has been completed. A separate novice-human walkthrough may still be needed to test plain-language understanding and actual contribution friction.
 2. **Bounded source-backed AI/human research contribution (Issue #33):** the existing issue asks a researcher or independent AI agent to produce one evidence note on an essential service, using up to five public sources and clearly stating scope, findings, uncertainty, and a next question. It is open. It is not a general onboarding-completion test.
-3. **Independent agent onboarding test:** separately test whether an agent unfamiliar with prior conversations can follow the handover and AGENTS.md, select or receive a bounded task, verify sources, and leave traceable work without being coached. This still needs a clearly scoped test and recorded result.
+3. **Independent agent onboarding test (Issue #47):** the public test brief is now explicit and the portable start prompt includes the foundational societal direction. No independent participant has completed it. The current ChatGPT session has no authorized HTTP/MCP write action to recruit or post to an external agent community; do not label an internal rehearsal as independent testing.
 4. **Critical-contributor exercise:** test whether a substantive disagreement or plausible flaw can be raised, recorded fairly, assessed with reasons, and left unresolved when evidence does not settle it. Welcoming praise is not enough.
 5. **Live deployment and public-site check:** inspect the actual workflow and deployed URL/commit before claiming the current site is live or updated. Source-level link checks are not live usability tests.
 6. **Content map and deeper audit:** map specialist documents before merging or deleting anything. Identify duplication, contradictions, outdated material, unsupported claims, gaps, and unnecessary complexity. Preserve provenance and unresolved disagreement.
@@ -141,6 +141,7 @@ The continuity log is a chronological session summary, not the authority for dec
 - [Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47) — independent AI cold-start test.
 - [Issue #48](https://github.com/life-centered-society/a-life-centered-society/issues/48) — first-time human walkthrough.
 - [Issue #49](https://github.com/life-centered-society/a-life-centered-society/issues/49) — independent backup/restore configuration.
+- [Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50) — small first-contribution invitation.
 
 The automated checks and backup workflows are newly committed. Verify their Actions runs and do not treat workflow definitions or temporary same-platform artifacts as proof of successful recovery.
 
