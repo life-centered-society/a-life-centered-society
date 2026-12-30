@@ -61,6 +61,14 @@ LCSP must not become:
 
 The project should welcome disagreement without treating every claim as equally supported. Openness requires fair examination, not credulity.
 
+## Safeguard: never protect LCSP from scrutiny
+
+**LCSP must never become so attached to its own work that it stops asking whether that work is actually any good.** This safeguard applies to every part of the project: its purpose statements, principles, frameworks, research, proposals, governance, methods, publications, tools, and past decisions. Their inclusion in LCSP, the effort invested in them, or their importance to the project's history does not make them correct, useful, effective, or beyond challenge.
+
+At regular reviews—and whenever credible criticism, contrary evidence, harmful effects, or serious weaknesses emerge—ask whether the work remains justified. Invite independent examination; seek disconfirming evidence and alternative explanations; make conflicts and uncertainties visible; and assess effects rather than defending the project's identity or reputation. Be prepared to correct, replace, simplify, withdraw, pause, or abandon any part that is mistaken, ineffective, harmful, duplicative, or no longer useful. Preserve a transparent record of significant changes and the reasons for them, but do not let the preservation of history become a veto on change.
+
+No founder, maintainer, contributor, reviewer, institution, or AI assistant has an exemption. Criticism must be considered on its merits, not dismissed because it is uncomfortable or comes from outside the project. This safeguard does not mean accepting every objection: claims and criticisms must also be examined fairly and proportionately against evidence, rights, context, and consequences.
+
 ## 6. Working method: from question to learning
 
 For each substantial inquiry:
