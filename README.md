@@ -12,6 +12,8 @@ This is a developing framework—not a finished ideology or an implementation-re
 
 ## Project continuity and recovery
 
+- [Decisions and Change Log](PROJECT_DECISIONS_AND_CHANGE_LOG.md) — the chronology and rationale for major commitments and changes of direction.
+
 - [Project Continuity, History, and Recovery Protocol](PROJECT_CONTINUITY_AND_RECOVERY_PROTOCOL.md) — how to reconstruct LCSP after a reset, preserve decisions and changes of direction, distinguish verified progress from plans, and maintain independent backups.
 - [Project Status](PROJECT_STATUS.md) — current state, priorities, verified work, and limitations.
 - [Recovery Register](RECOVERY_REGISTER.md) — recovered commitments, provenance labels, and known gaps.
