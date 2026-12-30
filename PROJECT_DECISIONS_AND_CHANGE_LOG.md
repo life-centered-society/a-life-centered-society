@@ -157,3 +157,18 @@ The following commitments are recorded in the project's Recovery Register and fo
 **Implementation:** Added the question and operational prompts to [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md), [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md), and [Research, Testing, and Practical Implementation](RESEARCH_TESTING_AND_PRACTICAL_IMPLEMENTATION.md); recorded the commitment and its limits in [Project Status](PROJECT_STATUS.md).
 
 **Boundary:** This commitment does not claim LCSP has already produced measurable real-world benefit. It is a standard for honest evaluation, including acknowledgement that some foundational research may have indirect or long-term value without immediate outcomes.
+
+
+## 2026-12-29 — Equal accountability for LCSP and all contributors
+
+**Status:** User-approved project commitment; incorporated into the project's purpose, principles, research guidance, and contributor/AI-agent instructions.
+
+**Decision:** Apply LCSP's standing accountability test to the project itself and to everyone contributing, including founders, maintainers, researchers, reviewers, human contributors, and AI assistants. Assess work by its accuracy, usefulness, integrity, traceability, and consequences—not by status, confidence, effort claimed, output volume, or number of documents produced.
+
+**Rationale:** A project committed to intellectual honesty cannot exempt its own work or its contributors from the scrutiny it expects of others. Producing more material, completing a task, or publishing a document does not by itself demonstrate progress or benefit. The standard must apply to the people and systems doing the work, as well as to the work's claims and outcomes.
+
+**Practical application:** State what a contribution establishes and what it does not; identify errors, duplication, uncertainty, and unintended effects; correct or simplify weak work; and be willing to pause or stop work that does not justify continuation. Preserve fair treatment of contributors and distinguish honest error from misconduct. Record material corrections and reasons.
+
+**Implementation:** Updated [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md), [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md), [Research, Testing, and Practical Implementation](RESEARCH_TESTING_AND_PRACTICAL_IMPLEMENTATION.md), [Contributing](CONTRIBUTING.md), [AI Agent Instructions](AGENTS.md), and this status/change record.
+
+**Limits:** This commitment does not certify that all existing contributions have been assessed against the standard, nor that LCSP has demonstrated real-world benefit. It establishes the standard for ongoing review.
