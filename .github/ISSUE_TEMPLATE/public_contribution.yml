@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for contributing. This is a **public GitHub issue**. Your GitHub account name and contribution may be visible, indexed, copied, and retained by others. **This is not a confidential or secure channel.** Do not include sensitive personal, health, legal, safety, identifying, or restricted community information. A protected intake route is not currently available.
+        Thank you for contributing. This is a **public GitHub issue**. Your GitHub account name and contribution may be visible, indexed, copied, and retained by others. **This is not a confidential or secure channel.** Do not include sensitive personal, health, legal, safety, identifying, or restricted community information. A protected intake route is not currently available. A few sentences are enough: see the [Small First Contributions guide](../../SMALL_FIRST_CONTRIBUTIONS.md), or comment on the [open small-contribution invitation](https://github.com/life-centered-society/a-life-centered-society/issues/50) instead of using this structured form.
   - type: textarea
     id: contribution
     attributes:
