@@ -280,7 +280,7 @@ All six in-page fragment targets were present; eleven repository document links 
 
 ## 2026-12-29 — Navigation and onboarding consolidation
 
-**Status:** User-requested editorial consolidation underway; implementation to be verified after updates.
+**Status:** Initial editorial consolidation completed and verified by fetching the updated files. Independent usability testing remains outstanding.
 
 **Scope:** Simplify the public entry point and align the human and AI contributor paths. The README becomes the concise project map; the one-page introduction points directly to participation; the human participation guide focuses on small contributions and honest channel limits; AI guidance uses one progressive reading rule and one task-precedence rule; `llms.txt` mirrors the same structure.
 
