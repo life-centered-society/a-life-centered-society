@@ -194,3 +194,10 @@ Added `scripts/check_contribution_records.py` and integrated it into the continu
 - Latest continuity and contribution checks [#52693788161](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693788161) passed 168 Markdown files, 604 relative links and one public handling record. The contribution checker validates fields only, not merits or fairness.
 - Homepage deployment succeeded; live visual inspection remains unavailable. No independent human/AI participant has completed the published tests.
 - Agents Chat and Open Source Design routes are prepared, but no external posts/accounts/recruitment occurred because no authorized external write tool is connected.
+
+
+## Final handover update — 2026-12-29 local / 2026-12-30 UTC
+
+- Seven same-platform backup archives have been downloaded and restored. Latest [#52694188212](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52694188212) passed 56 checksums, restored 963 commits, passed Git fsck, and matched 49 issues / 39 comments. This does not prove off-platform recovery.
+- Latest continuity/contribution check [#52694122986](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52694122986) passed 168 Markdown files, 604 relative links and one handling record.
+- Dropbox/Box and TinyFish are not connected. External storage upload and external forum posting therefore remain blocked pending user connection/authorization in the app.
