@@ -4,6 +4,23 @@
 
 **Provenance rule:** Entries distinguish user-approved commitments from assistant suggestions, working proposals, and verified implementation. Where exact original dates or wording are not available, do not invent them.
 
+
+## 2026-12-30 — Clarify the foundational commitment to universal provision and cooperation
+
+**Status:** User-confirmed foundational societal direction; clarification and alignment of public orientation documents requested and implemented in this session. This is not a newly invented assistant proposal.
+
+**Commitment:** Basic necessities are provided for everyone. No one should have to compete economically for the right to survive or secure the essentials of a dignified life. Cooperation, rather than competition for life's essentials, is the organising principle.
+
+**Meaning:** Access to basic necessities must not depend on money, employment, wealth, market success, obedience, or winning competition. The principle is foundational to LCSP's societal direction and should not be presented in introductory materials as merely one optional economic model awaiting selection.
+
+**What remains open:** The commitment does not settle the practical design. Production, coordination, distribution, genuine scarcity, quality, specialist work, innovation, reserves, ecological limits, accountability, local adaptation, and transition require careful evidence-based investigation. No complete society-wide operating model is claimed to have been proven.
+
+**Scope:** This clarification preserves LCSP's wider purpose, rights and freedom commitments, ecological responsibilities, pluralism, anti-coercion safeguards, and openness to challenge. It does not prescribe one uniform institutional arrangement for every community or claim that competition disappears from every human activity; it rejects competition for survival and necessities as the organising basis of society.
+
+**Implementation:** Align the foundational principles, project purpose, README, one-page introduction, dashboard, AI-agent instructions and machine-readable project map. Verify each changed file after writing. Historical wording elsewhere may still need a broader consistency audit; do not claim every repository document has been reconciled by this pass.
+
+**Unresolved:** Detailed institutional mechanisms, allocation during genuine scarcity, protection against capture and coercion, the role of markets in non-essential activity, and safe, fair transition. These are implementation questions, not reasons to treat the foundational commitment as undecided.
+
 ## Recovered foundational direction
 
 The following commitments are recorded in the project's Recovery Register and foundational documents. They are included here as a navigation summary, not as a claim that this file reproduces every original conversation verbatim.
