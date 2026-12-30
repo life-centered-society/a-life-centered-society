@@ -149,3 +149,10 @@ These notes are assistant-prepared preliminary extractions from publisher full t
 
 
 A further source was checked for X-01: Mashlakov et al. (2021), [Decentralized cooperative scheduling of prosumer flexibility under forecast uncertainties](https://doi.org/10.1016/j.apenergy.2021.116706). The study uses real historical data in simulation, reports a trade-off between collective peak-shaving cost and local prosumer cost, and includes tariffs and market remuneration. Forecast uncertainty also creates material scheduling imbalances. It informs the technical study of decentralized cooperation but does not test a money-free energy system. Full extraction and limits are in the [Economic Planning and Money-Free Proposals Evidence Note](EVIDENCE_NOTE_ECONOMIC_PLANNING_AND_MONEY_FREE_PROPOSALS_2026-12-30.md). X-01 remains draft findings.
+
+
+## Evidence update — 2026-12-30: community energy coordination
+
+Added [Community Energy Coordination: Mechanisms, Governance, and Evidence](COMMUNITY_ENERGY_COORDINATION_MECHANISMS_COMPARATIVE_RESEARCH_2026-12-30.md). It compares centralized, distributed and decentralized microgrid controls; separates technical control from political governance and ownership; and examines Cordova (Alaska), Upper Blinkwater (South Africa) and Muara Enggelam (Indonesia) using DOE/NREL, cooperative and OECD sources.
+
+The evidence supports a bounded conclusion: community microgrids and cooperative/distributed controls can contribute to local reliability and resilience, but the cases reviewed depend on mixed monetary institutions, external expertise, paid work, tariffs, grants, vendors and/or fuel. They do not demonstrate unconditional universal provision or a money-free economy. The candidate layered/federated architecture is a research hypothesis only. No pilot is authorised; independent engineering review and affected-community participation have not occurred.
