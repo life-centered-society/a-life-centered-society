@@ -2,6 +2,8 @@
 
 ## Purpose
 
+**Current operational snapshot:** [CURRENT_PROJECT_CHECKPOINT.md](CURRENT_PROJECT_CHECKPOINT.md). Use it for a cold start, then verify recovered claims against the source documents and Git history; it does not replace this register.
+
 This register tracks material recovered from earlier project conversations so that existing work is preserved rather than silently replaced by summaries or newly written interpretations.
 
 The project is an open, developing framework. This register is not a claim that every prior conversation or draft has been recovered. Conversation retrieval is incomplete, and some records identify a draft or decision without exposing its full original wording.
