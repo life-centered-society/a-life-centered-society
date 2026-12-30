@@ -91,7 +91,7 @@ These are records and manual processes. Their existence does not prove that they
 - The retrospective contribution audit was bounded: issue-list metadata for 45 issues and discussion histories of 10 issues with comments (19 comments). It was not a full content audit or impact evaluation.
 - One external contributor's small link correction was incorporated and verified. This is not evidence of broad participation, independent validation of substantive LCSP proposals, or real-world benefit.
 - GitHub is the primary public version-controlled record. A 90-day Actions artifact is on the same platform and is not independent. The separate archive destination requires repository/token secrets; no independent off-platform backup or successful restore has been verified.
-- New continuity and backup workflows are committed, but their first successful runs have not yet been observed.
+- The continuity-check workflow's first run [#12](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52689975046) succeeded: 166 Markdown files and 596 relative links checked, with required records and relative targets passing. The monthly backup workflow has not yet completed a run.
 - Issues #47 and #48 are public invitations only; no independent AI or human test participant/result has been established.
 - The repository tree contained 171 entries at the latest check in this session; this is a snapshot, not a completeness guarantee for later work.
 
