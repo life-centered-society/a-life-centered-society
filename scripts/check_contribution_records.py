@@ -14,7 +14,7 @@ RECORD_MARKER = re.compile(
     r"(?i)(?:Public contribution handling record|LCSP handling record\s*\(maintainers update this section\))"
 )
 STATUS_RE = re.compile(r"(?im)^\s*-\s*\*\*Current status:\*\*\s*(.+?)\s*$")
-OUTCOME_RE = re.compile(r"(?im)^\s*-\s*\*\*Outcome(?:\s+and\s+[^*]+)?\*\*:\s*(.+?)\s*$")
+OUTCOME_RE = re.compile(r"(?im)^\s*-\s*\*\*Outcome(?:\s+and\s+[^*]+)?:\*\*\s*(.+?)\s*$")
 ACKNOWLEDGEMENT_ONLY = {"received", "acknowledged", "awaiting clarification", "under review"}
 RECOGNIZED = ACKNOWLEDGEMENT_ONLY | {
     "incorporated", "partly incorporated", "deferred", "referred", "not adopted", "closed"
