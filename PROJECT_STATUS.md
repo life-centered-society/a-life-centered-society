@@ -669,3 +669,11 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - Recorded the user's approval and the rationale in `PROJECT_DECISIONS_AND_CHANGE_LOG.md`.
 - Extended `RESEARCH_NOTE_DEEP_SEA_SENSORY_ECOLOGY_AND_CHEMICAL_INFORMATION.md` with a focused synthesis of aquatic invertebrate bioacoustics and particle motion, including a 2024 meta-analysis (46 studies, 15 countries, 50 species, 835 data points) and a 2023 review of marine invertebrate sound detection and research gaps.
 - **Research status:** This is a source-based desk synthesis, not original fieldwork or independent specialist review. Evidence is uneven across taxa and regions; annelids, echinoderms, zooplankton and other groups remain under-studied. Sensory response, sound production and evolved communication must continue to be distinguished.
+
+## 2026-12-29 — Ecosystem information networks and multisensory interactions
+
+- Published [Ecosystem Information Networks and Multisensory Interactions](ECOSYSTEM_INFORMATION_NETWORKS_AND_MULTISENSORY_INTERACTIONS.md) as an initial research framework for Investigation 2, The Hidden Conversations of Nature.
+- The framework connects evidence on plant volatile information used by herbivore enemies, aquatic invertebrate responses to sound and particle motion, and multidimensional animal communication. It proposes a structured record for source, receiver, channel, detection, response, ecological consequence, evidence, uncertainty, alternative explanations and observer effects.
+- It sets out tests for genuine multisensory integration, including independent channel manipulation, combined-channel experiments, ecological validation and alternative-hypothesis testing.
+- **Status and limits:** Initial source-checked framework only. It is not a systematic review, a completed ecosystem network map, original fieldwork, or independent specialist review. It does not claim ecosystems possess a unified language or intention. Further case studies, evidence grading, specialist criticism and empirical validation are required.
+- Linked the new framework from the README. Continued priority: develop a few carefully bounded ecosystem case maps rather than claim global coverage.
