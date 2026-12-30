@@ -842,3 +842,13 @@ A document-and-issue walkthrough examined the README, one-page introduction, par
 A source-level check of the current landing page found all six in-page navigation targets present, all eleven linked repository Markdown documents retrievable, and all seven linked public issue destinations (#28, #29, #30, #31, #33, #34, #36) retrievable. The stylesheet contains a mobile breakpoint, focus styling, reduced-motion rules, and skip-link styling. These are static source checks only.
 
 GitHub Actions deployment workflow run #9 completed successfully; both build and GitHub Pages deployment jobs passed. A direct anonymous browser load could not be independently completed with the available browser access in this session. The external SocialSwarm destination, actual click-through, keyboard/screen-reader behavior, contrast, mobile rendering, and end-to-end form submission remain unverified. [Issue #32](https://github.com/life-centered-society/a-life-centered-society/issues/32) remains open for an independent live-site test. See [Participation Path Test](PARTICIPATION_PATH_TEST_2026-12-29.md) for scope and evidence boundaries.
+
+
+## Navigation consolidation — 2026-12-29
+
+- Simplified the repository front door so the README now functions as a short project overview and grouped navigation map rather than an exhaustive catalogue.
+- Aligned the one-page introduction, human participation guide, AI invitation, AI starter pack, agent instructions, and `llms.txt` around a progressive reading path.
+- Established a clear instruction hierarchy for contributors: repository-wide agent safeguards apply; the specific issue/task defines the scope and deliverable; general prompts and templates are optional aids and must not expand a bounded task silently.
+- Preserved the detailed subject chapters, research notes, historical records, decision records, and specialist indexes. The consolidation changes navigation and repeated onboarding text, not the project's substantive goals or evidence status.
+- Updated the Public Edition Guide's reading path to match the new entry points.
+- **Verification limits:** File updates are being fetched again for verification. This editorial consolidation is not a complete repository-wide link audit, a live usability study, or evidence of additional public participation or real-world benefit.
