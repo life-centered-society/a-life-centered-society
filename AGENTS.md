@@ -92,3 +92,7 @@ Keep asking:
 A completed task or published document is not proof of benefit. State what the work establishes, what it does not establish, and what remains unverified.
 
 **In all aspects of life, from macro to micro, leave it better than you found it.**
+
+## Mandatory continuity starting point
+
+Before substantive work, a new or returning agent must read [PROJECT_HANDOVER_AND_AGENT_START_HERE.md](PROJECT_HANDOVER_AND_AGENT_START_HERE.md), then this file, the current [PROJECT_STATUS.md](PROJECT_STATUS.md), and the relevant task/source documents. Re-check the current repository state; the handover is a dated orientation, not proof that old statuses remain current. Preserve the project purpose, safeguards, evidence discipline, privacy, authorization limits, and decision-recording requirements described there.
