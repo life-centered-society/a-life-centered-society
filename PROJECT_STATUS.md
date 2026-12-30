@@ -877,3 +877,10 @@ GitHub Actions deployment workflow run #9 completed successfully; both build and
 - It includes a bounded current-work shortlist with issue links, a distinction between completed/verified work and unfinished tests, channel/privacy limitations, and explicit continuity steps.
 - Linked the dashboard from README, the project handover, the machine-readable `llms.txt`, and the website source.
 - **Status qualification:** the dashboard is a manually maintained snapshot, not an automatically updating service. The website source edit is not evidence that the live website has deployed the change. Independent human/AI usability testing remains outstanding.
+
+
+## Dashboard website-link deployment — 2026-12-29
+
+- The website source now links to `PROJECT_DASHBOARD.md` from the landing-page hero and current-work section.
+- GitHub Actions deployment workflow run [#10](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52686168547), triggered by the website-source commit, completed with conclusion **success**.
+- This confirms the workflow run succeeded. Direct visual inspection of the live page was not completed in this session, and the independent first-time visitor/usability/accessibility test in Issue #32 remains open.
