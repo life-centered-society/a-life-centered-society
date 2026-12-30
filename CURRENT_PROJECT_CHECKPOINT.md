@@ -59,6 +59,9 @@ Issue states and contents below were checked on 2026-12-29. Re-fetch before acti
 | [#44](https://github.com/life-centered-society/a-life-centered-society/issues/44) | Ecosystem information networks and multisensory interactions | Open. Preliminary framework and comparative audit exist; deepen primary-source extraction, alternatives and claim-level evidence. Not a systematic review or global map. |
 | [#45](https://github.com/life-centered-society/a-life-centered-society/issues/45) | Authoritative public contribution record | Open. Approach formally adopted 2026-12-29; initial implementation exists, but operational completeness is not established. |
 | [#46](https://github.com/life-centered-society/a-life-centered-society/issues/46) | Human/AI continuity desk | Open. Manual handovers and coordination only; no always-on agent or automatic synchronization. |
+| [#47](https://github.com/life-centered-society/a-life-centered-society/issues/47) | Independent AI cold-start test | Open invitation. No independent participant/test result yet. |
+| [#48](https://github.com/life-centered-society/a-life-centered-society/issues/48) | First-time human walkthrough | Open invitation. No independent human test result yet. |
+| [#49](https://github.com/life-centered-society/a-life-centered-society/issues/49) | Independent backup and restore | Open operational task. Destination/secrets and successful restore remain outstanding. |
 
 This is not the complete backlog. See the [Dashboard](PROJECT_DASHBOARD.md), [Roadmap](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md), [Open Questions](OPEN_QUESTIONS.md), and research registers.
 
@@ -71,6 +74,8 @@ This is not the complete backlog. See the [Dashboard](PROJECT_DASHBOARD.md), [Ro
 - Research/evidence registers and specialist research documents.
 - Public contribution handling through GitHub issues; the Public Contribution Register is an index and the relevant issue is authoritative.
 - A contribution form source file and a retrospective test that corrected one externally reported navigation error.
+- A weekly GitHub Actions continuity/link-check workflow and monthly Git bundle/public issue-comment export workflow (first successful runs not yet verified).
+- A backup/restore runbook and test log, plus public independent AI/human test invitations in Issues #47 and #48.
 
 These are records and manual processes. Their existence does not prove that they are consistently followed, independently usable, or effective at scale.
 
@@ -85,7 +90,9 @@ These are records and manual processes. Their existence does not prove that they
 - The contribution form source file was added and fetched back; its rendered UI and end-to-end submission flow have not been verified.
 - The retrospective contribution audit was bounded: issue-list metadata for 45 issues and discussion histories of 10 issues with comments (19 comments). It was not a full content audit or impact evaluation.
 - One external contributor's small link correction was incorporated and verified. This is not evidence of broad participation, independent validation of substantive LCSP proposals, or real-world benefit.
-- GitHub is the primary public version-controlled record. An independent off-GitHub backup and successful restore test have **not** been verified.
+- GitHub is the primary public version-controlled record. A 90-day Actions artifact is on the same platform and is not independent. The separate archive destination requires repository/token secrets; no independent off-platform backup or successful restore has been verified.
+- New continuity and backup workflows are committed, but their first successful runs have not yet been observed.
+- Issues #47 and #48 are public invitations only; no independent AI or human test participant/result has been established.
 - The repository tree contained 171 entries at the latest check in this session; this is a snapshot, not a completeness guarantee for later work.
 
 ## 8. Session start and finish
@@ -106,7 +113,9 @@ For stronger disaster recovery, periodically export the repository **including G
 2. Have a first-time human visitor test the dashboard, live site and contribution path without coaching.
 3. Complete the bounded Issue #33 evidence note only after checking existing service evidence to avoid duplication.
 4. Continue Issue #44 by extracting primary-study details and testing alternatives rather than adding examples indiscriminately.
-5. Establish and verify an independent backup/restore process when a separate storage destination and appropriate access are available.
-6. Reassess whether the continuity system itself is proportionate and usable; simplify duplicated records if they become burdensome.
+5. Configure the separate backup destination and token under Issue #49, run the workflow, retrieve an archive and complete a clean restore.
+6. Obtain actual independent AI and human walkthroughs through Issues #47 and #48; record results and correct observed failures.
+7. Inspect the first automated continuity-check and backup workflow runs.
+8. Reassess whether the continuity system itself is proportionate and usable; simplify duplicated records if they become burdensome.
 
 **Standing test:** The dashboard and continuity system must make it easier to participate and continue the work—not merely easier to admire the project.
