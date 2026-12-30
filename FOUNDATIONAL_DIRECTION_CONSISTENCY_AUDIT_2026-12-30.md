@@ -13,9 +13,9 @@ The foundational commitment is not reopened as an undecided option. Practical ar
 
 ## Scope and method
 
-The repository tree contained 168 Markdown files at the time of inspection. The first pass selected 29 documents with direct relevance to economic organisation, essential provision, work, community cooperation, transition, recovered decisions, and the Master Blueprint. A second pass retrieved 15 additional sector and service documents covering food, water, energy, education, healthcare, housing, transport, and implementation research. In total, 44 distinct documents were targeted. Their current full text was retrieved; passages concerning money, profit, markets, competition, wages, universal access, necessities, and cooperation were inspected.
+The repository tree contained 168 Markdown files at the time of inspection. The first pass selected 29 documents with direct relevance to economic organisation, essential provision, work, community cooperation, transition, recovered decisions, and the Master Blueprint. A second pass retrieved 15 additional sector and service documents covering food, water, energy, education, healthcare, housing, transport, and implementation research. A third pass retrieved 10 additional research, evidence, and recovered-decision documents. In total, 54 distinct documents were targeted. Their current full text was retrieved; passages concerning money, profit, markets, competition, wages, universal access, necessities, and cooperation were inspected.
 
-This was a bounded targeted consistency scan, not a line-by-line editorial review of all 44 documents, a complete audit of all 168 Markdown files, a systematic search of every historical version, or an independent review of the economic model.
+This was a bounded targeted consistency scan, not a line-by-line editorial review of all 54 documents, a complete audit of all 168 Markdown files, a systematic search of every historical version, or an independent review of the economic model.
 
 ## Findings
 
@@ -79,3 +79,8 @@ After those clarifications, no unresolved substantive contradiction has been ide
 - If a genuine contradiction is found, preserve the source and provenance, identify whether it is a historical record, comparison, proposal, or current commitment, and correct the current operative guidance with a dated explanation rather than silently erasing history.
 
 The recurring accountability question remains: **Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?**
+
+
+## Automated structural verification
+
+After the three sector-specific wording corrections and the related audit/status updates, GitHub Actions continuity run [#52842174513](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52842174513) completed successfully. It scanned 169 Markdown files, checked 613 relative links, confirmed required continuity files and relative link targets, and checked one public contribution handling record across 49 issue/PR records. This is a structural and record-field check only; it does not assess the substantive accuracy of the documents, validate the economic model, or substitute for independent human/AI review.
