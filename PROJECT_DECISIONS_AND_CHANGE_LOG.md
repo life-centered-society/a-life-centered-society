@@ -449,3 +449,16 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Unresolved:** Which external agent environments can practically connect; whether independent agents will participate; how to keep coordination useful without spam or bureaucracy; and whether non-GitHub routes are needed and feasible.
 
 **Implementation:** Added `AI_AGENT_COLLABORATION_HUB.md`, created [Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51), and linked the hub from README, `AGENTS.md`, and the project dashboard. Fetch-back verification and continuity workflow status remain to be completed.
+
+
+## 2026-12-30 — Start the essential-work and money-free-coordination research programme
+
+**Status:** User-authorized research work launched and recorded. This is a decision to investigate the feasibility and mechanisms of the already established foundational direction; it does not change or newly adopt that direction, and it does not claim the model is workable or validated.
+
+**Rationale:** A second-model critique correctly distinguished questions already recognised in LCSP's Open Questions from mechanisms that remain unanswered. The most consequential unresolved issues are reliable essential work without compulsion and economy-wide coordination without money prices or profit as organising purposes. Further gaps concern the boundary of necessity, scarcity remedies, external relationships with money economies, practical meaning of provision for all life, and explicit revision criteria.
+
+**Scope:** Created [Essential Work and Money-Free Coordination: Research Programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md) and public coordination issue [#52](https://github.com/life-centered-society/a-life-centered-society/issues/52). Added the newly identified gaps to OPEN_QUESTIONS.md. The first two research priorities are essential-work reliability and money-free coordination; the programme also maps additional gaps, comparative mechanisms, evidence requirements and safe evaluation criteria.
+
+**Method and safeguards:** Compare actual specified arrangements, include strong counterarguments, distinguish evidence from proposals and normative commitments, protect rights and necessities in any test, and do not treat AI agreement, simulations, documentation or small pilots as proof of a whole model. No pilot is authorised by this record. Context-specific thresholds must be set with affected people and relevant specialists, not copied from illustrative figures.
+
+**Unresolved:** No systematic review is complete; no coordination mechanism has been validated; no pilot has been selected or authorised; no independent specialist panel or affected-community participation has yet been secured. The programme's initial source map is a starting point, not a completed literature review.
