@@ -366,3 +366,5 @@ Use the repository's Issues to propose work, coordinate tasks, and submit questi
 ## Implementation roadmap
 
 - [LCSP Implementation Roadmap](LCSP_IMPLEMENTATION_ROADMAP.md) — practical workstreams for shared knowledge, real-world collaboration, open correction, human–AI cooperation, a living learning record, and distributed independence.
+
+- [Public roadmap review discussion](https://github.com/life-centered-society/a-life-centered-society/issues/37) — challenge priorities, assumptions, risks, and measures of progress.
