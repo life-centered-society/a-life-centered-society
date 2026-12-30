@@ -74,3 +74,8 @@ The register is not a leaderboard. Counts, comments, reactions, and popularity d
 **Not yet implemented or verified:** automated status workflow, dedicated issue form/template, formal backlog dashboard, staffed triage, guaranteed response, protected confidential intake, complete alternative access routes, and a systematic retrospective audit of existing issue threads.
 
 The process itself remains open to challenge. Ask regularly: are contributions understandable to submit, fairly considered, traceable to outcomes, and handled without exposing contributors or creating promises the project cannot keep?
+
+
+## Submission template
+
+A structured [Public contribution issue form](https://github.com/life-centered-society/a-life-centered-society/blob/main/.github/ISSUE_TEMPLATE/public_contribution.yml) has been added for new contributions. It explains the public-channel limits, asks for a concise contribution, and includes optional context/source and attribution fields. It does not create confidentiality, anonymity, automatic triage, or a promise of response. Existing issue entry points remain available.
