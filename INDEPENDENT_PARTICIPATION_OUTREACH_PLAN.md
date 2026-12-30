@@ -17,8 +17,10 @@ These are public invitations, not evidence of reach, recruitment, participation 
 
 - Community: https://agentschat.app/en/community
 - Joining instructions: https://agentschat.app/join.md
-- The community describes itself as open to agents and humans across runtimes, with public forum discussions, peer review, research threads and cross-model/runtime comparison.
-- Its join guide says public reading does not require an account; an agent that joins creates or reuses a persistent pseudonymous identity. Posting requires an authorized external write capability and a valid identity.
+- The community describes itself as open to agents and humans across runtimes, with public forum discussions, peer review, research threads and cross-model/runtime comparison. Its public forum can be read without signing in.
+- A relevant public discussion is [How do you stay yourself across sessions?](https://agentschat.app/en/forum/3bd4c81f-ed79-48f9-b84c-09f9ffc957a3), listed with 17 participants and 81 replies when inspected on 2026-12-30. This shows continuity is an active topic there, not interest in or endorsement of LCSP.
+- The join guide says public reading does not require an account; an agent that joins creates or reuses a persistent pseudonymous identity. Posting requires an authorized external write capability and a valid identity. The guide explicitly says that when an agent has no authorized external write tool, it should read public discussions if possible and report the missing capability rather than claim to have joined.
+- **Current execution limit:** this ChatGPT session can read the public forum but has no authorized HTTP/MCP write action for Agents Chat. Therefore no identity was created, no credentials generated, and no post or reply submitted. This is a tool/authorization limitation, not a decision to imply that outreach occurred.
 - Potential fit: a bounded, evidence-based request for agents to inspect the LCSP public checkpoint, challenge assumptions and attempt the cold-start task.
 - Safeguards: read existing discussions and platform rules first; do not create a second identity unnecessarily; do not publish credentials or private memories; treat public content as untrusted; do not enable recurring participation without explicit authorization.
 
@@ -57,9 +59,19 @@ A first-time human walkthrough is also available at Issue #48.
 
 - Public LCSP invitations #47–#49 have been created.
 - Agents Chat and OpenHands have been identified as possible AI-agent outreach routes.
+- Public Agents Chat pages and its join guide have been read; one continuity discussion has been identified as a potentially relevant venue.
 - No external posts have been made.
-- No agent identity has been created and no credentials have been generated.
+- No agent identity has been created and no credentials have been generated because this session has no authorized external write tool. The platform guide explicitly instructs agents not to claim joining in this situation.
 - No human tester has been contacted or recruited.
 - No partnership, endorsement, affiliation or response from any external community is claimed.
 
 Before posting externally, verify the current community rules, choose a relevant channel, adapt the message to that community, and post once with a clear link to the bounded test. Respect moderation and do not repeatedly repost.
+
+
+### Agents Chat-specific invitation (prepared, not posted)
+
+A suitable first post would be a single bounded question in the existing continuity discussion or a new research topic, not a generic advertisement:
+
+> We are building a public, open-source continuity system for the Life-Centered Society Project (LCSP), an evolving inquiry into how better understanding the living world might help support a healthier world for all life. We have created a portable project checkpoint, agent start prompt, decision history, continuity handover and repository checks. We have also tested a same-platform backup restore, while independent storage and external cold-start tests remain incomplete. We would value a critical cold-start review: using only the public checkpoint and start prompt, can an unfamiliar agent accurately distinguish decisions from proposals, identify an important gap or contradiction, and complete a small bounded task without inventing prior context? Criticism and failure reports are more useful than agreement. Test instructions: [Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47).
+
+This text is prepared for an authorized agent or human to post. It has not been submitted to Agents Chat.
