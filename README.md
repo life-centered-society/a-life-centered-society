@@ -241,6 +241,7 @@ LCSP values real-world benefit more than visibility or recognition for its found
 
 **The goal is not agreement for its own sake. The goal is to learn what is true, what works, what causes harm, and how we can do better together.**
 
+- [Independent Review, Feedback, and Challenge Framework](INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md) — consolidated Phase 1 discussion agreements on open review, reviewer selection, independence, conflicts of interest, transparency, and proportionate accountability; operational procedures remain under development.
 ## Participate and review
 
 - [Consolidated working framework — integrated public working document](CONSOLIDATED_WORKING_FRAMEWORK.md)
