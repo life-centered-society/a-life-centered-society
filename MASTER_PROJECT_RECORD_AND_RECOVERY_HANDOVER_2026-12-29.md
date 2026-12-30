@@ -205,3 +205,20 @@ A focused sub-investigation will examine cooperation and competition across ecol
 The inquiry must preserve human rights, autonomy, pluralism, Indigenous rights and knowledge authority, evidence standards, ecological safeguards, and the right to question the framing itself. It must distinguish species-specific flourishing from human concepts of happiness and avoid projecting human experiences onto all life.
 
 See [Inquiry 06 — The Science of Flourishing and Living Within Nature](INQUIRY_06_SCIENCE_OF_FLOURISHING_AND_LIVING_WITHIN_NATURE.md). The five original investigations remain active; this addition connects rather than replaces them. The research tasks are proposed and bounded; no comprehensive review or practical outcome is claimed.
+
+
+## 16. Comparative study of societies and flourishing
+
+**User-approved direction, 2026-12-29:** Begin a comparative investigation of historical and contemporary societies through a broad understanding of flourishing. Examine essential needs, health and care, learning, governance and power, rights and inclusion, social relationships, economic organisation, ecological relationships, resilience and people's own accounts of wellbeing. Do not rank whole civilisations simplistically or assume a universal model. Preserve context, source provenance, counterevidence, distributional effects and transferability limits.
+
+Initial evidence mapping identifies useful questions around subjective wellbeing and its correlates, the distinction between consultation and shared authority in conservation governance, and the need to consider social foundations alongside ecological limits. These are preliminary findings, not a completed global comparative study.
+
+See [Comparative Inquiry — What Different Societies Teach Us About Flourishing](COMPARATIVE_INQUIRY_SOCIETIES_AND_FLOURISHING.md).
+
+## 17. AI in a life-centred society
+
+**User-approved discussion and research direction, 2026-12-29:** Investigate how AI should be used and developed in a society oriented toward human dignity, freedom, justice and the flourishing of the wider living world. The proposed direction is to use AI to expand capabilities, access to knowledge, science, care, accessibility, education, public-interest participation, essential services and ecological understanding, while preserving human agency, privacy, pluralism, accountability, contestability and environmental responsibility.
+
+AI should not be treated as an unquestionable authority or a substitute for human responsibility. Do not claim current AI systems have subjective experiences, personal desires or welfare needs. Assess their material dependencies and environmental footprints. Keep open, evidence-led inquiry into possible future machine moral status if credible evidence emerges.
+
+See [AI in a Life-Centred Society](AI_IN_A_LIFE_CENTERED_SOCIETY.md). This is a proposed direction for scrutiny and revision, not a completed policy or claim about model capabilities.
