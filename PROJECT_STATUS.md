@@ -891,3 +891,12 @@ GitHub Actions deployment workflow run #9 completed successfully; both build and
 A second desk-based check examined starter task [Issue #33](https://github.com/life-centered-society/a-life-centered-society/issues/33) alongside `AGENTS.md`, the research output template, and the AI invitation. The original task pointed contributors to a comparatively extensive template without clearly stating that the template was optional or that the task's shorter deliverable controlled. Issue #33 has now been updated with a human/AI quick-start distinction, explicit task-specific precedence, an optional-template statement, and a limit against searching the whole repository indefinitely. The updated issue was fetched again and its wording verified.
 
 **Scope:** This is an editorial correction based on desk testing, not an independent participant test. It does not establish successful task completion, source quality, live form usability, independent AI-agent performance, or real-world benefit. The human and unfamiliar-agent walkthroughs remain outstanding.
+
+
+## Participation-path follow-up — direct task links and shelter-plan gap (2026-12-29)
+
+A repository-tree and source-file check found that Issue #33 asked contributors to locate service continuity plans and existing notes without linking them. The issue has been updated and fetched again to provide direct starting links for water, food, healthcare, energy, and shelter, together with relevant existing LCSP notes. The links are optional orientation, not a required reading list.
+
+The same check found dedicated continuity plans for water, food, healthcare, and energy, but no dedicated shelter/housing continuity plan in the complete current repository tree (167 files at the time checked). Issue #33 now discloses this gap and links the housing chapter only as LCSP's current framing, not as real-world evidence.
+
+**Scope:** This is a repository navigation and document-coverage check. It is not a substantive audit of service continuity, a systematic evidence review, or an independent participant test. It does not establish successful task completion or real-world benefit.
