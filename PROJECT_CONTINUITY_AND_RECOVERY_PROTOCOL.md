@@ -94,3 +94,7 @@ Review new directions against the project's purpose, ethical commitments, eviden
 ## 9. Continuity principle
 
 **LCSP's memory must be larger than any one conversation and more reliable than anyone's recollection. Preserve what was decided, why it was decided, what evidence supports it, what changed, what remains uncertain, and how to resume the work.**
+
+## Consolidated recovery starting point — 2026-12-29
+
+The [Master Project Record and Recovery Handover — 2026-12-29](MASTER_PROJECT_RECORD_AND_RECOVERY_HANDOVER_2026-12-29.md) is now the concise consolidated starting point for reconstructing LCSP's purpose, principles, established directions, research programme, evidence standards, active focus, current limitations and priorities. It is a living summary and must be read alongside the canonical source documents listed in this protocol. It does not replace original sources, exact Git history, the detailed Recovery Register, or the Decisions and Change Log. Amend it when the project changes, preserve prior versions through Git, and clearly label provenance and uncertainty.
