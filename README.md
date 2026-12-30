@@ -12,6 +12,8 @@ Humanity is part of the living world, not separate from it. LCSP therefore studi
 
 ## Start here
 
+**Returning or new contributors:** after the [Project Dashboard](PROJECT_DASHBOARD.md), read the [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md) for operational state and the [Project Handover](PROJECT_HANDOVER_AND_AGENT_START_HERE.md) for fuller orientation.
+
 **[Open the LCSP Project Dashboard](PROJECT_DASHBOARD.md)** — the simplest overview of our purpose, current work, verified progress, open tasks, and ways to participate. It is a manually maintained snapshot; follow linked records for authoritative status.
 
 
