@@ -23,6 +23,7 @@ New readers can begin here:
 5. [Master Framework](MASTER_FRAMEWORK.md) — the map of 48 connected subject areas.
 6. [Project Status](PROJECT_STATUS.md) — what is developed, what remains open, and current priorities.
 7. [Open Questions](OPEN_QUESTIONS.md) — important questions that must not be presented as settled.
+9. [Independent Review, Feedback, and Challenge Framework](INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md) — how LCSP is developing open, task-limited, proportionate scrutiny without concentrated review power. It records discussion agreements, not a functioning review service.
 8. [Collaboration Invitation](COLLABORATION_INVITATION.md) and [Contributing](CONTRIBUTING.md) — how to question, contribute, review, and improve the work.
 
 AI systems and agents should also read [AGENTS.md](AGENTS.md) before contributing.
