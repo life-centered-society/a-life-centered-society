@@ -643,3 +643,11 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - **Status:** Direction and inquiry framework documented. The comparative research, flourishing measures, independent challenge and practical tests remain to be completed. No comprehensive study or societal impact is claimed.
 
 - Opened [Issue #40](https://github.com/life-centered-society/a-life-centered-society/issues/40) to coordinate bounded research tasks and invite independent contributions and criticism. The issue is an invitation and work tracker, not evidence that contributors have joined or tasks have been completed.
+
+
+## Comparative societies and AI inquiry — 2026-12-29
+
+- Published [Comparative Inquiry — What Different Societies Teach Us About Flourishing](COMPARATIVE_INQUIRY_SOCIETIES_AND_FLOURISHING.md), an initial evidence map and method. It is not an exhaustive history or ranking of civilisations.
+- Published [AI in a Life-Centred Society](AI_IN_A_LIFE_CENTERED_SOCIETY.md), a proposed direction for beneficial AI use and responsible development, including risks, safeguards and open questions.
+- Initial web research reviewed the World Happiness Report's self-reported life-evaluation approach and caveats; a 2024 *One Earth* review of 648 studies (170 in its ecological-outcome subsample) on Indigenous and local community roles in conservation; and UNESCO/OECD AI ethics and governance frameworks.
+- **Status:** Initial research framing and source map documented. Detailed case studies, systematic evidence reviews, policy proposals, community consultation and independent criticism remain outstanding. No exhaustive comparative assessment or real-world impact is claimed.
