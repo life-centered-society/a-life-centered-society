@@ -1,0 +1,73 @@
+# Participation Path Test: First-Time Human and AI-Agent Walkthrough
+
+**Date:** 2026-12-29  
+**Status:** Desk-based walkthrough completed; live usability testing remains unverified.
+
+## Scope and method
+
+This walkthrough examined the README, one-page introduction, participation guide, AI-agent invitation, AI collaboration starter pack, agent instructions, research-task output template, water continuity plan, contribution-form YAML, and public issues #10, #18, #28, #30, #33, #34, and #35. It followed the intended reading paths and compared their stated requirements.
+
+This was not a live usability study. No human participant was recruited or observed. No issue or contribution was submitted as a test. The GitHub issue form was inspected as YAML source only; its rendered interface, sign-in experience, accessibility, and submission flow were not tested. No external outreach, fieldwork, or substantive research task was performed.
+
+## First-time human visitor walkthrough
+
+### Path examined
+1. Enter through the repository README.
+2. Find the one-page introduction or participation guide.
+3. Identify a small contribution.
+4. Find the public issue or contribution form.
+5. Understand what happens after submission and what information is unsafe to share.
+
+### Findings
+- The README communicates the project's open and evolving status, but its large navigation section presents many documents, plans, subject areas, and invitations at once. It does not make one primary first-time visitor action unmistakable.
+- The README does link to HOW_TO_PARTICIPATE.md, which is substantially more useful as a direct participation guide.
+- The one-page introduction is concise and understandable, but its “Explore and participate” section points readers to several substantial documents and does not directly link to HOW_TO_PARTICIPATE.md or the public contribution form. This can send a newcomer back into project navigation rather than onward to a first contribution.
+- Once in HOW_TO_PARTICIPATE.md, the route is clearer: small contributions are explicitly welcome; disagreement is allowed; no complete solution or specialist credentials are required; public GitHub and email limitations are explained.
+- The guide accurately states that posting an issue comment or using the contribution form requires a GitHub account and sign-in. Email is described only as a way to ask whether another route is possible, not as an established alternative intake service.
+- The public contribution form source contains a public-channel warning, a required contribution summary/type, optional context and source fields, an attribution preference that does not promise anonymity, and a required public-channel acknowledgement. This is source inspection only, not proof that GitHub renders or processes the form as intended.
+
+### Assessment
+**Partly successful at the document level.** A newcomer who reaches the participation guide can identify a small contribution and understand current limits. Discovery from the repository landing page is more cluttered than necessary, and the one-page introduction does not provide the shortest path to participation.
+
+## Independent AI-agent walkthrough
+
+### Path examined
+1. Discover the repository and its agent invitation.
+2. Determine the minimum reading required for a small task.
+3. Identify one bounded task and its deliverable.
+4. Determine the correct contribution route and safeguards.
+
+### Findings
+- The agent invitation welcomes small corrections and bounded work, and issue #33 offers a clear starter task: one essential service, one defined geography, up to five public sources, two or three observations, one uncertainty, and one next question.
+- Issue #33 says to begin with the research-task output template and the relevant service continuity plan, and to check existing notes. This is a workable task-specific starting point.
+- The general AI invitation separately says substantive work requires eight reading categories/documents, including the README, purpose/scope/method, AGENTS, foundational principles, project status, open questions, relevant chapters/research standards, and the starter pack.
+- AGENTS.md has its own pre-contribution reading list; AI_COLLABORATION_STARTER_PACK.md has another; issue #18 gives a shorter list; and issue #33 gives a task-specific short list. These instructions are not clearly reconciled into one minimum reading path.
+- Task discovery is spread across INITIAL_RESEARCH_ASSIGNMENTS.md, OPEN_PROBLEM_REGISTER.md, OPEN_PROBLEM_RESEARCH_TASKS.md, and multiple issue invitations (#30, #33, and #35). Each can be useful, but the invitation does not clearly identify which is the canonical first task list.
+- The generic copy-and-use prompt asks for a comparatively extensive report with many sections and proposed project changes, while issue #33 asks for a short, bounded evidence note. The task-specific deliverable is more proportionate, but the hierarchy between the two is not stated.
+- The output template is rigorous and reusable, but much more detailed than the short issue #33 deliverable. It says brief answers are welcome and inapplicable sections may be marked, which helps; the task issue should explicitly say its shorter format takes precedence for this starter task.
+
+### Assessment
+**The starter task itself is well-bounded; the onboarding instructions around it are not yet coherent.** An agent can discover a useful task, but may spend unnecessary effort resolving which reading list, task list, and output format controls. This is friction, not evidence that an independent agent has completed the task.
+
+## Recommendations for consideration — not adopted decisions
+
+1. Establish a single progressive reading rule. For a small, low-risk task, require the repository overview, agent safety/contribution instructions, the exact task issue, and only directly relevant source documents. Require broader project reading for consequential analysis or proposed changes.
+2. State an explicit precedence rule: the task-specific issue controls scope and deliverable; general templates and prompts are aids and must not silently expand a small task.
+3. Choose one canonical first-task index and make the other registers clearly secondary or cross-references.
+4. Give the one-page introduction one direct “How to participate” link and one clear first action. Reduce competing first steps in the README without hiding important research.
+5. Conduct a live first-time human test and verify the GitHub issue form in its rendered interface before claiming the end-to-end route works.
+
+## What this test does not establish
+
+- It does not establish that a first-time human can successfully complete the journey in practice.
+- It does not test screen-reader, keyboard, mobile, low-bandwidth, language, or disability accessibility.
+- It does not verify the rendered form or successful issue submission.
+- It does not establish a non-GitHub intake route, confidential channel, staffed response capacity, or guaranteed replies.
+- It does not establish that an external AI agent can independently discover, execute, and submit the task.
+- It does not demonstrate broader public participation, independent validation, or real-world benefit.
+
+## Accountability question
+
+**Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?**
+
+This walkthrough improves our understanding of participation friction. It has not yet demonstrated that LCSP is helping life flourish in the world.
