@@ -172,3 +172,6 @@ Automated continuity checks are scheduled weekly and on relevant repository chan
 
 
 **Backup status update:** The same-platform GitHub Actions archive has passed checksum, bundle, clean-clone and issue/comment consistency checks. Independent storage and off-platform restoration remain outstanding; the current export also omits PR review threads, release assets and repository settings.
+
+
+**Latest backup check:** Expanded archive run #52691521817 passed 56 checksums and clean Git restore (892 commits; `git fsck` passed). 49 issue records and 32 comments matched metadata. Repository metadata included. Zero PRs and zero releases were present, so non-empty PR/release export remains untested. No independent destination is configured.
