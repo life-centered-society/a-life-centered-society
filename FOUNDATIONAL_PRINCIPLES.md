@@ -122,6 +122,8 @@ For every proposal, ask who benefits and who bears costs; what evidence supports
 
 Ask this throughout LCSP's work—not only after implementation. Distinguish ideas, research activity, published outputs, tested results, and demonstrated real-world effects. Where benefit has not yet been demonstrated, say so plainly, identify what has genuinely been learned, and state what evidence or practical test could come next. Consider who benefits, who bears costs, what happens to other life and ecological systems, and whether the work should be changed, simplified, paused, or stopped. Do not mistake the growth of the project itself for progress towards its purpose.
 
+This standard applies equally to the project and everyone contributing to it, including founders, maintainers, researchers, human contributors, and AI assistants. Evaluate contributions by their accuracy, usefulness, integrity, and consequences—not by status, volume, confidence, or the amount of material produced. No one is exempt from scrutiny, and LCSP must not protect its own work from the standards it applies to outside claims. Correct, simplify, pause, or stop work when that is the honest response.
+
 
 ## Foundational commitments and cooperative engagement
 
