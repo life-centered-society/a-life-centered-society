@@ -371,3 +371,12 @@ The initial explicit backup request triggered [run #52690827342](https://github.
 
 
 **Backup action-upgrade validation:** Run [52691833679](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691833679) succeeded after the Node 24 action upgrade. 56 checksums, clean 903-commit restore, Git fsck and 49-issue/33-comment consistency passed. Zero PRs/releases existed; independent destination remains outstanding.
+
+
+## Verified automation and website deployment update — 2026-12-30 UTC
+
+- Continuity workflow latest completed run [#52692256397](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692256397) succeeded: 168 Markdown files scanned, 605 relative links checked, and all required continuity files/relative targets passed.
+- Backup workflow run [#52691833679](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691833679) succeeded after updating checkout and upload-artifact to Node 24-compatible releases. Its downloaded artifact was checksum-verified and restored (903 commits; Git fsck passed; 49 issues and 33 comments matched metadata). Independent destination still not configured.
+- Website deployment run [#52692163146](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692163146) succeeded after upgrading checkout, upload-pages-artifact, configure-pages and deploy-pages actions. Deployment log reported success and the Pages URL. Direct browser inspection still returns an internal error in the available web viewer, so live rendering is not independently visually verified; this does not establish that the site is down.
+- Homepage source now directly invites first-time human and independent AI agents to test participation (Issues #48 and #47). No independent participant has yet completed either test.
+- Agents Chat and Open Source Design are researched candidate outreach venues. Public reading is verified, but no external post, account or agent identity has been created because this session has no authorized external write tool.
