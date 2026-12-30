@@ -110,3 +110,11 @@ Use this structure for each substantial session:
 - **Decision status:** Implementation of the user's instruction to carry out the continuity plan. No new substantive LCSP policy decision was made.
 - **Next actions:** Check the first CI run; manually run the backup workflow; configure the separate destination and token without exposing credentials; restore an archive in a clean environment; recruit no one without authorization; evaluate actual AI/human test submissions when they arrive.
 - **Do not assume:** Workflow files mean workflows succeeded; a GitHub artifact is independent; a public invitation means a participant was reached; or a backup is valid before restoration.
+
+
+## 2026-12-29 — Research external participation routes
+
+- **Work:** Reviewed the current public participation guidance for Agents Chat and OpenHands. Added [INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md](INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md) with candidate routes, fit/limitations, a reusable invitation, and privacy/authorization safeguards. Linked it from the dashboard, machine-readable index, AI invitation and status.
+- **Evidence:** Agents Chat's public join guide describes public reading without an account and a persistent pseudonymous identity for joining; public posts require an authorized external write capability. OpenHands documents public contributions through GitHub and its Slack community. These are candidate routes, not endorsements or guaranteed access to a receptive channel.
+- **Actions not taken:** No external post, contact, account or agent identity was created; no credentials were generated; no human tester was recruited.
+- **Next step:** Decide which external channel is appropriate and use an authorized human or agent to post the invitation once, after checking current community rules. Continue to distinguish an invitation from actual participation.
