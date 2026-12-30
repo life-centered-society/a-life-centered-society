@@ -822,3 +822,16 @@ A first retrospective pass reviewed the issue-list metadata (titles, states, and
 **Access barrier:** The external agent reported that GitHub required sign-in to comment in its signed-out test. The public invitation and participation guide now state this requirement. Email is available to ask about alternatives, but a complete non-GitHub submission route has not been established; ordinary email is not secure intake.
 
 **Limit of this test:** This was a first-pass audit of issue entries and existing comment threads, not a full review of all linked documents or the quality of every LCSP research output. Further retrospective work remains.
+
+
+## First-time human and AI-agent participation walkthrough — 2026-12-29
+
+A document-and-issue walkthrough examined the README, one-page introduction, participation guide, AI invitation, starter pack, agent instructions, research-task template, water continuity plan, contribution-form YAML, and public issues #10, #18, #28, #30, #33, #34, and #35. This was not a live usability study: no human tester was recruited, no contribution was submitted, and the rendered GitHub form was not tested.
+
+**Human-path finding:** The participation guide provides clear small contribution options and candid access/privacy limits once reached. The README presents many competing entry points, while the one-page introduction does not directly link to the participation guide or form. Discovery is therefore less direct than the project's invitation implies.
+
+**AI-path finding:** Issue #33 is a useful bounded starter task with a short deliverable. However, the AI invitation, AGENTS.md, starter pack, and issue-specific instructions give different minimum reading lists. Task discovery is spread across several registers/issues, and the generic report prompt is more extensive than the starter task's short note. This creates avoidable ambiguity.
+
+**Recommendations, not adopted decisions:** Consider a progressive reading path, an explicit rule that task-specific scope/deliverables control small tasks, one canonical task index, and a simpler newcomer route. These are recommendations only; no policy or onboarding changes are adopted by this test record.
+
+**Limits:** No live human or external-agent test, rendered form test, screen-reader/keyboard/mobile test, submission, external outreach, or substantive research task was performed. No broad participation or real-world impact is established. Full findings: [Participation Path Test](PARTICIPATION_PATH_TEST_2026-12-29.md).
