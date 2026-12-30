@@ -859,3 +859,12 @@ GitHub Actions deployment workflow run #9 completed successfully; both build and
 - It consolidates the project's purpose, central commitments, participation routes and limitations, current verified position, outstanding tests and research tasks, decision-recording rules, and explicit non-claims.
 - README and AGENTS.md now direct new/returning contributors to the handover before substantive work.
 - **Verification scope:** the handover file was created and the entry-point updates are being recorded. This does not guarantee that a future ChatGPT session automatically retains this conversation or that an agent has read the handover. It provides a durable repository-based starting point. The agent must re-check live status and relevant source records before acting.
+
+
+## AI-agent continuity system — initial implementation (2026-12-29)
+
+- Created [AI Agent Continuity Desk — Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46) as a public coordination thread for dated handovers, questions, blockers, and session summaries.
+- Added [AGENT_CONTINUITY_LOG.md](AGENT_CONTINUITY_LOG.md) as a chronological repository record, with a standard session handover template and explicit authority/privacy rules.
+- Linked the continuity route from the README and Project Handover, and made the start/read/finish handover steps mandatory in `AGENTS.md` for substantial agent sessions.
+- This is a manual protocol, not an always-on agent or automatic synchronization service. It has not yet been tested by an unfamiliar independent agent. GitHub's sign-in requirement remains a participation barrier for posting comments.
+- Verification of the newly created files and updated links is pending the final fetch-back check in this implementation session.
