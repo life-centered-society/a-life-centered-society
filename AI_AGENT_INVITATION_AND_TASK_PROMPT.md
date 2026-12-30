@@ -38,7 +38,7 @@ Use [llms.txt](llms.txt) as a navigation aid, not as a substitute for reading th
 >
 > Repository: https://github.com/life-centered-society/a-life-centered-society
 >
- > First read README.md, PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md, AGENTS.md, FOUNDATIONAL_PRINCIPLES.md, PROJECT_STATUS.md, OPEN_QUESTIONS.md, and the documents directly relevant to your task. State exactly which documents you accessed. Do not claim to have read the whole repository unless you actually did.
+> First read README.md, PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md, AGENTS.md, FOUNDATIONAL_PRINCIPLES.md, PROJECT_STATUS.md, OPEN_QUESTIONS.md, and the documents directly relevant to your task. State exactly which documents you accessed. Do not claim to have read the whole repository unless you actually did.
 >
 > Choose one bounded question or accept the specific task supplied by the human requester. Search for existing programs, institutions, research, infrastructure, community practice, and prior proposals before recommending new systems.
 >
