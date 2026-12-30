@@ -183,3 +183,12 @@ Near-term priorities:
 This is a living record. Add new decisions and findings with dates and provenance. Correct errors transparently. Preserve prior versions in Git. If the project changes direction, document what changed and why. If a better idea replaces an existing proposal, welcome it. Nothing in this record prevents future improvement; its purpose is to make change intelligible and recoverable.
 
 **Continuity commitment:** LCSP's memory must be larger than any one conversation and more reliable than anyone's recollection. Preserve what was decided, why, what supports it, what changed, what remains uncertain, and how to resume.
+
+
+## 14. Questioning, dissent, and exploration are actively encouraged
+
+**User-approved commitment, 2026-12-29:** The ability to question is very important to LCSP and must be actively encouraged. Questions and dissent can expose assumptions, reveal mistakes and missing perspectives, and lead into new, unexplored territories. They are not disloyalty or disruption.
+
+Every aspect of LCSP—including its purpose, principles, evidence, assumptions, priorities, governance, proposals, and claimed outcomes—must remain open to fair scrutiny. Agreement is not a condition of participation. Preserve competing explanations and unresolved disagreements honestly; distinguish questions from evidence and hypotheses from findings. Protect consent, privacy, safety, cultural authority, and ecological safeguards while enabling open inquiry. When questioning changes the work, record what changed and why, preserving prior versions.
+
+See [Questioning, Dissent, and Exploration in LCSP](QUESTIONING_DISSENT_AND_EXPLORATION.md) for the operational commitment and question-to-learning cycle. This commitment applies to LCSP itself and to all people, institutions, experts, and AI collaborators; no one has unquestionable authority.
