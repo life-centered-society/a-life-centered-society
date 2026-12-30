@@ -6,6 +6,8 @@
 
 > **Central purpose:** Understand the living world and help develop a better, happier, healthier world for all life.
 
+> **Foundational societal direction:** Basic necessities are provided for everyone. No one has to compete economically for survival. Cooperation, rather than competition for life's essentials, is the organising principle. The practical design remains to be worked out and tested honestly; the foundational commitment is not an undecided proposal.
+
 > **Recurring reality check:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?
 
 ## 1. Start here
