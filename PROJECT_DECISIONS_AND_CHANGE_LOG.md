@@ -121,3 +121,15 @@ The following commitments are recorded in the project's Recovery Register and fo
 **Method and safeguards:** Define observable tests and compare AI-assisted with non-AI approaches. Preserve human agency, rights, privacy, pluralism, Indigenous knowledge authority, transparent evidence, independent review and environmental lifecycle assessment. Distinguish proposed tests from completed research.
 
 **Recorded document:** [AI, Human Wisdom, and Humanity's Place in the Living World](AI_AND_HUMAN_WISDOM_IN_THE_LIVING_WORLD.md).
+
+## 2026-12-29 — Responsible action and restraint added as supporting guidance
+
+**Status:** User-approved direction; incorporated as explanatory and practical guidance, not a new headline principle.
+
+**Decision:** LCSP should recognise that the ability to act does not necessarily mean that action is beneficial or justified. Before intervening, consider the likely consequences of acting and not acting, including effects on people, other living things and the wider environment. Take uncertainty seriously, avoid unnecessary or disproportionate harm, and recognise that restraint may sometimes be the wisest and most responsible course. Where action is necessary, minimise harm, monitor consequences and remain willing to change course.
+
+**Safeguard:** Inaction is not neutral and restraint must not excuse preventable suffering, abandonment, or the protection of powerful interests. Evaluate urgency, rights, consent, severity, reversibility, distribution of risks, missing perspectives and less harmful alternatives. This is not a rigid preference for action or inaction.
+
+**Recurring practical question:** “Would acting make things better than not acting, and how do we know?”
+
+**Recorded in:** [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md), Level 2 supporting detail and Level 3 practical application. This is guidance under the existing principles, not an additional core principle.
