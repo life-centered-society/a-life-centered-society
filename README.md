@@ -6,6 +6,8 @@ LCSP asks how human societies can support the flourishing of people and the wide
 
 > **What if society were organised around helping life flourish—not making people compete for the means to survive?** LCSP begins from the commitment that everyone's basic necessities are provided for, and explores how cooperation can shape the way we live together.
 
+> **What if society were organised around helping life flourish—not making people compete for the means to survive?** LCSP begins from the commitment that everyone's basic necessities are provided for, and explores how cooperation can shape the way we live together.
+
 This is an evolving inquiry and body of working material, **not a finished ideology or a proven, implementation-ready blueprint**. Its principles guide the work; its explanations, proposals, methods, and practical applications remain open to evidence, criticism, testing, local adaptation, and revision.
 
 > **We aren't researching how to make AI serve the interests of the most powerful humans. We're researching how intelligence, human and artificial, might serve the flourishing of life more broadly.**
