@@ -17,6 +17,10 @@ Its central question is:
 >
 > LCSP explores this possibility without claiming that the answers are already known. It starts from universal provision of basic necessities and investigates how a money-free, non-profit-driven economy based on free contribution and receipt could work while protecting freedom, dignity, ecological health and the wellbeing of all life.
 
+> **What if nobody had to compete for the right to meet their basic needs? What if cooperation, shared responsibility and care had more room to shape everyday life?**
+>
+> LCSP explores this possibility without claiming that the answers are already known. It starts from universal provision of basic necessities and investigates how a money-free, non-profit-driven economy based on free contribution and receipt could work while protecting freedom, dignity, ecological health and the wellbeing of all life.
+
 Humanity is part of the living world, not separate from it. Human wellbeing matters deeply, but people are not the only life that matters. LCSP examines human needs and rights alongside animal welfare, biodiversity, ecosystem integrity, and the conditions that sustain life. It does not assume that interests always align or that difficult trade-offs have easy answers.
 
 ## What we are working toward
