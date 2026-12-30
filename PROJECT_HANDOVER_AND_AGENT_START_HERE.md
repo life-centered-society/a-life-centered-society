@@ -3,6 +3,10 @@
 **Last verified handover:** 2026-12-29
 **Purpose:** Give a human or AI agent returning to LCSP a reliable, concise starting point. This is a navigation and continuity document, not a replacement for source documents, decision history, evidence, or specialist research.
 
+## First stop: the project dashboard
+
+For the quickest current overview, start with the [LCSP Project Dashboard](PROJECT_DASHBOARD.md). It summarizes the purpose, research areas, participation paths, current work, verified accomplishments, limitations and continuity route. It is a manually maintained snapshot; verify linked source records before acting.
+
 ## 1. What LCSP is
 
 The Life-Centered Society Project (LCSP) is an open, evolving, collaborative inquiry to understand the living world and help develop a better, happier, healthier world for all life.
