@@ -367,7 +367,7 @@ From this date forward, every substantive LCSP decision is to be documented in t
 
 ## 2026-12-29 — Establish a living project dashboard as the main quick-reference front door
 
-**Status:** User-approved direction; initial dashboard created and linked in repository entry points. Independent usability and live website deployment remain unverified.
+**Status:** User-approved direction; initial dashboard created and linked in repository entry points. Independent usability remains unverified. The website deployment workflow completed successfully; direct live rendering remains unverified.
 
 **Decision:** Provide one concise dashboard that makes LCSP understandable and actionable for first-time humans, experienced contributors, specialists and AI agents. It should explain what the project is, what it explores, what guides it, what work is current, what has actually been verified, what remains unfinished, how to participate at different experience levels, and how to resume work.
 
@@ -375,6 +375,6 @@ From this date forward, every substantive LCSP decision is to be documented in t
 
 **Design:** `PROJECT_DASHBOARD.md` is a manually maintained overview and index. It links to source-of-truth records rather than replacing them. README, Project Handover, `llms.txt`, and the website source link to it. The dashboard distinguishes working recommendations from adopted decisions and recorded achievements from aspirations or untested claims.
 
-**Safeguards:** No single score for flourishing; no implication that document production equals real-world benefit; no claim of live automatic updates; preserve uncertainty, counterevidence, disagreement, privacy and channel limits. Dashboard status must be reconciled against live issues/files before being relied upon. The website source change is not proof of deployment.
+**Safeguards:** No single score for flourishing; no implication that document production equals real-world benefit; no claim of live automatic updates; preserve uncertainty, counterevidence, disagreement, privacy and channel limits. Dashboard status must be reconciled against live issues/files before being relied upon. The deployment workflow completed successfully, but direct live rendering and visitor experience remain unverified.
 
 **Next tests:** Independent novice-human walkthrough; unfamiliar AI-agent walkthrough; accuracy check against source records; verify live website deployment separately; simplify if the dashboard becomes another layer of bureaucracy.
