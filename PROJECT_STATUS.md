@@ -595,3 +595,14 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - Preserved fair attribution where contributors want or are entitled to credit, alongside privacy and safety protections. The distinction is between making the work discoverable and making personal recognition the measure of success.
 - Updated the public README to make this direction visible to visitors.
 - **Status:** The principle and public-facing explanation are committed. This is a statement of intended values, not evidence of external participation or real-world impact.
+
+
+## Global Living-World Knowledge Atlas — initial register — 2026-12-29
+
+- Added [Global Living-World Knowledge Atlas — Initial Register](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_INITIAL_REGISTER.md) as the first navigation layer for the approved global living-world research programme.
+- The register connects existing LCSP material across Earth and planetary systems, organisms and ecological relationships, oceans and freshwater, human societies, knowledge/intelligence/communication/AI, and societal design.
+- It explicitly treats existing LCSP documents as project materials, not independent scientific evidence; it records evidence gaps and avoids claiming a comprehensive review or validation.
+- It adds a reusable atlas-entry template and cross-cutting dimensions for needs, relationships, place/time, power and distribution, evidence, ethics/permissions, consequences and societal relevance.
+- The first bounded research task is a source-checked synthesis of deep-sea sensory ecology and chemical information networks, distinguishing demonstrated communication from cues, by-products and ecological dependence. A comparative human-society case tied to an essential need is also identified for selection.
+- Linked the register from the public README and recorded the next steps in public collaboration issue [#38](https://github.com/life-centered-society/a-life-centered-society/issues/38).
+- **Status:** Initial register and navigation layer published. The global atlas, systematic reviews, independent review, community consultation, and practical tests remain incomplete; no such completion is claimed.
