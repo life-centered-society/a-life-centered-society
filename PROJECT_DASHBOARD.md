@@ -1,6 +1,6 @@
 # LCSP Project Dashboard
 
-**Last checked:** 2026-12-29 local (2026-12-30 UTC)  
+**Last checked:** 2026-12-30 local  
 **Purpose:** A clear front door showing what LCSP is, where work stands, how to participate and what has actually been verified.  
 **Status note:** This is a manually maintained snapshot, not a live database. Follow linked source records and re-check issue states before acting.
 
@@ -100,7 +100,7 @@ See [Independent Participation and Outreach Plan](INDEPENDENT_PARTICIPATION_OUTR
 
 ## 6. What has actually been verified
 
-- **Continuity and navigation checks:** [Run #52694788367](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693788161) passed: 168 Markdown files scanned, 604 relative links checked, all required continuity records and relative targets present; the contribution-record completeness check also passed for Issue #18.
+- **Continuity and navigation checks:** [Run #52841219519](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52841219519) passed after the latest orientation and research-question updates: 168 Markdown files scanned, 604 relative links checked, all required continuity records and relative targets present; the contribution-record completeness check also passed for Issue #18.
 - **Backup and restoration:** [Run #52695123561](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52693890869) succeeded after Node 24 action upgrades. The downloaded archive passed 56 checksums; a clean clone restored 987 commits and passed `git fsck --full`; restored HEAD matched the source; 49 issues and 43 comments matched issue metadata. The restored repository included both checkers, both workflows, the current checkpoint/dashboard, contribution register and AGENTS.md. See [Backup Restoration Test Log](BACKUP_RESTORATION_TEST_LOG.md).
 - **Website deployment:** [Run #52692163146](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692163146) succeeded after upgrading Pages actions. The deployment log reported success and the public Pages URL. Direct visual inspection remains unverified because the available browser could not render the page.
 - **Contribution handling:** one small external navigation correction was recorded, responded to and verified. This is not broad participation or independent review of substantive proposals.
