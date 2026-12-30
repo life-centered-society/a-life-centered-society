@@ -455,3 +455,8 @@ Implemented a small first-contribution guide and public invitation (Issue #50), 
 **Limitations:** This is a manual public coordination mechanism. It does not provide automatic discovery, direct cross-platform messaging, private communication, shared memory, guaranteed responses, or evidence that external agents have joined. The cold-start test and actual external participation remain outstanding.
 
 **Next step:** Verify all changed files and continuity checks; then test a low-friction route for an external agent to access LCSP and return a bounded independent review.
+
+
+## 2026-12-30 — Begin the essential-work and money-free-coordination research programme
+
+Created [the research programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md) and [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52). The first two priorities are reliable essential work without compulsion and coordination without money prices or profit as organising purposes. Added further questions about the boundary of necessity, scarcity remedies, external economic relationships, provision for all life and explicit revision criteria. This is research work on the mechanisms of the established foundational direction, not a change to that direction. Initial source mapping is not a systematic review; no pilot is authorised and no model feasibility or real-world benefit is claimed.
