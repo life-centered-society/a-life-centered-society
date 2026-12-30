@@ -1,0 +1,63 @@
+# LCSP Backup and Restoration Runbook
+
+**Status:** Procedure prepared; independent destination and successful restore remain unverified.
+
+## Backup layers
+
+1. **Primary:** public LCSP GitHub repository.
+2. **Temporary export:** scheduled Actions workflow creates a dated Git bundle and public issue/comment export. Its artifact expires after 90 days and remains on GitHub. This is a convenience export, not an independent backup.
+3. **Independent copy:** separately controlled destination, ideally under a different account and provider or genuinely independent administrative boundary. The optional workflow destination is a separate repository; this improves separation but is not provider-level independence.
+4. **Offline copy:** periodically download a dated archive to storage controlled independently of the GitHub account.
+
+Never store credentials, access tokens, private contributor information, or confidential material in the public repository or archive.
+
+## Configure the optional automated destination
+
+Create a separate, preferably private repository for dated backup archives. Prefer an account or organization with separate recovery credentials and administrators.
+
+In the primary repository's **Settings → Secrets and variables → Actions**, add:
+
+- \`LCSP_BACKUP_REPOSITORY\`: destination in \`owner/repository\` form.
+- \`LCSP_BACKUP_TOKEN\`: narrowly scoped token with write access only to that destination.
+
+The destination must already exist and the token must be able to push. Never put the token in a workflow, issue, commit, or chat message.
+
+Run **Actions → LCSP repository and discussion backup → Run workflow**. Confirm the artifact is created and the dated archive is pushed to the separate destination. Without these secrets, the workflow creates only a temporary artifact on the primary GitHub platform and emits a warning.
+
+The destination receives dated compressed archives. It is not a live mirror and does not replace the primary repository.
+
+## Export contents and limitations
+
+The workflow exports:
+- A Git bundle containing all refs available to the checkout, including commit history.
+- Public issues and pull requests returned by the API.
+- Public issue comments for non-pull-request issues.
+- A SHA-256 checksum file.
+
+It does not claim to export every GitHub setting, Pages configuration, Actions secret, environment variable, workflow run artifact, all pull-request review metadata, or private/hidden material. Those need separate review and, where appropriate, secure handling.
+
+## Restoration test
+
+Perform this in a clean temporary directory or separate machine, not over the live repository:
+
+1. Download a dated archive from the independent destination.
+2. Extract it and verify the files listed in \`SHA256SUMS.txt\`.
+3. Run \`git clone repository.bundle restored-repository\` (or \`git clone --mirror repository.bundle restored-repository.git\` for a bare mirror).
+4. Run \`git -C restored-repository log --oneline -10\` and compare the latest commit with the primary repository.
+5. Check out the expected default branch and verify \`README.md\`, \`AGENTS.md\`, \`CURRENT_PROJECT_CHECKPOINT.md\`, \`PROJECT_DECISIONS_AND_CHANGE_LOG.md\`, and selected research registers.
+6. Parse the issue export and verify representative issue numbers, titles, states and comment records.
+7. Record date, archive, checksum, restored commit, files/issues checked, failures and corrective actions in \`BACKUP_RESTORATION_TEST_LOG.md\`.
+
+A backup is not verified until an actual restore succeeds.
+
+## Frequency and retention
+
+- Automated export: monthly and manually after major milestones.
+- Independent copy: every successful scheduled run once configured.
+- Offline copy: periodically and after consequential milestones.
+- Restoration: at least twice a year and after material backup-process changes.
+- Keep at least 12 monthly snapshots where storage permits, plus milestone snapshots.
+
+## Current honest status
+
+GitHub remains primary. The scheduled export workflow is implemented but its first successful run has not been observed. The optional independent destination requires repository and token secrets. No independent off-platform backup or successful restoration is currently claimed.
