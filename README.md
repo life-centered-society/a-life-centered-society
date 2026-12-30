@@ -108,3 +108,12 @@ If you are returning after a break, or are a new human or AI contributor, begin 
 ## Returning to LCSP or handing work to another AI agent?
 
 Use the [Project Handover](PROJECT_HANDOVER_AND_AGENT_START_HERE.md), then check the latest [Agent Continuity Log](AGENT_CONTINUITY_LOG.md) and the [AI Agent Continuity Desk (Issue #46)](https://github.com/life-centered-society/a-life-centered-society/issues/46). The log preserves dated session summaries; the issue is the shared place for handovers, questions, blockers, and coordination. Neither replaces the formal decision log or the authoritative source/issue records. Every substantial agent session should leave an updated handover in both places.
+
+
+## Continuity, backup and recovery
+
+- [Backup and Restoration Runbook](BACKUP_AND_RESTORATION_RUNBOOK.md)
+- [Backup Restoration Test Log](BACKUP_RESTORATION_TEST_LOG.md)
+- [Independent AI cold-start test — Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47)
+- [First-time human walkthrough — Issue #48](https://github.com/life-centered-society/a-life-centered-society/issues/48)
+- [Independent backup and restore — Issue #49](https://github.com/life-centered-society/a-life-centered-society/issues/49)
