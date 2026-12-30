@@ -4,6 +4,14 @@
 
 A Life-Centered Society is a developing framework. Some foundational principles and chapter areas have been discussed and drafted; many subjects still require research, design, testing, and broad participation.
 
+## Integrated purpose and working-method review — 2026-12-29
+
+- Added [LCSP Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md) as a concise orientation integrating the project's life-centred purpose, open questioning, evidence discipline, social inquiry, ecological responsibility, participation and AI direction.
+- Made explicit that LCSP is both an inquiry into life and the living Earth and a public process for questioning assumptions and examining alternatives—not only a proposed societal framework.
+- Elevated the AI framing commitment: “We aren't researching how to make AI serve the interests of the most powerful humans. We're researching how intelligence, human and artificial, might serve the flourishing of life more broadly.”
+- Updated the README to foreground this orientation and AI-agent instructions to encourage substantive challenge, counterexamples and corrections while preserving provenance and privacy.
+- **Scope and limits:** This is an initial structural and editorial pass over the project's central orientation and selected governance documents. It is not a complete line-by-line audit or rewrite of every repository file. Existing detailed chapters and proposals remain in place pending cross-document review; no new societal model has been validated.
+
 ## Areas with substantial foundational development
 - Essential Work and Shared Responsibility.
 - Life-Centered Economy.
