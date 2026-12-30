@@ -118,7 +118,7 @@ The project should favor systems that communities can understand, operate, maint
 
 ## 8. Governance, ownership, and accountability
 
-Infrastructure may be owned, operated, or stewarded through different arrangements: public institutions, community organizations, cooperatives, Indigenous governments and institutions, responsible private providers, or combinations. The form should be judged by outcomes, rights, accountability, resilience, and public benefit rather than ideology alone.
+Existing infrastructure may be owned, operated, or stewarded through different arrangements, including public institutions, community organizations, cooperatives, Indigenous governments and institutions, responsible private providers, or combinations. These examples recognize current systems and possible arrangements during a safe transition; they do not change LCSP's established long-term direction toward a money-free, non-profit-driven society. Whatever the provider or stewardship form, essential energy access must be universal and must not depend on purchasing power, employment, status, or personal favour. The form should be judged by outcomes, rights, accountability, resilience, ecological effects, and public benefit—not by labels alone.
 
 Safeguards should include:
 - Transparent service standards, performance data, and outage reporting.
