@@ -13,9 +13,9 @@ The foundational commitment is not reopened as an undecided option. Practical ar
 
 ## Scope and method
 
-The repository tree contained 168 Markdown files at the time of inspection. A targeted scan selected 29 documents with direct relevance to economic organisation, essential provision, work, community cooperation, transition, recovered decisions, and the Master Blueprint. Their current full text was retrieved; passages concerning money, profit, markets, competition, wages, universal access, necessities, and cooperation were inspected.
+The repository tree contained 168 Markdown files at the time of inspection. The first pass selected 29 documents with direct relevance to economic organisation, essential provision, work, community cooperation, transition, recovered decisions, and the Master Blueprint. A second pass retrieved 15 additional sector and service documents covering food, water, energy, education, healthcare, housing, transport, and implementation research. In total, 44 distinct documents were targeted. Their current full text was retrieved; passages concerning money, profit, markets, competition, wages, universal access, necessities, and cooperation were inspected.
 
-This was a bounded targeted consistency scan, not a line-by-line editorial review of all 29 documents, a complete audit of all 168 Markdown files, a systematic search of every historical version, or an independent review of the economic model.
+This was a bounded targeted consistency scan, not a line-by-line editorial review of all 44 documents, a complete audit of all 168 Markdown files, a systematic search of every historical version, or an independent review of the economic model.
 
 ## Findings
 
@@ -48,7 +48,17 @@ Some transition and essential-work documents discuss public, Indigenous, coopera
 
 The project should continue to distinguish personal belongings, private spaces, and personal autonomy from monopolistic control of essential resources or productive systems that permits exclusion or domination.
 
-### 4. Recovered historical wording needs provenance
+### 4. Sector-specific wording required three clarifications
+
+The additional sector pass identified three places where wording could unintentionally weaken the established direction:
+
+- `FOOD_WATER_AND_FOUNDATIONS_OF_LIFE.md` described money-free access as a “proposed direction.” It now identifies universal, money-free food access and shared provision as an established foundational commitment, while stating clearly that a complete reliable operating model has not been demonstrated. Its list of core food-access commitments is no longer labelled merely “proposed.” Existing market infrastructure is explicitly described as a possible transition arrangement, not the intended basis for long-term essential access.
+- `ENERGY_INFRASTRUCTURE_AND_COMMUNITY_RESILIENCE.md` listed responsible private providers among possible arrangements without distinguishing current/transition arrangements from the long-term direction. The text now makes that context explicit and reiterates that essential energy access cannot depend on purchasing power.
+- `EDUCATION_KNOWLEDGE_AND_LIFELONG_LEARNING.md` used “free or affordable” as a success measure and described affordable internet without explicitly protecting essential access. It now states that essential education and lifelong learning are freely accessible, and that ability to pay must not gatekeep essential connectivity. This does not claim unlimited capacity or make every optional service identical.
+
+These are editorial clarifications of the established commitment, not new changes to LCSP's foundational direction.
+
+### 5. Recovered historical wording needs provenance
 
 `RECOVERED_ORIGINAL_VISION_AND_COMMUNITY_DECISIONS.md` preserves earlier recovered formulations, including a reference to shared production and services “without ownership or permanent authority.” The document itself labels recovered material and distinguishes user decisions from summaries and proposals. This phrase should not be expanded into an unqualified rule abolishing personal belongings, private spaces, or every possible form of stewardship or tenure. Current principles and source documents provide the more precise operative distinctions.
 
@@ -56,9 +66,9 @@ The project should continue to distinguish personal belongings, private spaces, 
 
 ## Outcome
 
-**No clear substantive contradiction was identified in the targeted passages reviewed.** The selected core and specialist documents generally preserve the established direction while discussing transition realities, comparative research, or unresolved implementation questions.
+The first pass found no clear substantive contradiction in the passages reviewed, but the additional sector pass identified three wording ambiguities that could make established commitments appear tentative or blur the distinction between transition arrangements and the long-term direction. Those three passages were corrected in the food-and-water, energy-infrastructure, and education documents listed above.
 
-No economic or historical source document was changed as a result of this scan: the apparent tensions examined above were contextual or archival, not demonstrated reversals of the foundational commitment. Preserving them with their qualifications is preferable to deleting legitimate research or historical context.
+After those clarifications, no unresolved substantive contradiction has been identified in the targeted passages reviewed. The source documents were not rewritten to remove legitimate historical, comparative, or transition material. The changes clarify status and scope; they do not claim that a complete operating model has been proven.
 
 ## Limitations and next steps
 
