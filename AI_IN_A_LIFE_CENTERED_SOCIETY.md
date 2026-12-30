@@ -153,3 +153,27 @@ The inquiry examines whether AI can help people understand ecological interdepen
 The work should test outcomes rather than rely on claims: compare AI-assisted and non-AI research quality; evaluate deliberation support; examine community control of environmental data; audit ecological recommendations for uncertainty and distributional effects; and test whether dissent and minority evidence remain visible. No such tests are claimed as completed.
 
 See [AI, Human Wisdom, and Humanity's Place in the Living World](AI_AND_HUMAN_WISDOM_IN_THE_LIVING_WORLD.md) for the full questions, proposed tests and safeguards.
+
+## Expanded guiding question: intelligence in service of life
+
+LCSP explicitly adopts the following question as an important ongoing research avenue:
+
+> **How can artificial intelligence be developed, governed and used to improve the wellbeing of humans and other life, protect Earth's ecological systems, and distribute knowledge and capabilities fairly, without creating new forms of exploitation or concentrated power?**
+
+A connected guiding proposition for investigation is:
+
+> **Perhaps humanity's next great achievement should not be building machines that are more powerful than us. Perhaps it should be learning to use our collective intelligence, including artificial intelligence, to become a civilisation that understands the value of life well enough to protect it.**
+
+These statements express a research direction and aspiration, not established findings or a prediction. They must remain open to challenge, clarification and revision.
+
+The inquiry should examine at least five connected dimensions:
+
+1. **Purpose and outcomes:** Which demonstrable improvements in human wellbeing, nonhuman life and ecological integrity should count as benefits? Who defines them, and how are trade-offs made visible?
+2. **Fair distribution:** How can access to useful AI capabilities, knowledge and productivity gains be widened, including for people with limited money, connectivity, language access, education or physical mobility? Who bears transition costs?
+3. **Governance and power:** Who controls models, compute, data, infrastructure, standards and deployment decisions? What institutional arrangements, rights, public oversight, interoperability and independent challenge can reduce capture without creating ineffective or coercive governance?
+4. **Ecological responsibility:** What are the full lifecycle impacts of AI—including electricity, water, minerals, land, hardware manufacture, supply chains and electronic waste—and when are simpler non-AI methods preferable?
+5. **Human–AI relationships:** How can AI support learning, research, creativity, accessibility and collective problem-solving while preserving human agency, privacy, pluralism, accountability and the freedom to disagree? What should remain under accountable human decision-making?
+
+The research must also investigate failure and counterevidence: AI may intensify extraction, inequality, surveillance, manipulation, labour insecurity, dependency, environmental burdens or concentration of power. Benefits cannot be inferred from capability, adoption, efficiency claims or good intentions. Compare outcomes with non-AI alternatives; assess who benefits and who is harmed; publish uncertainty, limitations and failures; and do not treat AI outputs as lived experience, public consent, independent validation or moral authority.
+
+**Status:** User-approved research direction, integrated into the existing LCSP AI workstream on 2026-12-29. This is a commitment to investigate, not evidence that the proposed outcomes have been achieved.
