@@ -339,7 +339,7 @@ From this date forward, every substantive LCSP decision is to be documented in t
 
 ## 2026-12-29 — Create a durable LCSP project handover and agent starting point
 
-**Status:** Adopted and implemented in repository; verify each related entry-point edit before reporting full completion.
+**Status:** Adopted and implemented. The handover, README, AGENTS.md, Project Status, Roadmap, and this decision log were fetched again after writing; the relevant content was verified. The handover's task references were also checked against the current open issues and corrected.
 
 **Decision:** Create one concise, dated handover document that makes LCSP understandable and actionable for a novice human, experienced contributor, or AI agent returning without the original conversation. Link it prominently from README and make it a required starting point in AGENTS.md.
 
