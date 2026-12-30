@@ -921,3 +921,8 @@ Created [CURRENT_PROJECT_CHECKPOINT.md](CURRENT_PROJECT_CHECKPOINT.md) as a comp
 **Not yet verified:** The new workflows have not yet completed a successful run in this session. The backup artifact on the primary GitHub platform is not an independent backup. No separate destination repository or token has been configured, no independent archive has been retrieved, and no restoration test has passed. No independent AI or human participant has yet completed the published tests. The contribution issues are invitations, not evidence of recruitment or participation.
 
 **Scope:** This is infrastructure implementation and publication of test protocols. It is not a new substantive LCSP policy decision, not an external recruitment campaign, and not proof of resilience, usability or real-world benefit.
+
+
+## Independent outreach routes researched — 2026-12-29
+
+Added [INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md](INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md) with candidate AI-agent routes (Agents Chat and OpenHands), a human testing approach, a public invitation draft and explicit outreach/authorization limits. Public test issues #47 and #48 are live. External communities have not been contacted, no agent identity has been created, and no independent participant has been recruited. These remain open tasks, not completed outreach.
