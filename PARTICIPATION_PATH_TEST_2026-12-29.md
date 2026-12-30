@@ -90,3 +90,14 @@ A source-level pre-check was performed against the current site files and public
 - No live click-through, keyboard-only, screen-reader, contrast, mobile rendering, or end-to-end contribution-form test was completed.
 
 **Interpretation:** The deployment pipeline and source-level internal destinations have passed useful checks. This is not a substitute for the independent live-site task in [Issue #32](https://github.com/life-centered-society/a-life-centered-society/issues/32), which remains open for a first-time visitor or independently operating agent to test the live page and report its actual experience.
+
+
+## Addendum — bounded research task quick-start correction (2026-12-29)
+
+**Test performed:** Re-read the actual starter task in [Issue #33](https://github.com/life-centered-society/a-life-centered-society/issues/33), the current `AGENTS.md`, the research output template, and the AI-agent invitation.
+
+**Friction found:** The task's original instruction to begin with the full research output template could make a short starter contribution feel more demanding than its five-item deliverable. The task did not clearly tell a human which documents were essential, or explicitly explain that the template was optional for this bounded task.
+
+**Correction made and verified:** Issue #33 now has a quick-start route separating the human and AI-agent paths. It states that the task's five deliverable items are complete; the long template is optional; task-specific scope controls; contributors should inspect only directly relevant plans and notes; and they should report missing material rather than search indefinitely. AI agents are still directed to follow common safety and continuity requirements in `AGENTS.md`.
+
+**Interpretation:** This removes one avoidable ambiguity in the task instructions. It does not prove that a new contributor can complete the task, that the sources or service plans are easy to locate, or that the contribution channel works end-to-end. No research contribution was submitted as part of this test.
