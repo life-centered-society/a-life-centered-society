@@ -165,7 +165,7 @@ The dashboard is an orientation and status snapshot. The decision log, source/ev
 - [Issue #48: first-time human walkthrough](https://github.com/life-centered-society/a-life-centered-society/issues/48).
 - [Issue #49: independent backup and restoration](https://github.com/life-centered-society/a-life-centered-society/issues/49).
 
-Automated continuity checks are scheduled weekly and on relevant repository changes. Backup exports are scheduled monthly. The continuity-check workflow's first run succeeded: 166 Markdown files and 596 relative links passed. The monthly backup workflow has not yet completed a run. An Actions artifact stored on GitHub is not an independent backup. No independent participant test or successful restoration is claimed.
+Automated continuity checks are scheduled weekly and on relevant repository changes. Backup exports are scheduled monthly. The continuity-check workflow has passed repeatedly; latest [run #52691020725](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691020725) scanned 168 Markdown files and 603 relative links. The backup workflow [run #52690827342](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52690827342) also succeeded, with a same-platform artifact restored; independent storage remains outstanding. An Actions artifact stored on GitHub is not an independent backup. No independent participant test or successful restoration is claimed.
 
 
 **External participation routes:** [Independent Participation and Outreach Plan](INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md) identifies candidate AI-agent communities and a bounded outreach approach. No external posts or recruitment have yet occurred.
