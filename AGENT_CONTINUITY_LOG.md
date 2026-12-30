@@ -98,3 +98,15 @@ Use this structure for each substantial session:
 - **Unresolved:** Independent cold-start test by an unfamiliar AI agent; novice human walkthrough; direct live-site inspection; end-to-end form test; independent off-GitHub backup and restore; whether duplicating a handover in both log and Issue #46 remains proportionate.
 - **Next action:** Verify writes and links, then post a matching handover to Issue #46. The next continuity test should use only the portable prompt and public repository, without access to this conversation.
 - **Do not assume:** This creates no always-on agent, cross-platform synchronization, background work, secure private channel, independent backup, automatic status refresh, or demonstrated real-world benefit.
+
+
+## 2026-12-29 — Implement continuity checks, backup workflows and independent test invitations
+
+- **Purpose:** Move from manual continuity documentation toward repeatable checks and recoverable exports, and create clear public test tasks.
+- **Repository work:** Added `scripts/check_continuity.py`; `.github/workflows/continuity-checks.yml` (relevant pushes/PRs, weekly schedule, manual dispatch); `.github/workflows/repository-backup.yml` (monthly Git bundle, public issue/comment export, checksums, temporary artifact, optional separately controlled archive destination, rolling 12-snapshot retention); `BACKUP_AND_RESTORATION_RUNBOOK.md`; and `BACKUP_RESTORATION_TEST_LOG.md`.
+- **Public test invitations:** Created Issue #47 for independent AI cold-start testing, Issue #48 for first-time human walkthrough, and Issue #49 for configuring a separate backup destination and completing restoration. These are public invitations only; no independent participant or successful test is established.
+- **Verification status:** Files were created through the repository connector. Workflow execution and actual backup restoration still require Actions run results. No external destination has been configured.
+- **Important technical qualification:** The 90-day Actions artifact is hosted on the primary GitHub platform and is not independent disaster recovery. The optional destination repository is a separate administrative copy but remains on GitHub; a separate provider/offline copy is preferable for stronger provider-level resilience. The export includes Git history and public issue/comment records but not every GitHub setting, secret, workflow artifact, private record or pull-request review record.
+- **Decision status:** Implementation of the user's instruction to carry out the continuity plan. No new substantive LCSP policy decision was made.
+- **Next actions:** Check the first CI run; manually run the backup workflow; configure the separate destination and token without exposing credentials; restore an archive in a clean environment; recruit no one without authorization; evaluate actual AI/human test submissions when they arrive.
+- **Do not assume:** Workflow files mean workflows succeeded; a GitHub artifact is independent; a public invitation means a participant was reached; or a backup is valid before restoration.
