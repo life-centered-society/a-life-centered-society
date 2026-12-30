@@ -606,3 +606,11 @@ The review does not certify either platform as safe or malicious. Detailed statu
 - The first bounded research task is a source-checked synthesis of deep-sea sensory ecology and chemical information networks, distinguishing demonstrated communication from cues, by-products and ecological dependence. A comparative human-society case tied to an essential need is also identified for selection.
 - Linked the register from the public README and recorded the next steps in public collaboration issue [#38](https://github.com/life-centered-society/a-life-centered-society/issues/38).
 - **Status:** Initial register and navigation layer published. The global atlas, systematic reviews, independent review, community consultation, and practical tests remain incomplete; no such completion is claimed.
+
+
+## First focused living-world evidence synthesis — deep-sea sensory ecology — 2026-12-29
+
+- Added [Research Note — Deep-Sea Sensory Ecology and Chemical Information Networks](RESEARCH_NOTE_DEEP_SEA_SENSORY_ECOLOGY_AND_CHEMICAL_INFORMATION.md), a preliminary source-checked desk synthesis covering hydrothermal shrimp chemical and thermal sensing, marine bioluminescence, underwater particle motion and invertebrate acoustics, and deep-ocean observing needs.
+- The synthesis deliberately distinguishes demonstrated behaviour from candidate molecular mechanisms, environmental cues, proposed functions and hypotheses. For example, a 2021 behavioural study of two hydrothermal shrimp species did not demonstrate significant attraction to the tested odours, while warm emissions did attract the shrimp in that experimental context; a 2026 transcriptomic study identifies candidate sensory gene repertoires but does not itself establish behavioural meaning or communication.
+- Added the note to the README and updated the OCEAN-01 entry in the initial atlas register.
+- **Status:** Preliminary desk synthesis only. Full primary-study extraction, independent specialist review, broader taxonomic and habitat coverage, and claim-level evidence registration remain outstanding. No systematic review or field research is claimed.
