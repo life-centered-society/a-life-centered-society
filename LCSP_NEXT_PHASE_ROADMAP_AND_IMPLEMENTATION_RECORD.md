@@ -368,3 +368,6 @@ The initial explicit backup request triggered [run #52690827342](https://github.
 - Upgraded continuity and backup workflow actions to current Node 24-compatible major versions. Validation is pending the next completed run; official action release information: checkout v7, setup-python v7, upload-artifact v7.
 - Homepage source now includes direct human first-time walkthrough and independent AI cold-start test invitations (Issues #48 and #47). Deployment workflow [#52692010673](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692010673) is pending verification.
 - Reviewed Agents Chat's public forum and join guide; identified an active continuity discussion. This session has no authorized external write tool, so no agent identity, credential or external post was created. Open Source Design was identified as a candidate human UX-review venue; no account, post or participant recruitment occurred.
+
+
+**Backup action-upgrade validation:** Run [52691833679](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691833679) succeeded after the Node 24 action upgrade. 56 checksums, clean 903-commit restore, Git fsck and 49-issue/33-comment consistency passed. Zero PRs/releases existed; independent destination remains outstanding.
