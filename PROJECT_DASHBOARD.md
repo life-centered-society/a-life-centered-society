@@ -109,6 +109,10 @@ See [Independent Participation and Outreach Plan](INDEPENDENT_PARTICIPATION_OUTR
 - **Website deployment:** [Run #52692163146](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692163146) succeeded after upgrading Pages actions. The deployment log reported success and the public Pages URL. Direct visual inspection remains unverified because the available browser could not render the page.
 - **Contribution handling:** one small external navigation correction was recorded, responded to and verified. This is not broad participation or independent review of substantive proposals.
 
+## Current research priority — essential work and coordination
+
+The [Essential Work and Money-Free Coordination Research Programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md) sets out the current research priorities: reliable essential work without compulsion, and coordination without money prices or profit as organising purposes. It also identifies gaps in defining necessity, scarcity remedies, external economic relationships, practical provision for all life, and explicit revision criteria. Follow [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52) for research coordination. The programme is newly started: no systematic review is complete, no pilot is authorised, and no mechanism or whole model is validated.
+
 ## 7. What is not yet established
 
 - No independent human walkthrough or unfamiliar AI cold-start test has been completed.
