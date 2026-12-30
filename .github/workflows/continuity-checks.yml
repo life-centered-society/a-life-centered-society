@@ -1,0 +1,38 @@
+name: LCSP continuity and navigation checks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/*.md"
+      - "scripts/check_continuity.py"
+      - ".github/workflows/continuity-checks.yml"
+  pull_request:
+    paths:
+      - "**/*.md"
+      - "scripts/check_continuity.py"
+      - ".github/workflows/continuity-checks.yml"
+  schedule:
+    - cron: "17 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: continuity-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  continuity:
+    name: Check required records and Markdown links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check continuity files and relative links
+        run: python scripts/check_continuity.py --max-checkpoint-age-days 45
