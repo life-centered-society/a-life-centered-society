@@ -20,6 +20,7 @@ This repository is a developing body of work, not a finished ideology or an impl
 - [Project Status](PROJECT_STATUS.md): current development and limitations.
 - [Open Questions](OPEN_QUESTIONS.md): unresolved questions.
 - [Contributing](CONTRIBUTING.md): how to propose improvements.
+- [Independent Review, Feedback, and Challenge Framework](INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md): consolidated Phase 1 discussion agreements on open review, reviewer selection, independence, conflicts, transparency, and proportionate safeguards; not yet an operational review service.
 - [AGENTS](AGENTS.md): instructions for AI and automated agents.
 
 ## Important related material
