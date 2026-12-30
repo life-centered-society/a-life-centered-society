@@ -316,3 +316,10 @@ All six in-page fragment targets were present; eleven repository document links 
 
 
 **Deployment update — 2026-12-29:** The website-source commit that adds the dashboard link triggered GitHub Actions deployment run [#10](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52686168547), which completed successfully. Direct live-page rendering and visitor usability remain to be checked; Issue #32 stays open.
+
+
+## Participation testing follow-up — Issue #33 quick-start clarification (2026-12-29)
+
+A desk-based review of the bounded starter task found that its reference to the full research output template could make a short contribution appear more burdensome than intended. Issue #33 was updated and fetch-back verified to clarify the separate human and AI-agent routes, state that the five-item task deliverable is complete, make the long template optional, confirm task-specific scope precedence, and limit preliminary reading to relevant plans and notes.
+
+**Status:** Small test-driven editorial correction completed. It is not an independent human or AI-agent usability test, and no research note was submitted. Next: obtain an actual first-time human walkthrough and an unfamiliar agent's independent task attempt; record observed completion, confusion, and blockers rather than infer usability from document review.
