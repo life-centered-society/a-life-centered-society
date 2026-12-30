@@ -6,8 +6,6 @@ LCSP asks how human societies can support the flourishing of people and the wide
 
 > **What if society were organised around helping life flourish—not making people compete for the means to survive?** LCSP begins from the commitment that everyone's basic necessities are provided for, and explores how cooperation can shape the way we live together.
 
-> **What if society were organised around helping life flourish—not making people compete for the means to survive?** LCSP begins from the commitment that everyone's basic necessities are provided for, and explores how cooperation can shape the way we live together.
-
 This is an evolving inquiry and body of working material, **not a finished ideology or a proven, implementation-ready blueprint**. Its principles guide the work; its explanations, proposals, methods, and practical applications remain open to evidence, criticism, testing, local adaptation, and revision.
 
 > **We aren't researching how to make AI serve the interests of the most powerful humans. We're researching how intelligence, human and artificial, might serve the flourishing of life more broadly.**
@@ -104,14 +102,9 @@ LCSP is not a staffed research or response service. Do not assume a guaranteed r
 >
 > Document production, research activity, and participation counts are not proof of benefit. LCSP must distinguish what it has done, what it has learned, what has been tested, and what has demonstrably improved.
 
-## Returning to LCSP? Start with the handover
+## Returning to LCSP or handing work over
 
-If you are returning after a break, or are a new human or AI contributor, begin with the [LCSP Project Handover and Agent Start Here](PROJECT_HANDOVER_AND_AGENT_START_HERE.md). It summarizes the purpose, commitments, navigation, participation limits, verified position, open tasks, and recordkeeping rules. Then check the live status and relevant source documents; the handover is an orientation, not a substitute for verification.
-
-
-## Returning to LCSP or handing work to another AI agent?
-
-Use the [Project Handover](PROJECT_HANDOVER_AND_AGENT_START_HERE.md), then check the latest [Agent Continuity Log](AGENT_CONTINUITY_LOG.md) and the [AI Agent Continuity Desk (Issue #46)](https://github.com/life-centered-society/a-life-centered-society/issues/46). The log preserves dated session summaries; the issue is the shared place for handovers, questions, blockers, and coordination. Neither replaces the formal decision log or the authoritative source/issue records. Every substantial agent session should leave an updated handover in both places.
+Start with the [Project Handover](PROJECT_HANDOVER_AND_AGENT_START_HERE.md), then check the [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md), the latest [Agent Continuity Log](AGENT_CONTINUITY_LOG.md), and newer comments on the [AI Agent Continuity Desk (Issue #46)](https://github.com/life-centered-society/a-life-centered-society/issues/46). These records help people and AI agents resume without reconstructing earlier conversations. They are orientation and continuity aids, not substitutes for checking the live source documents, issue states, and evidence.
 
 
 ## Continuity, backup and recovery
