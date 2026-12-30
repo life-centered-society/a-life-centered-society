@@ -3,3 +3,9 @@
 A commit changing this file on the `main` branch triggers the repository and public issue export workflow. This file contains no credentials. Do not add secrets or private information here.
 
 **Initial backup request:** 2026-12-29 — create a dated export so the backup workflow can be exercised. The resulting GitHub Actions artifact is a same-platform temporary copy, not an independent backup.
+
+
+**Backup export scope:** A new workflow revision attempts to include pull-request discussion/review records and release metadata/assets in addition to Git history and issues. These additions are pending validation; do not assume they are complete until an artifact is inspected.
+
+
+**Expanded export validation request — 2026-12-30 UTC:** Test pull-request/review and release exports in the next run; do not claim complete backup coverage until the resulting archive is inspected.
