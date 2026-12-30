@@ -47,3 +47,8 @@ One early push-associated run [#52689596761](https://github.com/life-centered-so
 - **Important limitation:** This archive was retrieved from GitHub Actions storage on the same primary GitHub platform. The external-destination step was skipped because the destination secrets are not configured. This does **not** prove off-platform disaster recovery.
 - **Overall result:** **Partial pass — same-platform artifact integrity, issue/comment export consistency and Git repository restoration verified; independent backup and restoration remain untested.**
 - **Next action:** configure a separately controlled destination, run the workflow again, retrieve the archive from that destination and repeat the restore test. Also decide how to export and restore non-issue pull-request review metadata and platform configuration.
+
+
+## Expanded export scope — pending validation
+
+On 2026-12-30 UTC, the workflow was extended to include repository metadata, pull-request records, PR comments, reviews, inline review comments, PR commit lists, release metadata and downloadable release assets where available. This change has not yet been exercised in a successful backup run. Do not mark these categories backed up until the next artifact is inspected and counts/records are validated.
