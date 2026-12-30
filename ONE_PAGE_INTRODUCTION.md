@@ -13,12 +13,16 @@ Its central question is:
 
 **How can we organize our shared life so that our economies, institutions, technologies, communities, and everyday choices support life rather than make life serve those systems?**
 
+> **What if nobody had to compete for the right to meet their basic needs? What if cooperation, shared responsibility and care had more room to shape everyday life?**
+>
+> LCSP explores this possibility without claiming that the answers are already known. It starts from universal provision of basic necessities and investigates how a money-free, non-profit-driven economy based on free contribution and receipt could work while protecting freedom, dignity, ecological health and the wellbeing of all life.
+
 Humanity is part of the living world, not separate from it. Human wellbeing matters deeply, but people are not the only life that matters. LCSP examines human needs and rights alongside animal welfare, biodiversity, ecosystem integrity, and the conditions that sustain life. It does not assume that interests always align or that difficult trade-offs have easy answers.
 
 ## What we are working toward
 
 - **Life, dignity, and freedom:** protect fundamental rights, autonomy, privacy, safety, relationships, learning, creativity, rest, and meaningful participation.
-- **Basic necessities for everyone:** LCSP's foundational direction is that no one should have to compete economically for food, water, shelter, healthcare, education, energy and other essentials. Cooperation, not competition for survival, should organise their provision. The practical design—including coordination, genuine scarcity, quality, specialist work, innovation, reserves, ecological limits and transition—requires careful investigation; the principle is established, while the operating model is not yet proven.
+- **Basic necessities for everyone:** LCSP's foundational direction is that no one should have to compete economically for food, water, shelter, healthcare, education, energy and other essentials. Cooperation, not competition for survival, should organise their provision. LCSP's recorded economic direction is money-free and not organised around profit, with free contribution and receipt. The practical design—including coordination, genuine scarcity, quality, specialist work, innovation, reserves, ecological limits and transition—requires careful investigation; the principle is established, while the operating model is not yet proven.
 - **No exploitation or coercion:** prevent manipulation, dependency abuse, unfair extraction, forced labor, and treating any living being as disposable.
 - **No concentrated power:** prevent domination and capture by individuals, institutions, corporations, governments, platforms, or AI systems.
 - **A healthy living world:** protect ecosystems, animals, biodiversity, soil, water, air, and future generations; prevent damage and restore where responsible and possible.
