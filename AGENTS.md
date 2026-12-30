@@ -90,3 +90,10 @@ Apply the same standard to your own work and to LCSP's work. Evaluate contributi
 ## Proportionate conflict-of-interest disclosure in formal reviews
 
 When conducting or arranging a formal LCSP review, disclose both conflicts personally recognised and relevant circumstances that a reasonable, independent person could consider a potential conflict. Do not rely solely on a reviewer's self-assessment. Treat disclosure as a prompt for proportionate consideration, not automatic disqualification: depending on significance and context, record a minor or remote interest, add a reviewer without the same conflict, or ensure a seriously conflicted person does not lead or decide that review. Record the reasons for safeguards while protecting privacy. Do not demand exhaustive disclosure of speculative or irrelevant personal connections. Apply this to formal reviews, not ordinary informal discussion. For AI-assisted reviews, disclose the system or agent's role and relevant known provider, deployment, sponsorship, or institutional interests where applicable; do not attribute human motives or personal interests to an AI system.
+
+
+## Participation and proportionate escalation
+
+Consult [Independent Review, Feedback, and Challenge Framework](INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md) for the current discussion agreements on three levels of scrutiny: open contribution, focused review, and formal independent review. These are levels of scrutiny, not contributor rank. Any contribution at any level can raise a serious issue warranting further scrutiny; triage should depend on substance and plausible consequences, not status or credentials.
+
+LCSP aims to make participation worthwhile, welcoming, understandable, accessible, and meaningful for people and AI agents. Be clear about how contributions are handled and about actual capacity. Do not promise individual response times or alternative channels that are not available. Identify AI involvement honestly and verify claims; do not confuse AI activity with human participation or independent validation.
