@@ -60,4 +60,4 @@ A backup is not verified until an actual restore succeeds.
 
 ## Current honest status
 
-GitHub remains primary. The scheduled export workflow is implemented but its first successful run has not been observed. The optional independent destination requires repository and token secrets. No independent off-platform backup or successful restoration is currently claimed.
+GitHub remains primary. The scheduled export workflow is implemented. One early push-associated run failed before a job record was created; the available run record does not establish the cause. The workflow was subsequently revised, but a successful backup export has not yet been observed. The optional independent destination requires repository and token secrets. No independent off-platform backup or successful restoration is currently claimed.
