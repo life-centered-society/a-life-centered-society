@@ -400,12 +400,25 @@ From this date forward, every substantive LCSP decision is to be documented in t
 
 **Status:** Audit completed and recorded; no substantive contradiction identified in the selected passages. This is a documented review result, not a new change to the foundational commitment.
 
-**Scope:** A targeted scan of 29 relevant documents selected from a repository containing 168 Markdown files, covering economic organisation, universal essentials, work, community cooperation, transition, recovered decisions and Master Blueprint material. The method and findings are in [Foundational Direction Consistency Audit](FOUNDATIONAL_DIRECTION_CONSISTENCY_AUDIT_2026-12-30.md).
+**Scope:** A targeted scan of 44 relevant documents selected from a repository containing 168 Markdown files, covering economic organisation, universal essentials, work, community cooperation, transition, recovered decisions and Master Blueprint material. The method and findings are in [Foundational Direction Consistency Audit](FOUNDATIONAL_DIRECTION_CONSISTENCY_AUDIT_2026-12-30.md).
 
-**Finding:** Core economic and blueprint documents generally preserve universal provision, cooperation and the intended money-free, non-profit-driven direction. References to markets are comparative research; existing money, budgets, compensation and plural providers are discussed in transition or current-system contexts; recovered formulations remain qualified by their archival provenance. These are not, in the inspected passages, demonstrated reversals of the established direction.
+**Finding:** Core economic and blueprint documents generally preserve universal provision, cooperation and the intended money-free, non-profit-driven direction. References to markets are comparative research; existing money, budgets, compensation and plural providers are discussed in transition or current-system contexts; recovered formulations remain qualified by their archival provenance. A second sector-focused pass identified three wording ambiguities in food/water, energy infrastructure and education; these were corrected to distinguish established commitments from unresolved implementation and transition arrangements. No unresolved substantive contradiction was identified in the targeted passages after those corrections.
 
 **Rationale:** Preserve legitimate historical evidence, comparative inquiry and transition realism without allowing them to blur the current foundational commitment. Equally, do not rewrite or delete material merely because it discusses existing arrangements or alternative systems.
 
 **Unresolved:** This was not a line-by-line review of all 29 documents or a complete content audit of all 168 Markdown files. Independent specialist review and practical validation remain outstanding. Further audits should extend to sector plans, older blueprint chapters, research notes and archived drafts.
 
 **Implementation:** Added the dated audit record and linked it from current status, roadmap and continuity records. No substantive source document was altered by this scan.
+
+
+## 2026-12-30 — Clarify foundational provision in food, energy, and education documents
+
+**Status:** Editorial alignment completed and fetched back for verification. This implements the previously user-confirmed foundational direction; it does not create a new economic decision.
+
+**Finding:** The sector-focused extension of the consistency scan found three wording issues: the food-and-water chapter called money-free access a proposed direction; the energy-infrastructure chapter listed private providers without explicitly distinguishing existing/transition arrangements from LCSP's long-term direction; and the education chapter used “free or affordable” as a measure and referred to affordable internet without clearly protecting essential access from ability-to-pay barriers.
+
+**Changes:** Clarified that universal money-free food access is an established commitment while its operating model remains unproven; clarified that existing markets/providers may be relevant during transition but do not replace the long-term direction; and stated that essential education, lifelong learning and connectivity must be freely accessible without purchasing-power barriers.
+
+**Scope and safeguards:** Preserved legitimate transition realities, existing infrastructure, provider competence, local variation, and unresolved questions about capacity, quality, staffing, ecology, and implementation. Did not claim unlimited supply or that the full model is validated.
+
+**Record:** See [Foundational Direction Consistency Audit — 2026-12-30](FOUNDATIONAL_DIRECTION_CONSISTENCY_AUDIT_2026-12-30.md).
