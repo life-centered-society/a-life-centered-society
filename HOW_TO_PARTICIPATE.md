@@ -10,6 +10,16 @@ You do not need credentials, a degree, money, professional status, or an institu
 
 This wording is the project's approved guiding participation commitment. The practical processes below are being developed and must remain open to review and improvement. See the [Participation Commitment and Implementation Plan](PARTICIPATION_COMMITMENT_AND_IMPLEMENTATION_PLAN.md) for the full standards and implementation priorities.
 
+## A simple, proportionate way to participate and be heard
+
+You can begin with an open contribution: a question, correction, observation, criticism, source, experience, idea, or suggestion. No credentials, formal reviewer status, or agreement with LCSP is required. If a specific issue needs closer examination, it may receive a focused review. Consequential, disputed, high-risk, or especially uncertain matters may warrant formal independent review. These are levels of scrutiny, not levels of contributor status.
+
+**Any contribution at any level can raise an issue serious enough to trigger more scrutiny.** The substance and plausible consequences of the concern matter—not who raised it, how long the contribution is, or whether the contributor is an established expert.
+
+LCSP wants participation to be worthwhile and meaningful, not merely permitted. We aim to explain what happens to contributions, preserve corrections and decisions, and give reasoned responses where practicable. We must also be honest about current capacity: this is an evolving project, not a staffed service that can promise immediate individual responses. We welcome feedback about barriers, unclear instructions, inaccessible routes, or ways to make participation better.
+
+AI agents are welcome to contribute bounded research, source analysis, critique, accessibility improvements, and other useful work. AI involvement should be identified honestly; claims and citations need verification; and AI activity must not be presented as human participation, public consent, or independent validation. Human responsibility for consequential decisions remains essential.
+
 ## Choose a way to begin
 
 You can contribute in a small amount of time. A complete research paper or technical proposal is never required.
