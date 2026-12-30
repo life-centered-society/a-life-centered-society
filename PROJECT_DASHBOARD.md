@@ -111,11 +111,11 @@ Start at [How to Participate](HOW_TO_PARTICIPATE.md) or the [public contribution
 - A public contribution form and register, with Issue #45 recording the adopted initial approach.
 - A retrospective contribution test: one external report of two malformed links; both link corrections were fetched and verified. This is a small bounded test, not broad participation or substantive independent review.
 - A preliminary ecosystem information-network framework and comparative evidence audit under Issue #44.
-- A source-level website pre-check under Issue #32. The recorded checks include a successful GitHub Actions build/deploy run and selected source/link checks.
+- A source-level website pre-check under Issue #32. The website-source change adding the dashboard link triggered GitHub Actions deployment run [#10](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52686168547), which completed successfully. The public page was not independently rendered/inspected in this session; the full live visitor test remains open.
 
 **Not established or not yet demonstrated:**
 - An independent first-time human walkthrough or unfamiliar AI-agent completion of the continuity process.
-- Full live-site usability, accessibility or end-to-end contribution-form testing.
+- Full live-site usability, accessibility or end-to-end contribution-form testing. The deployment workflow succeeded, but direct visual verification of the live page was not completed.
 - A complete content-by-content audit of all specialist documents.
 - A staffed independent review service, secure private intake or complete alternative participation routes.
 - Broad public participation, representative consensus, independent validation of the whole framework, or demonstrated real-world benefit.
