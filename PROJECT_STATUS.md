@@ -4,6 +4,10 @@
 
 ## Current verified status — 2026-12-30
 
+**Research programme update — 2026-12-30:** The [Essential Work and Money-Free Coordination Research Programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md) and public [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52) have been created. The first priorities are reliable essential work without compulsion and coordination without money prices/profit as organising purposes. Additional gaps have been added to OPEN_QUESTIONS.md. This is a research launch, not a completed review, validated mechanism, authorised pilot or evidence of real-world benefit.
+
+## Earlier verified status — 2026-12-30
+
 This section is the current snapshot. The dated sections below preserve historical development notes; older statements about pending tests describe the state at that earlier date and should not be read as the current state.
 
 - **Project purpose:** LCSP remains an open, evolving inquiry into the living world and how better understanding can help support a better, healthier world for all life. Its foundational societal direction is universal provision of basic necessities, without economic competition for survival, organised through cooperation. This commitment is distinct from the still-unresolved practical design; LCSP is not a proven or implementation-ready societal model.
