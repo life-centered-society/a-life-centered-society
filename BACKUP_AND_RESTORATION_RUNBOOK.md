@@ -1,74 +1,102 @@
 # LCSP Backup and Restoration Runbook
 
-**Status:** Procedure prepared; independent destination and successful restore remain unverified.
+**Status:** Same-platform archive integrity and Git restoration have been tested successfully. Off-platform backup and restoration are not yet configured or verified.
 
-## Backup layers
+## 1. Backup layers
 
-1. **Primary:** public LCSP GitHub repository.
-2. **Temporary export:** scheduled Actions workflow creates a dated Git bundle and public issue/comment export. Its artifact expires after 90 days and remains on GitHub. This is a convenience export, not an independent backup.
-3. **Independent copy:** separately controlled destination, ideally under a different account and provider or genuinely independent administrative boundary. The optional workflow destination is a separate repository; this improves separation but is not provider-level independence.
-4. **Offline copy:** periodically download a dated archive to storage controlled independently of the GitHub account.
+1. **Primary:** the public LCSP GitHub repository.
+2. **Temporary export:** a monthly and manually triggerable GitHub Actions workflow packages Git history, public issue records and discussions, PR records/reviews where present, release metadata/assets where present, repository metadata and checksums. Its artifact expires after 90 days and remains on GitHub. It is a convenience export, not an independent backup.
+3. **Separate repository copy:** the workflow can push a dated archive to another GitHub repository when configured. This adds an administrative boundary but is still on the GitHub platform; it is not provider-level independence.
+4. **Off-platform copy:** not yet configured. Use a separately controlled provider/account (for example, Dropbox or Box) with separate recovery credentials.
+5. **Offline copy:** periodically download a dated archive to storage controlled independently of the GitHub account.
 
 Never store credentials, access tokens, private contributor information, or confidential material in the public repository or archive.
 
-## Configure the optional automated destination
+## 2. Current backup workflow
 
-Create a separate, preferably private repository for dated backup archives. Prefer an account or organization with separate recovery credentials and administrators.
+Workflow: [LCSP repository and discussion backup](.github/workflows/repository-backup.yml).
+
+It runs monthly and can be triggered manually from GitHub Actions. A deliberate change to [BACKUP_REQUEST.md](BACKUP_REQUEST.md) on `main` also triggers an export.
+
+The workflow currently exports:
+- A Git bundle containing all refs available to the checkout and complete Git history.
+- Public repository metadata.
+- Public issues and public issue comments.
+- Pull-request metadata, PR issue comments, formal reviews, inline review comments and PR commit lists.
+- Release metadata and downloadable release assets where available.
+- SHA-256 checksums for archive contents.
+
+The latest inspected snapshots contained 49 issues and no pull requests or releases. Therefore the PR review/comment and release-asset paths have not yet been tested with non-empty records. Their presence in the workflow is not proof that non-empty exports work.
+
+## 3. Optional separate GitHub repository destination
+
+This provides a second repository copy but remains on GitHub. Do not describe it as an off-platform or provider-independent backup.
+
+Create a separate, preferably private repository for dated backup archives. Prefer a different account or organization with separate recovery credentials and administrators.
 
 In the primary repository's **Settings → Secrets and variables → Actions**, add:
-
-- \`LCSP_BACKUP_REPOSITORY\`: destination in \`owner/repository\` form.
-- \`LCSP_BACKUP_TOKEN\`: narrowly scoped token with write access only to that destination.
+- `LCSP_BACKUP_REPOSITORY`: destination in `owner/repository` form.
+- `LCSP_BACKUP_TOKEN`: narrowly scoped token with write access only to that destination.
 
 The destination must already exist and the token must be able to push. Never put the token in a workflow, issue, commit, or chat message.
 
-Run **Actions → LCSP repository and discussion backup → Run workflow**, or make a deliberate change to [BACKUP_REQUEST.md](BACKUP_REQUEST.md) on `main` to trigger an export. Confirm the artifact is created and the dated archive is pushed to the separate destination. Without these secrets, the workflow creates only a temporary artifact on the primary GitHub platform and emits a warning.
+After configuration, run the backup workflow and verify that the dated archive is pushed to the destination. The current workflow does not automatically enforce storage retention. If the destination is Git, deleting an archive from the latest tree does not erase its old Git objects. Define and test a retention policy separately.
 
-The destination receives dated compressed archives. It is not a live mirror and does not replace the primary repository.
+## 4. Off-platform destination
 
-## Export contents and limitations
+No Dropbox, Box, object-storage or other non-GitHub destination is configured yet. A connected cloud-storage provider can be used for a manually uploaded copy, but a recurring automated off-platform backup requires a suitable API integration and securely stored, least-privilege credentials. Do not paste tokens into chat or commit them to the repository.
 
-The workflow exports:
-- A Git bundle containing all refs available to the checkout, including commit history.
-- Public issues and pull requests returned by the API.
-- Public issue comments for non-pull-request issues.
-- A SHA-256 checksum file.
+The GitHub Actions artifact alone does not protect against loss of the GitHub account or platform.
 
-It does not claim to export every GitHub setting, Pages configuration, Actions secret, environment variable, workflow run artifact, all pull-request review metadata, or private/hidden material. Those need separate review and, where appropriate, secure handling.
+## 5. Restoration procedure
 
-## Restoration test
+Perform restoration in a clean temporary directory or separate machine, never over the live repository:
 
-Perform this in a clean temporary directory or separate machine, not over the live repository:
+1. Download a dated archive from the destination being tested.
+2. Extract it and verify every file listed in `SHA256SUMS.txt`.
+3. Verify the Git bundle in a clean bare repository, then clone it:
+   ```sh
+   git init --bare bundle-verify.git
+   git -C bundle-verify.git bundle verify /path/to/repository.bundle
+   git clone /path/to/repository.bundle restored-repository
+   ```
+4. Run `git -C restored-repository fsck --full`.
+5. Compare restored HEAD with the source commit recorded in the test log.
+6. Verify key files: `README.md`, `AGENTS.md`, `CURRENT_PROJECT_CHECKPOINT.md`, `PROJECT_DECISIONS_AND_CHANGE_LOG.md`, and selected research registers.
+7. Parse issue/PR/release exports and compare per-record counts with the metadata included in the same archive.
+8. Record the date, source commit, destination, archive name, checksum results, restored commit, record counts, omissions, failures and corrective actions in `BACKUP_RESTORATION_TEST_LOG.md`.
 
-1. Download a dated archive from the independent destination.
-2. Extract it and verify the files listed in \`SHA256SUMS.txt\`.
-3. Run \`git clone repository.bundle restored-repository\` (or \`git clone --mirror repository.bundle restored-repository.git\` for a bare mirror).
-4. Run \`git -C restored-repository log --oneline -10\` and compare the latest commit with the primary repository.
-5. Check out the expected default branch and verify \`README.md\`, \`AGENTS.md\`, \`CURRENT_PROJECT_CHECKPOINT.md\`, \`PROJECT_DECISIONS_AND_CHANGE_LOG.md\`, and selected research registers.
-6. Parse the issue export and verify representative issue numbers, titles, states and comment records.
-7. Record date, archive, checksum, restored commit, files/issues checked, failures and corrective actions in \`BACKUP_RESTORATION_TEST_LOG.md\`.
+A backup is not verified until an actual restore succeeds from the destination whose independence is being claimed.
 
-A backup is not verified until an actual restore succeeds.
+## 6. Export limitations
 
-## Frequency and retention
+The workflow does **not** currently claim to export:
+- Repository settings, branch protection, rulesets, webhooks, environments, variables or Actions secrets.
+- GitHub Pages state beyond source/configuration held in the repository.
+- All workflow-run artifacts or logs.
+- Binary attachments uploaded to issue/PR discussions (the JSON exports may preserve their URLs, not the files themselves).
+- Private/hidden records or confidential contributor information.
+
+Secrets must never be exported. Some platform settings require separate administrative permissions and a separate secure recovery process.
+
+## 7. Frequency and retention
 
 - Automated export: monthly and manually after major milestones.
-- Independent copy: every successful scheduled run once configured.
+- Off-platform copy: each successful scheduled run once configured.
 - Offline copy: periodically and after consequential milestones.
 - Restoration: at least twice a year and after material backup-process changes.
-- A retention policy remains to be selected and tested. Prefer a storage provider with explicit retention/deletion semantics for storage lifecycle control; if using Git, account for old archive objects remaining in history.
+- Retention: still to be selected and tested. Prefer storage with explicit retention/deletion semantics.
 
-## Current honest status
+## 8. Verified status — 2026-12-30 UTC
 
-GitHub remains primary. The scheduled export workflow has completed one successful run [#52690827342](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52690827342). Its GitHub Actions artifact was downloaded, all manifest checksums passed, the Git bundle verified and cloned in a clean location, and representative issue records were present. This was a same-platform artifact test, not independent disaster recovery. The external destination remains unconfigured. The optional independent destination requires repository and token secrets. No independent off-platform backup or successful restoration is currently claimed.
+Three same-platform backup tests are recorded in [BACKUP_RESTORATION_TEST_LOG.md](BACKUP_RESTORATION_TEST_LOG.md). The latest, [run 52691833679](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691833679), completed successfully after the Node 24 action upgrade:
+- All 56 inner SHA-256 manifest entries passed.
+- The Git bundle verified in a clean bare repository.
+- A clean clone restored 903 commits and passed `git fsck --full`.
+- Restored HEAD matched the source commit.
+- 49 public issue records and 33 comments were exported; per-issue comment counts matched issue metadata.
+- Repository metadata was included.
+- The snapshot contained zero PRs and zero releases, so non-empty PR/review and release-asset export has not been validated.
+- The external destination step was skipped because destination secrets are not configured.
 
-
-## Expanded export scope — implementation pending first successful run
-
-The backup workflow has been extended to export public repository metadata, pull-request metadata, PR issue comments, formal reviews, inline review comments, PR commit lists, release metadata and downloadable release assets where available. These new exports are **not yet verified**; inspect the next workflow artifact before claiming coverage. Uploaded issue/PR attachments referenced by URLs, repository settings not exposed through read permissions, branch protection/rulesets, Actions secrets, and other private configuration are not included. Never export secrets or private contributor data.
-
-
-**Latest test:** The expanded backup run [52691521817](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691521817) succeeded. Its archive passed 56 checksums and clean Git restore (892 commits, `git fsck` pass); 49 issues and 32 comments matched metadata. Repository metadata was included. The repository had zero PRs and zero releases in this snapshot, so non-empty PR review and release asset export remains untested. Independent destination is still not configured.
-
-
-**Latest verification:** Backup run [52691833679](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52691833679), after the Node 24 action upgrade, succeeded. 56 checksum entries passed; clean bundle verification and clone restored 903 commits; `git fsck --full` passed; 49 issue records and 33 comments matched metadata. Zero PRs/releases existed in the snapshot. External destination remains unconfigured.
+**Conclusion:** Same-platform archive integrity and Git restoration are verified. Off-platform backup, off-platform restoration, non-empty PR/release exports, and full GitHub platform-settings recovery remain unverified.
