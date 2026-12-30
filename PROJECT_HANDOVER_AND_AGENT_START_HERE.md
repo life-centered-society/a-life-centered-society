@@ -143,3 +143,6 @@ The continuity log is a chronological session summary, not the authority for dec
 - [Issue #49](https://github.com/life-centered-society/a-life-centered-society/issues/49) — independent backup/restore configuration.
 
 The automated checks and backup workflows are newly committed. Verify their Actions runs and do not treat workflow definitions or temporary same-platform artifacts as proof of successful recovery.
+
+
+**Automated check update — 2026-12-29:** The first continuity-check workflow run [#12](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52689975046) passed: 166 Markdown files and 596 relative links checked. The backup workflow remains unrun; independent storage and restoration remain outstanding.
