@@ -21,6 +21,10 @@ This is LCSP's approved guiding participation commitment. The practical processe
 
 You may contribute to one subject without endorsing the whole project.
 
+## You can contribute something small
+
+You do not need to begin with a research project. One useful question, one public source, one correction, one counterexample, or one navigation problem can be a complete contribution. The [Small First Contributions guide](SMALL_FIRST_CONTRIBUTIONS.md) gives five simple ways to begin and a short optional format. The public invitation is [Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50).
+
 ## A good first step
 
 If you are unsure what to say, answer just one question:
