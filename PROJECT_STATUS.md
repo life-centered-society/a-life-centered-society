@@ -852,3 +852,10 @@ GitHub Actions deployment workflow run #9 completed successfully; both build and
 - Preserved the detailed subject chapters, research notes, historical records, decision records, and specialist indexes. The consolidation changes navigation and repeated onboarding text, not the project's substantive goals or evidence status.
 - Updated the Public Edition Guide's reading path to match the new entry points.
 - **Verification:** The edited orientation and onboarding files were fetched again after updates. Key navigation targets linked from the README and machine-readable index were also fetched successfully. This is not a complete repository-wide link audit, a live usability study, or evidence of additional public participation or real-world benefit.
+
+## Durable project handover — 2026-12-29
+
+- Created [PROJECT_HANDOVER_AND_AGENT_START_HERE.md](PROJECT_HANDOVER_AND_AGENT_START_HERE.md) as a concise continuity and onboarding document for new and returning human contributors and AI agents.
+- It consolidates the project's purpose, central commitments, participation routes and limitations, current verified position, outstanding tests and research tasks, decision-recording rules, and explicit non-claims.
+- README and AGENTS.md now direct new/returning contributors to the handover before substantive work.
+- **Verification scope:** the handover file was created and the entry-point updates are being recorded. This does not guarantee that a future ChatGPT session automatically retains this conversation or that an agent has read the handover. It provides a durable repository-based starting point. The agent must re-check live status and relevant source records before acting.
