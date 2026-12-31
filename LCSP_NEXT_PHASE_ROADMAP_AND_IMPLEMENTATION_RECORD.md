@@ -487,3 +487,8 @@ Further source work added the full CEC/Navigant seven-demonstration report. It p
 ### Cross-sector research extension: water and food — 2026-12-30
 
 Added comparative research on rural water-service sustainability and food-hub closures. The work tests whether energy's recurring problems—unclear lifecycle responsibility, specialist support gaps, fragile expertise, governance and workload assumptions—also appear in other essential services. Preliminary evidence suggests overlap, but also records counterexamples and sector-specific physical constraints. Next: compare broader food-system and public-service models, examine staffing and supply chains, and seek independent/affected-community scrutiny. Research only; no model adopted or pilot authorised.
+
+
+### Public and regional operating arrangements — 2026-12-30
+
+Added a comparative note on rural water regional technical support, public authority/community operator hybrids, direct professional service delivery, school-food intermediaries, regional food hubs and planned coordination infrastructure. Next work: independently assess performance, follow projects beyond grant/start-up periods, compare governance and ownership forms, and examine whether useful mechanisms can be translated into LCSP's universal, money-free direction without conditioning access on payment. No model or pilot adopted.
