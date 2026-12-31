@@ -1143,3 +1143,10 @@ New note: `COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026
 Key learning: a community address is not enough. Choice, relationships, privacy, communication, the person's own account and continuity of support matter. NCI-IDD's 2024 survey across 27 states/DC reports a 37.1% weighted DSP turnover ratio; ANCOR's 2025 provider survey reports widespread staffing shortages and service disruption. The surveys have distinct scopes and limitations; they do not establish a single cause or remedy.
 
 Targeted desk research only; no direct consultation, independent review, systematic review by LCSP, model, threshold or pilot. Existing wage/budget services do not prove LCSP's money-free direction.
+
+
+### Independent AI collaboration — 2026-12-30
+
+**Direction:** User-agreed direction is to welcome independent AI systems as contributors who can challenge LCSP and one another, with evidence and traceable reasoning taking precedence over model identity or agreement. The first implementation is a bounded, read-only Claude cross-review pilot: [protocol](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). Existing coordination hub: [AI_AGENT_COLLABORATION_HUB.md](AI_AGENT_COLLABORATION_HUB.md), [Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51).
+
+**Current status:** Protocol and issue prepared; relevant entry documents linked. Claude has not been connected, invited externally, or asked to review LCSP. No external AI participation, independent validation, cross-model agreement or result is claimed. No write access, automated workflow, API credential, paid usage or permission expansion is authorised. The first review is intended to be read-only and human-mediated.
