@@ -172,6 +172,39 @@ These are questions and candidate safeguards for comparative research, not claim
 - How do legal protections, oversight and actual access vary by jurisdiction, particularly after the 2026 US legal changes?
 - What would show that a model should be changed or abandoned, rather than defended because it reflects a preferred ideology?
 
+## 6A. Measuring actual choice and independence
+
+National Core Indicators—Intellectual and Developmental Disabilities (NCI-IDD) provides a useful complement to transition studies because it measures people's reported experience of state-funded services, not simply where services are delivered.
+
+Its 2022–23 data brief reports that:
+- 24% of respondents chose where they lived; another 31% had some input.
+- 23% chose the people they lived with; another 20% had some input.
+- 46% chose their regular day activities; another 37% had some input.
+- 47% of respondents had a guardian.
+- 80% said others let them know before entering their bedroom, but only 3 in 5 could lock their bedroom door; 27% reported rules about having friends or visitors.
+
+These figures are a warning against treating a community address as a sufficient outcome. Choice over housemates, staff, privacy, daily routines and relationships needs to be measured directly. The figures come from a state-system survey of people receiving services, not a census of all disabled people; survey methods and proxy responses matter when interpreting results.
+
+NCI-IDD's 2023–24 national report materials describe data from more than 17,000 adults with IDD and nearly 38,000 family members across participating states. The programme's indicators cover individual outcomes, health/welfare/rights and system performance, including community inclusion, choice, relationships, safety and satisfaction. This is a substantial monitoring resource, but it remains a state-system performance dataset, not an independent causal evaluation of every service model.
+
+Sources:
+- [NCI-IDD, Data Briefs and Highlights: Choice, rights and community participation](https://idd.nationalcoreindicators.org/survey-reports-insights/data-briefs-highlights-spotlights-insights/)
+- [NCI-IDD, 2023–24 National Report: Overview and Methodology](https://idd.nationalcoreindicators.org/wp-content/uploads/2025/06/IPS_23-24_NCI-IDD_Overview_and_Methodology.pdf)
+- [Institute on Disability and Human Development, 2023–24 NCI-IDD report release and summary](https://ihdd.org/2025/08/11/national-core-indicators-idd-national-reports-released/)
+
+## 6B. Independent protection and advocacy
+
+The US Protection and Advocacy (P&A) system offers a concrete example of an oversight function separate from ordinary service delivery. Under 42 U.S.C. §15043, P&A systems must have authority to pursue legal, administrative and other remedies to protect disability rights and investigate reported or reasonably suspected abuse and neglect of people with developmental disabilities. ACL describes 57 P&As across states and territories and says they can investigate in settings where people live, work, study or participate.
+
+ACL reports that in 2024 P&As conducted more than 1,700 investigations of death, abuse or neglect, with nearly half resulting in valid findings; monitored 900 facilities, of which 775 showed health and safety violations; and contributed to 80 systems/policy changes. These are ACL-reported programme activity figures, not an independent causal evaluation. They do not tell us whether every person can reach a P&A, whether capacity is adequate, how long remedies take, or whether findings reliably prevent recurrence.
+
+The mechanism is worth studying because it combines rights advocacy, access to records/places, investigation and legal or administrative remedies. It also raises design questions for LCSP: how to protect an advocate's independence, ensure adequate staffing and resources, avoid conflicts with service providers or funders, make communication accessible, protect complainants from retaliation, and ensure a person can obtain support without being forced to disclose publicly.
+
+Sources:
+- [42 U.S.C. §15043 — Protection and Advocacy system required](https://uscode.house.gov/uscode-cgi/fastweb.exe?getdoc+uscview+t41t42+149+0++%2842%20U.S.C.%20%2515053%29%20%25)
+- [Administration for Community Living, Protection & Advocacy Systems](https://acl.gov/programs/pa-programs)
+- [Administration for Community Living, State Protection & Advocacy Systems](https://acl.gov/programs/aging-and-disability-networks/state-protection-advocacy-systems)
+
 ## 8. Preliminary conclusions and limits
 
 1. Research supports a consistent association between moving from institutions to community settings and improved quality of life for adults with intellectual disabilities, but control and decision-making opportunities matter; relocation alone is insufficient.
