@@ -179,3 +179,6 @@ Key evidence: serious long-term functionality problems in the Indonesia portfoli
 Interpretation: failures are systemic and context-specific, not simply technology failures. Tariff-dependent sustainability can conflict with universal essential access where ability to pay is low. Removing payment as an access condition would not by itself solve maintenance, staffing, scarcity, governance or ecological limits.
 
 **Status:** targeted comparative desk review, not systematic review/meta-analysis, independent engineering review, community consultation, or validation of LCSP mechanisms.
+
+
+**Source reconciliation correction — Indonesia portfolio figures:** A closer check of the MCC October 2022 final evaluation brief shows 23 evaluated grants and US$85.3m; the ICPSR catalogue describes the original 26-grant programme and US$85.3m. The Duke 2023 summary instead says 24 grants and US$56.4m. These scope/amount differences are unresolved in the Duke summary. The comparative failure note has been corrected to use the MCC final brief's denominator (6/23 non-operational, 13/23 suboptimal, 4/23 functioning optimally) and explicitly preserve the discrepancy. Do not repeat the Duke figures as the final evaluation portfolio totals.
