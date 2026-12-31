@@ -236,3 +236,6 @@ The evidence points to interacting system failures: demand assumptions, maintena
 
 
 **Self-directed care research:** `SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md` and [Issue #55](https://github.com/life-centered-society/a-life-centered-society/issues/55) examine participant control, support brokers, administrative assistance, backup, randomised evidence and HCBS waiting lists. Preliminary conclusion: self-direction may improve control and satisfaction but does not itself guarantee access, worker availability or adequate service hours. Existing programmes remain money-based; no model or pilot adopted.
+
+
+**Self-directed care research:** `SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md` and [Issue #55](https://github.com/life-centered-society/a-life-centered-society/issues/55) examine participant control, support brokers, administrative assistance, backup, randomised evidence and HCBS waiting lists. Preliminary conclusion: self-direction may improve control and satisfaction but does not itself guarantee access, worker availability or adequate service hours. Existing programmes remain money-based; no model or pilot adopted.
