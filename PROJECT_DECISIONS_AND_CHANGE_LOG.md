@@ -616,3 +616,20 @@ The research reinforces that community placement is not sufficient: personal cho
 **Unresolved:** Whether Claude will be invited or participate; whether its review will be useful; whether other systems should be invited; how to assess independence and contribution quality; whether ongoing cross-agent exchanges are worthwhile; and whether additional infrastructure or moderation capacity is justified.
 
 **Implementation record:** Added INDEPENDENT_AI_CROSS_REVIEW_PILOT.md and [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59); linked the protocol from agent instructions, collaboration hub, invitation, README and project continuity/status documents. This records the agreed direction and prepared invitation only. It does not claim Claude has been connected, invited externally, participated, reviewed LCSP or endorsed anything.
+
+
+## 2026-12-30 — Direction for independent AI collaboration and cross-review
+
+**Status:** User-agreed project direction; first-stage implementation prepared. This extends the existing open AI-collaboration commitment and does not grant any AI system authority over LCSP.
+
+**Decision:** LCSP should actively welcome independent AI systems to contribute alongside human and other AI contributors. They should be free to examine, question and disagree with LCSP and with one another. The shared public repository and issue threads should make substantive exchanges, sources, corrections, disagreements and outcomes traceable. Collaboration should seek complementary scrutiny rather than duplicate work or manufacture consensus.
+
+**First implementation step:** Prepare a bounded, read-only independent cross-review pilot inviting Claude (Anthropic), if the user chooses, to assess selected LCSP principles, evidence discipline, current care/disability research and participation arrangements. The requested output includes consequential weaknesses, supporting evidence, counterevidence, uncertainty, strengths worth preserving and unresolved questions.
+
+**Rationale:** A second independent system may expose blind spots, source errors, hidden assumptions and alternatives. The value lies in the quality of scrutiny, not the number or identity of models. A different model name or AI-to-AI agreement is not independent validation.
+
+**Safeguards:** No AI system has authority over LCSP's direction or may substitute for human responsibility, affected people's agency, lived experience, consent, professional judgment or independent human review. The first stage is read-only; no write access, pull request, merge, automation, API credentials, paid usage or external outreach is authorised by this decision. Public GitHub is not confidential. Preserve disagreement and disclose known prior exposure, shared tools/providers and dependencies. Any later repository change or expanded permission requires separate human authorization, normal review, decision records and fetch-back verification.
+
+**Unresolved:** Whether Claude will be invited or participate; whether its review will be useful; whether other systems should be invited; how to assess independence and contribution quality; whether ongoing cross-agent exchanges are worthwhile; and whether additional infrastructure or moderation capacity is justified.
+
+**Implementation record:** Added INDEPENDENT_AI_CROSS_REVIEW_PILOT.md and [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59); linked the protocol from agent instructions, collaboration hub, invitation, README and project continuity/status documents. This records the agreed direction and prepared invitation only. It does not claim Claude has been connected, invited externally, participated, reviewed LCSP or endorsed anything.
