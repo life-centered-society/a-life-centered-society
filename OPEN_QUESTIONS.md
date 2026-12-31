@@ -257,3 +257,18 @@ Related evidence note: `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_F
 - How can a service guarantee remain independent of family availability and unpaid coordination?
 - How can recipients change support arrangements without losing continuity, and access independent advocacy and appeals?
 - How should worker autonomy, safe conditions and the right to decline unsuitable work be protected alongside recipient control?
+
+
+## Institutionalisation, coercive care and genuine community living (2026-12-30)
+
+- How can a person exercise meaningful control over where and with whom they live, daily routines, personal space, relationships and support staff?
+- Which institutional features persist in small group homes or provider-controlled housing, and how can they be detected independently?
+- What staffing, housing, crisis, overnight, specialist health and behavioural support is required for people with high or complex needs to live in the community by choice?
+- How can a person change provider without losing their home, equipment, relationships or continuity of support?
+- How can restraint, seclusion, forced treatment and other coercive practices be reduced and independently monitored in all settings?
+- How can safeguarding and crisis response protect people without blanket surveillance, substituted decision-making or unnecessary restriction?
+- What independent advocacy, confidential complaints, inspections and remedies are accessible to people with different communication needs?
+- How can family involvement respect the person's consent and avoid making relatives default unpaid workers or administrators?
+- What do survivors and people currently living in institutions identify as priorities, harms, risks and meaningful alternatives?
+- How should LCSP keep US legal analysis current after the 2026 OLC opinion and vacatur of specified HHS Section 504 integration regulations, while distinguishing statutes, court holdings, agency positions and advocacy interpretations?
+- Which community transition models have failed, led to re-institutionalisation, homelessness, incarceration or unmet needs, and why?
