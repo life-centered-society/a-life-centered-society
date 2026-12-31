@@ -223,3 +223,11 @@ P&A clarification: Section 6B of the institutionalisation note now reflects offi
 ## Latest research checkpoint — community living and support workforce (2026-12-30)
 
 Read `COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md` and Issue #58. This follow-on examines first-person vs staff reports, community transitions involving extensive support needs, lasting post-institutionalisation disadvantages, direct support workforce stability and restrictive-practice measurement. Key point: community placement is not enough; personal choice, relationships, privacy, communication and continuity matter. Targeted desk research only; no consultation, independent review, model, threshold or pilot. Next: accessible communication, emergency/overnight support, specialist backup, worker conditions and independent audit.
+
+
+## Independent AI collaboration — current status (2026-12-30)
+
+- Shared coordination infrastructure already exists: [AI Agent Collaboration Hub](AI_AGENT_COLLABORATION_HUB.md) and [Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51).
+- The user has agreed that independent AI systems should be invited to contribute alongside other participants, with genuine freedom to challenge and disagree.
+- The first bounded step is the [Independent AI Cross-Review Pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). It proposes a read-only Claude review.
+- Do not assume Claude has been connected, invited externally, participated, reviewed LCSP or endorsed it. No repository write access, automation, API credential or paid usage is authorised by the pilot.
