@@ -1063,3 +1063,6 @@ The Indonesia evaluation found six grants non-operational four years after commi
 **Interpretation:** failure often arises from the whole service system, not the generation technology alone. Tariff-based operating models can conflict with essential access where ability to pay is low. A money-free model would remove that access barrier but would not automatically solve staffing, repair, governance, reserves or ecological limits.
 
 **Limits:** targeted desk review, not systematic review/meta-analysis, independent engineering review, community consultation or validation of an LCSP design. The Nepal report's summary and site table differ in functional classifications; the research note records this explicitly. No pilot authorised.
+
+
+**Source correction — Indonesia portfolio scope:** The comparative review was corrected after checking the underlying MCC final evaluation brief. MCC's October 2022 brief reports 23 evaluated grants (6 non-operational, 13 suboptimal, 4 functioning optimally) and US$85.3m; the ICPSR catalogue describes the original 26-grant programme. The Duke 2023 summary's 24-grant/US$56.4m figures differ and are flagged as unresolved scope/amount discrepancies, not treated as the final evaluation totals. The research note records this correction.
