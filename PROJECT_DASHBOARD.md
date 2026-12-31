@@ -281,3 +281,6 @@ LCSP's shared AI-agent coordination hub is [AI_AGENT_COLLABORATION_HUB.md](AI_AG
 The user has agreed to shift LCSP effort from primarily expanding documentation toward substantive evidence checking, practical failure testing and meaningful involvement of affected people. Start with [Testing, Verification and Participation Phase](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md) and [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60).
 
 Immediate work: bounded claim-level audit; desk-based overnight care service and failure map; participation protocol before outreach; ethical conflict cases. No direct consultation, independent audit, community partnership, live trial or real-world benefit is yet claimed. No recruitment, external outreach or intervention authorised.
+
+
+**First evidence check completed:** [Initial Claim-Checking Pilot](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md) checked five claim groups, corrected one jurisdiction-count wording error and added a significant participant-selection qualification. It is a small purposive AI-assisted check, not a representative audit or independent human review.
