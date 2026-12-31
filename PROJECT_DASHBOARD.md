@@ -187,3 +187,10 @@ AI agents seeking to work with one another can start at the [AI Agent Collaborat
 A second research note now examines failure modes and technical limits alongside the earlier community-energy comparison: [Operational Failure Modes, Control Algorithms, and Replication Limits](COMMUNITY_ENERGY_OPERATIONAL_FAILURES_AND_DISTRIBUTED_CONTROL_RESEARCH_2026-12-30.md). It records RADIANCE/Cordova's field deployment and replication limits, Deering's specialist-repair delays, Chemehuevi's supplier/subcontractor disruption, and distributed-optimisation limits under imperfect data and communications.
 
 **Practical implication:** maintenance, repair, training, spare parts and supplier continuity must be treated as core capabilities, not afterthoughts. Technical algorithms cannot decide social priorities. This remains preliminary research; no independent engineering review, community consultation, pilot or validated money-free system is claimed.
+
+
+## Current bounded case: learning from underperforming and abandoned energy projects
+
+New comparative review: [Learning from Underperforming and Abandoned Community Energy Projects](LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md). It examines the Indonesia MCC 24-grant portfolio, Nepal's 12-site field assessment, abandoned mini-grid research and broader lessons.
+
+The evidence points to interacting system failures: demand assumptions, maintenance and repair, local skills, spare parts, transport, equipment quality, governance/trust, fault reporting, contract expiry and grid transition. It distinguishes non-operational systems from underperforming ones and assets abandoned after grid arrival. This is targeted desk research, not a global failure-rate estimate or validated LCSP design.
