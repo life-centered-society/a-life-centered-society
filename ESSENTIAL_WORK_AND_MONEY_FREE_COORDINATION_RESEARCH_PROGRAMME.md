@@ -175,3 +175,12 @@ Progress is not the number of documents, mechanisms or citations produced. It is
 
 
 The programme's energy-coordination starting point now includes Mashlakov et al. (2021), a simulation using real historical data for decentralized cooperative scheduling of residential solar-and-battery prosumers. The model reported an 83% reduction in collective peak-shaving costs at the optimal cooperation level alongside a 28% increase in local prosumer costs compared with non-cooperative scheduling. It used tariffs and market remuneration, and forecast uncertainty caused significant imbalances. This is a technical comparator for cooperative scheduling, not evidence of money-free provision. See the detailed [Economic Planning and Money-Free Proposals Evidence Note](EVIDENCE_NOTE_ECONOMIC_PLANNING_AND_MONEY_FREE_PROPOSALS_2026-12-30.md).
+
+
+## Community energy research: operational stress test — 2026-12-30
+
+A second comparative note now examines RADIANCE/Cordova field deployment, Deering's maintenance and specialist-repair delays, the Chemehuevi subcontractor failure, and distributed optimal-power-flow algorithms under non-ideal communication. See [Community Energy Coordination — Operational Failure Modes, Control Algorithms, and Replication Limits](COMMUNITY_ENERGY_OPERATIONAL_FAILURES_AND_DISTRIBUTED_CONTROL_RESEARCH_2026-12-30.md).
+
+The evidence suggests the earlier candidate layered architecture must explicitly include maintenance, repair, training, spare-parts and supply continuity. It also reinforces that technical optimisation cannot decide social priorities, and distributed algorithms can be sensitive to non-convexity, poor data and communication failures. This does not prove that distributed coordination is unsuitable; it identifies conditions that any proposed method must meet and test.
+
+**Next:** extract operating metrics and limits from primary RADIANCE material; compare additional failed/underperforming projects; map lifecycle supply chains; compare algorithm behaviour under communication/cyber/forecast disruption; seek independent engineering and affected-community challenge. No pilot is authorised.
