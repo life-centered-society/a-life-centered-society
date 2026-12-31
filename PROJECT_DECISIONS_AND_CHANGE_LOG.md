@@ -492,3 +492,18 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Qualifications:** Project-owner/government reports are not independent impact evaluations; the reviewed cases do not establish money-free universal provision. No systematic review, engineering assessment, affected-community consultation, pilot or real-world benefit is claimed.
 
 **Unresolved:** Replication in under-resourced communities, long-term maintenance model, vendor independence, lifecycle material/ecological dependencies, safe fallback controls, social emergency priorities, and independent technical/community review.
+
+
+## 2026-12-30 — Add comparative learning from underperforming and abandoned energy projects
+
+**Status:** User-authorized research continuation; no new foundational decision, architecture adoption or pilot authorisation.
+
+**Action:** Published `LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md`, comparing the Indonesia MCC community off-grid grant portfolio, Nepal GIZ/POSTED field assessment, abandoned mini-grid research and wider evidence.
+
+**Rationale:** Earlier research identified individual repair and supplier problems. The portfolio and field studies reveal how demand assumptions, O&M resources, technical skills, spare parts, governance, transparency, service responsibility and tariff-based financing can interact to undermine long-term service.
+
+**Preliminary findings:** In the Indonesia portfolio, one quarter of grants were non-operational four years after commissioning and another 13 operated below expectations; only four functioned in line with expectations across their portfolios. This is a result for that specific programme, not a global failure rate. Nepal's 12-site assessment documents varied technical, governance and service-chain problems; the report's narrative and detailed table have different classifications, preserved explicitly in the note. Grid arrival can also strand assets without implying technical failure.
+
+**Qualification:** targeted desk review, not systematic review, independent engineering assessment, community consultation or validation of LCSP mechanisms. Tariff-based recommendations in source reports cannot be assumed to transfer directly to a money-free model.
+
+**Unresolved:** sustainable staffing and maintenance without access-conditioned tariffs; transparent allocation and appeal; demand adaptation; regional repair capacity; asset transition/repurposing; ecological lifecycle burdens; and proof that workloads are not shifted to hidden unpaid contributors.
