@@ -242,3 +242,12 @@ The evidence points to interacting system failures: demand assumptions, maintena
 
 
 **Disability-led care research:** `DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md` and [Issue #56](https://github.com/life-centered-society/a-life-centered-society/issues/56) examine Independent Living principles, supported decision-making, Individual Service Funds and self-direction workforce experiences. Preliminary lesson: a right to choose must not become a duty to administer. No direct LCSP consultation or independent review has occurred; no model or pilot adopted.
+
+
+## Care and disability-support research: institutionalisation and community living
+
+Latest note: [Institutionalisation, Coercive Care and Community Living: Rights, Evidence and Service Conditions](INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-30.md) — Issue [#57](https://github.com/life-centered-society/a-life-centered-society/issues/57).
+
+Key distinction: community placement is not the same as community living. Quality-of-life research is encouraging, but decision-making opportunities and actual control matter. Institutional features and coercion can persist in small or nominally community settings; inadequate community services can drive institutionalisation. The note includes UN guidance, disability-led analysis, DOJ investigations and the 2026 US legal developments, with legal positions carefully distinguished.
+
+Research only; no direct affected-person consultation, independent review, legal opinion, model, threshold or pilot.
