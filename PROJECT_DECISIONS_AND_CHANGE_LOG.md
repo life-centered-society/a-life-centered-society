@@ -541,3 +541,10 @@ Expanded the existing comparative water/food research note using the full 2026 *
 Added the Child Trends analysis of two school food workforce surveys. The evidence highlights the need to examine turnover, workload, burnout, benefits, predictable hours, worker voice, supervision, workplace culture and meaningfulness together. It also shows why manager-only accounts are insufficient: workers and directors identified different workplace problems. The report's samples are not nationally representative, rely on self-report, and identify associations rather than causation. These findings concern wage-based employment and do not establish how people would contribute under LCSP's money-free direction.
 
 **Status:** Research addition only. No new principle, staffing mechanism, threshold or pilot adopted. See the rural water/food comparative research note.
+
+
+### Research update: long-term care, unpaid caregiving and home-care cooperatives (2026-12-30)
+
+Added a bounded comparative research note covering OECD long-term-care workforce evidence, unpaid caregiving, respite, and worker-owned home-care cooperatives. The evidence makes visible the gap between formal services and the large amount of family/community care, often borne by women; it also identifies persistent workforce recruitment/retention problems. Home-care cooperative benchmarking reports lower turnover than the wider industry, and small qualitative studies identify worker voice, respect, community, control, training and compensation as perceived contributors. These are promising signals, not causal proof; the benchmarking is sector-reported and the qualitative samples are small.
+
+**Status:** Research addition only. No foundational principle, care model, staffing mechanism, threshold or pilot adopted. Existing monetary cooperative models do not demonstrate money-free provision. No care recipient, worker or family caregiver was consulted for this synthesis; independent review remains outstanding.
