@@ -107,3 +107,11 @@ Every substantial entry should connect to relevant dimensions:
 ## Integrity statement
 
 This register is an initial navigation layer and work plan. It does not mean every document listed has been re-read in full for this update, that the underlying evidence has been independently revalidated, or that the global research programme is complete. Update statuses only when the corresponding work has actually been performed and can be traced.
+
+
+### KNOWLEDGE-02 — Evolution of biological information processing and nervous systems
+
+- **Scope:** Cellular sensing and signal transduction; chemotaxis and molecular memory; ion channels and membrane potentials; cell-to-cell communication; evolution of multicellularity and organism-level coordination; neuronal origins and nervous-system diversity.
+- **Current project material:** `RESEARCH_NOTE_EVOLUTION_OF_BIOLOGICAL_INFORMATION_PROCESSING_AND_NERVOUS_SYSTEMS.md`; related comparative framing in `RESEARCH_NOTE_DISTRIBUTED_INTELLIGENCE_LIVING_SYSTEMS.md`.
+- **Evidence state:** A preliminary, selected-source synthesis is recorded. Bacterial chemotaxis and molecular adaptation are established research topics; the deep evolutionary history and possible origins of neurons and nervous systems remain contested in important respects. The note is not a systematic review or independent specialist assessment.
+- **Next bounded action:** Build a source-and-claims matrix for cellular mechanisms that predate nervous systems, then examine the repeated evolution of multicellularity and organism-level coordination. Keep prebiotic chemistry and the origin of life as a separate research question.
