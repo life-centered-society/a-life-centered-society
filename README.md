@@ -180,3 +180,7 @@ Latest care research: [Community Living, Lived Experience and the Support Workfo
 
 
 **First evidence-checking pilot:** [Claim-checking report](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md). Five claim groups were checked; one factual wording error was corrected and one important participant-selection limitation added. This is a small exploratory check, not a representative audit or independent human review.
+
+## Current practical testing work
+
+- [Overnight Home and Community Support Service Map and Failure Test](OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md) — first end-to-end desk-based stress test of an essential service, covering overnight coverage patterns, staffing/backup, specialist support, worker conditions, recipient control, infrastructure and hypothetical failure scenarios. Not a validated model, consultation or pilot. See [testing/verification phase plan](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md) and [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60).
