@@ -572,3 +572,12 @@ The planned sequence is: (1) bounded transparent claim-level audit of consequent
 The established foundational commitment to universal provision of necessities and cooperation, and the established money-free/non-profit direction, are preserved. Practical mechanisms remain open to evidence-based testing and revision.
 
 No audit results under the new protocol, affected-person consultation, independent human review, organisation outreach, community partnership, live service, pilot, recruitment, sensitive-data collection, expenditure or real-world benefit is claimed or authorised. Public GitHub must not be used to solicit personal care or health histories. Fetch and verify all subsequent updates; distinguish plans from completed work and structural checks from substantive validation.
+
+
+### Initial claim-checking pilot and corrections — 2026-12-30
+
+Completed a small purposive source-checking pilot covering five claim groups in existing community-living and care research. Full record: [Initial Claim-Checking Pilot](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md).
+
+The check found and corrected one factual wording error: the NCI-IDD 2024 workforce survey covered 27 jurisdictions total (26 states plus DC), not 27 states plus DC. It also added an important qualification to Esteban et al. (2023): only 13 of the 47 people moving to community homes were interviewed directly, because those 13 had sufficient spoken-language ability for that interview method. NCI workforce figures, ANCOR provider-survey figures and Kueakomoldej systematic-review summary were supported at the level checked, with limitations retained. Navas et al. (2025) was not audited because full text could not be accessed.
+
+The community-living note was corrected and fetched back. This was a small, purposive AI-assisted source check—not a representative audit, independent human review or valid basis for an overall error rate. Continue with a documented sample, full-text methods checks and qualified independent human review where feasible.
