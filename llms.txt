@@ -129,3 +129,6 @@ Supplement to institutionalisation research: NCI-IDD data on choice, privacy and
 - [Phase plan](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md)
 - [Tracking Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60)
 - The user-approved direction prioritises substantive evidence audits, desk-based practical failure testing, and accessible, consent-based participation before outreach or trials. No consultation, pilot or real-world benefit is yet claimed.
+
+
+- [Initial claim-checking pilot](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md): five purposively selected claim groups checked; one wording error corrected and one important study limitation added. Exploratory AI-assisted work, not a representative audit or independent human review.
