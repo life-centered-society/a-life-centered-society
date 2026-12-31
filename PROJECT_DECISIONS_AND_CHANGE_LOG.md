@@ -828,3 +828,20 @@ The research reinforces that community placement is not sufficient: personal cho
 **Next bounded work:** Inspect full texts and supplements; add contrasting/counterexample studies for each group; compare functional outcomes with structural/compositional measures; record incomplete or costly recovery; seek independent specialist criticism.
 
 **Accountability test:** Does the next stage improve the quality of evidence and help identify practical ways to protect living systems, or merely add another document? Preserve survival versus flourishing as distinct questions.
+
+
+## 2026-12-31 — Test resilience framework against incomplete and costly recovery
+
+**Status:** User-approved continuation of comparative research; contrasting primary-study cases and a counterexample were added to the evidence matrix. Selected-source desk research only.
+
+**Research action:** Examined plant drought damage within *Eucalyptus viminalis* canopies; resource-limited fungal network responses to grazing; persistent soil microbial state shifts after intense drought; heatwave effects on zebra finch sperm morphology across exposure and recovery periods; and dryland bacterial community recovery with residual compositional legacy effects.
+
+**Provisional findings:** Restoring external conditions does not necessarily restore internal state. Aggregate function can conceal component-level death or compositional change. Recovery depends on prior disturbance, duration, resources and the selected measure. Some systems nevertheless recover selected functions or biomass substantially, so the project must avoid assuming either inevitable collapse or inevitable recovery.
+
+**Qualifications:** The studies measure non-equivalent endpoints and cannot be combined into a common numerical resilience score. The evidence does not establish whole-organism or ecosystem flourishing. Full extraction of sample sizes, uncertainty intervals, supplementary data and statistical methods remains necessary. Some fungal network resilience was tested by simulated damage; zebra finch sperm morphology is not equivalent to demonstrated fertility or population-level outcomes.
+
+**Recorded document:** [Comparative Biological Resilience — Primary-Study Evidence Matrix](COMPARATIVE_BIOLOGICAL_RESILIENCE_PRIMARY_STUDY_MATRIX.md), contrasting-cases addendum.
+
+**Next bounded work:** Conduct a methods-and-measures audit of the selected cases, then add a small set of functional outcomes beyond structure or composition (for example, nutrient cycling, reproductive success or survival where directly measured). Seek counterevidence and specialist review before making broader claims.
+
+**Accountability test:** Are we identifying evidence that could help protect living systems, or simply accumulating more descriptions of damage? Keep practical benefit and the distinction between survival and flourishing central.
