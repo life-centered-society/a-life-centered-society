@@ -269,3 +269,8 @@ The P&A comparison has been strengthened using the official US Code: statutory p
 Latest note: [Community Living, Lived Experience and the Support Workforce](COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md) — [Issue #58](https://github.com/life-centered-society/a-life-centered-society/issues/58).
 
 The note compares first-person and staff accounts, studies involving people with extensive support needs, post-institutionalisation outcomes, direct support workforce stability and restrictive-practice research. Main distinction: a community address is not enough; measure choice, relationships, privacy, communication, the person's own account and continuity of support. Targeted research only; no consultation, independent review, model or pilot.
+
+
+## Independent AI collaboration
+
+LCSP's shared AI-agent coordination hub is [AI_AGENT_COLLABORATION_HUB.md](AI_AGENT_COLLABORATION_HUB.md), with [Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51). The next proposed step is a [read-only independent cross-review pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), tracked in [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). Claude has not yet been connected, invited externally or asked to review LCSP. No cross-agent result or endorsement is claimed.
