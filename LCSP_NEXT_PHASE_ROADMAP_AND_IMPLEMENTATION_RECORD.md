@@ -505,3 +505,8 @@ Deepened the universal school-meals comparison with the 2026 systematic review a
 ### Essential-work research: frontline retention evidence (2026-12-30)
 
 The school food case now includes worker and director survey evidence on turnover, workload, burnout, pay/benefits, supervision, workplace culture and meaningfulness. Next work should broaden across sectors and compare actual workforce outcomes, not assume that meaningful work or universal provision automatically solves staffing. Preserve the source limitations: nonrepresentative samples, self-report, and association rather than causal evidence. Do not generalise wage-based employment findings directly to non-monetary contribution.
+
+
+### Long-term care research — first bounded comparison (2026-12-30)
+
+The essential-services research now includes long-term care, unpaid caregiving, respite and worker-owned home-care cooperatives. Next priorities: independent longitudinal evidence on care quality, continuity, retention and cooperative sustainability; Medicaid HCBS and unmet-need/waiting-list data; disability-led and self-directed support; and meaningful, consent-based review by care recipients, family carers and frontline workers. Do not generalise older-adult LTC findings to all care domains. Do not treat cooperative-sector comparisons or small qualitative studies as causal proof. No care model or pilot adopted.
