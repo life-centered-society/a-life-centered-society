@@ -1056,7 +1056,7 @@ The research identifies maintenance and repair capacity, spare parts, specialist
 
 ## 2026-12-30 — Learning from underperforming and abandoned energy projects
 
-Published [Learning from Underperforming and Abandoned Community Energy Projects](LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md). The targeted review covers the Indonesia MCC 24-grant portfolio, Nepal's 12-site GIZ/POSTED assessment, 2025 abandoned-mini-grid research and wider evidence.
+Published [Learning from Underperforming and Abandoned Community Energy Projects](LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md). The targeted review covers the Indonesia MCC community off-grid portfolio, Nepal's 12-site GIZ/POSTED assessment, 2025 abandoned-mini-grid research and wider evidence.
 
 The Indonesia evaluation found six grants non-operational four years after commissioning and thirteen more below expectations; the four grants performing in line with expectations were simpler in scope. Causes included overestimated demand, high remote operating costs, inadequate repair skills/resources, spare-parts and transport barriers, equipment quality and weather. Nepal cases add governance/accounting trust, inactive committees, short operator contracts, unclear outage channels, training, site/water-source and grid-arrival problems.
 
