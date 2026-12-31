@@ -522,3 +522,8 @@ Published `LEARNING_FROM_RURAL_WATER_SYSTEMS_AND_FOOD_HUB_CLOSURES_2026-12-30.md
 ### Additional food-provision evidence record: universal school meals (2026-12-30)
 
 Extended the water/food comparative research note with a November 2026 systematic review of 25 US universal free school-meal studies and supporting policy evaluations. The evidence is relevant to unconditional access within a bounded service: participation increased and stigma/food insecurity were consistently associated with improvement, while staffing, food-service capacity, queues and meal time constrained delivery. This is research, not adoption of a policy or proof of society-wide food provision. No service model or pilot adopted.
+
+
+### Comparative operating-arrangements research: water and food (2026-12-30)
+
+Published `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_FOOD_2026-12-30.md`. This extends the water/food case study from failures and outcomes to actual operating arrangements: regional specialist support for rural water; public authority/local operator hybrids; direct professional service provision; school-food intermediaries; regional food hubs and planned coordination infrastructure. Research records both useful mechanisms and risks, and distinguishes provider claims, evaluation findings, operating projects and planned projects. This is a research addition, not adoption of a service architecture or change to foundational principles. No pilot or thresholds adopted.
