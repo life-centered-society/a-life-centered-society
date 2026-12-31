@@ -1,0 +1,102 @@
+# Learning from rural water systems and food-hub closures: what fails, what sustains service, and what can be redesigned
+
+**Research date:** 2026-12-30  
+**Status:** Preliminary comparative desk research. This is not a systematic review, engineering or food-safety assessment, community consultation, validated service design, or pilot. No implementation is authorised by this note.
+
+## 1. Why compare water and food?
+
+Energy was the first bounded essential-service case. Water and food expose different constraints: water depends on local hydrogeology, water quality, infrastructure and repair chains; food depends on seasonal biological production, storage, processing, transport, coordination and changing nutritional and cultural needs. Comparing them helps test whether recurring failures are sector-specific or reflect wider problems in how essential services are organised.
+
+The foundational LCSP direction remains that basic necessities are provided for everyone, without economic competition for the right to survive; cooperation is the organising principle. This note investigates service mechanisms and failure modes. It does not reopen that established direction.
+
+## 2. Rural water: community management alone is not a complete service system
+
+### 2.1 Multi-country review
+
+The World Bank's 2017 *Sustainability Assessment of Rural Water Service Delivery Models* reviewed service-delivery arrangements across 16 countries. It found that many community organisations were neither legally established nor supported by service authorities, and that asset ownership, responsibility for major repairs and long-term replacement were often unclear. Small community schemes commonly lacked formal asset-management practice and tended to repair only after failure. Better asset-management scores appeared more often where utilities, multi-village arrangements or aggregated professional management could provide scale. The report recommended professionalising community management, supporting providers technically and institutionally, strengthening local-government capacity, and considering alternatives to unsupported community groups.
+
+This does not prove that large utilities are always fairer or better. It does challenge the assumption that a village committee can reasonably be expected to perform every technical, financial, regulatory and lifecycle function alone.
+
+### 2.2 Newer mixed-methods evidence: physical and social causes interact
+
+MacAllister et al., published in *PLOS Water* on 17 February 2026, combined quantitative performance analysis with detailed narratives from nine sites in Ethiopia, Uganda and Malawi. The study found that failures and repair downtime were shaped by combinations of finance, motivation, external support, pump condition, groundwater level, transmissivity, technical skills and leadership. A formal financing or support arrangement could make outcomes worse when it was ineffective. External support mattered when it was continuous and providers had the tools and skills to do the work; finance mattered when it could be accessed responsively and used transparently and fairly.
+
+The study also identifies a subtle risk: where one or two locally skilled people become indispensable, systems can become dependent on them and management power can be captured. Building local skills is valuable, but it should not create a single point of failure or a new gatekeeper. The authors recommend combining support for existing community arrangements with equitable skills development, reliable external maintenance, and proper hydrogeological assessment before installation.
+
+The nine detailed narratives are not a representative global sample. The results should not be used as a universal failure rate.
+
+### 2.3 Indonesia's PAMSIMAS programme: evidence that participation can help, with important qualifications
+
+A 2021 World Bank operational lessons review of Indonesia's PAMSIMAS community-led water programme reported that about 55% of schemes built in the first project period had continuously provided water for six to ten years, while around 2% were abandoned. The authors associated stronger sustainability with the quality of community participation and socialisation at the outset. The same report documents negative pathways: weak collaboration, unclear responsibility for operations, poor trust, elite capture and communities opting out of schemes.
+
+This is a useful counterexample to any claim that community involvement simply fails. It also does not establish that participation alone caused the outcomes, that the programme guaranteed universal access, or that it operated without tariffs or external institutional support. The report is a mixed-methods programme evaluation, not a controlled test of a money-free society.
+
+## 3. Food hubs: mission and goodwill do not substitute for operational competence
+
+The US Department of Agriculture's 2017 *Running a Food Hub: Learning from Food Hub Closures* examined national data and six closed food-hub cases. It found that market and location variables did not consistently explain which hubs closed. The case studies placed considerable weight on internal management, staff capability, business decisions and board governance. Five of the six case studies lacked a solid financial foundation. The report also describes food hubs as operationally complex: production coordination, aggregation, processing, storage, transportation, distribution, customer service and management must all work together.
+
+The same report estimated an aggregate five-year survival rate of about 88% for food hubs in its 2005–2017 dataset, compared with about 53% for new businesses overall. It cautioned that many hubs were relatively new and small, so the rate could change. This is an important balancing fact: food hubs are not simply a story of failure. The six closures are deliberately selected cases, not a representative failure rate.
+
+The report's business-finance recommendations cannot be transferred unchanged to LCSP's money-free direction. But the underlying operational lessons remain relevant: a socially valuable mission does not remove the need for competent coordination, realistic capacity planning, food-system knowledge, reliable logistics, reserves, clear governance and the ability to respond to disruption.
+
+## 4. Cross-sector patterns
+
+Across energy, water and food, the evidence points to recurring vulnerabilities:
+
+1. **Responsibility gaps:** no one clearly owns long-term repair, replacement, quality assurance or service continuity.
+2. **Scale mismatch:** local groups are expected to handle specialist tasks that require regional or national capacity.
+3. **Fragile expertise:** essential knowledge rests with one volunteer, contractor, donor or vendor.
+4. **Weak maintenance and reserves:** projects fund construction or launch but not the full lifecycle.
+5. **Poor information:** incomplete asset records, weak fault reporting, opaque decisions and unreliable demand forecasts.
+6. **Governance and capture:** inactive committees, elite control, conflicts of interest, low trust or no meaningful appeal.
+7. **Unrealistic workload assumptions:** unpaid or under-supported people are expected to carry complex, time-sensitive work indefinitely.
+8. **External dependencies:** spare parts, transport, specialised equipment, data systems, seeds, fertiliser, refrigeration, fuel, medicines and skilled labour may depend on supply chains outside the local community.
+9. **Physical constraints:** groundwater, soil, weather, seasons, disease, ecosystem limits and infrastructure condition cannot be negotiated away by a better governance model.
+10. **Transition failure:** new infrastructure or changed external systems can strand assets and leave no plan for integration, repurposing or retirement.
+
+These patterns are hypotheses for comparative investigation, not proof that every sector or project shares every failure.
+
+## 5. Candidate improvements to test—not adopted designs
+
+- **Layered responsibility:** local participation and oversight, supported by professional regional teams and wider public institutions for specialist maintenance, quality control, procurement and emergency response.
+- **Whole-life service planning:** budget or otherwise provision for inspection, repair, replacement, training, reserves, ecological monitoring and end-of-life handling before construction begins.
+- **Redundant expertise:** train more than one local operator; maintain regional specialist coverage, documented procedures, cross-training and succession plans.
+- **Clear responsibility maps:** name who detects faults, responds, pays or allocates material resources, approves repairs, checks quality, handles complaints and plans replacement.
+- **Transparent asset and service records:** publish understandable service availability, faults, repair times, quality results, inventory and decisions, while protecting personal and sensitive information.
+- **Fair and contestable governance:** prevent any committee, contractor, technical expert or local elite from controlling access without review; provide independent complaints and appeals.
+- **Adaptive planning:** use observed demand and ecological data; revise capacity when population, climate, production or land-use conditions change.
+- **Repair, replace or retire deliberately:** compare lifecycle impacts and service consequences rather than preserving a failing asset merely because money has already been spent.
+- **Measure the service, not the installation:** track whether people actually receive safe, sufficient, dependable water and nutritious, appropriate food—not merely whether a pump, warehouse or distribution hub exists.
+
+For LCSP, a key unresolved question is how to provision specialist work, reserves and external supply chains without making access to necessities conditional on payment, employment, contribution or favour. A money-free direction does not make material accounting, prioritisation, labour, scarcity or accountability disappear. It requires us to solve those problems explicitly.
+
+## 6. Important distinctions and limits
+
+- A water point that works today is not necessarily a sustainable water service.
+- A food hub that remains open is not necessarily delivering equitable or nutritionally adequate food.
+- Community participation can improve legitimacy and local knowledge, but it does not automatically provide engineering skill, professional management or protection against capture.
+- Professional or centralised management can provide scale and expertise, but it can also distance decisions from affected people and concentrate power.
+- A tariff-funded service may provide useful evidence about maintenance and operations, but it does not test unconditional, money-free access.
+- Removing payment barriers does not by itself guarantee adequate supply, fair allocation, safe quality or ecological sustainability.
+- The evidence reviewed here is heterogeneous in methods, geography, age and quality. It is not a systematic review and does not establish a single best governance model.
+
+## 7. Next research tasks
+
+1. Compare water-service models that combine local control with regional professional maintenance, including public utilities, federations, cooperatives and multi-village arrangements.
+2. Investigate food-system cases beyond food hubs: public procurement, school meals, community-supported agriculture, food cooperatives, food banks, municipal markets and regional storage/distribution.
+3. Examine food-system failures caused by perishability, seasonal mismatch, cold-chain failure, soil and water depletion, labour shortages, market concentration and transport disruption.
+4. Study public-service systems that guarantee access regardless of ability to pay, while documenting their rationing, waiting lists, quality, staffing and funding problems rather than treating public ownership as automatically successful.
+5. Examine how essential work is staffed, trained, rotated and supported—including unpleasant, dangerous, night, emergency and specialist work—and identify who carries hidden unpaid burdens.
+6. Trace external dependencies and ecological costs across full supply chains.
+7. Seek challenge from water engineers, operators, farmers, food workers, public-health specialists, affected communities and independent reviewers.
+
+No pilot, service model or numeric success threshold is authorised by this note. Any future practical test would require affected-community participation, qualified technical and public-health review, legal and safety assessment, adequate resources, and pre-agreed measures for access, reliability, quality, fairness, workload, appeals and ecological impact.
+
+**Standing accountability question:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?
+
+## Sources
+
+- World Bank (2017), *Sustainability Assessment of Rural Water Service Delivery Models: Findings of a Multi-Country Review*. https://documents1.worldbank.org/curated/en/271221503692975915/pdf/Sustainability-assessment-of-rural-water-service-delivery-models-findings-of-a-multi-country-review.pdf
+- MacAllister, D. J. et al. (2026), “Connecting narratives and numbers to investigate the interaction of social, physical and technical determinants of rural water supply performance,” *PLOS Water*. https://doi.org/10.1371/journal.pwat.0000486
+- Thapa, D., Prevost, C. & Widjanarko, H. (2021), *Enhancing Frontline Provider Collaboration to Improve Rural Water Sustainability: Operational Lessons from Indonesia’s Community-Led Water Supply Project—PAMSIMAS*. World Bank. https://documents1.worldbank.org/curated/en/099432502152310834/pdf/IDU0b72badac0bf25049ec0bb7701d596409238b.pdf
+- Feldstein, S. & Barham, J. (2017), *Running a Food Hub: Learning from Food Hub Closures*, USDA Rural Development, Service Report 77, Volume IV. https://www.rd.usda.gov/sites/default/files/SR77-RunningAFoodHubVol4-LearningFromFoodHubClosures.pdf
