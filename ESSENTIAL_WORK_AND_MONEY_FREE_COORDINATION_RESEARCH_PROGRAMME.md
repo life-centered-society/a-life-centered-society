@@ -199,3 +199,8 @@ The strongest lesson is that technology installation is not the same as reliable
 
 
 The comparative energy-failure review now includes the full California Energy Commission/Navigant report on seven EPIC-funded microgrid demonstrations. The report records early value but cautions that long-term O&M evidence was limited; it identifies long-term specialist service needs, software/control maintenance, supplier failure, incomplete standards and lengthy interconnection. This reinforces the need to test long-term maintenance and vendor-independent continuity rather than infer success from commissioning or short operating periods.
+
+
+## Cross-sector extension: water and food (2026-12-30)
+
+The first comparative extension beyond energy examines rural water-service sustainability and US food-hub closures. Preliminary evidence shows that community participation can contribute to sustained service, but unsupported community groups often lack lifecycle asset management, specialist repair capacity and institutional support. More effective arrangements may combine local participation with professional regional/federated capacity. Water-system performance also depends on hydrogeology and equipment condition; governance or finance alone cannot fix unsuitable physical design. Food hubs demonstrate the need for competent management, board governance, production knowledge, logistics and adequate lifecycle resources. These cases do not validate a money-free model. Next: examine wider food-system and public-service arrangements, specialist work, external dependencies, ecological constraints and unconditional access. See `LEARNING_FROM_RURAL_WATER_SYSTEMS_AND_FOOD_HUB_CLOSURES_2026-12-30.md`. Research only; no design or pilot authorised.
