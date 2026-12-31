@@ -272,3 +272,12 @@ Related evidence note: `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_F
 - What do survivors and people currently living in institutions identify as priorities, harms, risks and meaningful alternatives?
 - How should LCSP keep US legal analysis current after the 2026 OLC opinion and vacatur of specified HHS Section 504 integration regulations, while distinguishing statutes, court holdings, agency positions and advocacy interpretations?
 - Which community transition models have failed, led to re-institutionalisation, homelessness, incarceration or unmet needs, and why?
+
+
+### Choice measurement and independent rights advocacy (2026-12-30)
+
+- Which measures capture actual control over home, housemates, staff, privacy, routines, relationships and communication, rather than merely recording community placement?
+- How should survey data account for proxy responses, communication differences and people excluded from service-system surveys?
+- What powers, independence, staffing and funding allow protection-and-advocacy organisations to investigate providers and public agencies effectively?
+- How can people access independent advocacy confidentially and without retaliation, including when they have no family advocate?
+- How should systems measure whether investigations lead to timely remedy and prevent recurrence, not merely count investigations or facility visits?
