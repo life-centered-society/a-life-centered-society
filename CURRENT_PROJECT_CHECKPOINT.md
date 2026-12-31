@@ -207,3 +207,8 @@ Read `DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md` and [I
 ## Latest research checkpoint — institutionalisation and community living (2026-12-30)
 
 Read `INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-30.md` and Issue #57. The note compares systematic and longitudinal quality-of-life evidence, UN CRPD Committee guidance, disability-led analyses, DOJ investigations of institutional and community-system failures, restrictive practices and 2026 US legal changes. Central distinction: community placement is not the same as community living; person-led control and adequate support are necessary. Research only; no direct consultation, independent review, legal opinion, model, threshold or pilot. Next: survivor-led evidence, high-support-needs capacity, independent advocacy/oversight, crisis response and failed transitions.
+
+
+### Supplemental evidence — lived choice and independent advocacy (2026-12-30)
+
+The institutionalisation research note now includes NCI-IDD choice/privacy data and US Protection and Advocacy authority/activity. See Sections 6A–6B. Key point: community placement is not a proxy for control; independent advocacy must be accessible and capable of investigation/remedy. Figures are state-system survey and programme activity data, not causal proof. No model, threshold or pilot adopted.
