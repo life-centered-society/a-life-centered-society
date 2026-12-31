@@ -718,3 +718,21 @@ The research reinforces that community placement is not sufficient: personal cho
 **Scope and limits:** This is one verified source correction within the file-level portfolio audit, not a completed audit of the mycorrhizal literature or the wider living-world portfolio. Primary studies, search methods, study quality and field generalisability remain to be assessed. The crosswalk remains preliminary.
 
 **Next step:** Continue the file-by-file audit, recording source accuracy, methods, evidence maturity, counterevidence and missing taxa, habitats, regions and scales before selecting the next bounded research question.
+
+
+## 2026-12-31 — Extend distributed-intelligence research with cross-scale evidence vocabulary
+
+**Status:** User-authorised continuation of the living-world portfolio audit; research-note update published. This is an editorial/research refinement, not a new foundational principle, adopted human institutional design, or conclusion that nonhuman systems possess consciousness.
+
+**Reason:** The first-pass portfolio crosswalk and initial atlas register identify an existing exploratory note on distributed intelligence as a relevant research asset. Creating a second general note would duplicate it. The next useful bounded step was to broaden its taxonomic coverage and clarify distinctions among sensing, cues, signals, information transfer, learning, cognition, intelligence, coordination and collective intelligence.
+
+**Work completed:** Expanded `RESEARCH_NOTE_DISTRIBUTED_INTELLIGENCE_LIVING_SYSTEMS.md` with a provisional working vocabulary; selected-source sections on plant information processing and the cognition/sentience debate, bacterial quorum sensing, social-insect and animal-group decision processes, and a cross-scale collective-intelligence framework; a comparative evidence map; explicit attention to cognitive limits, null results, publication bias and species-fair methods; and revised research questions.
+
+**Sources added:** Shoot et al. (2026) on operational approaches to plant behaviour and cognition; a 2024 critical review of plant sentience; Sadr et al. (2025) and Ruan et al. (2026) on bacterial quorum sensing; Tarpy (2024) on social-insect collective decisions; Chase & Peleg (2025) on animal-group sensing and decision-making; Ohlinger & Sasaki (2026) on context-dependent effects of miscommunication; McMillen & Levin (2024) on a proposed cross-scale collective-intelligence framework; and Howard & Barron (2024) on limits to animal cognition. DOI and publisher/journal records or accessible abstracts were checked for this addition.
+
+**Rationale:** LCSP should study diverse living systems without treating all coordination as intelligence, all information transfer as communication, all adaptive response as learning, or all cognition as human-like. A consistent, explicit vocabulary makes claims easier to test and challenge. Including negative results and cognitive limits reduces the risk of selecting only surprising positive examples.
+
+**Scope and limits:** This is a selected-source expansion, not a systematic review, exhaustive taxonomic survey, primary-study reanalysis, independent specialist review, or demonstration of real-world benefit. Some sources are reviews, opinions or theoretical frameworks, not primary experiments. The working vocabulary is provisional and should be revised through specialist criticism. No claim of plant sentience, microbial consciousness, collective consciousness, or general intelligence across all biological scales is adopted. No human governance or societal design is validated by biological analogy.
+
+**Next steps:** Continue the portfolio audit without duplicating existing notes; inspect the primary studies behind the most consequential claims; record methods, sample sizes, species, contexts, counterevidence and null results; identify missing taxa and habitats; and seek appropriately independent specialist scrutiny. Maintain the standing test: are we actually helping life flourish, or merely elaborating theory?
+
