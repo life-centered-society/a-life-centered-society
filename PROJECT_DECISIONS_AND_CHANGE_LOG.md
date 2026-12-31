@@ -517,3 +517,8 @@ During source verification, the MCC October 2022 final evaluation brief was open
 ### Comparative essential-service research record: rural water and food systems (2026-12-30)
 
 Published `LEARNING_FROM_RURAL_WATER_SYSTEMS_AND_FOOD_HUB_CLOSURES_2026-12-30.md`, extending the energy case study into rural water and food-hub experience. This is a research record, not a formal adoption of a service design or change to LCSP's foundational direction. Evidence points to recurring lifecycle, maintenance, specialist capacity, governance, information and workload problems, while also documenting positive outcomes from sustained community participation and relatively high food-hub survival in the USDA dataset. The note preserves sample and method limits, including that selected closures are not a sector-wide failure rate. No pilot, numeric threshold or operating model adopted.
+
+
+### Additional food-provision evidence record: universal school meals (2026-12-30)
+
+Extended the water/food comparative research note with a November 2026 systematic review of 25 US universal free school-meal studies and supporting policy evaluations. The evidence is relevant to unconditional access within a bounded service: participation increased and stigma/food insecurity were consistently associated with improvement, while staffing, food-service capacity, queues and meal time constrained delivery. This is research, not adoption of a policy or proof of society-wide food provision. No service model or pilot adopted.
