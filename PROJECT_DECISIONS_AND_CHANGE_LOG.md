@@ -659,3 +659,17 @@ The research reinforces that community placement is not sufficient: personal cho
 **Other claims checked:** NCI workforce figures, ANCOR provider-survey figures and Kueakomoldej et al. systematic-review summary were supported at the level checked, with their methodological qualifications. Navas et al. (2025) was not included because full-text access was unavailable.
 
 **Record:** [Initial Claim-Checking Pilot](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md). This purposive sample is not representative, does not justify an error rate and is not independent human/specialist review.
+
+## 2026-12-30 — Prioritise an end-to-end overnight home/community support stress test
+
+**Status:** Work-prioritisation choice made under the user's delegation to select the next LCSP priority; not a new foundational principle, adopted service model or authorisation for a live trial.
+
+**Decision for this work phase:** Begin practical mechanism testing with an end-to-end desk-based map of overnight home and community support. This was selected because it exposes continuity, staffing, backup capacity, specialist competence, worker rest, recipient choice, equipment and supply dependencies, simultaneous scarcity and emergency response in one consequential essential service.
+
+**Work completed:** Published [OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md](OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md). It separates six operating functions; distinguishes different overnight coverage patterns; analyses ten hypothetical failure scenarios and a combined-failure case; proposes provisional safeguards for scarcity; and identifies measures, stop conditions and evidence gaps. CMS guidance confirms that worker absence and backup planning are recognised issues in existing self-directed HCBS systems. Provider surveys and emergency-preparedness guidance add context but do not establish actual overnight reliability.
+
+**Rationale:** A service model that cannot explain how essential support is delivered when a worker does not arrive, backup is unavailable or several emergencies occur simultaneously is not yet credible. Testing failure conditions is more useful at this stage than expanding abstract descriptions of a future society.
+
+**Foundational direction preserved:** Basic necessities, including essential care/support, are provided for everyone; access is not conditional on economic competition; cooperation is the organising principle. The work tests mechanisms, not that commitment.
+
+**Limits and unresolved questions:** This is desk analysis, not a clinical or legal protocol, independent engineering/safety review, affected-person or worker consultation, live service, pilot or proof of a money-free mechanism. Actual overnight missed-shift rates, acceptable response windows, workforce availability, regional backup capacity, recipient-defined outcomes, specialist requirements and local supply dependencies remain to be established. No universal staffing ratio or numeric threshold is adopted. No outreach, recruitment, spending or external commitment is authorised.
