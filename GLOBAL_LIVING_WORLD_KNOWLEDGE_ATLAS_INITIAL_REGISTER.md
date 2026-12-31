@@ -115,3 +115,11 @@ This register is an initial navigation layer and work plan. It does not mean eve
 - **Current project material:** `RESEARCH_NOTE_EVOLUTION_OF_BIOLOGICAL_INFORMATION_PROCESSING_AND_NERVOUS_SYSTEMS.md`; related comparative framing in `RESEARCH_NOTE_DISTRIBUTED_INTELLIGENCE_LIVING_SYSTEMS.md`.
 - **Evidence state:** A preliminary, selected-source synthesis is recorded. Bacterial chemotaxis and molecular adaptation are established research topics; the deep evolutionary history and possible origins of neurons and nervous systems remain contested in important respects. The note is not a systematic review or independent specialist assessment.
 - **Next bounded action:** Build a source-and-claims matrix for cellular mechanisms that predate nervous systems, then examine the repeated evolution of multicellularity and organism-level coordination. Keep prebiotic chemistry and the origin of life as a separate research question.
+
+
+### LIFE-02 — Evolution of multicellularity and organismal integration
+
+- **Scope:** Repeated origins of multicellularity; clonal, aggregative, facultative and mixed development; cell adhesion and signalling; cellular differentiation; evolutionary individuality; cooperation, conflict and mechanisms constraining within-group selection.
+- **Current project material:** `RESEARCH_NOTE_EVOLUTION_OF_MULTICELLULARITY_AND_ORGANISMAL_INTEGRATION.md`; related evolutionary foundations in `RESEARCH_NOTE_EVOLUTION_OF_BIOLOGICAL_INFORMATION_PROCESSING_AND_NERVOUS_SYSTEMS.md`.
+- **Evidence state:** A preliminary selected-source synthesis covers comparative reviews, volvocine phylogenomics, experimental evolution in yeast, social conflict and a 2026 choanoflagellate study. The number of origins depends on definitions and phylogenetic reconstruction; no universal sequence or single causal explanation is established.
+- **Next bounded action:** Compare ecological conditions and life cycles across clonal, aggregative, facultative and mixed lineages; then investigate the mechanisms that support integration and constrain cell-level conflict. Inspect primary studies and seek specialist criticism.
