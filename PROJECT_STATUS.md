@@ -1116,3 +1116,10 @@ Added `SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md` and Issue #
 ## 2026-12-30 — Disability-led perspectives on self-directed support
 
 Added `DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md` and Issue #56. The synthesis examines NCIL's Independent Living principles, supported decision-making, a 2025 participatory review of English Individual Service Funds and a 2023 US stakeholder survey. Main lesson: a right to choose must not become a duty to administer. Genuine control depends on accessible information, supported decision-making, administrative assistance, adequate worker supply, continuity, independent advocacy and disabled people's power in governance. Survey limitations and sponsorship are disclosed. No direct LCSP consultation, independent review, model or pilot.
+
+
+## Latest care research — institutionalisation and community living (2026-12-30)
+
+New note: `INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-30.md`; Issue #57. It examines systematic and longitudinal quality-of-life evidence, disability-led perspectives, UN CRPD Committee guidance, coercive/restrictive practices, DOJ findings on community-service gaps, and the changing US legal context in 2026. Main distinction: community placement is not the same as community living. Autonomy, decision-making, continuity, adequate support, accessible housing, independent advocacy and oversight matter. Community-service failures can themselves drive institutionalisation; coercion can persist outside traditional institutions.
+
+**Status:** Targeted desk research only. No direct consultation with disabled people, institutional survivors, care recipients, families or workers; no independent review, legal opinion, policy, model, threshold or pilot. Existing monetary programmes do not validate LCSP's money-free direction.
