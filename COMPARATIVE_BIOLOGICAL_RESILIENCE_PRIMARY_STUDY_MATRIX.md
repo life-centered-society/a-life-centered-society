@@ -101,3 +101,68 @@ These studies measure different things: leaf gas exchange and embolism, fungal n
 - “High intensity perturbations induce an abrupt shift in soil microbial state.” 2023. *The ISME Journal* 17:2190–2201. https://doi.org/10.1038/s41396-023-01512-y
 - “Experimental heatwaves negatively impact sperm quality in the zebra finch.” 2018. *Proceedings of the Royal Society B*. https://pmc.ncbi.nlm.nih.gov/articles/PMC5805948/
 - Steven B et al. 2021. “Resistance, Resilience, and Recovery of Dryland Soil Bacterial Communities Across Multiple Disturbances.” *Frontiers in Microbiology* 12:648455. https://doi.org/10.3389/fmicb.2021.648455
+
+
+---
+
+## Compensation versus restoration: functional continuity, hidden costs and future vulnerability
+
+**Added:** 2026-12-31  
+**Status:** Bounded selected-study comparison. The cases below are primary research, not a systematic review or independent specialist assessment.
+
+### Research question
+
+When a biological community maintains a measured function after disturbance or species loss, what evidence would justify calling this recovery rather than compensation? The distinction is not that compensation is necessarily bad. Compensation can be an effective and sometimes healthy response. The issue is whether the measured function represents the wider condition of the system, how long it persists, what it costs, and how it changes vulnerability to future disturbance.
+
+| Study | Design and measured outcome | Findings relevant to compensation | Limits and interpretation |
+|---|---|---|---|
+| **Desert rodents — Diaz & Ernest (2022), “Maintenance of community function through compensation breaks down over time in a desert rodent community,” *Ecology* 103:e3709. DOI: [10.1002/ecy.3709](https://doi.org/10.1002/ecy.3709).** | Thirty-year removal experiment in a desert rodent community; kangaroo rats were removed from experimental plots. Community-level metabolic flux (energy use) and total biomass were tracked. | Function was initially buffered by colonisation of functionally similar species, but compensation later weakened as functional overlap among the species changed. Compensation was therefore time-dependent, not a permanent property of the community. | Energy use and biomass are specific community-level measures, not a full assessment of ecosystem health. The study demonstrates that apparent functional redundancy can change with species composition and environmental context. |
+| **Salt-marsh plants — Hiddink & Davies (2024), “Resource limitation of compensatory responses in ecosystem processes after biodiversity loss,” *Journal of Applied Ecology* 61:2382–2391. DOI: [10.1111/1365-2664.14756](https://doi.org/10.1111/1365-2664.14756).** | Seven-year experiment testing a realistic sequence of plant species loss, with and without fertiliser; gross community primary production measured. | Near-full compensation occurred with fertiliser while *Triglochin maritima* remained. Without fertiliser, at least four species, including abundant *Plantago maritima*, were needed to maintain gross production. Resource context altered the amount of compensation. | Gross primary production is not equivalent to all ecosystem functions or flourishing. Fertiliser-driven compensation in an experiment should not be read as proof that fertilisation is an appropriate restoration strategy in natural marshes. The authors explicitly caution that many short-term biodiversity experiments do not simulate realistic extinction sequences. |
+| **Australian ants — Yeeles et al. (2025), “Functional redundancy compensates for decline of dominant ant species,” *Nature Ecology & Evolution* 9:779–788. DOI: [10.1038/s41559-025-02690-y](https://doi.org/10.1038/s41559-025-02690-y).** | Field manipulation suppressing dominant ant species in naturally occurring communities; measured multifunctional performance and community composition. | Functional redundancy buffered performance after suppression. Colonisation by species with more complementary traits increased measured multifunctionality, probably partly through reduced competition, but the resulting performance was more sensitive to further species loss. | This was an experimental manipulation at one Australian site and over a limited observation period. The authors' measured multifunctionality is not a universal measure of ecosystem health. The future-vulnerability result is a warning about interpreting present performance alone. |
+| **Tibetan alpine grassland — Li et al. (2026), “Co-dominant species fail to compensate after 13-year of dominant species removal in a Tibetan alpine grassland,” *Ecography* 2026(2):e08319. DOI: [10.1002/ecog.08319](https://doi.org/10.1002/ecog.08319).** | Thirteen-year removal experiment targeting dominant sedge *Kobresia pygmaea* and grass *Stipa purpurea*, individually and together, under ambient or added nitrogen. Community cover was used as a proxy for productivity. | Remaining species provided only partial compensation after more than a decade; the removed dominant species' productivity contribution was not fully replaced. Legumes increased, while forbs and sedges showed marked negative responses. Nitrogen addition did not improve compensation and on average reduced it. | Cover is a proxy, not a direct measurement of harvested biomass or every ecosystem process. The result is specific to this alpine meadow, species, treatments and nitrogen regime. The paper's interpretation of nutrient co-limitation and possible mechanisms should remain attributed to the authors rather than treated as independently established here. |
+
+### What these cases add
+
+1. **A stable aggregate can hide a changing membership.** Similar species may replace some lost functions, but that replacement does not establish that the original ecological relationships or all functions have been restored.
+2. **Compensation is conditional.** Resource availability, which species remain, colonisation from the wider species pool, competition and niche differences can determine whether compensation occurs.
+3. **Compensation can be temporary.** The 30-year rodent experiment shows why short observation windows can mistake a transient buffer for durable resilience.
+4. **Present function and future robustness can diverge.** The ant experiment shows that higher measured multifunctionality can coexist with greater sensitivity to additional species loss.
+5. **A resource intervention can help in one context and fail or hinder in another.** Fertiliser supported compensation in the salt-marsh experiment, whereas nitrogen addition did not improve compensation in the Tibetan alpine grassland experiment. This is not a contradiction to be averaged away: the ecosystems, limiting resources, species and experimental designs differ.
+6. **A changed state is not automatically unhealthy.** Reorganisation may produce a viable or even beneficial community. Its condition must be assessed against explicit ecological functions, relationships, persistence, costs and future response—not simply its similarity to a historical snapshot.
+
+### Working distinction for future LCSP research
+
+- **Functional compensation:** a remaining or newly arriving component increases its contribution so that one or more specified system-level functions are maintained or partly replaced after loss or impairment elsewhere.
+- **Functional restoration:** a specified function returns toward an explicit reference condition after disturbance. This term says nothing by itself about unmeasured functions, composition or wider health.
+- **Structural/compositional restoration:** specified aspects of membership, abundance, organisation or relationships return toward a reference condition. This does not automatically establish functional restoration.
+- **System recovery:** a broader claim requiring evidence across the functions and levels relevant to the particular system, over a justified time horizon, including costs and future vulnerability. It should not be asserted from one aggregate measure.
+- **Reorganisation / alternative state:** a different composition or organisation that may be persistent and functional. Whether it is healthy, impaired or flourishing remains an empirical, context-specific question.
+
+These are working research definitions, not universally standardised ecological terms. In particular, “restoration” has established meanings in restoration ecology and must be defined precisely in each study rather than used loosely.
+
+### Minimum evidence questions before calling a system recovered
+
+1. Which exact function or capacity recovered, and how was it measured?
+2. Which components, species, relationships or life stages were lost, impaired or replaced?
+3. Were several important functions measured, or only one aggregate endpoint?
+4. Did compensation depend on additional resources, immigration, human intervention or unusually favourable conditions?
+5. Did the replacement impose costs elsewhere, including reduced reproduction, survival, diversity, soil condition or interaction networks?
+6. Does the apparent recovery persist across seasons, generations and subsequent disturbances?
+7. Has vulnerability to a second disturbance increased, decreased or remained unknown?
+8. What reference condition is appropriate, and why? Is the aim to restore a historic state, a specified function, or a viable future state under changed conditions?
+
+### Synthesis and caution
+
+The evidence supports a disciplined conclusion: **maintained function is meaningful evidence, but it is not sufficient evidence of restored biological health.** Compensation can be valuable, incomplete, resource-dependent, transient, or associated with altered future vulnerability. Conversely, a reorganised system should not be declared unhealthy merely because it differs from its former state.
+
+No universal index of biological health or flourishing follows from these studies. The measured outcomes differ (energy use, biomass, gross primary production, ant multifunctionality and vegetation cover) and cannot be combined into a common numerical score. Nor do these ecological experiments establish how human societies ought to be organised; any societal application requires separate evidence and ethical reasoning.
+
+**Accountability question:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might? The practical value of this distinction is that it can prevent a narrow success metric from concealing ongoing harm or future fragility—and can help restoration efforts measure more than whether one function has resumed.
+
+### Sources inspected
+
+- Diaz RM, Ernest SKM. 2022. “Maintenance of community function through compensation breaks down over time in a desert rodent community.” *Ecology* 103:e3709. https://doi.org/10.1002/ecy.3709
+- Hiddink JG, Davies TW. 2024. “Resource limitation of compensatory responses in ecosystem processes after biodiversity loss.” *Journal of Applied Ecology* 61:2382–2391. https://doi.org/10.1111/1365-2664.14756
+- Yeeles P, Lach L, Hobbs RJ, Didham RK. 2025. “Functional redundancy compensates for decline of dominant ant species.” *Nature Ecology & Evolution* 9:779–788. https://doi.org/10.1038/s41559-025-02690-y
+- Li W et al. 2026. “Co-dominant species fail to compensate after 13-year of dominant species removal in a Tibetan alpine grassland.” *Ecography* 2026(2):e08319. https://doi.org/10.1002/ecog.08319
+
