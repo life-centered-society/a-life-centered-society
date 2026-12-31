@@ -251,3 +251,8 @@ Latest note: [Institutionalisation, Coercive Care and Community Living: Rights, 
 Key distinction: community placement is not the same as community living. Quality-of-life research is encouraging, but decision-making opportunities and actual control matter. Institutional features and coercion can persist in small or nominally community settings; inadequate community services can drive institutionalisation. The note includes UN guidance, disability-led analysis, DOJ investigations and the 2026 US legal developments, with legal positions carefully distinguished.
 
 Research only; no direct affected-person consultation, independent review, legal opinion, model, threshold or pilot.
+
+
+### Additional evidence: lived choice and independent advocacy
+
+The institutionalisation note now includes NCI-IDD measures of choice, privacy and relationships, and the US Protection and Advocacy system's investigative/remedial role. Community placement alone is not enough; measure who chooses home, housemates, staff, routines and relationships, and whether people can reach independent advocates. Survey and activity totals have stated limitations.
