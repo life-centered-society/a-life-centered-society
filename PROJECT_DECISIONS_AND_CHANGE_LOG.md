@@ -527,3 +527,10 @@ Extended the water/food comparative research note with a November 2026 systemati
 ### Comparative operating-arrangements research: water and food (2026-12-30)
 
 Published `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_FOOD_2026-12-30.md`. This extends the water/food case study from failures and outcomes to actual operating arrangements: regional specialist support for rural water; public authority/local operator hybrids; direct professional service provision; school-food intermediaries; regional food hubs and planned coordination infrastructure. Research records both useful mechanisms and risks, and distinguishes provider claims, evaluation findings, operating projects and planned projects. This is a research addition, not adoption of a service architecture or change to foundational principles. No pilot or thresholds adopted.
+
+
+### Research update: universal school meals and the capacity needed to honour access (2026-12-30)
+
+Expanded the existing comparative water/food research note using the full 2026 *Nutrients* systematic review and AASA's 2026 practitioner survey. The evidence supports a bounded finding: removing household-income tests is associated with higher school-meal participation and reduced stigma, with food-security benefits reported in several studies; however, service capacity, staffing, procurement, kitchen infrastructure, adequate meal time and sustained resources remain material constraints. The systematic review did not meta-analyse due to heterogeneity and includes studies with high and very high risk of bias. The AASA survey is self-reported practitioner evidence, not a representative causal evaluation.
+
+**Status:** Research synthesis expanded; no new foundational principle, formal service design, threshold or pilot adopted. The foundational direction of universal provision remains unchanged. The evidence does not validate money-free provision because the school-meal examples depend on public reimbursement and monetary budgets. The relevant research note records the detail and limitations.
