@@ -10,6 +10,14 @@
 
 > **Recurring reality check:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?
 
+## Current strategic emphasis — 2026-12-30
+
+A repository-based review found that LCSP's purpose still includes two connected strands, but recent activity has become weighted toward essential-service design, money-free coordination, care systems and project infrastructure. The living-world research portfolio is real but preliminary and incomplete.
+
+**Recommended next step (not yet a formally adopted new strategy):** map the existing living-world research portfolio—topics, documents, evidence maturity, source-audit state, gaps and next bounded questions—before starting many new topics. Retain the societal inquiry and foundational commitment to universal necessities and cooperation, but pause expansion of individual mechanisms except for defined evidence checks or corrections. Participation and practical application must be real, not inferred from documents or invitations.
+
+See the [Strategic Review](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md) and [Issue #61](https://github.com/life-centered-society/a-life-centered-society/issues/61). This review does not establish independent validation, affected-person consultation, or real-world benefit.
+
 ## 1. Start here
 
 - **New to LCSP:** [One-page introduction](ONE_PAGE_INTRODUCTION.md).
