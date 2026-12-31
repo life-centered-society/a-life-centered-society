@@ -61,3 +61,43 @@ The four cases are illustrative, not representative of all animals, plants, fung
 - “Organismal effects of heat in a fixed ecological niche: Implications on the role of behavioral buffering in our changing world.” 2023. PubMed PMID: 37302589. https://pubmed.ncbi.nlm.nih.gov/37302589/
 
 **Accountability question:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might? The next useful step is not another abstract taxonomy: it is checking full methods, testing counterexamples, and identifying measures that can distinguish genuine recovery from mere persistence.
+
+
+---
+
+## Contrasting cases: incomplete recovery, legacy effects and hidden costs
+
+**Added:** 2026-12-31  
+**Purpose:** Test the initial comparison against cases that complicate a simple “disturbance followed by recovery” narrative. These are selected primary studies, not an exhaustive review.
+
+| Group and study | Disturbance and design | Reported result | Interpretation and limits |
+|---|---|---|---|
+| **Plant — Eucalyptus**. Tonet, Brodribb & Bourbia (2024), “Variation in xylem vulnerability to cavitation shapes the photosynthetic legacy of drought,” *Plant, Cell & Environment* 47:1160–1170. DOI: [10.1111/pce.14788](https://doi.org/10.1111/pce.14788). | Glasshouse-grown *Eucalyptus viminalis* saplings exposed to drought and rewatering; leaf xylem damage and gas exchange measured within canopies before and after drought. | Leaves with more than about 35% vein embolism showed markedly reduced recovery; above 50% embolism was lethal to the leaf in the reported observations. Yet leaves within the same canopy varied substantially in vulnerability and recovery. | Individual leaves can die while other leaves in the canopy retain or regain function. Canopy-level averages can conceal heterogeneous damage. This is a sapling experiment, not a direct estimate of mature forest recovery. |
+| **Fungi — resource-limited mycelial networks**. Boddy et al. (2010), “Fungal network responses to grazing,” *Fungal Genetics and Biology* 47:522–530. DOI: [10.1016/j.fgb.2010.01.006](https://doi.org/10.1016/j.fgb.2010.01.006). | *Phanerochaete velutina* networks followed for 7.5 months in large microcosms, with grazing and resource conditions varied. | Both grazed and ungrazed networks progressively thinned under resource limitation. Added resources sustained exploratory growth but only temporarily increased cross-connectivity and resilience to simulated network damage. Grazing altered network growth and promoted some new cross-links. | Reorganisation is not automatically recovery: resource scarcity constrained the capacity to respond, and simulated structural resilience is not equivalent to restored decomposition, nutrient transfer or reproductive success. |
+| **Microbial community — persistent state shift**. “High intensity perturbations induce an abrupt shift in soil microbial state” (2023), *The ISME Journal* 17:2190–2201. DOI: [10.1038/s41396-023-01512-y](https://doi.org/10.1038/s41396-023-01512-y). | Experimental soil microcosms exposed to intense drought pulses (below 15% water-holding capacity), followed by return to prior soil moisture conditions. | The intense pulses induced a major shift in bacterial and fungal community structure, with reduced complexity and functionality. The altered state persisted after moisture returned; bacterial functional responses to a subsequent drought were also changed. | Restoring the external condition does not guarantee restoration of the prior community state or function. A persistent altered state may represent reorganisation with costs, not successful recovery. Exact scope is the experimental soil system and disturbance regime studied. |
+| **Animal — zebra finch reproduction**. “Experimental heatwaves negatively impact sperm quality in the zebra finch” (2018), *Proceedings of the Royal Society B*. PMID: 29343605; PMCID: PMC5805948. | Male zebra finches experienced daily heat treatments (30°C or 40°C) for 14 days, followed by 12 days at 23°C, then a second exposure period under the alternate treatment. Sperm morphology and motility were measured. | Heat reduced the proportion of morphologically normal sperm, especially under 40°C. After the first 40°C exposure, sperm morphology remained below pre-experiment levels after the 12-day recovery period. Following the second 40°C exposure period, values returned to baseline after recovery. | Recovery depended on exposure history and outcome measure. A fixed recovery interval did not produce the same result after each exposure sequence. This study measured sperm traits, not actual fertilisation success or population persistence; do not infer either directly. |
+
+### Additional counterevidence: recovery can be substantial
+
+A long-term field study of dryland soil bacterial communities found that, years after some disturbances ended, bacterial biomass and diversity were no longer significantly different from controls, while a small number of sequence variants still indicated compositional legacy effects. In the same study, combined warming and altered precipitation had caused severe biological soil-crust disruption, and recovery after removal of one stressor was incomplete in some taxonomic details. This is a useful counterweight: incomplete recovery is not inevitable, and the answer depends on the disturbance, interacting stressors, time horizon and measure. See Steven et al. (2021), “Resistance, Resilience, and Recovery of Dryland Soil Bacterial Communities Across Multiple Disturbances,” *Frontiers in Microbiology* 12:648455. DOI: [10.3389/fmicb.2021.648455](https://doi.org/10.3389/fmicb.2021.648455).
+
+### Revised synthesis
+
+1. **External conditions restored ≠ internal state restored.** Soil moisture can return while microbial communities remain in a different state; rewatering can occur while damaged plant vascular tissue remains impaired.
+2. **Aggregate function can conceal losses.** A canopy or community may maintain some function while individual components die or remain compositionally altered.
+3. **Recovery is history-dependent.** Prior disturbance can alter later response; a recovery interval adequate for one exposure may not be adequate after another.
+4. **Resource limitation can constrain reorganisation.** Network rewiring or exploratory growth requires resources and may be transient.
+5. **A change can be both compensatory and costly.** Increased growth, altered dominance or behavioural adjustment may maintain one endpoint while imposing costs elsewhere.
+6. **Counterexamples matter.** Some systems recover selected biomass, diversity or function substantially over years. The framework must not presume either inevitable collapse or inevitable recovery.
+
+### Methodological caution
+
+These studies measure different things: leaf gas exchange and embolism, fungal network geometry and simulated damage, microbial composition and functional response, and sperm morphology. They cannot be combined into a common numerical resilience score. For each case, a stronger appraisal still needs exact sample sizes, uncertainty intervals, full methods, statistical model checks and relevant supplementary data. In the animal and fungal examples, measured endpoints do not establish whole-organism or ecosystem flourishing.
+
+### Sources inspected
+
+- Tonet V, Brodribb T, Bourbia I. 2024. “Variation in xylem vulnerability to cavitation shapes the photosynthetic legacy of drought.” *Plant, Cell & Environment* 47:1160–1170. https://doi.org/10.1111/pce.14788
+- Boddy L, Wood J, Redman EC, Hynes J, Fricker M. 2010. “Fungal network responses to grazing.” *Fungal Genetics and Biology* 47:522–530. https://doi.org/10.1016/j.fgb.2010.01.006
+- “High intensity perturbations induce an abrupt shift in soil microbial state.” 2023. *The ISME Journal* 17:2190–2201. https://doi.org/10.1038/s41396-023-01512-y
+- “Experimental heatwaves negatively impact sperm quality in the zebra finch.” 2018. *Proceedings of the Royal Society B*. https://pmc.ncbi.nlm.nih.gov/articles/PMC5805948/
+- Steven B et al. 2021. “Resistance, Resilience, and Recovery of Dryland Soil Bacterial Communities Across Multiple Disturbances.” *Frontiers in Microbiology* 12:648455. https://doi.org/10.3389/fmicb.2021.648455
