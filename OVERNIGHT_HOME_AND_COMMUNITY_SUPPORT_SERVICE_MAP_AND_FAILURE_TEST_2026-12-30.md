@@ -300,3 +300,37 @@ The key test remains: **does the system actually ensure that a person can get th
 - CDC. [Making an Emergency Plan](https://www.cdc.gov/disability-emergency-preparedness/people-with-disabilities/make-a-plan.html).
 - CDC. [Power Sources](https://www.cdc.gov/prepare-your-health/take-action/power-sources.html).
 - HHS ASPR TRACIE. [Homecare and Hospice Topic Collection](https://asprtracie.hhs.gov/technical-resources/51/homecare-and-hospice/47).
+
+## 13. A real emergency-backup model: Berkeley's Easy Does It
+
+A particularly relevant case was identified after the first version of this map was published. The 2019 Community Living Policy Center report by Mary Lou Breslin, *Easy Does It: A Promising Model for Emergency Home and Community-Based Services*, describes Easy Does It (EDI), a disability-founded nonprofit in Berkeley, California.
+
+The report documents an operating emergency service, not merely a proposed plan:
+- In 2018 EDI had 26 full- and part-time employees and responded to 3,814 service requests from about 600 disabled and older residents.
+- Emergency personal assistance was available 24 hours a day, seven days a week. The report describes on-call workers, a 24/7 dispatch number, and a process in which dispatch contacted a worker who then called the client and gave an estimated arrival time.
+- The report says on-call workers were expected to reach a client within 45 minutes after dispatch contacted them. It describes an optimal overnight arrangement of at least one male and one female worker on call; this wording should not be misrepresented as proof that the staffing level was always achieved.
+- EDI also provided emergency assistive-equipment repairs, maintaining spare/loaner parts and wheelchairs, and provided emergency transportation.
+- It offered case management and support with recruiting, training and managing personal assistance workers.
+- The service was funded through a dedicated local property tax, grants and some client co-payments (with hardship waivers for core services); it was not money-free.
+- The report describes disability activists' role in creating and securing stable funding for the service, and quotes clients describing its importance to remaining in the community.
+
+The report also identifies a serious design weakness in other systems it reviewed. Of 14 Medicaid managed long-term-services contracts examined, 11 required some form of backup plan, but individuals were generally expected to arrange backup themselves, sometimes with a case manager's help. The report found that worker registries could be impractical for immediate emergencies because the person might need to request referrals during business hours, contact workers individually and negotiate substitutions. Some systems advised people to make arrangements with family, friends or existing workers in advance. This is direct evidence of the distinction between a documented backup plan and an operational emergency response.
+
+Source: Mary Lou Breslin (2019), Disability Rights Education and Defense Fund / UCSF Community Living Policy Center, [Easy Does It: A Promising Model for Emergency Home and Community-Based Services](https://heller.brandeis.edu/community-living-policy/images/pdfpublications/2019decembereasydoesitemergency1.pdf).
+
+### What this case changes in the stress test
+
+EDI demonstrates that several functions in the proposed map have been operated together in one locality: round-the-clock dispatch, an on-call emergency personal-assistance pool, accessible transportation, equipment repair/loaner inventory, case management and disability-led service philosophy. It is a concrete precedent worth examining, not proof of a universally scalable or money-free model.
+
+It also suggests that the immediate gap may not always be solved by adding more self-direction paperwork. A person who is suddenly without a worker may need a service that accepts the emergency call, knows how to dispatch, has actual on-call capacity, and can address related equipment/transport problems. A registry that merely gives the person names to contact can leave the hardest coordination work with the person who is already in crisis.
+
+### Limits and questions
+
+- The report is dated 2019 and describes 2018 operating data; it is not a current evaluation of EDI's present service or capacity.
+- It is a descriptive case report with interviews from clients and staff who volunteered; it is not a controlled causal evaluation or representative survey.
+- It does not isolate how many emergency PAS calls occurred overnight or report actual arrival-time distributions, unsuccessful dispatches, simultaneous-call handling or outcomes by recipient group.
+- Its 45-minute response expectation is specific to that model and must not be adopted as a universal safe response threshold.
+- EDI's funding, copay and local eligibility structure do not demonstrate universal money-free provision.
+- The report itself notes recruitment and retention pressures, high demand for repair technicians, geographic boundaries and pent-up demand beyond Berkeley.
+
+**Revised research priority:** compare this disability-led local emergency-backup model with systems that place backup-arranging duties on individuals. Seek current primary records or later evaluations of emergency call volume, response times, failed/overlapping dispatches, recipient experience, worker conditions and geographic coverage before drawing design conclusions.
