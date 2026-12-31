@@ -1131,3 +1131,6 @@ The note now includes NCI-IDD survey indicators on choice of home/housemates, pr
 
 
 The institutionalisation note's P&A section has been checked against the official US Code and now records statutory provider-independence, access, staffing, grievance, public-input and governance provisions. This is a US-specific reference model for further scrutiny, not an adopted LCSP structure.
+
+
+**Structural validation:** Continuity workflow [#52879332885](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52879332885) passed on commit `ac6ebb951844217808edf420611fbdf339081411`: 183 Markdown files scanned, 684 relative links checked, required continuity files/targets present, and the contribution-record check passed across 57 issue/PR records (one public handling record, Issue #18). This validates repository structure and required record fields only; it does not validate research claims, legal analysis, independent review, usability or real-world outcomes.
