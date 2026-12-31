@@ -123,3 +123,12 @@ This register is an initial navigation layer and work plan. It does not mean eve
 - **Current project material:** `RESEARCH_NOTE_EVOLUTION_OF_MULTICELLULARITY_AND_ORGANISMAL_INTEGRATION.md`; related evolutionary foundations in `RESEARCH_NOTE_EVOLUTION_OF_BIOLOGICAL_INFORMATION_PROCESSING_AND_NERVOUS_SYSTEMS.md`.
 - **Evidence state:** A preliminary selected-source synthesis covers comparative reviews, volvocine phylogenomics, experimental evolution in yeast, social conflict and a 2026 choanoflagellate study. The number of origins depends on definitions and phylogenetic reconstruction; no universal sequence or single causal explanation is established.
 - **Next bounded action:** Compare ecological conditions and life cycles across clonal, aggregative, facultative and mixed lineages; then investigate the mechanisms that support integration and constrain cell-level conflict. Inspect primary studies and seek specialist criticism.
+
+
+
+### LIFE-03 — Cellular coordination, homeostasis, and organismal integrity
+
+- **Scope:** Cell-to-cell and inter-organ communication; tissue homeostasis; inflammation; immune surveillance; cell competition; programmed cell death; regeneration, repair and maladaptation.
+- **Current project material:** `RESEARCH_NOTE_CELLULAR_COORDINATION_HOMEOSTASIS_AND_ORGANISMAL_INTEGRITY.md`; related evolutionary context in `RESEARCH_NOTE_EVOLUTION_OF_MULTICELLULARITY_AND_ORGANISMAL_INTEGRATION.md` and `RESEARCH_NOTE_EVOLUTION_OF_BIOLOGICAL_INFORMATION_PROCESSING_AND_NERVOUS_SYSTEMS.md`.
+- **Evidence state:** A preliminary selected-source synthesis connects reviews on cellular signalling, inter-organ regeneration, plant electrical signalling, homeostasis, inflammation, cell competition and cell death. Much of the detailed evidence is animal-focused; broad cross-kingdom comparison remains incomplete. Homeostasis is not synonymous with health or flourishing.
+- **Next bounded action:** Compare primary studies across animals, plants, fungi and microbial systems; distinguish survival, functional recovery, resilience and flourishing; record when repair is incomplete or maladaptive.
