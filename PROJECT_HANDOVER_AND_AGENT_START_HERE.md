@@ -9,6 +9,14 @@
 
 For the quickest current overview, start with the [LCSP Project Dashboard](PROJECT_DASHBOARD.md). It summarizes the purpose, research areas, participation paths, current work, verified accomplishments, limitations and continuity route. It is a manually maintained snapshot; verify linked source records before acting.
 
+## Current strategic review — 2026-12-30
+
+The project owner asked whether LCSP had drifted from its original purpose and agreed to a repository-based strategic review. Read [LCSP Strategic Review: Purpose, Balance, and Next Priorities](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md) and [Issue #61](https://github.com/life-centered-society/a-life-centered-society/issues/61).
+
+Preliminary finding: the two original purposes remain in governing documents, but recent activity has concentrated on essential-service design, money-free coordination, care systems and project infrastructure. The living-world research base is meaningful but preliminary and needs a portfolio audit. Participation remains limited; invitations and procedures are not participation.
+
+**Recommended immediate task:** create a crosswalk of living-world topics, existing materials, evidence maturity, source-audit state, gaps and next bounded questions. Then reconcile top-level status records. This is a recommendation under review, not a new formally adopted strategy. Preserve the established foundational direction on universal provision of necessities and cooperation.
+
 ## 1. What LCSP is
 
 The Life-Centered Society Project (LCSP) is an open, evolving, collaborative inquiry to understand the living world and help develop a better, happier, healthier world for all life.
