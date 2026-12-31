@@ -8,11 +8,11 @@
 
 Mycorrhizae are symbiotic associations between fungi and plant roots. In widely studied forms, fungi receive carbon compounds produced by plant photosynthesis, while plants can gain access to mineral nutrients—especially phosphorus and nitrogen—and, in some contexts, improved water acquisition or stress tolerance. The details vary by fungal group, plant species, soil conditions, and environment.
 
-A 2020 review describes mycorrhizal associations as involving a very large share of land plants and many fungal taxa. A 2023 review of the research frontiers describes fungal hyphae extending from colonized roots into surrounding soil, exploring it for nutrients and contributing to soil and ecosystem processes.
+A 2020 review describes mycorrhizal associations as involving a very large share of land plants and many fungal taxa. A 2024 review of the research frontiers describes fungal hyphae extending from colonized roots into surrounding soil, exploring it for nutrients and contributing to soil and ecosystem processes.
 
 Sources:
 - Genre et al. (2020), *Unique and common traits in mycorrhizal symbioses*, Nature Reviews Microbiology: https://www.nature.com/articles/s41579-020-0402-3
-- Genre et al. / New Phytologist review (2023), *The mycorrhizal symbiosis: research frontiers in genomics, ecology, and agricultural application*: https://nph.onlinelibrary.wiley.com/doi/full/10.1111/nph.19541
+- Martin & van der Heijden (2024), *The mycorrhizal symbiosis: research frontiers in genomics, ecology, and agricultural application*, New Phytologist: https://nph.onlinelibrary.wiley.com/doi/full/10.1111/nph.19541
 
 ## 2. What is a common mycorrhizal network?
 
