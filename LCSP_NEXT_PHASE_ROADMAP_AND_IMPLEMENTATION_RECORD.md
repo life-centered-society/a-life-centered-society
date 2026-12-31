@@ -500,3 +500,8 @@ Research note: `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_FOOD_2026
 ### Universal access and service capacity — school meals evidence update (2026-12-30)
 
 Deepened the universal school-meals comparison with the 2026 systematic review and AASA's 2026 district-leader survey. The next research question is not simply whether removing the price barrier increases access; it is whether service capacity grows with the entitlement and how to prevent queues, rushed meals, worker overload, weak quality, reserve depletion or cuts elsewhere. Future work should seek direct measures of staffing hours, vacancies, turnover, meal quality, time available to eat, unmet demand, waste and continuity through funding/supply shocks. These sources do not establish money-free provision. No design or pilot adopted.
+
+
+### Essential-work research: frontline retention evidence (2026-12-30)
+
+The school food case now includes worker and director survey evidence on turnover, workload, burnout, pay/benefits, supervision, workplace culture and meaningfulness. Next work should broaden across sectors and compare actual workforce outcomes, not assume that meaningful work or universal provision automatically solves staffing. Preserve the source limitations: nonrepresentative samples, self-report, and association rather than causal evidence. Do not generalise wage-based employment findings directly to non-monetary contribution.
