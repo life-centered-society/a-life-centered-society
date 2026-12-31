@@ -477,3 +477,18 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Unresolved:** Entitlement floor, priority rules, local/regional authority, appeal, operator oversight, cyber/privacy safeguards, physical accounting, external supply chains, long-term adaptation and real-world performance. No pilot is authorised.
 
 **Record:** COMMUNITY_ENERGY_COORDINATION_MECHANISMS_COMPARATIVE_RESEARCH_2026-12-30.md.
+
+
+## 2026-12-30 — Extend the community-energy case with operational failure and control evidence
+
+**Status:** User-authorized research continuation; no new foundational decision, architecture adoption or pilot authorization.
+
+**Action:** Added `COMMUNITY_ENERGY_OPERATIONAL_FAILURES_AND_DISTRIBUTED_CONTROL_RESEARCH_2026-12-30.md`, examining RADIANCE/Cordova, Deering maintenance and specialist delays, Chemehuevi supplier failure, and primary distributed-optimisation literature.
+
+**Rationale:** The initial case study described control architectures and community arrangements but did not sufficiently stress-test maintenance, specialist availability, vendor continuity, and imperfect communications. These are material dependencies for any reliable essential-energy service.
+
+**Preliminary findings:** Integration and operation require sustained expertise; failure of one component or supplier can constrain a whole system; remote geography and repair logistics matter; distributed optimisation is not inherently monetary but does not itself determine fair social allocation and may degrade under communication/data problems. The candidate architecture should explicitly investigate maintenance, repair and supply continuity as a separate capability.
+
+**Qualifications:** Project-owner/government reports are not independent impact evaluations; the reviewed cases do not establish money-free universal provision. No systematic review, engineering assessment, affected-community consultation, pilot or real-world benefit is claimed.
+
+**Unresolved:** Replication in under-resourced communities, long-term maintenance model, vendor independence, lifecycle material/ecological dependencies, safe fallback controls, social emergency priorities, and independent technical/community review.
