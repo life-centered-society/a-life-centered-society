@@ -1134,3 +1134,12 @@ The institutionalisation note's P&A section has been checked against the officia
 
 
 **Structural validation:** Continuity workflow [#52879332885](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52879332885) passed on commit `ac6ebb951844217808edf420611fbdf339081411`: 183 Markdown files scanned, 684 relative links checked, required continuity files/targets present, and the contribution-record check passed across 57 issue/PR records (one public handling record, Issue #18). This validates repository structure and required record fields only; it does not validate research claims, legal analysis, independent review, usability or real-world outcomes.
+
+
+## Latest community-living research — lived experience and workforce (2026-12-30)
+
+New note: `COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md`; Issue #58. It examines first-person accounts alongside staff reports, community transitions involving people with extensive support needs, persistent post-institutionalisation disadvantages, direct support workforce stability and restrictive-practice measurement.
+
+Key learning: a community address is not enough. Choice, relationships, privacy, communication, the person's own account and continuity of support matter. NCI-IDD's 2024 survey across 27 states/DC reports a 37.1% weighted DSP turnover ratio; ANCOR's 2025 provider survey reports widespread staffing shortages and service disruption. The surveys have distinct scopes and limitations; they do not establish a single cause or remedy.
+
+Targeted desk research only; no direct consultation, independent review, systematic review by LCSP, model, threshold or pilot. Existing wage/budget services do not prove LCSP's money-free direction.
