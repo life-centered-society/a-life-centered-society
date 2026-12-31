@@ -177,3 +177,6 @@ Latest care research: [Community Living, Lived Experience and the Support Workfo
 
 
 **Current phase — testing, verification and meaningful participation:** The user-approved direction and work sequence are in [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md), tracked in [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60). This phase prioritises claim-level source audits, practical failure testing and accessible participation before any live trial. No affected-person consultation, pilot or real-world benefit is yet claimed.
+
+
+**First evidence-checking pilot:** [Claim-checking report](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md). Five claim groups were checked; one factual wording error was corrected and one important participant-selection limitation added. This is a small exploratory check, not a representative audit or independent human review.
