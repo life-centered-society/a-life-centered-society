@@ -93,3 +93,102 @@ These are research prompts and cautious interpretations, not established prescri
 The most defensible initial insight is modest: living systems exhibit diverse ways to combine local sensing and action with broader coordination. This is a worthwhile comparative research area for LCSP, but it does not yet establish that decentralized human systems will be more effective, fair, resilient, or ethical. Those claims require separate human evidence and practical testing.
 
 **Status remains exploratory. No human institutional design has been validated by this note.**
+
+
+## 2026-12-31 — Broaden the comparison and clarify the evidence vocabulary
+
+This section extends the exploratory note; it does not turn it into a systematic review. The source check for this addition used publisher/journal records and accessible abstracts or summaries. It did not re-read every cited primary experiment, run a reproducible database search, or obtain independent specialist review.
+
+### A working vocabulary (provisional, not a claim of universal consensus)
+
+LCSP should keep the following distinctions visible when describing biological systems:
+
+- **Stimulus or environmental condition:** a physical, chemical, biological or social feature that affects an organism.
+- **Cue:** information available to a receiver, whether or not it evolved to communicate with that receiver. A predator's scent can be a cue to prey without being produced for that purpose.
+- **Signal:** a feature or action that functions in communication; stronger evolutionary claims about signalling require evidence about how the feature and receiver response evolved.
+- **Information transfer:** a measurable change in one component that carries information about another state or event. This alone does not establish intention, understanding or cognition.
+- **Sensing and response:** detection of a condition and a resulting physiological or behavioural change. A response can be highly adaptive without demonstrating learning.
+- **Learning:** a change in behaviour or response due to experience, distinguished from maturation, fatigue, sensitisation, habituation, fixed development and other alternatives.
+- **Memory:** retention of information from earlier experience, inferred through appropriately controlled tests; persistence alone is not enough.
+- **Cognition:** a contested umbrella term. For comparative work, specify the process being tested (for example, flexible learning, memory, inference or problem-solving) rather than treating cognition as a single measurable substance.
+- **Intelligence:** no single definition or cross-species metric is universally accepted. LCSP should state the operational definition and task domain for each study, and avoid ranking organisms on one human-centred scale.
+- **Collective behaviour / coordination:** group-level patterns arising from interactions among organisms or components. These may result from simple local rules and do not by themselves establish collective cognition.
+- **Collective intelligence:** a stronger, framework-dependent claim that interactions among components improve adaptive problem-solving or decision-making at a group or higher organisational level. The relevant task, baseline, costs, failure conditions and comparison must be specified. It does not imply a single conscious group mind.
+
+These distinctions are a practical LCSP audit vocabulary. They should be revised if comparative communication, cognition, microbiology or behavioural-ecology specialists identify better operational definitions.
+
+### Additional evidence domains
+
+#### Plants: information processing is evident; cognition claims need operational tests
+
+Plants detect and integrate environmental information and produce complex, adaptive responses. The disputed question is how far particular phenomena justify terms such as learning, cognition or intelligence, and which mechanisms explain them.
+
+A 2026 *Trends in Ecology & Evolution* opinion article proposes applying explicit comparative-cognition methods and sequential experiments to plant behaviour, while noting that the mechanisms of information processing remain insufficiently understood and that terminology is contentious:
+- Shoot et al. (2026), “Is cognition at the root of plant behavior?”, https://doi.org/10.1016/j.tree.2025.11.004
+
+A 2024 critical review of plant sentience argues that behavioural evidence and information processing should not be treated as proof of sentience; it examines the conceptual and empirical gaps in claims about communication, learning and anticipation:
+- “A critical review of plant sentience: moving beyond traditional approaches” (2024), https://doi.org/10.1007/s10539-024-09953-1
+
+**Working conclusion:** study plant sensing, signalling, physiological integration, plasticity and learning-like effects on their own empirical terms. Do not infer a nervous system, subjective experience or consciousness from electrical signalling, chemical messengers or adaptive responses alone. Equally, do not dismiss plant biology merely because its mechanisms differ from animal nervous systems.
+
+#### Microbes: quorum sensing is a concrete communication mechanism, not evidence of human-like thought
+
+Bacterial quorum sensing is a well-studied mechanism in which cells produce, release and detect signalling molecules; local signal concentration can regulate gene expression across a population. It can coordinate biofilm development and other population-level behaviours, but the effects depend on species, signal systems, environmental conditions and population structure.
+
+- Sadr et al. (2025), “From single cells to communities: Mathematical perspectives on bacterial quorum sensing,” *Computational and Structural Biotechnology Journal*, https://doi.org/10.1016/j.csbj.2025.09.030
+- Ruan et al. (2026), “Microbial quorum sensing: Mechanisms, applications, and challenges,” *Biotechnology Advances*, https://doi.org/10.1016/j.biotechadv.2025.108733
+
+**Working conclusion:** microbial signalling and coordinated gene regulation are established research domains. Whether a particular community-level response should be called cognition or intelligence is a further conceptual and experimental question. Avoid both extremes: calling every coordinated response intelligent, or assuming that intelligence-like capacities require a nervous system.
+
+#### Social insects and animal groups: collective decisions can be distributed, but outcomes have costs and limits
+
+Social-insect research provides well-developed cases of distributed information gathering, recruitment, quorum processes and collective choice. Animal-group research also examines how sensing, information propagation and decisions depend on spatial position, individual knowledge and interactions.
+
+- Tarpy (2024), “Collective decision-making during reproduction in social insects,” *Current Opinion in Insect Science*, https://doi.org/10.1016/j.cois.2024.101260
+- Chase & Peleg (2025), “The Physics of Sensing and Decision-Making by Animal Groups,” *Annual Review of Biophysics*, https://doi.org/10.1146/annurev-biophys-061824-110733
+- Ohlinger & Sasaki (2026), “How miscommunication can improve collective performance in social insects,” *Trends in Cognitive Sciences*, https://doi.org/10.1016/j.tics.2025.10.005
+
+The last example is especially useful as a corrective to simplistic claims: imperfect information transfer can sometimes have context-dependent group benefits. That does not mean miscommunication is generally beneficial; the mechanism and conditions matter.
+
+#### Collective intelligence across biological scales: an integrative proposal, not settled terminology
+
+McMillen and Levin (2024) propose a framework for examining collective intelligence across levels of biological organisation, from cells and tissues to organisms and swarms. It is a useful integrative perspective, but it advances a particular theoretical framing and should not be presented as settled consensus:
+- McMillen & Levin (2024), “Collective intelligence: A unifying concept for integrating biology across scales and substrates,” *Communications Biology*, https://doi.org/10.1038/s42003-024-06037-4
+
+### Critical controls: limits, negative findings and species-fair methods
+
+A comparative programme must investigate what organisms cannot do under particular conditions, not only striking successes. Howard and Barron (2024) identify epistemic, practical and publication-bias problems in inferring cognitive limits and argue for more careful treatment of null and negative results:
+- Howard & Barron (2024), “Understanding the limits to animal cognition,” *Current Biology*, https://doi.org/10.1016/j.cub.2024.02.043
+
+Comparisons also need species-appropriate methods. A task designed around human vision, hands, motivation or social conditions may systematically disadvantage organisms with different sensory and motor systems. Standardisation is useful only where it preserves construct validity; some procedures must be adapted to the species while keeping the inference testable.
+
+### Updated comparative map
+
+| System | Directly observable / established research focus | Stronger claim requiring additional evidence | Main caution |
+|---|---|---|---|
+| Octopus arms and central nervous system | Distributed sensorimotor circuitry, peripheral input, central coordination | Independent arm agency or a unified distributed mind | Do not mistake local processing for full independence |
+| Corvids and other birds | Species-specific learning, memory, problem-solving and social behaviour | General claims about all corvids or human-like institutions | Separate species, populations, tasks and ecological context |
+| Plants | Sensing, electrical/chemical signalling, physiological integration and plastic responses | Cognition, intelligence or sentience in any specified sense | Define the process and rule out simpler mechanisms |
+| Bacteria and microbial communities | Quorum sensing, chemical signalling, gene regulation and biofilm coordination | Cognition or intelligence at community level | Coordination is not automatically cognition |
+| Social insects | Recruitment, quorum processes, collective choice and task allocation | Group-level intelligence beyond a specified task and baseline | Examine trade-offs, dissent, failure and environmental dependence |
+| Animal groups | Distributed sensing, information propagation and collective movement/decisions | A group-level cognitive agent | Do not infer group consciousness from coordinated behaviour |
+| Cells and tissues | Multicellular signalling, regulation, repair and collective dynamics | A general intelligence framework spanning all biological scales | Treat cross-scale intelligence as a proposed framework, not consensus |
+
+### Revised research questions
+
+1. Which observable processes are present in each system, and what experimental evidence supports them?
+2. What alternative explanations (fixed response, local feedback, cue use, individual learning, social learning, physiological regulation) have been tested?
+3. What evidence distinguishes a cue from an evolved signal, and information transfer from communication?
+4. When does experience change later behaviour, and how are learning and memory separated from other forms of plasticity?
+5. Does group performance exceed a defensible individual or non-interacting baseline? Under which environmental conditions?
+6. What are the costs, trade-offs, failure modes and limits of the mechanism?
+7. Are null results and cognitive limits represented, and are methods fair to the species' sensory and motor capacities?
+8. What would change the interpretation? What evidence would count against the proposed explanation?
+
+### Limits and next work
+
+This addition is a selected-source expansion and conceptual clarification, not a systematic review or claim that all major taxa have been covered. The plant, microbial and collective-intelligence sources include reviews and theoretical perspectives; the source check has not independently replicated their underlying experiments. The next audit should inspect primary studies behind the most consequential claims, compare methods and null results, and seek specialist criticism across plant biology, microbiology, comparative cognition, ethology and collective behaviour.
+
+No human governance model, social prescription, animal-welfare conclusion or claim of consciousness is adopted from these examples. Biological analogies remain prompts for questions, not proof of human institutional design.
+
+**Updated conclusion:** living systems exhibit diverse mechanisms for sensing, information transfer, physiological integration, learning, coordination and collective action. These mechanisms occur at different scales and are not interchangeable. LCSP should investigate each on its own evidence, with explicit definitions and serious attention to counterevidence, before using the word “intelligence” as an umbrella.
