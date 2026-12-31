@@ -187,3 +187,12 @@ The evidence suggests the earlier candidate layered architecture must explicitly
 
 
 The community-energy stress test has also been extended to lifecycle supply chains. IEA reports and a 2025 battery-recycling life-cycle comparison show why local generation must not be confused with material independence: extraction, refining, manufacturing concentration, manufacturing electricity, repairability, recycling and end-of-life recovery matter. These sources are not a lifecycle assessment of an LCSP system and do not select a technology mix. The next work should trace specific equipment/material pathways and assess ecological and labour impacts.
+
+
+## Comparative failure analysis — 2026-12-30
+
+A further research note examines underperforming and abandoned community-energy projects: [Learning from Underperforming and Abandoned Community Energy Projects](LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md). It reviews the Indonesia MCC grant portfolio, Nepal's 12-site field assessment, research on abandoned mini-grids and broader evidence.
+
+The strongest lesson is that technology installation is not the same as reliable service. Demand forecasts, maintenance and repair capacity, training, spare parts, governance, transparent fault reporting, responsibility after contracts expire, affordability and grid-transition planning interact. Some market-based models struggle where remote service is costly and users have little ability to pay. A money-free model removes ability-to-pay rationing as an organising rule but must still solve the real resource and labour requirements.
+
+**Next:** obtain the underlying Indonesia evaluation, inspect the California seven-project lessons report, compare long-term service arrangements, and examine staffing and maintenance models. No pilot authorised.
