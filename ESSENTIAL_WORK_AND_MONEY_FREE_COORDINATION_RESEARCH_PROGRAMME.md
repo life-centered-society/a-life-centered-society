@@ -257,3 +257,8 @@ Added a bounded research note and Issue #57. The note compares quality-of-life e
 **Provisional learning:** community placement is not enough. Real community living requires person-led control, accessible communication, adequate support capacity, continuity, housing choice, independent advocacy and oversight. Institutional features and coercion can persist in small or nominally community settings. Community-service failures can force people into institutions. These sources do not prove a complete service model or LCSP's money-free direction.
 
 **Next:** examine survivor-led evidence, high-support-needs capacity, independent oversight and advocacy, crisis response, restraint/seclusion reduction, private-home safeguarding and failed transitions. No policy, model, threshold or pilot adopted; no direct consultation or independent review.
+
+
+### Supplemental evidence: measuring lived choice and independent advocacy (2026-12-30)
+
+Added NCI-IDD data on choice, privacy, relationships and community participation, plus the US Protection and Advocacy system as a concrete rights-oversight mechanism. The NCI figures show that community placement does not guarantee choice over home or housemates. ACL's P&A activity totals show a substantial investigative function but do not establish access, timeliness, independence in every case or prevention of recurrence. Next: examine direct outcome measures, proxy/communication limitations, P&A capacity and accessible independent advocacy.
