@@ -233,3 +233,6 @@ The evidence points to interacting system failures: demand assumptions, maintena
 
 
 **Latest structural validation:** [Continuity check #52875824527](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52875824527) passed on commit `95033f3245fe9a6e467a286ad8740d4920b1609e`. It scanned 180 Markdown files, checked 678 relative links, confirmed required continuity files/targets, and passed contribution-record checks across 54 issue/PR records (one public contribution handling record, Issue #18). This run included the care research note and core project records, but preceded the final `llms.txt` link addition. Structural validation only; it does not validate research, establish independent review/usability, or demonstrate real-world outcomes.
+
+
+**Self-directed care research:** `SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md` and [Issue #55](https://github.com/life-centered-society/a-life-centered-society/issues/55) examine participant control, support brokers, administrative assistance, backup, randomised evidence and HCBS waiting lists. Preliminary conclusion: self-direction may improve control and satisfaction but does not itself guarantee access, worker availability or adequate service hours. Existing programmes remain money-based; no model or pilot adopted.
