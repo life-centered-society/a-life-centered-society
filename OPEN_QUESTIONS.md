@@ -236,3 +236,13 @@ Related evidence note: `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_F
 - What backup arrangements protect continuity without forcing people into unwanted providers or transferring the burden to relatives?
 - How do self-directed arrangements affect recipient-defined outcomes, worker conditions, unpaid-care hours, missed visits and safeguarding over time?
 - Which functions from Medicaid self-direction are transferable to money-free coordination, and which depend on wages, budgets, reimbursement and payroll?
+
+
+## Self-directed care and meaningful control (2026-12-30)
+
+- How often do participants have a formal self-direction option but lack workers, authorised hours, accessible brokerage or practical administrative support?
+- How can support brokers be independent, accountable to the person, accessible and free of provider conflicts?
+- How can choice be meaningful for people who cannot or do not want to act as an employer or manage a budget?
+- What backup arrangements protect continuity without forcing people into unwanted providers or transferring the burden to relatives?
+- How do self-directed arrangements affect recipient-defined outcomes, worker conditions, unpaid-care hours, missed visits and safeguarding over time?
+- Which functions from Medicaid self-direction are transferable to money-free coordination, and which depend on wages, budgets, reimbursement and payroll?
