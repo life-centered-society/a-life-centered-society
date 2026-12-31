@@ -69,6 +69,7 @@ The repository is large because the questions span many connected subjects. Thes
 ### Understanding the living world
 - [Global Living-World Knowledge Atlas and Research Programme](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md) — the continuing research mandate.
 - [Initial Knowledge Atlas Register](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_INITIAL_REGISTER.md) — first navigation map and bounded research steps.
+- [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md) — existing material, evidence maturity, gaps and candidate next questions.
 - [Research Agenda: Learning from Living Systems](RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md) — ecology, interdependence, cooperation, resilience, restoration, and learning from life.
 - [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md) — research tracks, status, evidence standards, and claim-level records.
 
