@@ -133,3 +133,6 @@ Current research: [Essential Work and Money-Free Coordination Research Programme
 ### Learning from existing essential services
 
 LCSP compares what has been tried in energy, water, food and other essential services—including failures, partial successes, repair, redesign and replacement. The research does not assume that community ownership, public provision, markets, technology or any single governance model automatically works. See the [comparative research on rural water systems and food-hub closures](LEARNING_FROM_RURAL_WATER_SYSTEMS_AND_FOOD_HUB_CLOSURES_2026-12-30.md).
+
+
+The next research layer examines actual operating arrangements—not just stated missions—in [public and regional water and food services](PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_FOOD_2026-12-30.md), including shared specialist support, local operation with public oversight, food intermediaries and regional hubs. These examples inform questions but do not validate LCSP's money-free direction.
