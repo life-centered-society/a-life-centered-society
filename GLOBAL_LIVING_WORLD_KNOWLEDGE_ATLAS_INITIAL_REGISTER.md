@@ -3,6 +3,10 @@
 **Status:** Initial navigation and provenance register. This is not a completed global atlas, systematic review, or independent validation.
 **Purpose:** Make existing LCSP knowledge discoverable, identify where evidence work already exists, and prevent duplicate or overstated research.
 
+## Strategic portfolio crosswalk
+
+See [Living-World Research Portfolio Crosswalk — 2026-12-30](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md) for a first-pass comparison of existing topic coverage, project-material maturity, gaps and candidate next questions. It is a preliminary map, not a complete file-level audit or independent scientific review.
+
 ## How to read this register
 
 This first version indexes relevant LCSP documents as **project materials**, not as independent scientific evidence. A research note may contain useful source-backed findings, but each empirical claim still needs to be checked against its cited source and limitations. An agenda or blueprint records questions and proposals, not proof that a solution works.
