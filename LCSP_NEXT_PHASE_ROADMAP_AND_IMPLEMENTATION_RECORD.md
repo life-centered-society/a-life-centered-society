@@ -561,3 +561,12 @@ Added research note and Issue #58. Next research should examine accessible commu
 **First step:** [Independent AI Cross-Review Pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59): a bounded, read-only Claude assessment, if the user chooses. Evaluate whether the route is understandable, low-friction and useful before expanding permissions or automation.
 
 **Not yet done:** No Claude connection, external invitation, review, agent-to-agent communication, independent human review or result. No automated GitHub Action or write access authorised. Any later expansion requires a separate decision based on demonstrated value, security and actual capacity.
+
+
+## User-approved shift toward testing, verification and participation — 2026-12-30
+
+The next phase is now oriented toward checking, testing and involving people rather than primarily expanding research notes. The detailed plan is [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md), tracked in [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60).
+
+Sequence: bounded claim-level audit of consequential existing research; desk-based overnight care service map and failure testing; accessible and appropriately resourced participation protocol before outreach; concrete ethical conflict cases; and only then consideration of a community-requested, co-designed practical opportunity with safeguards and measurable outcomes.
+
+This is a direction and plan, not completed implementation. No affected-person consultation, independent audit, community partnership, live service, pilot or real-world benefit is claimed. No recruitment, external outreach, sensitive-data collection, expenditure or intervention is authorised. Continue to distinguish the established foundational direction from unproven practical mechanisms.
