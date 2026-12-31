@@ -151,3 +151,8 @@ The automated checks and backup workflows are newly committed. Verify their Acti
 
 
 **Current research addition:** read `LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md` alongside the two earlier community-energy notes. It compares portfolio and field evidence, distinguishes technical failure from underperformance and grid-transition abandonment, and identifies design questions. It is a targeted desk review, not a validated design or pilot.
+
+
+### Latest water and food operating-model research (2026-12-30)
+
+Read `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_FOOD_2026-12-30.md` after the earlier water/food failure note. It documents actual arrangements (USDA/NRWA Circuit Riders, Water for Good country models, California farm-to-school intermediary/food hub, Maine school-food hub/switchboard projects), their operating functions, limitations and sources. Important: provider-reported functionality is not independent verification; funded/planned projects are not long-term proven outcomes; most examples are fee/grant/money-based and do not test LCSP's money-free direction. No design or pilot is adopted. Continue with independent outcome evaluation, governance/ownership comparisons, work/labour analysis, and follow-up of hub performance beyond first six months.
