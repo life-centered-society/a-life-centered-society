@@ -128,3 +128,8 @@ Current research: [Essential Work and Money-Free Coordination Research Programme
 
 
 - [Learning from Underperforming and Abandoned Community Energy Projects](LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md) — comparative lessons from real projects that became non-operational, underperformed or were abandoned.
+
+
+### Learning from existing essential services
+
+LCSP compares what has been tried in energy, water, food and other essential services—including failures, partial successes, repair, redesign and replacement. The research does not assume that community ownership, public provision, markets, technology or any single governance model automatically works. See the [comparative research on rural water systems and food-hub closures](LEARNING_FROM_RURAL_WATER_SYSTEMS_AND_FOOD_HUB_CLOSURES_2026-12-30.md).
