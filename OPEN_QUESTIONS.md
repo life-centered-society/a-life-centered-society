@@ -165,3 +165,16 @@ Do not erase uncertainty simply to make the framework appear complete. Do not re
 - How should local systems connect, transfer, repurpose or retire assets when the national grid arrives?
 - Which apparently failed projects can be recovered, and what evidence determines repair, redesign, repurposing or retirement?
 - What would demonstrate that a proposed money-free system has actually solved these problems rather than shifting the burdens onto unpaid, invisible or overworked contributors?
+
+
+## Comparative essential-service research: water and food (2026-12-30)
+
+- Which rural water arrangements combine meaningful local participation with dependable regional specialist maintenance, asset management, quality assurance and replacement capacity?
+- How can technical knowledge be distributed without creating dependency on a single local expert, contractor, donor or vendor—or transferring excessive unpaid workload to residents?
+- How should water-service responsibilities be divided across local groups, federations, utilities and public authorities, with clear accountability and appeal?
+- Which food-system models reliably coordinate seasonal production, storage, processing, transport, nutrition and access: public procurement, school meals, cooperatives, community-supported agriculture, municipal systems, regional hubs or combinations?
+- What causes food hubs and other food infrastructure to close, and which failures are due to logistics, governance, staffing, capital constraints, perishability, market power or ecological conditions?
+- How can a system guarantee safe, sufficient water and nutritious, culturally appropriate food without conditioning access on ability to pay, employment or contribution?
+- How are reserves, repair capacity, seasonal shortages, emergency allocation and ecological limits coordinated without money or price-based rationing?
+- What measures expose hidden unpaid labour, gendered burdens, burnout, specialist shortages and unfair allocation of unpleasant or emergency work?
+- When should infrastructure be repaired, redesigned, replaced, repurposed or retired, and who has standing to challenge that decision?
