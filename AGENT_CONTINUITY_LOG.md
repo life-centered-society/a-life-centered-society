@@ -417,3 +417,6 @@ The refreshed checkpoint now states universal provision and cooperation clearly.
 
 
 - Opened [Issue #53](https://github.com/life-centered-society/a-life-centered-society/issues/53) to track comparative learning across energy, water and food. It links the existing energy research and new water/food note and records the key unresolved questions. The continuity/navigation workflow for the latest commit was queued when checked; do not report it as passed until a completed run is inspected.
+
+
+- Strengthened the water/food note after checking the primary methods and case detail. Added PLOS Water's exploratory-model caveat, variable outcome sample sizes (n=100 breakdown; n=70 cumulative downtime), sample-specific downtime/breakdown descriptions and purposive selection of nine narratives. Added USDA food-hub case-source limitations and examples of late buyer cancellations shifting risk to small producers, seasonal forecasting problems and insufficient logistics expertise/manager turnover. These changes narrow claims and make producer risk explicit; no new service design adopted.
