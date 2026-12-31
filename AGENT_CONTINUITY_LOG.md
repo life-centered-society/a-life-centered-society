@@ -508,3 +508,12 @@ The refreshed checkpoint now states universal provision and cooperation clearly.
 - Limits: targeted desk research, not systematic review or legal opinion. No disabled people, institutional survivors, care recipients, families or workers directly consulted by LCSP; no independent review or pilot. Sources span different populations and jurisdictions.
 - No foundational principle, service model, numeric threshold or pilot adopted.
 - Next: survivor-led evidence; high-support-needs service capacity; independent advocacy/oversight; safeguarding in private homes; crisis response; restraint/seclusion reduction; failed transitions and re-institutionalisation; and accessible, consent-based review routes.
+
+
+### 2026-12-30 — Supplemental evidence on choice and independent advocacy
+
+- Extended the institutionalisation note with NCI-IDD 2022–23 measures of choice over residence, housemates and daily activities, privacy and relationships; added 2023–24 NCI-IDD report context.
+- Added the US Protection and Advocacy system: 42 U.S.C. §15043 authority, ACL description of 57 systems and ACL-reported 2024 investigations/facility monitoring.
+- Interpretation: community placement is not evidence of actual autonomy. Measure choices about home, housemates, staff, privacy, routines and relationships. Independent advocacy needs access, investigation powers, adequate capacity, confidentiality and remedy.
+- Limits: NCI is state-system survey data, not a census; ACL activity figures are programme-reported and do not prove access, timeliness, prevention or causal impact.
+- No new principle, model, threshold or pilot adopted.
