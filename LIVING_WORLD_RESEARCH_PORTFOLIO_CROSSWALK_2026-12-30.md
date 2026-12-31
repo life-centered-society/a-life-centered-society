@@ -1,0 +1,81 @@
+# Living-World Research Portfolio Crosswalk — 2026-12-30
+
+**Status:** Preliminary inventory and prioritisation aid. This is not a comprehensive audit of all repository files, a systematic review, or an independent assessment of the science.
+
+**Purpose:** Identify what LCSP already has, distinguish research from frameworks and agendas, show where evidence maturity is limited, and select the next bounded questions without duplicating work.
+
+**Related strategic review:** [LCSP Strategic Review: Purpose, Balance, and Next Priorities](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md) · [Issue #61](https://github.com/life-centered-society/a-life-centered-society/issues/61).
+
+## 1. How to interpret this crosswalk
+
+Evidence maturity labels describe the state of LCSP's project material, not the maturity of the wider scientific field:
+
+- **Programme/framework:** scope, concepts or questions; not an evidence synthesis.
+- **Exploratory note:** preliminary literature-based work; source depth and claim checking vary.
+- **Targeted source-checked synthesis:** some claims traced to primary or authoritative sources; not systematic or independently reviewed.
+- **Independent review / systematic synthesis:** use only when such work has actually occurred.
+
+The rows below are a first-pass map based on known repository records and the Global Living-World Knowledge Atlas Initial Register. Some paths and notes have not been re-fetched individually in this session. Treat them as leads for the next file-level audit, not proof that each note is current or complete.
+
+## 2. Portfolio crosswalk
+
+| Topic | Existing LCSP material | Current maturity | Main gap / risk | Next bounded question |
+|---|---|---|---|---|
+| Earth history, Earth systems and origins/evolution of life | Global Living-World Knowledge Atlas programme; Initial Register; Learning from Living Systems agenda; Master Blueprint Part VI | Programme/framework; no comprehensive review recorded | Scope is broad; established Earth-system science, debated Gaia hypotheses and planetary-intelligence proposals need separation | What are the strongest, well-established accounts of Earth-system co-evolution and the origin/evolution of life, and where do major uncertainties remain? |
+| Microbes, fungi, plants and ecological relationships | Learning from the Living World; distributed-intelligence note; mycorrhizal-networks note; ecosystem information-network framework; marine reef/microbial/fungal and terrestrial willow case maps | Exploratory notes and targeted case synthesis; ecosystem-information audit is preliminary | Risk of generalising from a few organisms/studies; popular claims about forest-wide fungal messaging need careful qualification | Which specific plant–fungus, microbial and multispecies interactions have direct experimental support, under what conditions, and which popular interpretations exceed the evidence? |
+| Biodiversity, evolution, behaviour and ecosystem function | Learning from the Living World; Learning from Living Systems agenda; ecological stewardship/restoration material; Master Blueprint Part VI | Broad agenda/framework with selected examples; no comprehensive biodiversity or ecosystem-function synthesis identified | Thin mapping of taxa, regions, long-term trends, causal mechanisms and counterexamples | Which documented relationships between biodiversity and ecosystem function are robust across contexts, and where are effects context-dependent? |
+| Oceans, freshwater and less-observed aquatic life | Deep-Sea Sensory Ecology and Chemical Information note; Global Atlas programme/register; Learning from Living Systems agenda; water-protection material | Preliminary source-checked desk synthesis, not systematic or independently reviewed | Deep-sea note is focused on selected sensory/chemical examples; rivers, lakes, wetlands, groundwater, polar seas, pelagic systems and cold seeps need broader mapping | What do primary studies establish about sensory ecology and chemical information in one additional aquatic system beyond hydrothermal-vent examples? |
+| Human societies, histories and knowledge traditions | Foundational Principles; Master Framework; Master Blueprint Parts III–IV; research register; numerous service and community case notes | Framework plus targeted case research; not a comparative global history | Risk of over-weighting recent US/California/selected programme cases; Indigenous and local knowledge requires authority, consent and non-extractive practice | Which existing social arrangements have improved wellbeing and ecological outcomes in distinct contexts, for whom, and with what limitations? |
+| Human/nonhuman intelligence, communication, learning and AI | Distributed-intelligence note; connectedness/open-communication note; ecosystem information-network framework; AI invitation and governance materials | Exploratory research plus governance/framework documents | Terms such as cue, signal, communication, learning, coordination and intelligence can be conflated; biological and AI analogies may mislead | Can LCSP apply a consistent evidence vocabulary to one nonhuman case and one human/AI case without assuming equivalence? |
+| Ecological stewardship, restoration and resilience | Ecological Stewardship and Restoration; Learning from Living Systems agenda; Master Blueprint Part VI | Framework/agenda; specific project-level outcome evidence not comprehensively mapped | Need compare restoration outcomes, time horizons, ecological trade-offs, governance, unintended effects and failed projects | Which restoration interventions have independent long-term outcome evaluations, and what conditions explain success or failure? |
+| Societal design and practical systems | Master Blueprint Parts II–VIII; water, food, healthcare/care and energy continuity plans; essential-work/money-free coordination programme; care/energy/food/water research notes | Large developing framework and growing targeted case research; not a validated whole-system model | Recent research concentration risks making one service or economic mechanism dominate; actual affected-person input and real-world tests remain limited | Which existing practices already improve essential access and ecological outcomes, and what can LCSP learn or connect without assuming it must design a replacement? |
+
+## 3. What this map says
+
+1. **LCSP has not ignored the living world.** It has a substantial programme, a subject register, several exploratory notes and a focused set of ecosystem/aquatic case studies.
+2. **But coverage is uneven and preliminary.** A programme covering a subject is not the same as research that answers its questions. The current materials do not amount to a global atlas, comprehensive biodiversity assessment, systematic review, or independently validated body of knowledge.
+3. **The most concrete living-world research is concentrated in selected ecological information and sensory-network examples.** That is a useful entry point, but it should not define the whole living-world programme.
+4. **The societal strand has recently accumulated more sustained case research and implementation detail.** That concentration explains the perceived drift even though the governing purpose still names both strands.
+5. **Participation is a cross-cutting weakness.** Literature about affected people is not direct participation by those people; invitations are not participation; AI review is not independent human or specialist review.
+
+## 4. Recommended next research selection process
+
+Do not choose the next subject because it is novel, fashionable, or easy to summarise. Score candidate questions qualitatively against:
+
+- importance to understanding life and its conditions for flourishing;
+- size and consequence of the knowledge gap;
+- availability of primary evidence and high-quality datasets;
+- ability to include counterevidence and alternative explanations;
+- underrepresentation of organisms, habitats, regions or perspectives;
+- possibility of independent specialist scrutiny;
+- relevance to the second LCSP purpose without forcing a simplistic biological analogy;
+- feasibility of producing a bounded, verifiable contribution.
+
+A good next research task should be answerable in a limited scope, add something beyond a list of examples, and make clear what evidence would change the conclusion.
+
+## 5. Immediate candidates — not yet selected
+
+- **Earth systems and origins/evolution of life:** establish a reliable evidence map and avoid conflating mainstream Earth-system science with speculative planetary-intelligence claims.
+- **Biodiversity and ecosystem function:** examine one clearly bounded relationship and compare evidence across contexts.
+- **Forest/soil relationships:** distinguish established symbioses and nutrient exchanges from stronger claims about network communication or forest-wide coordination.
+- **Aquatic sensory ecology:** extend the existing deep-sea work into a different habitat or taxonomic group, rather than repeating the same vent examples.
+- **Restoration and resilience:** compare independently evaluated interventions, including failures and long-term follow-up.
+- **Animal behaviour, cognition and welfare:** examine a specific evidence question while avoiding anthropomorphic inference and respecting sentience evidence.
+
+No candidate is selected by this crosswalk. Selection should follow review of existing notes and accessible primary sources.
+
+## 6. Next actions
+
+1. Re-fetch and inspect each listed living-world note; verify links, dates, methods, source lists and status.
+2. Expand this table with exact file paths, claim-level audit state, primary sources checked, and last verification date.
+3. Identify missing domains and duplicated material.
+4. Ask what independent scientific expertise would be needed for each candidate.
+5. Select one bounded research question and define its evidence, counterevidence and stopping criteria before writing a new note.
+
+## 7. Limits and accountability
+
+This is a preliminary repository map, not a comprehensive content audit, systematic review, external expert assessment, community consultation, or demonstration of real-world benefit. It does not set workstream percentages or change LCSP's foundational commitments.
+
+> **Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?**
+
+A companion test for this portfolio: **Are we genuinely learning more about life itself, or only adding more headings to a map of what we would like to understand?**
