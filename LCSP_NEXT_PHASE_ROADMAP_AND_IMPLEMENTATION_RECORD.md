@@ -538,3 +538,8 @@ Added NCI-IDD measures of choice over home, housemates, daily activities and pri
 
 
 **Structural validation:** Continuity workflow [#52879332885](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52879332885) passed on commit `ac6ebb951844217808edf420611fbdf339081411`: 183 Markdown files scanned, 684 relative links checked, required continuity files/targets present, and the contribution-record check passed across 57 issue/PR records (one public handling record, Issue #18). This validates repository structure and required record fields only; it does not validate research claims, legal analysis, independent review, usability or real-world outcomes.
+
+
+### Community living: lived experience and workforce continuity (2026-12-30)
+
+Added research note and Issue #58. Next research should examine accessible communication and supported decision-making; overnight, emergency and specialist backup; staff continuity and worker conditions; family workload; independent measurement of restraint/seclusion; and what happens when a transition or provider arrangement fails. Seek disability-led/survivor-led review through accessible, voluntary and privacy-protective methods. No service model or pilot adopted.
