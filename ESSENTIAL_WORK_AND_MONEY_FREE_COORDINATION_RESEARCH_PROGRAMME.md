@@ -226,3 +226,10 @@ The comparative water/food note now includes a deeper assessment of universal fr
 Added a Child Trends analysis of two School Nutrition Association-linked surveys (402 director responses; 1,450 frontline-worker responses across 761 districts). The report finds substantial turnover and staffing challenges among respondents, with workload, burnout, low pay, benefits, supervision, workplace culture and meaningfulness all relevant. Crucially, neither survey was designed to be nationally representative; responses are self-reported and associations are not causal. This is evidence about paid school food work, not a direct test of voluntary contribution under universal provision.
 
 **Next:** broaden beyond one occupation; seek independent evidence on care, sanitation, emergency response and specialist maintenance; measure actual vacancies, turnover, retention, training, worker experience and hidden labour; distinguish paid-work evidence from hypotheses about non-monetary contribution. No staffing model or pilot adopted.
+
+
+## Long-term care and unpaid caregiving — first comparative case (2026-12-30)
+
+Published `LONG_TERM_CARE_WORKFORCE_AND_COOPERATIVE_MODELS_RESEARCH_2026-12-30.md`. The note compares OECD LTC workforce evidence, US and cross-country informal care, respite support, worker-owned home-care cooperative benchmarking and peer-reviewed qualitative studies. It highlights workforce shortages and job-quality problems, the hidden scale and gendered distribution of unpaid care, gaps in respite access, and promising but not causally proven cooperative practices such as worker voice, control, respect, community and training.
+
+**Next:** seek independent longitudinal data on cooperative retention, quality, client continuity, finances and closures; examine US Medicaid HCBS and waiting lists; investigate disability-led/self-directed support; compare family, paid and community care; and develop safe, consent-based ways for care recipients, carers and workers to review the research. These current examples operate within monetary systems and do not validate money-free care. No model, threshold or pilot adopted.
