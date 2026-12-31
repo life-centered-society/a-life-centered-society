@@ -194,3 +194,6 @@ A second research note now examines failure modes and technical limits alongside
 New comparative review: [Learning from Underperforming and Abandoned Community Energy Projects](LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md). It examines the Indonesia MCC community off-grid portfolio, Nepal's 12-site field assessment, abandoned mini-grid research and broader lessons.
 
 The evidence points to interacting system failures: demand assumptions, maintenance and repair, local skills, spare parts, transport, equipment quality, governance/trust, fault reporting, contract expiry and grid transition. It distinguishes non-operational systems from underperforming ones and assets abandoned after grid arrival. This is targeted desk research, not a global failure-rate estimate or validated LCSP design.
+
+
+**Evidence qualification:** The California Energy Commission's seven-project demonstration report records early value but says long-term O&M evidence was limited; specialist support, software maintenance, supplier failure and interconnection delays remained important. Also, the Indonesia source reconciliation uses the MCC final evaluation brief's 23 evaluated grants; a Duke secondary summary's different 24-grant/US$56.4m figures are explicitly flagged in the research note.
