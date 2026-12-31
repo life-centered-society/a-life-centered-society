@@ -54,6 +54,25 @@ The comparison adds an important distinction to the food-hub cases. Removing hou
 
 For LCSP, the transferable functions to investigate are: universal access rules; adequate real-resource provision for staff, food, equipment and facilities; regional procurement/logistics support; professional training and retention; meal quality and cultural acceptability; sufficient time to eat; and transparent monitoring of unmet need, queues, waste and workload. The monetary reimbursements and school-finance arrangements in these examples are not transferable as proof of a money-free model. The case concerns a bounded school service during defined hours and does not establish provision for all people, all meals, or the whole food system.
 
+## 3.2 The essential-work question inside school meals: retention, workload and worker voice
+
+A Child Trends research brief published 30 December 2026 analysed two national surveys conducted with the School Nutrition Association: an October 2025 survey of school nutrition directors (402 district responses) and a February–April 2026 survey of frontline workers (1,450 responses across 761 districts). The authors explicitly state that neither survey was designed to be nationally representative, both relied on self-reported information, and the analyses identify associations rather than cause and effect. The results must not be treated as estimates for all US school food workers.
+
+Within the responding districts, directors reported an average district-level frontline turnover rate of 15% (half of districts reported 5–23%); part-time nonmanagement roles had the highest turnover (21%), compared with 13% for full-time nonmanagement staff and 9% for managers. Among worker respondents, 38% had considered leaving in the previous year and 15% said they were likely or very likely to leave within the next year. Considering leaving is not the same as actual departure.
+
+The study identifies several interacting retention conditions:
+- Low pay was selected as a leading contributor by 67% of directors and 79% of workers. Higher pay was associated with lower manager turnover; step-based pay increases were associated with lower turnover among part-time nonmanagement workers. However, job income was not significantly associated with workers' reported likelihood of leaving after adjustment. This cautions against reducing retention to a single pay variable.
+- Nearly half of worker respondents (48%) said they sometimes or often had difficulty paying for necessities. Many worked part-time or only during the school year; 85% of part-time nonmanagement respondents earned under $25,000 annually from their school food-service job. These findings are sample-specific and do not describe all workers.
+- Workload and physical demands were cited by 54% of directors as a leading contributor to turnover; 78% of workers said coworkers leaving increased their workload. Nearly 90% of directors reported moderate or significant staffing-shortage challenges.
+- Burnout was associated with a higher likelihood of leaving. Workers also identified management/leadership (42%) and negative workplace culture (27%) more often than directors did. A supportive supervisor was associated with lower reported likelihood of leaving.
+- Workers generally found the work meaningful, and greater perceived meaning was associated with lower reported likelihood of leaving. Meaning did not remove the importance of pay, benefits, workload, adequate hours, management and workplace conditions.
+
+This evidence sharpens LCSP's essential-work research but does not answer whether people would voluntarily contribute to a money-free society when their basic needs are secure. The surveyed workers operate within a wage-based employment system; their circumstances cannot be used as a direct proxy for non-monetary contribution. Nor does a survey of one occupation establish how people would respond to dangerous, night, emergency, highly specialised or socially undervalued work in other sectors.
+
+The useful research lesson is that staffing reliability should be studied from the worker's perspective, not inferred from service output or management opinion alone. Relevant measures include actual turnover, vacancies, predictable hours, benefits/security, training, physical demands, workload, burnout, worker voice, supervisory support, autonomy, meaningfulness, and who performs the least desirable tasks. Any LCSP proposal must examine whether universal provision changes the conditions under which people can choose work, while preserving freedom not to contribute and unconditional access to necessities. No conclusion about voluntary staffing at society-wide scale is established.
+
+The Child Trends brief discloses that Claude Opus 5 was used for portions of qualitative data analysis; the authors describe researcher review of the coded responses. This is a useful provenance detail, not evidence that AI independently validated the findings.
+
 ## 4. Cross-sector patterns
 
 Across energy, water and food, the evidence points to recurring vulnerabilities:
@@ -119,3 +138,4 @@ No pilot, service model or numeric success threshold is authorised by this note.
 - Comparative effectiveness study (2025), “Universal Free School Meal Policies and Participation in the US National School Meal Programs,” *JAMA Pediatrics*. https://jamanetwork.com/journals/jamapediatrics/fullarticle/2837218
 - “The effect of universal free school meals on children’s food hardship,” *Food Policy* 124 (2024), 102606. https://doi.org/10.1016/j.foodpol.2024.102606
 - AASA (2026), *The Current State of School Meal Programs: Findings from AASA's Survey on School Meal Programs*. https://www.aasa.org/resources/resource/the-current-state-of-school-meal-programs
+- Solomon, B., Maxfield, E., Ulmen, K. & Chen, Y. (2026), *Key Findings From Two National Surveys of K-12 School Food Service Workforce Turnover*, Child Trends. https://www.childtrends.org/publications/two-national-surveys-K-12-school-food-service-workforce-turnover
