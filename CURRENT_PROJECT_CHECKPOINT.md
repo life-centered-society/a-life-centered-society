@@ -171,3 +171,8 @@ Latest structural validation after the public/regional operating-model research:
 ## Latest research refinement — universal school meals and capacity (2026-12-30)
 
 The rural water/food comparative note has been strengthened using the full 2026 *Nutrients* systematic review and AASA's June–July 2026 survey of 429 district leaders across 43 states. The review reports associations with increased participation, reduced stigma and improved food-security outcomes, but is heterogeneous, has no meta-analysis and includes studies rated high/very high risk of bias. The AASA survey reports practitioner concerns about reimbursement, staffing, procurement, kitchens and reserves; it is not a representative causal evaluation. This supports the distinction between universal entitlement and the operational capacity required to honour it. It does not validate money-free provision. Fetch the research note and issue #53 for detail.
+
+
+## Latest essential-work research refinement — 2026-12-30
+
+The water/food comparative note now includes Child Trends' analysis of two school food workforce surveys (402 director responses and 1,450 frontline-worker responses across 761 districts). It documents reported turnover, workload, burnout, pay/benefits, workplace culture, supervisory support and meaningfulness. Neither survey is nationally representative; findings are self-reported and associational. The evidence concerns wage-based work and does not directly answer how voluntary contribution would function under LCSP. Read Section 3.2 of the comparative note and the corresponding Issue #52/#53 comments.
