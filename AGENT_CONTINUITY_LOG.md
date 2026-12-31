@@ -619,3 +619,8 @@ The continuity workflow [#52891888392](https://github.com/life-centered-society/
 - **Limitations:** Not a complete file-by-file audit, systematic scientific review, independent assessment, affected-person consultation or evidence of real-world benefit.
 - **Next action:** Build the living-world research portfolio crosswalk, then reconcile remaining status/navigation records and select the next bounded question from the mapped gaps.
 - **Do not assume:** This review proves the living-world programme comprehensive, or that invitations equal participation, or that a new strategic allocation has been formally adopted.
+
+
+## Follow-on deliverable — living-world portfolio crosswalk (2026-12-30)
+
+Created [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md) and linked it from the initial atlas register and README. It maps eight connected areas, distinguishes framework/agenda documents from exploratory and targeted source-checked work, and identifies file-level verification as the next task. The crosswalk is preliminary; exact file-level re-fetch and source-status verification remain outstanding.
