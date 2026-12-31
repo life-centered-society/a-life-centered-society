@@ -1166,3 +1166,12 @@ Targeted desk research only; no direct consultation, independent review, systema
 **Immediate sequence:** (1) bounded claim-level evidence audit of consequential existing research; (2) desk-based end-to-end overnight home/community care model and failure-mode tests; (3) accessible, consent-based and appropriately resourced participation protocol before outreach; (4) concrete ethical conflict cases; (5) only later, a community-requested and co-designed practical activity if appropriate.
 
 **Limits:** No audit sample has yet been completed under the new protocol; no direct affected-person consultation or organisation outreach has occurred; no live service, pilot, recruitment, sensitive-data collection or expenditure is authorised. No real-world benefit is claimed. Structural link checks remain distinct from substantive evidence verification.
+
+
+### First source-checking pilot — 2026-12-30
+
+Completed a small, purposive source-checking pilot on five claim groups in community-living and care research. See [INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md).
+
+The pilot identified one factual wording error in the NCI-IDD jurisdiction count (“27 states and DC” corrected to “27 jurisdictions: 26 states plus DC”) and one material omitted qualification in the Esteban et al. (2023) study: only 13 of the 47 people moving were interviewed directly, those with sufficient spoken-language ability for that interview method. NCI workforce figures, ANCOR provider-survey figures and the Kueakomoldej systematic-review summary were supported at the level checked, with qualifications. The Navas et al. 2025 paper was not included because full-text access was unavailable.
+
+This was a small, purposive AI-assisted check, not a representative audit, independent human review or basis for an LCSP-wide error rate. The corrected community-living research note was fetched back for verification. Next steps are full-text/methodological checks and independent human review where feasible.
