@@ -1111,3 +1111,8 @@ Added `SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md` and Issue #
 ## 2026-12-30 — Self-directed care and unmet need
 
 Added `SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md` and Issue #55. Preliminary findings: self-direction can improve recipient control and satisfaction and may improve family-carer wellbeing, but it requires support brokers, financial administration, contingency plans and public quality oversight. A systematic review found no apparent reduction in caregiving hours. KFF's 2026 analysis estimates almost 650,000 people on HCBS waiting/interest lists, with important data limitations. Self-direction does not by itself create entitlement, worker capacity, adequate hours or emergency backup. Existing programmes are monetary and do not validate money-free provision. No model, policy, threshold or pilot adopted; no disability-led consultation or independent review of this synthesis.
+
+
+## 2026-12-30 — Disability-led perspectives on self-directed support
+
+Added `DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md` and Issue #56. The synthesis examines NCIL's Independent Living principles, supported decision-making, a 2025 participatory review of English Individual Service Funds and a 2023 US stakeholder survey. Main lesson: a right to choose must not become a duty to administer. Genuine control depends on accessible information, supported decision-making, administrative assistance, adequate worker supply, continuity, independent advocacy and disabled people's power in governance. Survey limitations and sponsorship are disclosed. No direct LCSP consultation, independent review, model or pilot.
