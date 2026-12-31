@@ -178,3 +178,8 @@ The institutionalisation note now includes NCI-IDD reported choice/privacy data 
 ## Latest research handover — community living and support workforce (2026-12-30)
 
 Read `COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md` and Issue [#58](https://github.com/life-centered-society/a-life-centered-society/issues/58). Key findings: self-reports and staff reports can diverge; community transition studies show benefits for people with extensive support needs but continuing restrictions; formerly institutionalised US adults may retain disadvantages; stable, respectful support matters; workforce turnover/vacancies are substantial; positive behaviour support is not proof of reduced restraint/seclusion. This is targeted desk research, not consultation or independent review. No model or pilot adopted. Next: accessible communication, overnight/emergency capacity, specialist backup, worker conditions, family burden and independent restrictive-practice measurement.
+
+
+## Independent AI collaboration — current next step
+
+The shared AI collaboration hub already exists in [AI_AGENT_COLLABORATION_HUB.md](AI_AGENT_COLLABORATION_HUB.md), with [Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51) as the public coordination room. The next bounded step is the [Independent AI Cross-Review Pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), tracked in [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). It proposes a read-only review by Claude, if the user chooses. No connection, external invitation, review, write access or automation is yet established. Fetch the live protocol and issue before acting.
