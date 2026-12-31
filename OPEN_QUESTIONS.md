@@ -203,3 +203,13 @@ Related evidence note: `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_F
 - How can workforce hours, wages, vacancies, turnover, training, workload and hidden unpaid work be measured directly rather than inferred from stakeholder perceptions?
 - Which universal-service benefits persist when temporary funding ends, and what happens when a policy is withdrawn?
 - How can the operational functions demonstrated in publicly funded school meals be translated into LCSP's money-free direction without assuming that monetary reimbursements or school-finance arrangements transfer?
+
+
+## Essential-work retention and worker experience — school food case (2026-12-30)
+
+- What proportion of essential roles remain unfilled, and what are actual vacancy, turnover, retention and training-completion rates?
+- How do pay/security, predictable hours, benefits, physical demands, burnout, autonomy, worker voice, supervision and workplace culture interact?
+- Do managers and frontline workers describe the causes of turnover differently, and how are those differences incorporated into service design?
+- How can undesirable tasks be redesigned, shared fairly, rotated safely or reduced without making contribution compulsory?
+- How can meaningful work and supportive relationships be strengthened without romanticising low pay, insecurity, overwork or unpaid labour?
+- Which findings from wage-based employment can and cannot inform voluntary contribution when basic necessities are unconditionally provided?
