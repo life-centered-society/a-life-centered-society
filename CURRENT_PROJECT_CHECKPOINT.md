@@ -179,3 +179,8 @@ The water/food comparative note now includes Child Trends' analysis of two schoo
 
 
 **Latest structural validation for this research update:** [Continuity check #52871941469](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52871941469) passed on commit `4b15aef3d06cd3e5e9409909bb0e63774b34768b`. It scanned 179 Markdown files, checked 678 relative links, confirmed required continuity files/targets, and passed the contribution-record field check across 53 issue/PR records (one public contribution handling record, Issue #18). This validates repository structure and required record fields only; it does not validate the research, establish independent review or usability, or demonstrate service feasibility or real-world benefit.
+
+
+## Latest research addition — long-term care and unpaid caregiving (2026-12-30)
+
+Read `LONG_TERM_CARE_WORKFORCE_AND_COOPERATIVE_MODELS_RESEARCH_2026-12-30.md` and Issue #54. The note examines OECD workforce evidence, US and cross-country informal care, respite and worker-owned home-care cooperatives. It distinguishes sector-reported benchmarks and small qualitative studies from causal evidence; identifies gendered unpaid-care burdens and service/workforce gaps; and explicitly says monetary cooperative models do not validate money-free care. No model, threshold or pilot adopted. No affected-person consultation or independent review has occurred.
