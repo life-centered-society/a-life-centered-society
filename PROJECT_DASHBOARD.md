@@ -259,3 +259,6 @@ The institutionalisation note now includes NCI-IDD measures of choice, privacy a
 
 
 The P&A comparison has been strengthened using the official US Code: statutory provider-independence, investigative access, staffing, grievance procedures, public input and lived-experience governance safeguards are recorded in the research note. No LCSP oversight architecture is adopted.
+
+
+**Structural validation:** Continuity workflow [#52879332885](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52879332885) passed on commit `ac6ebb951844217808edf420611fbdf339081411`: 183 Markdown files scanned, 684 relative links checked, required continuity files/targets present, and the contribution-record check passed across 57 issue/PR records (one public handling record, Issue #18). This validates repository structure and required record fields only; it does not validate research claims, legal analysis, independent review, usability or real-world outcomes.
