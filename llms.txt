@@ -105,3 +105,6 @@ Standing accountability question: **Are we actually helping life flourish, or ar
 ## Institutionalisation and community living research (2026-12-30)
 
 - [INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-30.md](INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-30.md) — systematic and longitudinal outcome evidence, disability-led perspectives, UN guidance, restrictive practices, service-system failures and 2026 US legal developments. See [Issue #57](https://github.com/life-centered-society/a-life-centered-society/issues/57). Community placement is not the same as community living. Targeted desk research; no direct consultation, independent review, legal opinion, model or pilot.
+
+
+Supplement to institutionalisation research: NCI-IDD data on choice, privacy and relationships, plus US Protection and Advocacy statutory authority and ACL-reported activity, are now included in Sections 6A–6B of the research note. These measures reinforce that community placement is not a proxy for autonomy; survey and programme activity figures have limitations.
