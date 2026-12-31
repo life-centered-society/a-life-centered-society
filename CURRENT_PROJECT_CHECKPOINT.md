@@ -240,3 +240,6 @@ The user has agreed to shift LCSP effort away from primarily producing more rese
 Start with [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md) and [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60). Immediate sequence: bounded evidence audit; desk-based overnight home/community care service map and failure scenarios; accessible and appropriately resourced participation protocol before outreach; ethical conflict case studies; only later consider a community-requested practical activity.
 
 This is a plan, not completed work. No audit results, affected-person consultation, external outreach, community partnership, live service, pilot or demonstrated benefit are claimed. No recruitment, sensitive-data collection, expenditure or intervention is authorised.
+
+
+**First evidence check:** [Initial Claim-Checking Pilot](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md) completed a small purposive source check of five claim groups in community-living and care research. One NCI jurisdiction-count wording error was corrected and a material interview-sample limitation was added to the Esteban et al. study. This is not a representative audit, overall error-rate estimate or independent human review.
