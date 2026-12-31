@@ -507,3 +507,8 @@ From this date forward, every substantive LCSP decision is to be documented in t
 **Qualification:** targeted desk review, not systematic review, independent engineering assessment, community consultation or validation of LCSP mechanisms. Tariff-based recommendations in source reports cannot be assumed to transfer directly to a money-free model.
 
 **Unresolved:** sustainable staffing and maintenance without access-conditioned tariffs; transparent allocation and appeal; demand adaptation; regional repair capacity; asset transition/repurposing; ecological lifecycle burdens; and proof that workloads are not shifted to hidden unpaid contributors.
+
+
+### Source correction — Indonesia community-energy portfolio figures (2026-12-30)
+
+During source verification, the MCC October 2022 final evaluation brief was opened directly. It reports 23 evaluated grants and US$85.3m, with 6 non-operational, 13 suboptimal and 4 functioning optimally. The ICPSR catalogue describes the original 26-grant programme and US$85.3m. The Duke 2023 summary gives 24 grants and US$56.4m. The discrepancy in portfolio scope/amount is unresolved in that secondary summary. The comparative research note was corrected to use the final MCC brief's denominator and to disclose the difference. This is a source-quality correction, not a change in LCSP direction or decision.
