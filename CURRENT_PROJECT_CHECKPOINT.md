@@ -212,3 +212,6 @@ Read `INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-3
 ### Supplemental evidence — lived choice and independent advocacy (2026-12-30)
 
 The institutionalisation research note now includes NCI-IDD choice/privacy data and US Protection and Advocacy authority/activity. See Sections 6A–6B. Key point: community placement is not a proxy for control; independent advocacy must be accessible and capable of investigation/remedy. Figures are state-system survey and programme activity data, not causal proof. No model, threshold or pilot adopted.
+
+
+P&A clarification: Section 6B of the institutionalisation note now reflects official US Code requirements for independence from service providers, access to people/records, qualified staffing, client grievance procedures, public comment and lived-experience representation in specified governance structures. US-specific reference only; no LCSP oversight model adopted.
