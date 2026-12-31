@@ -1093,3 +1093,8 @@ Added a detailed school food workforce evidence section based on Child Trends' a
 
 
 **Latest structural validation for this research update:** [Continuity check #52871941469](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52871941469) passed on commit `4b15aef3d06cd3e5e9409909bb0e63774b34768b`. It scanned 179 Markdown files, checked 678 relative links, confirmed required continuity files/targets, and passed the contribution-record field check across 53 issue/PR records (one public contribution handling record, Issue #18). This validates repository structure and required record fields only; it does not validate the research, establish independent review or usability, or demonstrate service feasibility or real-world benefit.
+
+
+## 2026-12-30 — Long-term care, unpaid caregiving and cooperative models
+
+Added `LONG_TERM_CARE_WORKFORCE_AND_COOPERATIVE_MODELS_RESEARCH_2026-12-30.md`. Initial evidence indicates LTC workforce growth has not kept pace with demand in many OECD countries; unpaid family care is extensive, gendered and can carry major time, health and financial burdens; respite is often wanted but underused. Worker-owned home-care cooperatives report lower turnover than wider-industry comparisons, while small qualitative studies identify worker voice, control, respect, community, training and compensation as possible contributors. These are descriptive/qualitative findings, not causal proof. No care recipient or worker consultation, independent LCSP review, care design or pilot has occurred. The examples remain within monetary systems and do not validate money-free care.
