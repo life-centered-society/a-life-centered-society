@@ -561,3 +561,14 @@ Linked the protocol from AGENTS.md, AI_AGENT_COLLABORATION_HUB.md, AI_AGENT_INVI
 
 
 **Validation:** The continuity workflow [#52888800708](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52888800708) passed on commit addc6d5ccda8a33622c037f6488a6c2d05178256. It scanned 185 Markdown files, checked 708 relative links, confirmed required continuity files and targets, and passed the contribution-record field check across 59 issue/PR records (one public contribution handling record, Issue #18). This is structural validation only; it does not validate the substance of the protocol, prove Claude participation, test usability or establish independent review. The changed files were also fetched back and checked for the Issue #59 link and read-only scope.
+
+
+### User-approved shift toward testing, verification and meaningful participation — 2026-12-30
+
+The user agreed to shift LCSP effort away from primarily expanding research/documentation and toward substantive evidence checking, practical testing and involving affected people. Added [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md) and opened [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60).
+
+The planned sequence is: (1) bounded transparent claim-level audit of consequential existing research; (2) desk-based end-to-end overnight home/community care service model and failure-mode testing; (3) accessible, consent-based and appropriately resourced participation protocol before outreach; (4) concrete ethical conflict case studies; (5) only later consider a community-requested, co-designed practical opportunity with safeguards and measurable outcomes.
+
+The established foundational commitment to universal provision of necessities and cooperation, and the established money-free/non-profit direction, are preserved. Practical mechanisms remain open to evidence-based testing and revision.
+
+No audit results under the new protocol, affected-person consultation, independent human review, organisation outreach, community partnership, live service, pilot, recruitment, sensitive-data collection, expenditure or real-world benefit is claimed or authorised. Public GitHub must not be used to solicit personal care or health histories. Fetch and verify all subsequent updates; distinguish plans from completed work and structural checks from substantive validation.
