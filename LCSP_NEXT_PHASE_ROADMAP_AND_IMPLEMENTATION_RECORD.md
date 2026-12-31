@@ -482,3 +482,8 @@ Published a targeted comparative review of the MCC/Indonesia community off-grid 
 
 
 Further source work added the full CEC/Navigant seven-demonstration report. It provides early operational evidence but cautions that O&M follow-up was limited, while documenting specialist service dependence, software/control maintenance, supplier failures and interconnection delays. This strengthens the need for lifecycle and long-term service evaluation rather than commissioning-based success claims.
+
+
+### Cross-sector research extension: water and food — 2026-12-30
+
+Added comparative research on rural water-service sustainability and food-hub closures. The work tests whether energy's recurring problems—unclear lifecycle responsibility, specialist support gaps, fragile expertise, governance and workload assumptions—also appear in other essential services. Preliminary evidence suggests overlap, but also records counterexamples and sector-specific physical constraints. Next: compare broader food-system and public-service models, examine staffing and supply chains, and seek independent/affected-community scrutiny. Research only; no model adopted or pilot authorised.
