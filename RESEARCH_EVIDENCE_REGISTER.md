@@ -182,3 +182,8 @@ Interpretation: failures are systemic and context-specific, not simply technolog
 
 
 **Source reconciliation correction — Indonesia portfolio figures:** A closer check of the MCC October 2022 final evaluation brief shows 23 evaluated grants and US$85.3m; the ICPSR catalogue describes the original 26-grant programme and US$85.3m. The Duke 2023 summary instead says 24 grants and US$56.4m. These scope/amount differences are unresolved in the Duke summary. The comparative failure note has been corrected to use the MCC final brief's denominator (6/23 non-operational, 13/23 suboptimal, 4/23 functioning optimally) and explicitly preserve the discrepancy. Do not repeat the Duke figures as the final evaluation portfolio totals.
+
+
+## California Energy Commission microgrid demonstration lessons — 2026-12-30
+
+Inspected the full 88-page CEC/Navigant report on seven EPIC-funded demonstrations. The report records early operational value (reported utility energy-cost savings of about 20–60% and demand-charge savings above 40% for systems with at least a year of operation), but most systems did not cover all site load. Crucially, the report says O&M evidence was limited because several projects had not operated for long or were not yet operational; long-term performance data were still needed. It identifies need for long-term specialist service, ongoing software/control maintenance, vendor failures, supplier redundancy, incomplete component communication standards, and interconnection delays (average about 17 months for completed timelines, range 3 months to 3 years). These are facility/utility demonstration cases, not universal household provision or money-free models.
