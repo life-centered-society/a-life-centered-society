@@ -255,3 +255,12 @@ The institutionalisation note now records that 42 U.S.C. §15043 requires P&A in
 ## Community living: lived experience and support workforce — 2026-12-30
 
 Added `COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md` and Issue #58. Evidence includes: a UK qualitative study comparing 87 self-reports with 120 support-worker reports; Spanish community transition studies involving people with extensive support needs; a US propensity-matched analysis finding persistent loneliness and lower support-related choice among formerly institutionalised adults; a Washington State interview study on trust/respect/staff stability; NCI-IDD 2024 workforce data (27 states/DC; weighted turnover ratio 37.1%, full-time vacancies 9.7%, part-time vacancies 13.2%); ANCOR's 2025 provider survey; and research cautioning that positive behaviour support is not itself proof of reduced restraint/seclusion. Targeted synthesis only; no LCSP consultation, independent review or pilot.
+
+
+## 2026-12-30 — Initial claim-checking pilot and source corrections
+
+Added [Initial Claim-Checking Pilot: Community-Living and Care Research](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md). This was a five-group, purposive exploratory source check, not a representative sample and not an LCSP-wide error-rate estimate.
+
+Findings: one factual wording error corrected in the community-living workforce note (NCI-IDD 2024 comprised 27 jurisdictions total: 26 states plus DC, not “27 states and DC”); one material participant-selection qualification added to the Esteban et al. (2023) community-home study (13 of 47 people moving were interviewed directly, those with sufficient spoken-language ability for that interview method); NCI workforce figures, ANCOR provider-survey figures and Kueakomoldej et al. systematic-review summary were supported at the level checked, with source/method limitations preserved. The Navas et al. 2025 article was not audited in this sample because full-text access was unavailable.
+
+The audit note records source access, exact claim groups, classifications, limitations and next checks. No numerical error rate is justified. This AI-assisted check is not independent specialist or human review.
