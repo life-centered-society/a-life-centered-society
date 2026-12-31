@@ -465,3 +465,10 @@ Created [the research programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESE
 ### 2026-12-30 — Bounded community-energy coordination case study
 
 Initiated comparative research on community energy as the first concrete case for the essential-work and money-free-coordination programme. The note compares control architectures, governance arrangements and case evidence, and sets out a candidate layered/federated architecture strictly as a hypothesis. Next work is primary-source extraction, failed-case comparison, external supply-chain analysis and independent challenge—not pilot deployment.
+
+
+### 2026-12-30 — Community-energy operational stress test
+
+Extended the first community-energy case study with operational failure evidence and primary distributed-control research. The new note covers RADIANCE/Cordova, Deering repair delays and system integration, Chemehuevi supplier/subcontractor failure, and ADMM/distributed optimal power flow under non-convexity and imperfect communications. The candidate architecture now treats maintenance, repair, training, spare parts and supply continuity as an explicit capability to investigate.
+
+**Next:** deeper operating-data extraction, additional failed/underperforming cases, lifecycle supply-chain analysis, algorithm stress testing, and independent technical/community challenge. Research only; no architecture adopted and no pilot authorised.
