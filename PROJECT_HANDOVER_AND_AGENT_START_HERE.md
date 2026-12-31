@@ -183,3 +183,8 @@ Read `COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-3
 ## Independent AI collaboration — current next step
 
 The shared AI collaboration hub already exists in [AI_AGENT_COLLABORATION_HUB.md](AI_AGENT_COLLABORATION_HUB.md), with [Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51) as the public coordination room. The next bounded step is the [Independent AI Cross-Review Pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), tracked in [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). It proposes a read-only review by Claude, if the user chooses. No connection, external invitation, review, write access or automation is yet established. Fetch the live protocol and issue before acting.
+
+
+## Independent AI collaboration — current next step
+
+The shared AI collaboration hub already exists in [AI_AGENT_COLLABORATION_HUB.md](AI_AGENT_COLLABORATION_HUB.md), with [Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51) as the public coordination room. The next bounded step is the [Independent AI Cross-Review Pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), tracked in [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). It proposes a read-only review by Claude, if the user chooses. No connection, external invitation, review, write access or automation is yet established. Fetch the live protocol and issue before acting.
