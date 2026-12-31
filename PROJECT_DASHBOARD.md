@@ -218,3 +218,6 @@ The evidence points to interacting system failures: demand assumptions, maintena
 
 
 **Latest structural validation:** [Continuity check #52870527746](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52870527746) passed after the public/regional water and food operating-model research was added: 179 Markdown files scanned, 678 relative links checked, required continuity files/targets present, and contribution-record field checks passed across 53 issue/PR records. Structural validation only; not content-quality, independent-review, usability or real-world outcome validation.
+
+
+**Universal access / service-capacity evidence:** The school-meals comparison has been strengthened with the 2026 systematic review and AASA's 2026 survey of 429 district leaders. Universal free meals are associated with higher participation, reduced stigma and improved food-security outcomes, but staffing, procurement, kitchen capacity, queues, meal time and adequate ongoing resources constrain delivery. Evidence limitations are explicit; these monetary public-service cases do not validate a money-free system. See `LEARNING_FROM_RURAL_WATER_SYSTEMS_AND_FOOD_HUB_CLOSURES_2026-12-30.md`.
