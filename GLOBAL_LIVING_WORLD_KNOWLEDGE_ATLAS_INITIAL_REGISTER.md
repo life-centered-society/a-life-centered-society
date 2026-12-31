@@ -139,3 +139,11 @@ This register is an initial navigation layer and work plan. It does not mean eve
 - **Current project material:** `RESEARCH_NOTE_COMPARATIVE_BIOLOGICAL_RESILIENCE_ACROSS_LIFE.md`; linked foundations in the LIFE-02 multicellularity note and LIFE-03 cellular coordination and homeostasis note.
 - **Evidence state:** A preliminary selected-source synthesis compares plant systemic signalling and regeneration, fungal mycelial networks, microbial nutrient cycling, animal tissue repair and cross-scale resilience frameworks. Evidence is uneven across taxa; the note is not a systematic review or independent specialist assessment. There is no validated universal measure of flourishing across life.
 - **Next bounded action:** Build a primary-study source-and-claims matrix for one bounded case in each major group. Record organism, disturbance, methods, function measured, timescale, costs, counterevidence and transfer limits. Keep persistence, resistance, recovery, acclimation, adaptation, health and flourishing distinct.
+
+
+### LIFE-04A — Primary-study comparison of biological resilience
+
+- **Scope:** Four illustrative primary-study cases: drought and rewatering in maize; grazing disturbance in *Phanerochaete velutina* mycelial networks; prolonged warming and dormancy/dispersal in soil microbial communities; and experimental heatwave responses in nestling tree swallows.
+- **Current project material:** `COMPARATIVE_BIOLOGICAL_RESILIENCE_PRIMARY_STUDY_MATRIX.md`; overarching synthesis in `RESEARCH_NOTE_COMPARATIVE_BIOLOGICAL_RESILIENCE_ACROSS_LIFE.md`.
+- **Evidence state:** An initial source-and-claims matrix has been published from accessible article abstracts and repository records. The cases illustrate function-specific recovery, incomplete return, reorganisation, resource/context dependence and possible costs. Some full-text methods and supplements have not yet been inspected. The cases are illustrative and do not represent all taxa in each group.
+- **Next bounded action:** Extract full methods, sample sizes, statistical uncertainty and exact outcome definitions; add contrasting primary studies and counterexamples; distinguish measured function from structure/composition; seek independent specialist criticism.
