@@ -1128,3 +1128,6 @@ New note: `INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026
 ### Institutionalisation research refinement — choice and independent advocacy (2026-12-30)
 
 The note now includes NCI-IDD survey indicators on choice of home/housemates, privacy, daily activities and relationships, plus US Protection and Advocacy statutory authority and ACL-reported 2024 activity. These show why actual lived control and independent remedy need measurement. They are system-survey and programme-activity data, not proof of universal access or causal effectiveness. See Sections 6A–6B of the research note. No model or pilot adopted.
+
+
+The institutionalisation note's P&A section has been checked against the official US Code and now records statutory provider-independence, access, staffing, grievance, public-input and governance provisions. This is a US-specific reference model for further scrutiny, not an adopted LCSP structure.
