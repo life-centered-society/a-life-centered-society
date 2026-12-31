@@ -100,3 +100,8 @@ Standing accountability question: **Are we actually helping life flourish, or ar
 ## Disability-led care research (2026-12-30)
 
 - [DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md](DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md) — Independent Living principles, supported decision-making, Individual Service Funds and self-direction workforce experiences. See [Issue #56](https://github.com/life-centered-society/a-life-centered-society/issues/56). Key question: how to ensure a right to choose does not become a duty to administer. No direct LCSP consultation or independent review; no model or pilot adopted.
+
+
+## Institutionalisation and community living research (2026-12-30)
+
+- [INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-30.md](INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-30.md) — systematic and longitudinal outcome evidence, disability-led perspectives, UN guidance, restrictive practices, service-system failures and 2026 US legal developments. See [Issue #57](https://github.com/life-centered-society/a-life-centered-society/issues/57). Community placement is not the same as community living. Targeted desk research; no direct consultation, independent review, legal opinion, model or pilot.
