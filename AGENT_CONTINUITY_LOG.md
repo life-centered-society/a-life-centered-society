@@ -627,3 +627,14 @@ Created [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFO
 
 
 - **Structural validation:** Continuity workflow [#52894053304](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52894053304) passed on the status-update commit `376d2f6394981030a69c1e8c35093d0ba0b90765`. This validates required continuity/navigation structure and links for the commit; it does not validate scientific content, the completeness of the portfolio crosswalk, independent review, participation or real-world outcomes.
+
+
+## 2026-12-30 — Active LCSP work paused at owner's request
+
+The owner asked that necessary work be documented and active LCSP work then pause so the conversation could continue without a project-work agenda.
+
+- **Instruction:** Do not initiate further LCSP research, repository edits, outreach, recruitment, pilots or other project tasks unless the owner asks to resume.
+- **Status:** Temporary pause, not closure or abandonment.
+- **Last completed work:** Strategic review and first-pass living-world research portfolio crosswalk published; Issue #61 opened; top-level records updated. Workflow #52894053304 passed for the status-update commit. The subsequent continuity-log update was fetched back, but a separate workflow run for that final update was not confirmed.
+- **Resume point:** Read the strategic review, portfolio crosswalk, current status and latest continuity log; then verify the listed living-world research files, evidence maturity, methods and sources before choosing a bounded question.
+- **Important:** Recommendations in the strategic review remain proposals for consideration. Foundational LCSP commitments remain unchanged.
