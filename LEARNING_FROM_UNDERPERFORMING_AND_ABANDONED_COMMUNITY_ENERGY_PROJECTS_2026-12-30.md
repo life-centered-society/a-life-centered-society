@@ -181,7 +181,24 @@ Do not invent universal numerical thresholds before knowing the service, context
 5. Grid arrival can make an isolated system redundant or stranded without being a technical failure. Coordination and transition planning matter.
 6. A money-free essential-service model would avoid one identified barrier—ability to pay as a condition of access—but would not automatically solve maintenance, scarcity, staffing, governance or ecological constraints. Those require explicit mechanisms and evidence.
 
-## 10. Research status, limitations and next steps
+## 10. California demonstration projects: useful successes, but still a warning about long-term evidence
+
+A California Energy Commission report examined seven EPIC-funded microgrid demonstrations for critical facilities and renewable-heavy applications. It records real technical learning and value: microgrids with at least a year of operation reported energy-cost savings of roughly 20% to nearly 60% and demand-charge savings above 40%. However, most systems were not sized to cover all facility loads. These were ratepayer-funded demonstrations at facilities such as fire stations, a wastewater plant, a hospital, a college and a community-scale system—not tests of universal household provision or a money-free economy.
+
+The report itself cautions that O&M lessons were limited because many demonstrations had not operated for long, or were not yet operating. It says long-term performance data still needed to be collected. It also identifies several constraints:
+- Microgrids typically need long-term specialist service agreements because the customer/site host often lacks staff and engineering capacity to maintain complex systems.
+- Software, controls integration and version updates create maintenance work beyond conventional equipment servicing.
+- Battery and controls suppliers went out of business during the demonstration period; interviewees recommended backup suppliers and early supplier due diligence.
+- Interconnection took an average of about 17 months for the cases with completed timelines, ranging from three months to three years. Material design changes could restart the process.
+- Communication protocols and controller standardisation were incomplete, and more complex applications often required custom engineering and testing.
+
+This evidence qualifies a simplistic “community-owned equals self-sufficient” assumption. Local ownership can be meaningful, but complex infrastructure may still require durable regional or specialist service capacity. It also suggests that interconnection, standards and regulatory processes must be included in project schedules and transition planning.
+
+Source:
+- Vogel et al., Navigant Consulting (2020; CEC publication CEC-500-2024-067, June 2024), *Lessons Learned from Energy Commission Microgrid Projects*: https://www.energy.ca.gov/publications/2024/lessons-learned-energy-commission-microgrid-projects-best-practices-epic-pon-14
+- Full report: https://www.energy.ca.gov/sites/default/files/2024-06/CEC-500-2024-067.pdf
+
+## 11. Research status, limitations and next steps
 
 This is a targeted comparative desk review, not a systematic review or meta-analysis. The Indonesia evaluation is a substantial portfolio assessment but relates to one grant programme and context. The Nepal study is a small 12-site field assessment with mixed technologies and snapshot classifications. The 2025 abandoned-mini-grid paper analyses two repurposing cases. Other sources are policy syntheses or institutional evaluations. Some findings rely on interviews, project reports or operator accounts. They do not establish causal effects for every case or prove that any proposed LCSP alternative will succeed.
 
