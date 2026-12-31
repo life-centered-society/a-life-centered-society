@@ -207,3 +207,8 @@ The first comparative extension beyond energy examines rural water-service susta
 
 
 **Universal food access comparator added (2026-12-30):** US universal free school meals provide a bounded example of meals supplied to all students in covered settings regardless of household income. A 2026 systematic review reports increased participation, reduced stigma and improved food security, alongside staffing, kitchen-capacity, queue and meal-time constraints. This helps examine how access rules and service capacity interact. It does not test a money-free economy or a whole food system. See the expanded water/food comparative note.
+
+
+## Operating arrangements in public and community water and food (2026-12-30)
+
+Published `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_FOOD_2026-12-30.md`. Examined the US Rural Water Circuit Rider shared specialist-support programme; Water for Good's Ethiopia regional service-provider groups, Tanzania public-authority/community-operator arrangement, and Central African Republic direct professional service model; California farm-to-school intermediary and regional food hub; and Maine regional school-food infrastructure/coordination projects. Preliminary lesson: local operation and participation can be combined with regional specialist maintenance, public oversight, shared logistics and aggregation. Risks include provider dependence, fee-based exclusion, grant discontinuity, committee capture, capacity ceilings and unverified provider-reported performance. These examples do not test money-free provision. No design or pilot adopted.
