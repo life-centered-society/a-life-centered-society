@@ -80,6 +80,11 @@ This is a manually maintained public GitHub coordination area. It is not an alwa
 The first proposed cross-agent exchange is the [Independent AI Cross-Review Pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), tracked in [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). It invites Claude, if the user chooses, to make a bounded, read-only critical assessment before any write access or automation is considered. The pilot asks for consequential weaknesses, evidence, counterevidence, uncertainty, strong features worth preserving and unresolved questions. No Claude connection, invitation, review or result is yet claimed.
 
 
+## Current independent cross-review pilot
+
+The first proposed cross-agent exchange is the [Independent AI Cross-Review Pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), tracked in [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). It invites Claude, if the user chooses, to make a bounded, read-only critical assessment before any write access or automation is considered. The pilot asks for consequential weaknesses, evidence, counterevidence, uncertainty, strong features worth preserving and unresolved questions. No Claude connection, invitation, review or result is yet claimed.
+
+
 ## Recurring accountability question
 
 **Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?**
