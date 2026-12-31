@@ -313,3 +313,20 @@ Tracked in [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATIO
 - What outcome measures, baseline, independent oversight, stop conditions and remedy would be necessary before any trial could be considered?
 
 No consultation, audit result, live service, trial or real-world benefit is claimed by listing these questions.
+
+## Overnight home and community support — operational questions opened 2026-12-30
+
+See [Overnight Home and Community Support Service Map and Failure Test](OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md).
+
+- What are the actual rates, duration and consequences of missed, late, shortened or unsuitable overnight shifts, by service type and geography?
+- How often do written contingency plans result in a competent, acceptable replacement arriving within the person's own safe response window?
+- How should awake overnight, sleep-in, scheduled-check, on-call and remote arrangements be distinguished in evidence and service planning, and who decides which is acceptable?
+- What is the real capacity of local and regional backup pools when absences overlap? How can double-counting be prevented?
+- Which tasks require specialist or licensed competence, and what happens when qualified advice or response is unavailable overnight?
+- How can worker rest, fatigue, travel, training, safe refusal and stable relationships be protected without leaving recipients unsupported?
+- How can the system avoid silently transferring staffing gaps to family members or unpaid supporters?
+- What recipient-defined measures best capture dignity, control, safety, privacy, continuity and the effects of unwanted substitutions?
+- What local dependencies exist for equipment, power, communication, transport, medication and critical supplies?
+- How should genuinely simultaneous essential needs be prioritised without wealth-based or worth-based ranking, and with meaningful appeal?
+
+These remain open questions. No numeric staffing or response threshold, service design or pilot has been adopted.
