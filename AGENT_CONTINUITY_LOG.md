@@ -584,3 +584,13 @@ The community-living note was corrected and fetched back. This was a small, purp
 
 
 **Structural validation status for this phase update:** The phase plan, initial audit note, corrected community-living note, decision/status/evidence records, dashboard, checkpoint, handover, README and llms index were fetched back from GitHub. The audit note confirms the correction and Esteban participant-selection qualification; the supporting records link to the phase and audit. A push-triggered continuity workflow run was not returned for final file-update commit 618415827f8c7c10592fdb4b915941f0dc84996e at the time of checking. Therefore automated structural validation of this update remains unconfirmed. Fetch-back verification is not a substitute for the repository workflow, independent human review or substantive validation.
+
+## 2026-12-30 — Overnight home/community support stress test
+
+**Work completed:** Published [OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md](OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md). The note maps six service functions, differentiates overnight coverage patterns, tests ten hypothetical failure scenarios and one combined-failure case, records provisional scarcity safeguards, candidate measures and future stop conditions. Sources include CMS self-direction/contingency guidance, ANCOR 2025 provider survey, NCI-IDD 2024 workforce report, CDC disability emergency planning and HHS ASPR homecare emergency resources.
+
+**Key distinction:** CMS guidance requires an individualised backup plan for events such as worker sickness, but that requirement does not establish that backup capacity exists or is available, qualified, acceptable and timely. Provider surveys are not direct measures of overnight recipient experience. Emergency-preparedness guidance identifies dependencies but does not validate local plans.
+
+**Status/limits:** Desk research and hypothetical failure analysis only. No consultation, independent specialist review, clinical/legal/engineering validation, live service, pilot, numeric threshold or adopted model. Actual overnight reliability and recipient-defined outcomes remain unknown. No outreach or recruitment authorised.
+
+**Next:** Verify the underlying CMS source passages and identify public evidence on real overnight coverage and missed-shift outcomes; develop accessible participation readiness before any contact. Preserve the foundational commitment to universal essential provision and cooperation.
