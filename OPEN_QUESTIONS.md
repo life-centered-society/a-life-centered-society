@@ -295,3 +295,21 @@ Related evidence note: `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_F
 - How can restrictive-practice data be independently audited, with the person's account and rights at the centre?
 - What happens after transition if services collapse, a provider withdraws, or a person experiences hospitalisation, homelessness or re-institutionalisation?
 - How should service comparisons account for unpaid labour, gendered/cultural burdens, worker autonomy, training, skill succession and independent complaints?
+
+
+## Testing, verification and participation — new phase questions (2026-12-30)
+
+Tracked in [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md) and [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60).
+
+- Which consequential existing LCSP claims should be included in a transparent first audit sample, and what sampling method avoids selecting only easy or favourable claims?
+- What source-level classification rules distinguish supported, qualified, unsupported, contradicted, inaccessible and unresolved claims?
+- Which specialist claims require independent human review, and how can relevant competence and conflicts be assessed?
+- What end-to-end overnight care arrangements preserve recipient choice and continuity while protecting workers from coercion, exhaustion and unfair workloads?
+- What happens under simultaneous emergencies, unfilled shifts, specialist shortages, equipment failures and supply interruptions?
+- What accessibility, compensation, consent, safeguarding, privacy, data-control and participant-governance requirements must be in place before affected people are invited?
+- How can disabled people, care recipients, institutional survivors, family carers and workers meaningfully change or stop the research rather than merely comment on it?
+- Which ethical conflicts should be worked through first, and whose knowledge or authority is necessary to examine them?
+- What community-defined practical opportunity, if any, would affected people actually want LCSP to help with?
+- What outcome measures, baseline, independent oversight, stop conditions and remedy would be necessary before any trial could be considered?
+
+No consultation, audit result, live service, trial or real-world benefit is claimed by listing these questions.
