@@ -479,3 +479,6 @@ Extended the first community-energy case study with operational failure evidence
 Published a targeted comparative review of the MCC/Indonesia community off-grid portfolio, Nepal GIZ/POSTED 12-site assessment, abandoned mini-grid research and broader evidence. Main findings concern demand forecast errors, lifecycle O&M, local and regional repair skills, spare parts, transport, equipment quality, governance/trust, fault reporting, contract expiry and grid-transition/asset repurposing.
 
 **Next:** obtain the underlying Indonesia evaluation and lessons memorandum; extract the California Energy Commission seven-project lessons report; compare non-tariff-dependent service models and maintenance staffing arrangements; assess whether burdens are fairly shared. Research only; no design adopted or pilot authorised.
+
+
+Further source work added the full CEC/Navigant seven-demonstration report. It provides early operational evidence but cautions that O&M follow-up was limited, while documenting specialist service dependence, software/control maintenance, supplier failures and interconnection delays. This strengthens the need for lifecycle and long-term service evaluation rather than commissioning-based success claims.
