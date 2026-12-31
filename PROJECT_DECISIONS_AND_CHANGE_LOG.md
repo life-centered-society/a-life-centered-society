@@ -578,3 +578,10 @@ Added a targeted research note and Issue #57. The evidence supports a careful di
 The note also records the 2026 US legal developments: the DOJ Office of Legal Counsel opinion, the September 2026 judgment vacating specified HHS Section 504 integration regulations, the Congressional Research Service account, and disability-rights organisations' objections. These are distinguished rather than collapsed into a claim that the ADA or *Olmstead* was repealed or overruled.
 
 **Status:** Research addition only. No foundational principle, policy, service model, threshold or pilot adopted. No affected-person consultation, independent review or legal opinion. See the new research note and Issue #57.
+
+
+### Research refinement: lived choice measures and independent advocacy (2026-12-30)
+
+Expanded the institutionalisation research note with NCI-IDD reported choice/privacy data and US Protection and Advocacy system authority/activity. This strengthens the distinction between community placement and actual autonomy and identifies a concrete independent investigation/remedy function for further study. Survey and programme activity figures are not causal proof or evidence that every person can access effective remedies.
+
+**Status:** Evidence addition only. No new principle, model, threshold or pilot adopted.
