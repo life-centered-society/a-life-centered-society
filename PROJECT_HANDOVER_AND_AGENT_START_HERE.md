@@ -193,3 +193,8 @@ The shared AI collaboration hub already exists in [AI_AGENT_COLLABORATION_HUB.md
 ## Current strategic phase: testing, verification and meaningful participation
 
 The user has agreed to shift LCSP effort away from primarily expanding research notes and toward substantive evidence verification, practical failure testing and involving affected people. Start with [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md) and [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60). The first concrete tasks are a bounded claim-level audit of consequential research and a desk-based end-to-end overnight home/community care service map and failure-mode register. Prepare accessible, consent-based and appropriately resourced participation arrangements before contacting organisations or inviting participants. Do not use public GitHub to solicit sensitive personal care/health information. No outreach, recruitment, live service, pilot, expenditure or real-world benefit is currently authorised or claimed.
+
+
+### First evidence-checking pilot already completed
+
+Read [INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md). It records a five-group purposive source check, one corrected NCI jurisdiction-count wording error, one added material participant-selection qualification in Esteban et al. (2023), three other claim groups supported at the level checked, and limitations. It is not representative, does not justify an error rate and is not independent human review. Do not repeat these same checks as if new; extend the sample transparently and seek independent human/specialist review where feasible.
