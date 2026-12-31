@@ -390,3 +390,7 @@ The refreshed checkpoint now states universal provision and cooperation clearly.
 - **Key correction to the candidate architecture:** explicitly include maintenance, repair, training, spare-parts and supplier continuity. Technical optimisation does not determine fair social priority; emergency dispatch and rights-based entitlement/appeal must be distinguished.
 - **Limits:** preliminary desk research; some sources are project-owner or government programme reports; no systematic review, independent engineering assessment, community consultation, pilot or real-world LCSP outcome. No pilot authorised.
 - **Next:** fetch back all additions, add the note to main navigation and Issue #52, then run and verify continuity checks. Continue with lifecycle supply chains and further failure cases rather than broadening claims.
+
+
+- Extended the community-energy note with lifecycle supply-chain evidence from IEA solar PV supply-chain analysis (2022), IEA critical-minerals recycling (2024), IEA PVPS PV lifecycle assessment (2024), and Tarpeh et al. (2025) on industrial lithium-ion battery recycling. Key distinction: local generation is not material independence; extraction, refining, manufacturing concentration, manufacturing/recycling energy, repairability and end-of-life recovery matter.
+- Added corresponding questions to OPEN_QUESTIONS.md and updated the research register and programme. No technology mix or sourcing policy selected; no project-specific lifecycle assessment completed.
