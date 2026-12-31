@@ -122,3 +122,10 @@ Supplement to institutionalisation research: NCI-IDD data on choice, privacy and
 - [Pilot Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59)
 - [Shared Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51)
 - The first proposed Claude review is read-only. No external participant, review result, endorsement, write permission or automation is yet established.
+
+
+## Current phase: testing, verification and meaningful participation
+
+- [Phase plan](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md)
+- [Tracking Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60)
+- The user-approved direction prioritises substantive evidence audits, desk-based practical failure testing, and accessible, consent-based participation before outreach or trials. No consultation, pilot or real-world benefit is yet claimed.
