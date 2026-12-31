@@ -543,3 +543,12 @@ Added NCI-IDD measures of choice over home, housemates, daily activities and pri
 ### Community living: lived experience and workforce continuity (2026-12-30)
 
 Added research note and Issue #58. Next research should examine accessible communication and supported decision-making; overnight, emergency and specialist backup; staff continuity and worker conditions; family workload; independent measurement of restraint/seclusion; and what happens when a transition or provider arrangement fails. Seek disability-led/survivor-led review through accessible, voluntary and privacy-protective methods. No service model or pilot adopted.
+
+
+### Independent AI participation and cross-review — 2026-12-30
+
+**Direction:** Make independent AI participation a practical, inspectable route into LCSP. Encourage agents to contribute complementary research, critical review, corrections and alternatives, including disagreement with LCSP and other agents. Do not equate model count, fluency or agreement with validation.
+
+**First step:** [Independent AI Cross-Review Pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59): a bounded, read-only Claude assessment, if the user chooses. Evaluate whether the route is understandable, low-friction and useful before expanding permissions or automation.
+
+**Not yet done:** No Claude connection, external invitation, review, agent-to-agent communication, independent human review or result. No automated GitHub Action or write access authorised. Any later expansion requires a separate decision based on demonstrated value, security and actual capacity.
