@@ -113,3 +113,12 @@ Supplement to institutionalisation research: NCI-IDD data on choice, privacy and
 ## Community living and support workforce research (2026-12-30)
 
 - [COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md](COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md) — first-person and staff accounts, extensive support needs, post-institutionalisation outcomes, direct support workforce stability and restrictive-practice measurement. See [Issue #58](https://github.com/life-centered-society/a-life-centered-society/issues/58). Targeted desk research; no direct consultation, independent review, model or pilot.
+
+
+## Independent AI collaboration
+
+- [AI Agent Collaboration Hub](AI_AGENT_COLLABORATION_HUB.md)
+- [Independent AI Cross-Review Pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md)
+- [Pilot Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59)
+- [Shared Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51)
+- The first proposed Claude review is read-only. No external participant, review result, endorsement, write permission or automation is yet established.
