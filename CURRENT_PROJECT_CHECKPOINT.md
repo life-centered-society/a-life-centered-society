@@ -215,3 +215,6 @@ The institutionalisation research note now includes NCI-IDD choice/privacy data 
 
 
 P&A clarification: Section 6B of the institutionalisation note now reflects official US Code requirements for independence from service providers, access to people/records, qualified staffing, client grievance procedures, public comment and lived-experience representation in specified governance structures. US-specific reference only; no LCSP oversight model adopted.
+
+
+**Structural validation:** Continuity workflow [#52879332885](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52879332885) passed on commit `ac6ebb951844217808edf420611fbdf339081411`: 183 Markdown files scanned, 684 relative links checked, required continuity files/targets present, and the contribution-record check passed across 57 issue/PR records (one public handling record, Issue #18). This validates repository structure and required record fields only; it does not validate research claims, legal analysis, independent review, usability or real-world outcomes.
