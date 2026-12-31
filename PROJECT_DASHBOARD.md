@@ -200,3 +200,6 @@ The evidence points to interacting system failures: demand assumptions, maintena
 
 
 **New comparative research:** Rural water and food systems have been added to the essential-service investigation. Preliminary evidence highlights lifecycle asset management, reliable specialist support, clear responsibility, community participation, competent coordination, governance and workload distribution. Positive cases and limitations are both preserved. See `LEARNING_FROM_RURAL_WATER_SYSTEMS_AND_FOOD_HUB_CLOSURES_2026-12-30.md`. Desk research only; no model or pilot adopted.
+
+
+**Research tracking:** Cross-sector essential-service comparison is tracked in [Issue #53](https://github.com/life-centered-society/a-life-centered-society/issues/53), covering what has been tried, what works, what fails, and when repair, redesign, replacement or retirement may be warranted.
