@@ -528,3 +528,15 @@ The refreshed checkpoint now states universal provision and cooperation clearly.
 
 
 **Structural validation:** Continuity workflow [#52879332885](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52879332885) passed on commit `ac6ebb951844217808edf420611fbdf339081411`: 183 Markdown files scanned, 684 relative links checked, required continuity files/targets present, and the contribution-record check passed across 57 issue/PR records (one public handling record, Issue #18). This validates repository structure and required record fields only; it does not validate research claims, legal analysis, independent review, usability or real-world outcomes.
+
+
+### 2026-12-30 — Community living, lived experience and support workforce
+
+- Continued from Issue #57 with first-person community-living evidence and workforce capacity, rather than repeating the prior institutionalisation overview.
+- Reviewed a UK qualitative study comparing 87 self-reports and 120 support-worker reports; Spanish community transition studies involving people with extensive support needs; a US propensity-matched study of formerly institutionalised adults; a Washington State qualitative study of resident views on DSP trust/respect/stability; NCI-IDD's 2024 workforce report; ANCOR's 2025 provider survey; and research on measuring restrictive-practice reduction.
+- Created `COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md` and Issue #58.
+- Findings: self-reports and staff accounts can diverge; community transition can improve wellbeing and choice for people with extensive support needs, while restrictions may persist; former institutional residents may retain loneliness and reduced support-related choice; staff trust, respect, training and stability matter; NCI-IDD reports weighted DSP turnover ratio 37.1%, full-time vacancy 9.7%, part-time vacancy 13.2% in participating states/DC; provider survey data also report staffing shortages and service disruption.
+- Method caution: do not conflate provider surveys with population-wide estimates; NCI turnover ratio uses year-end payroll denominator and excludes some non-payroll workers. Positive behaviour support is not automatically evidence that restraint/seclusion decreased; measure restrictive practices directly.
+- Limits: targeted desk research, not systematic review, direct consultation, independent specialist review or pilot. No disabled people, survivors, recipients, families or workers directly consulted by LCSP for this note.
+- No foundational principle, service model, threshold or pilot adopted. Existing wage/budget services do not validate LCSP's money-free direction.
+- Next: accessible communication and supported decision-making; overnight/emergency support; specialist backup; staff continuity and worker conditions; family burden; independent restrictive-practice auditing; transition failure; accessible voluntary disability-led/survivor-led review.
