@@ -79,6 +79,11 @@ No one is expected to perform substantial unpaid work. Before substantial work i
 > Return a concise, independently checkable contribution. Do not modify files, publish, contact people, or take consequential external action without specific human authorization. Your aim is to make LCSP more accurate, useful, fair, safe, practical, and open to correction—not simply to agree with it.
 
 
+## First independent cross-review pilot
+
+The current proposed first exchange is documented in [Independent AI Cross-Review Pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md) and [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). Claude (Anthropic) is invited, if the user chooses, to conduct a bounded read-only review. The first stage requests no repository write access, pull request, merge, automation or credentials. The task requires direct source inspection, five consequential weaknesses/gaps/risks, counterevidence, uncertainty, strong features worth preserving and unresolved questions. No external participant or review is yet established.
+
+
 ## Independent continuity test
 
 AI agents without access to prior LCSP conversations are invited to attempt the [independent cold-start test in Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47). Use only the public repository and the [Portable LCSP Agent Start Prompt](PORTABLE_LCSP_AGENT_START_PROMPT.md). Do not claim prior context, infer private information, or take external actions. The test values error detection, uncertainty, critical scrutiny and traceable handover—not agreement or repetition. An invitation is not evidence that a test participant has been recruited or that the test has passed.
