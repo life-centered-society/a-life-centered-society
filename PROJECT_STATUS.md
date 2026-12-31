@@ -1052,3 +1052,14 @@ The research identifies maintenance and repair capacity, spare parts, specialist
 
 
 **Lifecycle evidence extension — 2026-12-30:** The community-energy operational note now includes solar PV and critical-mineral supply-chain concentration, battery/PV recycling and lifecycle-impact evidence (IEA 2022/2024; IEA PVPS 2024; Tarpeh et al. 2025). This reinforces that local generation is not the same as material independence. The source map is not a project-specific lifecycle assessment and does not establish a preferred technology mix.
+
+
+## 2026-12-30 — Learning from underperforming and abandoned energy projects
+
+Published [Learning from Underperforming and Abandoned Community Energy Projects](LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md). The targeted review covers the Indonesia MCC 24-grant portfolio, Nepal's 12-site GIZ/POSTED assessment, 2025 abandoned-mini-grid research and wider evidence.
+
+The Indonesia evaluation found six grants non-operational four years after commissioning and thirteen more below expectations; the four grants performing in line with expectations were simpler in scope. Causes included overestimated demand, high remote operating costs, inadequate repair skills/resources, spare-parts and transport barriers, equipment quality and weather. Nepal cases add governance/accounting trust, inactive committees, short operator contracts, unclear outage channels, training, site/water-source and grid-arrival problems.
+
+**Interpretation:** failure often arises from the whole service system, not the generation technology alone. Tariff-based operating models can conflict with essential access where ability to pay is low. A money-free model would remove that access barrier but would not automatically solve staffing, repair, governance, reserves or ecological limits.
+
+**Limits:** targeted desk review, not systematic review/meta-analysis, independent engineering review, community consultation or validation of an LCSP design. The Nepal report's summary and site table differ in functional classifications; the research note records this explicitly. No pilot authorised.
