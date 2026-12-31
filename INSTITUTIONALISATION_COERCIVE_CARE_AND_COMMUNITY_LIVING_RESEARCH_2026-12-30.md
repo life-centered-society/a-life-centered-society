@@ -201,7 +201,7 @@ ACL reports that in 2024 P&As conducted more than 1,700 investigations of death,
 The mechanism is worth studying because it combines rights advocacy, access to records/places, investigation and legal or administrative remedies. It also raises design questions for LCSP: how to protect an advocate's independence, ensure adequate staffing and resources, avoid conflicts with service providers or funders, make communication accessible, protect complainants from retaliation, and ensure a person can obtain support without being forced to disclose publicly.
 
 Sources:
-- [42 U.S.C. §15043 — Protection and Advocacy system required](https://uscode.house.gov/uscode-cgi/fastweb.exe?getdoc+uscview+t41t42+149+0++%2842%20U.S.C.%20%2515053%29%20%25)
+- [42 U.S.C. §15043 — Protection and Advocacy system required](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section15043&num=0&edition=prelim)
 - [Administration for Community Living, Protection & Advocacy Systems](https://acl.gov/programs/pa-programs)
 - [Administration for Community Living, State Protection & Advocacy Systems](https://acl.gov/programs/aging-and-disability-networks/state-protection-advocacy-systems)
 
