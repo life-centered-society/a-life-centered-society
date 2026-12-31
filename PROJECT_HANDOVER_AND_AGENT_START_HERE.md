@@ -156,3 +156,10 @@ The automated checks and backup workflows are newly committed. Verify their Acti
 ### Latest water and food operating-model research (2026-12-30)
 
 Read `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_FOOD_2026-12-30.md` after the earlier water/food failure note. It documents actual arrangements (USDA/NRWA Circuit Riders, Water for Good country models, California farm-to-school intermediary/food hub, Maine school-food hub/switchboard projects), their operating functions, limitations and sources. Important: provider-reported functionality is not independent verification; funded/planned projects are not long-term proven outcomes; most examples are fee/grant/money-based and do not test LCSP's money-free direction. No design or pilot is adopted. Continue with independent outcome evaluation, governance/ownership comparisons, work/labour analysis, and follow-up of hub performance beyond first six months.
+
+
+### Latest care-sector research (2026-12-30)
+
+Read `LONG_TERM_CARE_WORKFORCE_AND_COOPERATIVE_MODELS_RESEARCH_2026-12-30.md` and Issue #54. This is a bounded first review of older-adult long-term care, unpaid family/community care, respite and worker-owned home-care cooperatives. It identifies workforce growth/retention problems, the hidden and gendered unpaid-care burden, a gap between desired and used respite, and promising but not causally proven cooperative practices. The ICA Group benchmark is sector-reported and compares a small number of cooperatives; the peer-reviewed qualitative studies are small and related. These cooperative models operate in the monetary economy and do not demonstrate money-free care. No care model or pilot adopted; no recipient, worker or family-caregiver consultation or independent review of the LCSP synthesis has occurred.
+
+Next: examine independent longitudinal cooperative outcomes/closures, Medicaid HCBS and waiting lists, disability-led/self-directed support, and safe, consent-based involvement of care recipients, workers and family carers. Do not generalise older-adult LTC findings to all care domains.
