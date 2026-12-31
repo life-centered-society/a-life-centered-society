@@ -570,3 +570,12 @@ The next phase is now oriented toward checking, testing and involving people rat
 Sequence: bounded claim-level audit of consequential existing research; desk-based overnight care service map and failure testing; accessible and appropriately resourced participation protocol before outreach; concrete ethical conflict cases; and only then consideration of a community-requested, co-designed practical opportunity with safeguards and measurable outcomes.
 
 This is a direction and plan, not completed implementation. No affected-person consultation, independent audit, community partnership, live service, pilot or real-world benefit is claimed. No recruitment, external outreach, sensitive-data collection, expenditure or intervention is authorised. Continue to distinguish the established foundational direction from unproven practical mechanisms.
+
+
+## Strategic balance review — 2026-12-30
+
+A repository-based strategic review is recorded in [LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md) and tracked in [Issue #61](https://github.com/life-centered-society/a-life-centered-society/issues/61). It finds that the original two-part purpose remains intact in governing documents, but recent activity has become concentrated on essential-service design, money-free coordination, care systems and project infrastructure. The living-world research base is meaningful but preliminary and incomplete.
+
+**Recommendation for consideration, not yet a formally adopted strategy:** before adding many new topics, map the existing living-world research portfolio by subject, available project materials, evidence maturity, source-audit status, gaps and next bounded questions. Make living-world understanding a substantial visible workstream alongside societal inquiry. Keep participation, verification and practical application cross-cutting; do not let process infrastructure consume the project. Retain the foundational direction on universal necessities and cooperation. Pause expansion of individual service/economic mechanisms except for necessary corrections or defined evidence checks.
+
+No fixed percentage allocation is set. No new pilot, outreach or policy is authorised. The next deliverable is the living-world portfolio crosswalk. The strategic review is not a complete repository audit, independent scientific review, consultation or evidence of real-world benefit.
