@@ -472,3 +472,10 @@ Initiated comparative research on community energy as the first concrete case fo
 Extended the first community-energy case study with operational failure evidence and primary distributed-control research. The new note covers RADIANCE/Cordova, Deering repair delays and system integration, Chemehuevi supplier/subcontractor failure, and ADMM/distributed optimal power flow under non-convexity and imperfect communications. The candidate architecture now treats maintenance, repair, training, spare parts and supply continuity as an explicit capability to investigate.
 
 **Next:** deeper operating-data extraction, additional failed/underperforming cases, lifecycle supply-chain analysis, algorithm stress testing, and independent technical/community challenge. Research only; no architecture adopted and no pilot authorised.
+
+
+### 2026-12-30 — Comparative review of underperforming and abandoned community-energy projects
+
+Published a targeted comparative review of the MCC/Indonesia community off-grid portfolio, Nepal GIZ/POSTED 12-site assessment, abandoned mini-grid research and broader evidence. Main findings concern demand forecast errors, lifecycle O&M, local and regional repair skills, spare parts, transport, equipment quality, governance/trust, fault reporting, contract expiry and grid-transition/asset repurposing.
+
+**Next:** obtain the underlying Indonesia evaluation and lessons memorandum; extract the California Energy Commission seven-project lessons report; compare non-tariff-dependent service models and maintenance staffing arrangements; assess whether burdens are fairly shared. Research only; no design adopted or pilot authorised.
