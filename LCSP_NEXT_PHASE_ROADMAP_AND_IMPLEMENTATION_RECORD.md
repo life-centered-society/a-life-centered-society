@@ -460,3 +460,8 @@ Implemented a small first-contribution guide and public invitation (Issue #50), 
 ## 2026-12-30 — Begin the essential-work and money-free-coordination research programme
 
 Created [the research programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md) and [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52). The first two priorities are reliable essential work without compulsion and coordination without money prices or profit as organising purposes. Added further questions about the boundary of necessity, scarcity remedies, external economic relationships, provision for all life and explicit revision criteria. This is research work on the mechanisms of the established foundational direction, not a change to that direction. Initial source mapping is not a systematic review; no pilot is authorised and no model feasibility or real-world benefit is claimed.
+
+
+### 2026-12-30 — Bounded community-energy coordination case study
+
+Initiated comparative research on community energy as the first concrete case for the essential-work and money-free-coordination programme. The note compares control architectures, governance arrangements and case evidence, and sets out a candidate layered/federated architecture strictly as a hypothesis. Next work is primary-source extraction, failed-case comparison, external supply-chain analysis and independent challenge—not pilot deployment.
