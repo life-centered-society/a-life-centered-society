@@ -139,3 +139,6 @@ The next research layer examines actual operating arrangements—not just stated
 
 
 The water/food comparison now includes a deeper review of universal school meals: evidence on increased participation and reduced stigma is considered alongside staffing, procurement, kitchen capacity, queues, meal time and the risk of shifting costs onto other services. The research explicitly distinguishes universal access at the point of service from the capacity and resource system needed to sustain it.
+
+
+The school-meals case also examines the workforce that delivers the service: turnover, workload, burnout, benefits, worker voice, management and meaningfulness. The source limitations are explicit, and paid-employment findings are not treated as proof of how voluntary contribution would work in a money-free society.
