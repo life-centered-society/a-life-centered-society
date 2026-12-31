@@ -515,3 +515,8 @@ The essential-services research now includes long-term care, unpaid caregiving, 
 ### Self-directed care research — autonomy versus service capacity (2026-12-30)
 
 A follow-on note and Issue #55 examine CMS self-direction guidance, the Cash and Counseling randomised demonstration, a 2024 systematic review and 2026 HCBS waiting-list data. The next phase should distinguish participant control, actual service capacity and support infrastructure; investigate broker independence, administrative burden, worker availability, contingency cover and recipient-defined outcomes. Self-direction cannot be treated as a solution to waiting lists or workforce shortages. Existing programmes are money-based. No care model or pilot adopted. Seek disability-led review before drawing wider conclusions.
+
+
+### Self-directed care research — autonomy versus service capacity (2026-12-30)
+
+A follow-on note and Issue #55 examine CMS self-direction guidance, the Cash and Counseling randomised demonstration, a 2024 systematic review and 2026 HCBS waiting-list data. The next phase should distinguish participant control, actual service capacity and support infrastructure; investigate broker independence, administrative burden, worker availability, contingency cover and recipient-defined outcomes. Self-direction cannot be treated as a solution to waiting lists or workforce shortages. Existing programmes are money-based. No care model or pilot adopted. Seek disability-led review before drawing wider conclusions.
