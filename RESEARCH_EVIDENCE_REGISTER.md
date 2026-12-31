@@ -250,3 +250,8 @@ The institutionalisation note now includes NCI-IDD 2022–23 reported choice dat
 ### P&A statutory safeguards — clarification (2026-12-30)
 
 The institutionalisation note now records that 42 U.S.C. §15043 requires P&A independence from service-providing agencies, qualified staffing, defined access to people and records, client/prospective-client grievance procedures and public comment on priorities. Related §15044 includes lived-experience representation requirements for specified governing-board structures. See Sections 6B and the official [US Code](https://uscode.house.gov/us/usc/t42/chapter144-subchapterI-partC.html). These are US-specific legal arrangements, not a ready-made LCSP governance model.
+
+
+## Community living: lived experience and support workforce — 2026-12-30
+
+Added `COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md` and Issue #58. Evidence includes: a UK qualitative study comparing 87 self-reports with 120 support-worker reports; Spanish community transition studies involving people with extensive support needs; a US propensity-matched analysis finding persistent loneliness and lower support-related choice among formerly institutionalised adults; a Washington State interview study on trust/respect/staff stability; NCI-IDD 2024 workforce data (27 states/DC; weighted turnover ratio 37.1%, full-time vacancies 9.7%, part-time vacancies 13.2%); ANCOR's 2025 provider survey; and research cautioning that positive behaviour support is not itself proof of reduced restraint/seclusion. Targeted synthesis only; no LCSP consultation, independent review or pilot.
