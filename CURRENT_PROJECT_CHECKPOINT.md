@@ -231,3 +231,12 @@ Read `COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-3
 - The user has agreed that independent AI systems should be invited to contribute alongside other participants, with genuine freedom to challenge and disagree.
 - The first bounded step is the [Independent AI Cross-Review Pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). It proposes a read-only Claude review.
 - Do not assume Claude has been connected, invited externally, participated, reviewed LCSP or endorsed it. No repository write access, automation, API credential or paid usage is authorised by the pilot.
+
+
+## Current strategic shift — testing, verification and participation (2026-12-30)
+
+The user has agreed to shift LCSP effort away from primarily producing more research notes and toward substantive verification, practical failure testing and meaningful involvement of affected people.
+
+Start with [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md) and [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60). Immediate sequence: bounded evidence audit; desk-based overnight home/community care service map and failure scenarios; accessible and appropriately resourced participation protocol before outreach; ethical conflict case studies; only later consider a community-requested practical activity.
+
+This is a plan, not completed work. No audit results, affected-person consultation, external outreach, community partnership, live service, pilot or demonstrated benefit are claimed. No recruitment, sensitive-data collection, expenditure or intervention is authorised.
