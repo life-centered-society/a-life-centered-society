@@ -474,3 +474,14 @@ The refreshed checkpoint now states universal provision and cooperation clearly.
 
 
 **Latest structural validation:** [Continuity check #52875824527](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52875824527) passed on commit `95033f3245fe9a6e467a286ad8740d4920b1609e`. It scanned 180 Markdown files, checked 678 relative links, confirmed required continuity files/targets, and passed contribution-record checks across 54 issue/PR records (one public contribution handling record, Issue #18). This run included the care research note and core project records, but preceded the final `llms.txt` link addition. Structural validation only; it does not validate research, establish independent review/usability, or demonstrate real-world outcomes.
+
+
+### 2026-12-30 — Self-directed home and community care
+
+- Checked the existing long-term-care note and Issue #54 before extending the research, to avoid repeating the initial workforce/cooperative survey.
+- Reviewed CMS self-directed-services guidance; KFF's 2025 state Medicaid programme survey and October 2026 HCBS waiting-list analysis; the three-state randomised Cash and Counseling demonstration and adult outcomes report; and a 2024 systematic review of 16 studies on family-carer outcomes.
+- Created `SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md` and Issue #55.
+- Main findings: CMS treats self-direction as participant authority supported by person-centred planning, brokers, financial-management services, contingency plans and public quality assurance. The Cash and Counseling evaluation reported reduced unmet needs and higher satisfaction; family carers reported improved wellbeing. A 2024 review found moderate-certainty associations with improved carer personal/social wellbeing and reduced unmet needs, but no apparent reduction in caregiving hours. KFF estimated almost 650,000 HCBS waiting/interest-list entries in 2026 and a 34-month average wait among reporting states; definitions and coverage make this an incomplete measure of unmet need.
+- Interpretation: choice is not the same as capacity. Self-direction can improve control after someone accesses a programme, but does not itself create entitlement, workers, adequate hours, backup or specialist capacity. Support infrastructure is necessary so autonomy does not become an administrative burden.
+- Limits: existing programmes use Medicaid budgets, wages, reimbursement and payroll. They do not validate money-free provision. This was targeted desk research, not a new systematic review, disability-led consultation, independent review, legal analysis or pilot. No policy, model, staffing mechanism, threshold or pilot adopted.
+- Next: disability-led/independent-living critiques; broker independence and administrative burden; contemporary participant/worker outcomes; and the relationship between authorised budgets and actual worker availability.
