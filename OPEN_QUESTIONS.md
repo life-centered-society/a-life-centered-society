@@ -281,3 +281,17 @@ Related evidence note: `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_F
 - What powers, independence, staffing and funding allow protection-and-advocacy organisations to investigate providers and public agencies effectively?
 - How can people access independent advocacy confidentially and without retaliation, including when they have no family advocate?
 - How should systems measure whether investigations lead to timely remedy and prevent recurrence, not merely count investigations or facility visits?
+
+
+## Community living, first-person experience and workforce continuity (2026-12-30)
+
+- How can people communicate preferences, refusal, discomfort and changing consent in ways that suit them, including non-speaking and non-standard communication?
+- How can research avoid replacing a person's account with proxy reports when direct communication requires time, trust, interpretation or assistive methods?
+- How can people choose housemates, staff and relationships, and change them without losing housing or support?
+- What staffing arrangements provide continuity while protecting workers from burnout, unsafe workloads and coercive expectations?
+- What regional specialist and emergency support is needed for complex health, communication, behavioural, overnight and crisis needs?
+- How can family relationships be supported without making relatives default unpaid care coordinators?
+- What measures show whether a person's social world expands beyond paid staff and service settings?
+- How can restrictive-practice data be independently audited, with the person's account and rights at the centre?
+- What happens after transition if services collapse, a provider withdraws, or a person experiences hospitalisation, homelessness or re-institutionalisation?
+- How should service comparisons account for unpaid labour, gendered/cultural burdens, worker autonomy, training, skill succession and independent complaints?
