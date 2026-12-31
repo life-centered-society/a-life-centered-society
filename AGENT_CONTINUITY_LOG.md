@@ -517,3 +517,11 @@ The refreshed checkpoint now states universal provision and cooperation clearly.
 - Interpretation: community placement is not evidence of actual autonomy. Measure choices about home, housemates, staff, privacy, routines and relationships. Independent advocacy needs access, investigation powers, adequate capacity, confidentiality and remedy.
 - Limits: NCI is state-system survey data, not a census; ACL activity figures are programme-reported and do not prove access, timeliness, prevention or causal impact.
 - No new principle, model, threshold or pilot adopted.
+
+
+### 2026-12-30 — P&A statutory detail verification
+
+- Checked the official US Code text of 42 U.S.C. §15043 and §15044.
+- Refined the research note to record provider-independence, access to individuals and records, sufficient qualified staffing, client grievance procedures, public input on priorities and lived-experience representation in specified governing-board structures.
+- Corrected the statutory source link to the official US Code chapter page.
+- This is a US-specific reference arrangement, not an LCSP-approved oversight model. Funding, access, priorities and actual remedy remain questions for further evaluation.
