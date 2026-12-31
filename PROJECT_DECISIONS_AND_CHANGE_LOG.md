@@ -648,3 +648,14 @@ The research reinforces that community placement is not sufficient: personal cho
 **Safeguards:** No live care service, clinical intervention, participant recruitment, organisation outreach, sensitive-data collection, expenditure or pilot is authorised by this direction. Do not use public GitHub to solicit personal care or health histories. Participation must include accessible communication, informed and revocable consent, privacy, safeguarding, fair compensation/resourcing, supported decision-making and meaningful power to change or stop work. AI agreement is not independent validation. Report error rates only where sampling and classification justify them.
 
 **Implementation:** Added [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md) and opened [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60). The plan defines the workstreams, safeguards, sequence and measures. No workstream is represented as completed by this decision.
+
+
+## 2026-12-30 — Source corrections from first claim-checking pilot
+
+**Status:** Completed correction to an existing research note; audit remains exploratory.
+
+**Finding and correction:** A source-level check of five claim groups found that the community-living note described the NCI-IDD 2024 survey as covering “27 states and the District of Columbia.” The full NCI report lists 27 participating jurisdictions in total: 26 states plus DC. The wording has been corrected. The same check found that the Esteban et al. (2023) community-home study interviewed 13 of the 47 people who moved, selected because they had sufficient spoken-language ability for the interview method. The LCSP note now makes this limitation explicit and warns against treating proxy accounts as substitutes for the communication/preferences of people not directly interviewed.
+
+**Other claims checked:** NCI workforce figures, ANCOR provider-survey figures and Kueakomoldej et al. systematic-review summary were supported at the level checked, with their methodological qualifications. Navas et al. (2025) was not included because full-text access was unavailable.
+
+**Record:** [Initial Claim-Checking Pilot](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md). This purposive sample is not representative, does not justify an error rate and is not independent human/specialist review.
