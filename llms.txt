@@ -96,3 +96,7 @@ Standing accountability question: **Are we actually helping life flourish, or ar
 ## Self-directed care research (2026-12-30)
 
 - [SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md](SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md) — targeted research on participant control, support infrastructure, Cash and Counseling, family-carer outcomes and HCBS waiting lists. See [Issue #55](https://github.com/life-centered-society/a-life-centered-society/issues/55). Existing programmes are money-based; self-direction does not itself guarantee entitlement or workforce capacity. No care model or pilot adopted.
+
+## Disability-led care research (2026-12-30)
+
+- [DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md](DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md) — Independent Living principles, supported decision-making, Individual Service Funds and self-direction workforce experiences. See [Issue #56](https://github.com/life-centered-society/a-life-centered-society/issues/56). Key question: how to ensure a right to choose does not become a duty to administer. No direct LCSP consultation or independent review; no model or pilot adopted.
