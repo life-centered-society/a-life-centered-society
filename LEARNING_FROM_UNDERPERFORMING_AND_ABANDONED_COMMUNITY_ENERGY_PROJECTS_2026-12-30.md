@@ -49,9 +49,7 @@ Source:
 
 A 2022 GIZ/POSTED field assessment visited six solar mini-grids and six solar irrigation-pump systems supported by Nepal's Alternative Energy Promotion Centre and development partners. It interviewed operators, user-committee leaders, local officials and beneficiaries, and inspected/tested systems.
 
-At the visit:
-- Five of six mini-grid sites were classed as functional; one was partly functional because the solar component worked but the wind component did not, and one was defunct.
-- Four of six irrigation-pump sites were functional; the other four entries in the combined table include three defunct and one subsequently repaired/reported operational after installer intervention. The table's snapshot and narrative therefore require careful reading; it is not a clean longitudinal failure rate.
+At the visit, the report's summary narrative states that five of six mini-grids and four of six irrigation systems were functional. Its detailed table provides a more qualified picture: among mini-grids, four are labelled functional, one partly functional (solar worked, wind did not), and one defunct. Among irrigation systems, three are labelled functional and three defunct in the table; one of the defunct entries notes that the installer later repaired the pump and it was then operational. The narrative and table therefore use different snapshots/classifications. We preserve that discrepancy rather than presenting a misleading precise functionality rate.
 
 Documented causes included:
 - demand growth from migration not included in design, causing load shedding;
