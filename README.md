@@ -159,3 +159,6 @@ The care research now includes [disability-led perspectives on self-directed sup
 ## Current care and disability-support research
 
 The latest research examines [institutionalisation, coercive care and genuine community living](INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-30.md) (Issue [#57](https://github.com/life-centered-society/a-life-centered-society/issues/57)). It asks whether people have real control and adequate support, not merely a different residential address. It includes disability-led perspectives, outcome studies, official investigations and current US legal developments. Research only; no service model or pilot adopted.
+
+
+The institutionalisation research has also been expanded with NCI-IDD measures of lived choice and privacy, and the US Protection and Advocacy system as an example of investigation and rights-remedy infrastructure. See Sections 6A–6B of the [research note](INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-30.md).
