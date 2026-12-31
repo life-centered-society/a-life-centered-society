@@ -136,3 +136,6 @@ LCSP compares what has been tried in energy, water, food and other essential ser
 
 
 The next research layer examines actual operating arrangements—not just stated missions—in [public and regional water and food services](PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_FOOD_2026-12-30.md), including shared specialist support, local operation with public oversight, food intermediaries and regional hubs. These examples inform questions but do not validate LCSP's money-free direction.
+
+
+The water/food comparison now includes a deeper review of universal school meals: evidence on increased participation and reduced stigma is considered alongside staffing, procurement, kitchen capacity, queues, meal time and the risk of shifting costs onto other services. The research explicitly distinguishes universal access at the point of service from the capacity and resource system needed to sustain it.
