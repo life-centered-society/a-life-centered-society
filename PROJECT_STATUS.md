@@ -1040,3 +1040,12 @@ A public [AI Agent Collaboration Hub](AI_AGENT_COLLABORATION_HUB.md) and [Collab
 
 
 **Community-energy coordination research — 2026-12-30:** Added a comparative note examining centralized, distributed and decentralized technical control; the distinct roles of physical operators, public priority-setting and governance; and three cases (Cordova, Upper Blinkwater, Muara Enggelam). The evidence shows useful technical and community practices, but all cases remain in monetary institutional settings and rely on paid expertise, tariffs, external finance, vendors or fuel. They do not demonstrate money-free universal provision. A layered/federated architecture is only a research hypothesis. No pilot is authorised; independent engineering review and affected-community consultation remain outstanding.
+
+
+## 2026-12-30 — Community-energy operational stress test
+
+Added [Community Energy Coordination — Operational Failure Modes, Control Algorithms, and Replication Limits](COMMUNITY_ENERGY_OPERATIONAL_FAILURES_AND_DISTRIBUTED_CONTROL_RESEARCH_2026-12-30.md). Sources include the NREL RADIANCE executive summary and DOE peer review, the DOE Northwest Arctic final report (Deering maintenance delays), the California Energy Commission's Chemehuevi project record (battery and subcontractor problems), and primary distributed optimal-power-flow papers.
+
+The research identifies maintenance and repair capacity, spare parts, specialist access, supplier continuity, lifecycle support and imperfect communications as system-level dependencies. It distinguishes technical dispatch from social entitlement and appeal. These findings sharpen the earlier candidate architecture but do not validate it. This is preliminary desk research, not a systematic review, independent engineering review, community consultation, pilot or evidence of money-free provision. No pilot is authorised.
+
+**Latest continuity validation for the prior case-study commit:** [run #52866743037](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52866743037) completed successfully for commit `0c29e9fffe64ef63bc8fa9a73243dc0d54c49608`. Its single job passed the required continuity/link checks and contribution-record field check. This run predates the present research-note and documentation additions and does not validate them.
