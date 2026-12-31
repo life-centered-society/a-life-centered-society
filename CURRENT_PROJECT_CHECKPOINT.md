@@ -243,3 +243,7 @@ This is a plan, not completed work. No audit results, affected-person consultati
 
 
 **First evidence check:** [Initial Claim-Checking Pilot](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md) completed a small purposive source check of five claim groups in community-living and care research. One NCI jurisdiction-count wording error was corrected and a material interview-sample limitation was added to the Esteban et al. study. This is not a representative audit, overall error-rate estimate or independent human review.
+
+## Current verification priority — overnight home/community support (2026-12-30)
+
+Read [OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md](OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md) alongside the [testing, verification and participation phase plan](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md) and Issue #60. This is a desk-based end-to-end service map and hypothetical failure test, not a clinical/legal protocol, independent specialist review, consultation, pilot or validated operating model. CMS guidance requires individual contingency planning for worker absence; it does not prove backup capacity is available in practice. Next work: verify primary CMS requirements and seek evidence on actual overnight delivery/backup outcomes, then prepare accessible participation before any outreach. No numeric thresholds or new model adopted.
