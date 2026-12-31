@@ -142,3 +142,6 @@ The water/food comparison now includes a deeper review of universal school meals
 
 
 The school-meals case also examines the workforce that delivers the service: turnover, workload, burnout, benefits, worker voice, management and meaningfulness. The source limitations are explicit, and paid-employment findings are not treated as proof of how voluntary contribution would work in a money-free society.
+
+
+The essential-services research now includes an initial long-term-care comparison: workforce shortages and job quality, the scale and burdens of unpaid family care, respite access, and worker-owned home-care cooperatives. The research distinguishes promising organisational signals from causal proof and does not treat existing monetary cooperatives as evidence that money-free care has been demonstrated. See `LONG_TERM_CARE_WORKFORCE_AND_COOPERATIVE_MODELS_RESEARCH_2026-12-30.md` and Issue #54.
