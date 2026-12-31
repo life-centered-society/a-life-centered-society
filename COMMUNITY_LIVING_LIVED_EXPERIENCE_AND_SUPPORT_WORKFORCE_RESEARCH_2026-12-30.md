@@ -19,7 +19,7 @@ Source: Smith, E., Sumner, P. & Powell, G. (2025). [The Lived Experience of Peop
 
 ## 3. People with extensive support needs: real progress and continuing restrictions
 
-Esteban et al. (2023) examined 11 new community homes for 47 people with intellectual disability and extensive support needs in Spain. Researchers conducted 77 interviews six months after implementation: 13 people with intellectual disability, 30 professionals and 34 family members.
+Esteban et al. (2023) examined 11 new community homes for 47 people with intellectual disability and extensive support needs in Spain. Researchers conducted 77 interviews six months after implementation: 13 people with intellectual disability, 30 professionals and 34 family members. The full article clarifies that only 13 of the 47 people who moved were interviewed directly; they were the people with sufficient spoken-language ability to participate in those interviews. This limits how directly the interview findings represent people who communicate in other ways, a particularly important qualification for a study of people with extensive support needs. It does not mean that people who were not interviewed had no views or that proxy accounts can substitute for their own communication.
 
 Themes included having a room arranged as the person liked, doing a wider range of everyday activities, relationships and affection, missing family, happiness, and the experience of sometimes not obeying. The authors reported improved emotional wellbeing, participation and opportunities for control, while also identifying restrictions that continued to limit independent living. They warned that professional practices associated with a medical model can be recreated in community services.
 
@@ -49,7 +49,7 @@ Source: DeCarsky et al. (2025). [Trust, respect, and training: Principles of car
 
 ## 6. Workforce capacity is a real system constraint
 
-The NCI-IDD 2024 State of the Workforce survey included 3,936 provider agencies across 27 states and the District of Columbia, reporting 344,179 direct support professionals on payroll at the end of 2024.
+The NCI-IDD 2024 State of the Workforce survey included 3,936 provider agencies across 27 participating jurisdictions (26 states plus the District of Columbia), reporting 344,179 direct support professionals on payroll at the end of 2024.
 
 Its weighted results reported a 37.1% DSP turnover ratio; a 9.7% full-time vacancy rate; a 13.2% part-time vacancy rate; 39.1% of employed DSPs had been with their agency for one year or less; and 63.7% of DSPs who left in 2024 had been employed for less than one year.
 
