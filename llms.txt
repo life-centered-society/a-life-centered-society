@@ -108,3 +108,8 @@ Standing accountability question: **Are we actually helping life flourish, or ar
 
 
 Supplement to institutionalisation research: NCI-IDD data on choice, privacy and relationships, plus US Protection and Advocacy statutory authority and ACL-reported activity, are now included in Sections 6A–6B of the research note. These measures reinforce that community placement is not a proxy for autonomy; survey and programme activity figures have limitations.
+
+
+## Community living and support workforce research (2026-12-30)
+
+- [COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md](COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md) — first-person and staff accounts, extensive support needs, post-institutionalisation outcomes, direct support workforce stability and restrictive-practice measurement. See [Issue #58](https://github.com/life-centered-society/a-life-centered-society/issues/58). Targeted desk research; no direct consultation, independent review, model or pilot.
