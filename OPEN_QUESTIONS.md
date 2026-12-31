@@ -130,3 +130,16 @@ Do not erase uncertainty simply to make the framework appear complete. Do not re
 - What is the real lifecycle dependency on imported batteries, semiconductors, metals, replacement parts, specialist labour, fuel and money-based external suppliers?
 - What measured evidence exists for long-term reliability, equitable access, outage recovery, maintenance, ecological impacts and community control in actual deployments, including failures and discontinued projects?
 - How can an unconditional entitlement be maintained as a right while honestly recognising that physical outages may occur and require emergency alternatives and recovery obligations?
+
+
+## Community energy: maintenance, supplier continuity and algorithmic failure — 2026-12-30
+
+- What minimum local maintenance and repair capability is required before a community depends on a microgrid, and which specialist functions can safely be shared regionally?
+- How should training, knowledge transfer, spare-parts reserves, repair documentation and fallback suppliers be maintained after external project funding or vendor support ends?
+- How can a system avoid dependence on a single proprietary controller, cloud service, battery supplier or subcontractor?
+- Which equipment should be standardised for repairability and interoperability, and where could standardisation reduce local adaptability or resilience?
+- How do distributed optimisation methods behave under stale or corrupted data, communication loss, forecast error, islanding, reconnection and cyber compromise?
+- Which safety functions require deterministic local protection or central coordination even if governance and planning remain federated?
+- How can social entitlement and appeal rules be separated from technical emergency dispatch decisions, while still making emergency decisions accountable?
+- How should lifecycle burdens from mining, manufacture, transport, replacement, recycling and disposal be counted alongside operational reliability?
+- What evidence would show that a design is genuinely replicable in an under-resourced community rather than dependent on unusually high external grants and specialist attention?
