@@ -543,3 +543,18 @@ The refreshed checkpoint now states universal provision and cooperation clearly.
 
 
 **Structural validation status for this session:** The research note and project indexes were fetched back from GitHub. A push-triggered continuity workflow run was not returned for commit `5779703e7df2577831cc9eba8c49a95326c33454`; structural validation of this latest update remains pending. Do not report the preceding run as validating this commit.
+
+
+### Independent AI collaboration direction and first cross-review pilot — 2026-12-30
+
+The user agreed that LCSP should actively welcome independent AI systems to contribute alongside existing contributors, with freedom to challenge LCSP and one another. The intended value is complementary scrutiny, source checking, identification of blind spots and alternatives—not endorsement, model-count growth or manufactured consensus.
+
+Created INDEPENDENT_AI_CROSS_REVIEW_PILOT.md and [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). The first proposed assignment is a bounded, read-only Claude (Anthropic) critical review of selected principles, evidence practices, current care/disability research and participation arrangements. The requested report identifies five consequential weaknesses/gaps/risks, evidence, counterevidence, uncertainty, strengths worth preserving and unresolved questions.
+
+Linked the protocol from AGENTS.md, AI_AGENT_COLLABORATION_HUB.md, AI_AGENT_INVITATION_AND_TASK_PROMPT.md, README.md, project status, roadmap, dashboard, handover and checkpoint. Existing shared collaboration room is Issue #51; continuity desk remains Issue #46.
+
+**Status and limits:** The user agreed to this direction. Protocol and issue are prepared. Claude has not been connected, externally invited, or asked to review LCSP. No external AI participant, review result, independent validation, direct cross-platform communication or endorsement is claimed. No write access, automated Claude GitHub Action, API credentials or paid usage authorised. First stage remains read-only and human-mediated. Claude's GitHub connector documentation says it syncs selected repository file names/contents, not commit history, PRs or issue metadata; the pilot therefore supplies its own issue link and selected reading list. Any later expansion requires separate human authorization.
+
+**Sources inspected:** live AGENTS.md, PROJECT_HANDOVER_AND_AGENT_START_HERE.md, CURRENT_PROJECT_CHECKPOINT.md, AI_AGENT_COLLABORATION_HUB.md, AI_AGENT_INVITATION_AND_TASK_PROMPT.md, PROJECT_DECISIONS_AND_CHANGE_LOG.md, PROJECT_STATUS.md, PROJECT_DASHBOARD.md, README.md, llms.txt, existing Issue #51 and recent Issue #46 handover comments; Anthropic's current GitHub integration documentation (https://support.claude.com/en/articles/10167454-use-the-github-integration) and Claude Code Action documentation (https://github.com/anthropics/claude-code-action/blob/main/docs/usage.md).
+
+**Next:** User may connect the repository to Claude using its GitHub integration, select the pilot reading set, and submit the invitation. After any returned review, check its sources and reasoning, respond substantively, preserve disagreements, and decide whether further collaboration is worthwhile. Do not imply this can proceed autonomously between sessions.
