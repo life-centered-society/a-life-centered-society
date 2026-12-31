@@ -152,3 +152,16 @@ Do not erase uncertainty simply to make the framework appear complete. Do not re
 - How can communities avoid single-region or single-vendor dependence without assuming local self-sufficiency is always ecologically or technically preferable?
 - Which battery chemistries, storage alternatives, PV technologies and repair/reuse/recycling pathways have the strongest context-specific lifecycle evidence?
 - Who is responsible for collection, safe handling, reuse and recycling at end of life, and how are the costs and environmental burdens accounted for without turning essential access into a purchase entitlement?
+
+
+## Learning from underperforming and abandoned community-energy projects — 2026-12-30
+
+- Which failures recur across contexts, and which are specific to geography, technology, regulation, institutional capacity or financing?
+- How can systems forecast changing population, seasonal demand and future essential needs without overbuilding or rationing?
+- What continuing service capacity is needed after initial grants, contractors and project teams leave?
+- Can local operators, regional specialist teams, spare-parts reserves and open repair documentation provide dependable coverage? What staffing and accountability models sustain them?
+- How should communities handle opaque accounting, inactive committees, loss of trust, conflicts over resource allocation and complaints about operators?
+- What arrangements protect essential service when tariffs cannot cover lifecycle costs without excluding people?
+- How should local systems connect, transfer, repurpose or retire assets when the national grid arrives?
+- Which apparently failed projects can be recovered, and what evidence determines repair, redesign, repurposing or retirement?
+- What would demonstrate that a proposed money-free system has actually solved these problems rather than shifting the burdens onto unpaid, invisible or overworked contributors?
