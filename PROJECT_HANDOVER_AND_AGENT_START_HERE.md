@@ -148,3 +148,6 @@ The automated checks and backup workflows are newly committed. Verify their Acti
 
 
 **Automated check update — 2026-12-29:** The first continuity-check workflow run [#12](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52689975046) passed: 166 Markdown files and 596 relative links checked. The backup workflow remains unrun; independent storage and restoration remain outstanding.
+
+
+**Current research addition:** read `LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md` alongside the two earlier community-energy notes. It compares portfolio and field evidence, distinguishes technical failure from underperformance and grid-transition abandonment, and identifies design questions. It is a targeted desk review, not a validated design or pilot.
