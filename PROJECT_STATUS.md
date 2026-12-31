@@ -1078,3 +1078,10 @@ The Indonesia evaluation found six grants non-operational four years after commi
 
 
 **Public/regional operating-model research — 2026-12-30:** Added `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_FOOD_2026-12-30.md`. It examines the US Rural Water Circuit Rider shared technical-support programme; Water for Good's three rural water operating arrangements; California farm-to-school intermediary/food-hub experience; and Maine school-food hub and coordination projects. Early lesson: local operation can be combined with regional specialist capacity, public oversight and shared logistics, but provider dependence, fees, grant continuity, capacity ceilings and governance risks require scrutiny. Evidence limitations and money-economy context are explicit. Preliminary desk research only; no service model adopted or pilot authorised.
+
+
+## 2026-12-30 — Universal school meals: deeper evidence and capacity constraints
+
+Expanded the school-meal section of the rural water/food comparative note. The 2026 systematic review of 25 US studies reports consistent associations between universal free school-meal policies and higher participation, lower stigma and improved food-security outcomes; no meta-analysis was possible, and study quality varied. A 2026 survey of 429 district leaders across 43 states documents practitioner-reported funding, staffing, procurement and kitchen-capacity pressures, including diversion of district funds and reserves. This survey is not a representative causal evaluation.
+
+**Interpretation:** removing income tests can improve access, but it does not automatically provide the staffing, kitchens, supply chains, meal time, quality or lifecycle resources needed to meet the entitlement. Capacity gaps should be treated as obligations to improve provision, not as grounds to restore economic exclusion. These are monetary public-service examples, not evidence of a money-free food system. No model or pilot adopted.
