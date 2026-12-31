@@ -367,3 +367,13 @@ The refreshed checkpoint now states universal provision and cooperation clearly.
 - Candidate layered/federated architecture is explicitly a research hypothesis: safe local physical control; publicly defined and appealable essential-service floor; intercommunity coordination; independent oversight/appeal. It has not been adopted or validated.
 - Updated the programme, evidence register, open questions, decision/change log, status and roadmap. Next: fetch-back verification, check continuity workflow, then deepen primary technical and case evidence, including failure cases and actual operational outcomes.
 - **Limits:** desk research only; no independent engineering assessment, no affected-community consultation, no systematic review, no pilot, and no real-world LCSP outcome. NREL/DOE and project-owner materials are not treated as independent impact evaluation.
+
+
+### 2026-12-30 — Publish and connect the community-energy coordination case
+
+- Published and connected the comparative research note through the research programme, evidence register, Open Questions, Decisions and Change Log, Project Status, Roadmap, Dashboard, Handover and README. Updated Issue #52 with the case-study link and summary; Issue #51 remains the open agent coordination route.
+- Fetched back the new research note and all connected project records. The note's central distinctions and source list are present; links are connected in the key navigation records.
+- The candidate layered/federated architecture remains a research hypothesis, not a decision or pilot authorization.
+- The newest structural continuity run for the final commits is queued at handover. Do not call it passed until the run completes successfully. Several earlier rapid-push runs were cancelled by workflow concurrency; these cancellations are not test failures.
+- Next work: obtain the full RADIANCE technical evaluation and measured operating data; compare failed/discontinued microgrid cases; inspect primary control-algorithm papers and their data/communications/failure assumptions; trace lifecycle supply-chain dependencies; seek independent technical and community challenge before any pilot.
+- Standing test: are we actually improving life, or only elaborating theory? This note advances understanding but demonstrates no LCSP real-world benefit.
