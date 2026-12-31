@@ -206,3 +206,6 @@ The evidence points to interacting system failures: demand assumptions, maintena
 
 
 **Latest structural validation:** [Continuity check #52869543636](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52869543636) passed: 178 Markdown files scanned, 677 relative links checked, required continuity files/targets present, and the contribution-record field check passed across 53 issue/PR records. Structural validation only; not a content-quality, usability or real-world impact assessment.
+
+
+**Food access evidence update:** The comparative water/food note now includes US universal free school meals as a bounded example of access regardless of household income. A 2026 systematic review reports increased participation, reduced stigma and improved food-security associations, while identifying staffing, kitchen capacity, queues and meal-time constraints. This is not a whole food-system model or money-free validation.
