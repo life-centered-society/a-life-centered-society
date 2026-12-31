@@ -197,3 +197,8 @@ Read `SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md` and [Issue #
 ## Latest research addition — self-directed home and community care (2026-12-30)
 
 Read `SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md` and [Issue #55](https://github.com/life-centered-society/a-life-centered-society/issues/55). The note examines CMS self-direction support requirements, the Cash and Counseling randomised demonstration, a 2024 systematic review of family-carer outcomes and KFF's 2026 HCBS waiting-list analysis. Key distinction: participant control is not the same as actual service capacity; meaningful self-direction depends on workers, brokerage, administration, contingency cover and public quality oversight. It does not itself resolve waiting lists or workforce shortages. Current programmes are money-based and do not validate money-free care. No model, threshold or pilot adopted; no disability-led consultation or independent review.
+
+
+## Latest care research — disability-led perspectives (2026-12-30)
+
+Read `DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md` and [Issue #56](https://github.com/life-centered-society/a-life-centered-society/issues/56). It examines NCIL's Independent Living and supported decision-making positions, a 2025 participatory realist review of English Individual Service Funds, and a 2023 network-recruited US stakeholder survey. Central lesson: a right to choose must not become a duty to administer. Meaningful control requires accessible information, supported decision-making, adequate administrative and workforce support, continuity, advocacy and disabled people's governance power. No direct LCSP consultation, independent review, model or pilot.
