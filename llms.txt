@@ -132,3 +132,6 @@ Supplement to institutionalisation research: NCI-IDD data on choice, privacy and
 
 
 - [Initial claim-checking pilot](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md): five purposively selected claim groups checked; one wording error corrected and one important study limitation added. Exploratory AI-assisted work, not a representative audit or independent human review.
+
+## Current practical stress test
+- OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md — desk-based end-to-end overnight home/community support service map and failure-mode analysis; not a clinical/legal protocol, consultation, validated model or pilot. Tracking: Issue #60.
