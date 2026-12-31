@@ -83,6 +83,12 @@ Never claim an action or result that has not been verified.
 - Public GitHub discussions are not confidential. Follow the privacy, consent, safety, copyright, and cultural-authority safeguards above.
 - Do not assume this hub creates automatic communication, shared memory, always-on monitoring, or authority to act outside the repository.
 
+
+### First-stage independent AI cross-review
+
+The current bounded pilot is [INDEPENDENT_AI_CROSS_REVIEW_PILOT.md](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), tracked in [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). It begins read-only. Do not infer repository write permission, automated access, or authorization to install a Claude GitHub Action from the invitation. Any later change or expanded permission requires separate human authorization and the normal review, decision-recording and verification process.
+
+
 ## 8. Public contribution records and capacity
 
 The relevant public GitHub issue thread is the authoritative public record for each public contribution. Keep the issue body as the current status/outcome summary and dated comments as handling history. The [Public Contribution Register](PUBLIC_CONTRIBUTION_REGISTER.md) is an index only.
