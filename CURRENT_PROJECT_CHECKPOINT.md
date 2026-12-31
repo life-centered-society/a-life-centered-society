@@ -136,3 +136,30 @@ For stronger disaster recovery, copy dated archives to storage controlled separa
 
 
 **Latest backup:** Nine same-platform restore tests have passed. Latest [#52695123561](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52695123561) restored 987 commits, passed 56 checksums and Git fsck, and matched 49 issues / 43 comments. No off-platform destination is configured.
+
+
+## Latest research checkpoint — public and regional water/food operating models (2026-12-30)
+
+New research note: `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_FOOD_2026-12-30.md`.
+
+Read after:
+1. `LEARNING_FROM_RURAL_WATER_SYSTEMS_AND_FOOD_HUB_CLOSURES_2026-12-30.md`
+2. `COMMUNITY_ENERGY_COORDINATION_MECHANISMS_COMPARATIVE_RESEARCH_2026-12-30.md`
+3. `LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md`
+
+The new note examines the US Rural Water Circuit Rider programme, Water for Good's Ethiopia/Tanzania/Central African Republic operating arrangements, California farm-to-school intermediary and regional food-hub experience, and Maine's school-food hub/coordination projects. It records actual division of work, support, logistics and accountability; distinguishes provider-reported outcomes from independent evaluation and funded plans from verified outcomes; and explains that most examples use fees, grants or monetary contracts. They do not validate LCSP's money-free direction.
+
+Current provisional learning: local operation and participation can be combined with shared regional specialist capacity, public oversight and shared logistics. Risks include provider dependence, monopoly/capture, fee-based exclusion, grant discontinuity, local committee burden, and coordination capacity ceilings. No service architecture, numeric threshold or pilot is adopted or authorised.
+
+Cross-sector tracking issue: https://github.com/life-centered-society/a-life-centered-society/issues/53
+
+Next tasks:
+- Seek independent evaluation of rural water service reliability, water quality, equity, affordability and response times.
+- Examine funding, staffing and outcomes of the Circuit Rider programme beyond provider activity totals.
+- Follow California/Maine food-hub projects beyond launch/grant periods.
+- Compare municipal, cooperative, public, federated and private service governance using outcomes rather than labels.
+- Examine workload, specialist succession, emergency cover and hidden unpaid labour.
+- Test how any useful mechanism could be adapted without making essential access conditional on payment, employment, contribution or favour.
+- Preserve the standing accountability question: are we helping life flourish, or merely elaborating theory?
+
+Latest prior structural validation: continuity check #52869802112 passed on commit `f25f5d9e342d2cc6d192bc525fe84d1c72532df7` (178 Markdown files, 677 relative links, required continuity and contribution-record checks). This check predates the new operating-model note and its cross-links; run and verify a new check before claiming the latest changes passed.
