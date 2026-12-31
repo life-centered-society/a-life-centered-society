@@ -530,3 +530,8 @@ Issue #56 and `DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.m
 ### Care and disability-support research — institutionalisation and community living (2026-12-30)
 
 Added a bounded research note and Issue #57. Next research layer examines whether community living provides genuine autonomy rather than relocating institutional control; it compares quality-of-life studies, disability-led perspectives, UN guidance, coercive practices and official findings on service-system failures. This extends Issues #54–56. Next tasks: survivor-led evidence; high-support-needs staffing and crisis capacity; independent advocacy and oversight; safeguarding in private homes; restraint/seclusion reduction; and failed transitions. No model, policy, numeric threshold or pilot adopted. No direct consultation or independent review.
+
+
+### Supplemental institutionalisation research — choice and advocacy (2026-12-30)
+
+Added NCI-IDD measures of choice over home, housemates, daily activities and privacy, plus US Protection and Advocacy statutory powers and ACL-reported activity. Next: evaluate whether people can access advocates, whether complaints lead to timely remedy and reduced recurrence, and how proxy/communication differences affect measurement. These are research inputs, not an adopted oversight architecture.
