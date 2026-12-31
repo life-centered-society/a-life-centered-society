@@ -192,3 +192,14 @@ Do not erase uncertainty simply to make the framework appear complete. Do not re
 
 
 Related evidence note: `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_FOOD_2026-12-30.md` records the actual operating examples behind these questions.
+
+
+## Universal access and service capacity: school meals (2026-12-30)
+
+- When an essential service removes income tests, what additional demand appears, and how quickly can staffing, facilities, equipment and supply chains adapt?
+- How can universal access be protected without transferring shortages into queues, rushed service, lower quality, worker overload, reserve depletion or cuts to other essential services?
+- Which capacity constraints are most binding in small/rural systems versus large urban systems, and what regional/shared support is effective?
+- How should service adequacy include quality, cultural acceptability, time to use the service, and actual outcomes—not only nominal eligibility or meals delivered?
+- How can workforce hours, wages, vacancies, turnover, training, workload and hidden unpaid work be measured directly rather than inferred from stakeholder perceptions?
+- Which universal-service benefits persist when temporary funding ends, and what happens when a policy is withdrawn?
+- How can the operational functions demonstrated in publicly funded school meals be translated into LCSP's money-free direction without assuming that monetary reimbursements or school-finance arrangements transfer?
