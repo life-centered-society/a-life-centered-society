@@ -239,3 +239,6 @@ The evidence points to interacting system failures: demand assumptions, maintena
 
 
 **Self-directed care research:** `SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md` and [Issue #55](https://github.com/life-centered-society/a-life-centered-society/issues/55) examine participant control, support brokers, administrative assistance, backup, randomised evidence and HCBS waiting lists. Preliminary conclusion: self-direction may improve control and satisfaction but does not itself guarantee access, worker availability or adequate service hours. Existing programmes remain money-based; no model or pilot adopted.
+
+
+**Disability-led care research:** `DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md` and [Issue #56](https://github.com/life-centered-society/a-life-centered-society/issues/56) examine Independent Living principles, supported decision-making, Individual Service Funds and self-direction workforce experiences. Preliminary lesson: a right to choose must not become a duty to administer. No direct LCSP consultation or independent review has occurred; no model or pilot adopted.
