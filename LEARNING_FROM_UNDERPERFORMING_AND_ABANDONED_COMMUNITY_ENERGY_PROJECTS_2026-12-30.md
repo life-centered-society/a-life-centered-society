@@ -18,14 +18,15 @@ A crucial distinction throughout: a project may fail at one objective while succ
 
 ## 2. Indonesia: a large portfolio with serious sustainability problems
 
-The Millennium Challenge Corporation and Government of Indonesia invested US$56.4 million from 2013–2018 in 24 community-based off-grid renewable-energy grants. Technologies included solar and hydro mini-grids, biogas, solar home systems, water pumps and productive-use installations.
+The MCC's October 2022 final evaluation brief describes 23 community-based off-grid renewable-energy grants totalling US$85.3 million in the evaluated portfolio. It reports that the broader programme originally contained 26 grants; three renewable-energy components were later cancelled or reduced, leaving 23 in the final evaluation. The ICPSR catalogue page describes the original 26-grant programme and US$85.3 million. A Duke University summary describes 24 grants and US$56.4 million. These scope/amount discrepancies are unresolved in the secondary summary; this note therefore uses the MCC final evaluation brief's explicit final-evaluation denominator for outcome proportions and does not combine the different investment totals.
 
-An ex-post evaluation four years after commissioning examined 23 grants through document review, surveys and six in-depth case studies:
-- Six grants (about one quarter) were completely non-operational at endline. They represented approximately US$28.7 million, or half the portfolio investment.
-- Thirteen additional grants were operating substantially below expectations, representing another US$26.5 million.
-- Only four grants were functioning in line with expectations across their whole grant portfolio. They were comparatively simple, each operating at one location and using one renewable-energy technology.
+The MCC final evaluation, conducted four years after installation of most assets, reports:
+- Six of 23 evaluated grants (26%) were completely non-operational at endline.
+- Thirteen more grants were operating sub-optimally.
+- Four grants (17%) were functioning optimally across their entire grantee portfolio.
+- Only two grants (9%) had a good sustainability outlook; almost half had a poor outlook.
 
-These are findings for this particular grant portfolio and evaluation period—not a global failure rate for mini-grids or community energy.
+The evaluation states that unaddressed major repairs were the most common reason for non-operational status. Lack of funding was often the primary barrier, but unclear ownership and lack of interest in using the infrastructure also contributed. It reports fewer than 3,000 users with access to grant-funded electricity at endline, compared with 9,095 users added according to compact monitoring reports for the 15 household-electricity grants. These findings apply to this particular programme and evaluation—not a global failure rate for mini-grids or community energy.
 
 ### Interacting causes identified
 
