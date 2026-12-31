@@ -178,3 +178,14 @@ Do not erase uncertainty simply to make the framework appear complete. Do not re
 - How are reserves, repair capacity, seasonal shortages, emergency allocation and ecological limits coordinated without money or price-based rationing?
 - What measures expose hidden unpaid labour, gendered burdens, burnout, specialist shortages and unfair allocation of unpleasant or emergency work?
 - When should infrastructure be repaired, redesigned, replaced, repurposed or retired, and who has standing to challenge that decision?
+
+
+## Public and regional service operating arrangements (2026-12-30)
+
+- Which responsibilities should sit locally, regionally and at wider public/federated levels for water and food services?
+- Can regional specialist maintenance and emergency teams provide reliable support without becoming monopolies or single points of failure?
+- How should public authorities, local operators and community organisations divide accountability for quality, repairs, records, reserves and appeals?
+- What happens when an intermediary or regional coordinator reaches its capacity ceiling as demand grows?
+- How can storage, processing, transport and procurement infrastructure be shared without excluding small producers or shifting risk onto them?
+- Which performance figures are independently verified, and which are provider-reported or limited to grant-funded pilot periods?
+- How can these operating mechanisms be adapted to LCSP's unconditional, money-free direction without importing tariffs, user fees, wage dependency or grant dependence as the organising rules?
