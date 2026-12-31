@@ -14,6 +14,12 @@ LCSP is not a finished ideology, a proven social system, or an implementation-re
 
 The active research programme is [Essential Work and Money-Free Coordination](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md), coordinated through [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52). Begin with evidence on reliable essential work without compulsion and coordination without money prices/profit as organising purposes. The programme also records gaps in defining necessity, scarcity remedies, external economic relationships, provision for all life and explicit revision criteria. No systematic review is complete, no pilot is authorised, and no mechanism or whole model is validated.
 
+## Strategic review — 2026-12-30
+
+See [LCSP Strategic Review: Purpose, Balance, and Next Priorities](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md) and [Issue #61](https://github.com/life-centered-society/a-life-centered-society/issues/61). The review found that governing documents preserve LCSP's original two connected purposes, but recent activity is imbalanced toward essential-service/care/coordination research and project infrastructure. The living-world research base is meaningful but preliminary and incomplete.
+
+**Recommended next deliverable:** map the living-world research portfolio before selecting another new topic. Record topic, existing materials, evidence maturity, source-audit state, gaps and next bounded questions. This is a recommendation, not a formally adopted strategic reset. Keep the foundational commitment to universal necessities and cooperation unchanged. Do not mistake invitations or documentation for participation.
+
 ## 2. Read these first
 
 1. [Project Dashboard](PROJECT_DASHBOARD.md) — quickest map of current work and participation.
