@@ -788,3 +788,24 @@ The research reinforces that community placement is not sufficient: personal cho
 **Next bounded work:** Select comparative cases across animals, plants, fungi and microbial systems; inspect primary studies behind key review claims; compare how coordination, repair, resource distribution and failure are measured. Develop explicit distinctions among survival, functional recovery, resilience and flourishing.
 
 **Limitations:** Selected-source desk synthesis only; no systematic review, primary-study reanalysis, or independent specialist review. Biological observations do not directly prescribe human social arrangements.
+
+
+## 2026-12-31 — Compare biological resilience across animals, plants, fungi, and microbial systems
+
+**Status:** User-approved continuation of the living-world research programme; preliminary selected-source comparative note published. This is a research synthesis and proposed measurement vocabulary, not a validated universal framework or new societal principle.
+
+**Research direction:** Compare how organisms and living systems resist disturbance, recover, acclimate, adapt or reorganise. Explicitly distinguish persistence, resistance, recovery, adaptation, health/function and flourishing.
+
+**Evidence considered:** Selected reviews on biological resilience across scales; plant systemic ROS signalling and root regeneration; fungal mycelial networks and electrical signalling; microbial contributions to nutrient recycling; biodiversity and ecosystem functioning; and resilience in health and disease.
+
+**Provisional synthesis:** The selected literature points to multi-scale feedback, local response combined with wider coordination, plasticity, complementarity, trade-offs, ecological and evolutionary history, and the need to study failure alongside successful recovery. These are comparative research themes, not universal laws. Mechanisms and appropriate measures differ among taxa and levels of organisation.
+
+**Flourishing principle:** Preserve the distinction between survival and flourishing. A system may persist while impaired, resist change while becoming less adaptable, recover one function while losing another, or reorganise into a different state. Do not impose one universal flourishing score across life.
+
+**Qualifications:** This is a selected-source desk synthesis, not a systematic review, meta-analysis, primary-study reanalysis or independent specialist review. The evidence base is uneven across taxa. Proposed measures are a research-organising framework, not a validated instrument. Biological analogies do not prescribe human social arrangements.
+
+**Recorded document:** [Research Note — Comparative Biological Resilience Across Life](RESEARCH_NOTE_COMPARATIVE_BIOLOGICAL_RESILIENCE_ACROSS_LIFE.md).
+
+**Next bounded work:** Build a source-and-claims matrix from primary studies for one carefully chosen comparative case in each major group; record organism, setting, disturbance, methods, outcomes, timescale, costs and limitations. Then test whether the proposed vocabulary distinguishes resistance, recovery, acclimation, adaptation and flourishing without collapsing them into one score.
+
+**Accountability test:** Ask whether this comparative work produces better evidence, useful tests or responsible practical improvements—or merely expands LCSP's documentation.
