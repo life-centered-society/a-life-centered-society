@@ -736,3 +736,20 @@ The research reinforces that community placement is not sufficient: personal cho
 
 **Next steps:** Continue the portfolio audit without duplicating existing notes; inspect the primary studies behind the most consequential claims; record methods, sample sizes, species, contexts, counterevidence and null results; identify missing taxa and habitats; and seek appropriately independent specialist scrutiny. Maintain the standing test: are we actually helping life flourish, or merely elaborating theory?
 
+
+
+## 2026-12-31 — Begin focused research on the evolution of biological information processing
+
+**Status:** User-approved continuation of the living-world research programme; preliminary research note published. This is a research direction and working synthesis, not a settled scientific conclusion or a new societal principle.
+
+**Decision / direction:** Investigate how living systems evolved mechanisms to detect, integrate, retain and act on information, from cellular processes predating nervous systems through the emergence and diversification of neurons and nervous systems.
+
+**Rationale:** Understanding intelligence and information processing across life requires examining their evolutionary roots rather than beginning with brains or familiar animal examples. Cellular sensing, signal transduction, adaptation and molecular memory provide concrete research cases, while the evolutionary origin of nervous systems remains contested.
+
+**Evidence and qualifications:** The initial note draws on selected reviews and accessible abstracts concerning bacterial chemotaxis, molecular memory, the deep evolutionary roots of neuronal components, competing hypotheses about nervous-system origins, and early endogenous neural dynamics. It distinguishes molecular memory from conscious recollection, information processing from intelligence, and ancestral molecular components from proof of ancestral neurons. It does not explain the origin of life, establish consciousness in non-neural organisms, or resolve whether nervous systems evolved once or more than once.
+
+**Recorded document:** [Research Note — Evolution of Biological Information Processing and Nervous Systems](RESEARCH_NOTE_EVOLUTION_OF_BIOLOGICAL_INFORMATION_PROCESSING_AND_NERVOUS_SYSTEMS.md).
+
+**Next bounded work:** Build a source-and-claims matrix for cellular machinery that predates nervous systems; then investigate the repeated evolution of multicellularity and organism-level coordination. A separate review is needed for prebiotic chemistry and the origin of life.
+
+**Limitations:** Preliminary selected-source desk synthesis only. The cited primary studies have not all been inspected, no reproducible systematic search has been completed, and no independent specialist review has occurred. Biological findings do not directly prescribe human social arrangements; any societal relevance requires separate evidence and ethical scrutiny.
