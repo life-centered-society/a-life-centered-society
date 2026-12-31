@@ -809,3 +809,22 @@ The research reinforces that community placement is not sufficient: personal cho
 **Next bounded work:** Build a source-and-claims matrix from primary studies for one carefully chosen comparative case in each major group; record organism, setting, disturbance, methods, outcomes, timescale, costs and limitations. Then test whether the proposed vocabulary distinguishes resistance, recovery, acclimation, adaptation and flourishing without collapsing them into one score.
 
 **Accountability test:** Ask whether this comparative work produces better evidence, useful tests or responsible practical improvements—or merely expands LCSP's documentation.
+
+
+## 2026-12-31 — Build an initial primary-study matrix for comparative biological resilience
+
+**Status:** Initial evidence matrix published and verified. This is a bounded selected-study comparison, not a systematic review, meta-analysis, full-text critical appraisal or independent specialist review.
+
+**Research action:** Compared one primary-study case each from plants, fungi, microbial communities and animals. The matrix records organisms/systems, disturbance, study design and measures, reported outcomes, what each case can support, and limitations.
+
+**Cases examined:** (1) maize drought and rewatering thresholds, including age-related differences in recoverable safety margin; (2) *Phanerochaete velutina* mycelial network responses to grazing and resource limitation, including the distinction between observed network growth and simulated network-damage resilience; (3) soil microbial community response to prolonged warming, dormancy/resuscitation and dispersal, with incomplete recovery at the reported time point; and (4) nestling tree swallow responses to an experimental heatwave, including behavioural buffering and a possible antioxidant-related cost.
+
+**Provisional findings:** Recovery is function-specific; community or network reorganisation need not restore original composition; resources, life stage and dispersal influence outcomes; selected biomarkers or structural measures cannot stand in for whole-organism health. The four cases do not demonstrate evolutionary adaptation and do not support a universal resilience score.
+
+**Qualifications:** Some source inspection was limited to accessible abstracts or repository records. Full methods, sample sizes, statistical models, supplementary information and counterevidence still require extraction. These illustrative cases are not representative of all life within any group.
+
+**Recorded document:** [Comparative Biological Resilience — Primary-Study Evidence Matrix](COMPARATIVE_BIOLOGICAL_RESILIENCE_PRIMARY_STUDY_MATRIX.md).
+
+**Next bounded work:** Inspect full texts and supplements; add contrasting/counterexample studies for each group; compare functional outcomes with structural/compositional measures; record incomplete or costly recovery; seek independent specialist criticism.
+
+**Accountability test:** Does the next stage improve the quality of evidence and help identify practical ways to protect living systems, or merely add another document? Preserve survival versus flourishing as distinct questions.
