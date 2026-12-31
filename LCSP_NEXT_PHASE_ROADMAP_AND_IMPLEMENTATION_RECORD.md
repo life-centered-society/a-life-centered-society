@@ -495,3 +495,8 @@ Added a comparative note on rural water regional technical support, public autho
 
 
 Research note: `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_FOOD_2026-12-30.md`. This records the cases, source limitations and next steps in detail.
+
+
+### Universal access and service capacity — school meals evidence update (2026-12-30)
+
+Deepened the universal school-meals comparison with the 2026 systematic review and AASA's 2026 district-leader survey. The next research question is not simply whether removing the price barrier increases access; it is whether service capacity grows with the entitlement and how to prevent queues, rushed meals, worker overload, weak quality, reserve depletion or cuts elsewhere. Future work should seek direct measures of staffing hours, vacancies, turnover, meal quality, time available to eat, unmet demand, waste and continuity through funding/supply shocks. These sources do not establish money-free provision. No design or pilot adopted.
