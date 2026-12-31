@@ -492,3 +492,6 @@ Added comparative research on rural water-service sustainability and food-hub cl
 ### Public and regional operating arrangements — 2026-12-30
 
 Added a comparative note on rural water regional technical support, public authority/community operator hybrids, direct professional service delivery, school-food intermediaries, regional food hubs and planned coordination infrastructure. Next work: independently assess performance, follow projects beyond grant/start-up periods, compare governance and ownership forms, and examine whether useful mechanisms can be translated into LCSP's universal, money-free direction without conditioning access on payment. No model or pilot adopted.
+
+
+Research note: `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_FOOD_2026-12-30.md`. This records the cases, source limitations and next steps in detail.
