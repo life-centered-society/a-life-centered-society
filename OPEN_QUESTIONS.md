@@ -143,3 +143,12 @@ Do not erase uncertainty simply to make the framework appear complete. Do not re
 - How can social entitlement and appeal rules be separated from technical emergency dispatch decisions, while still making emergency decisions accountable?
 - How should lifecycle burdens from mining, manufacture, transport, replacement, recycling and disposal be counted alongside operational reliability?
 - What evidence would show that a design is genuinely replicable in an under-resourced community rather than dependent on unusually high external grants and specialist attention?
+
+
+## Community energy: material and lifecycle dependencies — 2026-12-30
+
+- How should the embodied materials, extraction impacts, manufacturing energy, labour conditions, transport, maintenance, replacement and end-of-life impacts of energy infrastructure be measured together?
+- What supply-chain dependencies remain even when electricity generation is locally owned or operated?
+- How can communities avoid single-region or single-vendor dependence without assuming local self-sufficiency is always ecologically or technically preferable?
+- Which battery chemistries, storage alternatives, PV technologies and repair/reuse/recycling pathways have the strongest context-specific lifecycle evidence?
+- Who is responsible for collection, safe handling, reuse and recycling at end of life, and how are the costs and environmental burdens accounted for without turning essential access into a purchase entitlement?
