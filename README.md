@@ -148,3 +148,6 @@ The essential-services research now includes an initial long-term-care compariso
 
 
 The next care research layer examines [self-directed home and community care](SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md): participant autonomy, support brokers, administrative assistance, backup, randomised evidence and the gap between choice and actual service capacity. See Issue #55. Existing Medicaid models are money-based and do not validate money-free provision.
+
+
+The next care research layer examines [self-directed home and community care](SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md): participant autonomy, support brokers, administrative assistance, backup, randomised evidence and the gap between choice and actual service capacity. See Issue #55. Existing Medicaid models are money-based and do not validate money-free provision.
