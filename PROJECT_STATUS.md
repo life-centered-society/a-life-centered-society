@@ -10,7 +10,7 @@ A repository-based strategic review has been completed in [LCSP_STRATEGIC_REVIEW
 
 **Participation reality:** Invitations, contribution procedures and AI collaboration instructions are not evidence of participation. The current public route is GitHub and requires sign-in; it is not confidential. No staffed review service, secure private intake, or direct affected-person consultation for the recent care research is established.
 
-**Immediate next deliverable:** create a crosswalk of living-world topics, existing project material, evidence maturity, source-audit state, gaps and next bounded questions. Reconcile the dashboard, checkpoint, handover, roadmap and research register to the current state.
+**Immediate next deliverable:** verify and refine the first-pass [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md) against each listed file, including methods, sources, evidence maturity and gaps; then identify omitted topics and reconcile remaining status/navigation details.
 
 **Do not infer:** this review is not a complete repository audit, systematic scientific review, independent validation, public consultation, pilot, or evidence of real-world benefit. No new economic direction, fixed research quota, external outreach or pilot is authorised by the review. LCSP's foundational direction remains unchanged: basic necessities are provided for everyone; access to survival and essentials is not conditional on economic competition; cooperation is the organising principle.
 
