@@ -246,3 +246,14 @@ Related evidence note: `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_F
 - What backup arrangements protect continuity without forcing people into unwanted providers or transferring the burden to relatives?
 - How do self-directed arrangements affect recipient-defined outcomes, worker conditions, unpaid-care hours, missed visits and safeguarding over time?
 - Which functions from Medicaid self-direction are transferable to money-free coordination, and which depend on wages, budgets, reimbursement and payroll?
+
+
+## Disability-led control and supported decision-making (2026-12-30)
+
+- How do disabled people hold actual governance power over services, resources and evaluation rather than being consulted after decisions?
+- How can support be available without making recipients unpaid employers, schedulers, accountants or case managers?
+- What prevents a supporter, representative, provider or administrator from substituting their own judgement for the person's will and preferences?
+- How can accessible communication and supported decision-making be routine without treating unconventional communication as lack of capacity?
+- How can a service guarantee remain independent of family availability and unpaid coordination?
+- How can recipients change support arrangements without losing continuity, and access independent advocacy and appeals?
+- How should worker autonomy, safe conditions and the right to decline unsuitable work be protected alongside recipient control?
