@@ -151,3 +151,6 @@ The next care research layer examines [self-directed home and community care](SE
 
 
 The next care research layer examines [self-directed home and community care](SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md): participant autonomy, support brokers, administrative assistance, backup, randomised evidence and the gap between choice and actual service capacity. See Issue #55. Existing Medicaid models are money-based and do not validate money-free provision.
+
+
+The care research now includes [disability-led perspectives on self-directed support](DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md), including Independent Living principles, supported decision-making, administrative burden and worker availability. See Issue #56. The central question is how to ensure a right to choose does not become a duty to administer.
