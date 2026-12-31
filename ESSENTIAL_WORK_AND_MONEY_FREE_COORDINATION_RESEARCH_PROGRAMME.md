@@ -248,3 +248,12 @@ Added `SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md` and Issue #
 ## Disability-led perspectives and real control (2026-12-30)
 
 Added `DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md` and Issue #56. NCIL's Independent Living framework locates control in rights, peer support, advocacy and disabled people's governance. A 2025 participatory realist review of English Individual Service Funds identifies contextual conditions for choice while warning that direct payments can exclude people facing administrative complexity and ISFs are not consistently available or meaningfully distinct. A 2023 US stakeholder survey reports both benefits and severe worker-recruitment, continuity and administrative burdens; it is network-recruited and not representative. Key inquiry: a right to choose must not become a duty to administer. Next work should examine supported decision-making, independent advocacy, governance power, recipient-defined outcomes and worker conditions. No model or pilot adopted.
+
+
+## Institutionalisation, coercive care and community living (2026-12-30)
+
+Added a bounded research note and Issue #57. The note compares quality-of-life evidence after deinstitutionalisation, disability-led accounts of autonomy and coercion, UN CRPD Committee guidance, and official investigations documenting community-service gaps that perpetuate institutionalisation. It also records current US legal changes in 2026 with careful separation of OLC interpretation, court judgment, statutes, Supreme Court precedent and disability-rights responses.
+
+**Provisional learning:** community placement is not enough. Real community living requires person-led control, accessible communication, adequate support capacity, continuity, housing choice, independent advocacy and oversight. Institutional features and coercion can persist in small or nominally community settings. Community-service failures can force people into institutions. These sources do not prove a complete service model or LCSP's money-free direction.
+
+**Next:** examine survivor-led evidence, high-support-needs capacity, independent oversight and advocacy, crisis response, restraint/seclusion reduction, private-home safeguarding and failed transitions. No policy, model, threshold or pilot adopted; no direct consultation or independent review.
