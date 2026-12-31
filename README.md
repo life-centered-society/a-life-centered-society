@@ -165,3 +165,8 @@ The institutionalisation research has also been expanded with NCI-IDD measures o
 
 
 **Structural validation:** Continuity workflow [#52879332885](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52879332885) passed on commit `ac6ebb951844217808edf420611fbdf339081411`: 183 Markdown files scanned, 684 relative links checked, required continuity files/targets present, and the contribution-record check passed across 57 issue/PR records (one public handling record, Issue #18). This validates repository structure and required record fields only; it does not validate research claims, legal analysis, independent review, usability or real-world outcomes.
+
+
+## Community living and support workforce research
+
+Latest care research: [Community Living, Lived Experience and the Support Workforce](COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md), tracked in [Issue #58](https://github.com/life-centered-society/a-life-centered-society/issues/58). It examines first-person and staff accounts, transition outcomes for people with extensive support needs, continuity of support, workforce capacity and restrictive-practice measurement. Research only; no model or pilot adopted.
