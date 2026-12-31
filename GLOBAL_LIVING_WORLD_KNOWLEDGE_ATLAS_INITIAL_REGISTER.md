@@ -147,3 +147,11 @@ This register is an initial navigation layer and work plan. It does not mean eve
 - **Current project material:** `COMPARATIVE_BIOLOGICAL_RESILIENCE_PRIMARY_STUDY_MATRIX.md`; overarching synthesis in `RESEARCH_NOTE_COMPARATIVE_BIOLOGICAL_RESILIENCE_ACROSS_LIFE.md`.
 - **Evidence state:** An initial source-and-claims matrix has been published from accessible article abstracts and repository records. The cases illustrate function-specific recovery, incomplete return, reorganisation, resource/context dependence and possible costs. Some full-text methods and supplements have not yet been inspected. The cases are illustrative and do not represent all taxa in each group.
 - **Next bounded action:** Extract full methods, sample sizes, statistical uncertainty and exact outcome definitions; add contrasting primary studies and counterexamples; distinguish measured function from structure/composition; seek independent specialist criticism.
+
+
+### LIFE-04B — Incomplete recovery, legacy effects and compensatory costs
+
+- **Scope:** Cases where disturbance leaves persistent damage, altered composition, history-dependent response or costs despite partial recovery; includes selected plant, fungal, microbial and animal studies.
+- **Current project material:** Contrasting-cases addendum in `COMPARATIVE_BIOLOGICAL_RESILIENCE_PRIMARY_STUDY_MATRIX.md`.
+- **Evidence state:** Selected primary studies illustrate persistent xylem damage in some leaves, resource-limited fungal network response, lasting soil microbial state shifts after intense drought, and heat-associated sperm morphology changes in zebra finches. A dryland field study also supplies counterevidence showing substantial recovery in some bacterial biomass/diversity measures with residual taxonomic differences.
+- **Next bounded action:** Audit methods and uncertainty; add functional endpoints beyond structure/composition; distinguish compensation from restoration; seek specialist criticism. Do not infer flourishing from survival or a single recovered metric.
