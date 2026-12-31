@@ -124,3 +124,22 @@ This is an assistant-prepared preliminary desk synthesis from official project r
 The foundational LCSP direction remains unchanged: basic necessities are provided for everyone, and access is not conditional on economic competition. This research tests possible mechanisms and their limits; it does not reopen that commitment as an undecided option.
 
 **Standing question:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?
+
+
+## 11. Lifecycle supply chains: clean operation does not mean impact-free infrastructure
+
+The energy system's material dependencies extend well beyond the local site. Solar PV requires a chain of polysilicon, ingots, wafers, cells and modules; battery storage depends on mineral extraction, refining, active materials, cell manufacture, power electronics and replacement capacity. These chains have environmental, labour, geopolitical and concentration risks that cannot be assessed from operational emissions alone.
+
+The IEA's 2022 solar PV supply-chain report found that, at the time of its analysis, China held more than 80% of global manufacturing capacity at all major PV stages, with even higher concentration projected for some upstream stages. The report also described supply bottlenecks, trade-policy exposure, and the fact that solar manufacturing itself used electricity that was predominantly fossil-generated in the studied period. These figures are time- and scenario-specific, not a timeless description of today's exact market shares. The report also estimated that systematic end-of-life panel collection could supply a meaningful share of future material demand, but noted that existing recycling processes struggled to cover their costs from recovered materials.
+
+The IEA's 2024 critical-minerals recycling report says recycling can improve supply security and reduce environmental and social impacts, but does not eliminate the need for new mining and refining. A 2025 *Nature Communications* life-cycle comparison reports lower greenhouse-gas, water and energy impacts for industrial recycling of mixed-stream lithium-ion batteries than conventional mining supply chains in the studied process; it also finds that the electricity source can substantially alter recycling emissions. This is a specific industrial process comparison, not proof that every battery chemistry, recycling route or location has the same result.
+
+For LCSP, this has two implications. First, a local community cannot be described as energy-independent merely because it generates electricity locally; it may remain dependent on distant extraction, refining, manufacturing, shipping, software and specialist maintenance. Second, a needs-led physical accounting system should track embodied materials, ecological burdens, labour conditions, repairability, replacement cycles and end-of-life recovery, not only local kWh and operating carbon.
+
+Sources:
+- IEA (2022), *Solar PV Global Supply Chains*, https://www.iea.org/reports/solar-pv-global-supply-chains
+- IEA (2024), *Recycling of Critical Minerals*, https://www.iea.org/reports/recycling-of-critical-minerals
+- Tarpeh et al. (2025), “Life cycle comparison of industrial-scale lithium-ion battery recycling and mining supply chains,” *Nature Communications* 16, 988. https://doi.org/10.1038/s41467-025-56063-x
+- IEA PVPS (May 2024), *Environmental Life Cycle Assessment of Electricity from PV Systems*, https://iea-pvps.org/fact-sheets/fact-sheet-environmental-life-cycle-assessment-of-electricity-from-pv-systems/
+
+**Qualification:** This is a source map, not a complete lifecycle assessment of a proposed LCSP energy system. No specific technology mix or sourcing policy is selected.
