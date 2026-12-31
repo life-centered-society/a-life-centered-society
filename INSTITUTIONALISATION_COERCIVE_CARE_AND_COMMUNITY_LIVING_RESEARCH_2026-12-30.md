@@ -198,10 +198,12 @@ The US Protection and Advocacy (P&A) system offers a concrete example of an over
 
 ACL reports that in 2024 P&As conducted more than 1,700 investigations of death, abuse or neglect, with nearly half resulting in valid findings; monitored 900 facilities, of which 775 showed health and safety violations; and contributed to 80 systems/policy changes. These are ACL-reported programme activity figures, not an independent causal evaluation. They do not tell us whether every person can reach a P&A, whether capacity is adequate, how long remedies take, or whether findings reliably prevent recurrence.
 
+The statute contains several specific safeguards: the P&A must be independent of agencies that provide treatment or services; must have access to people and relevant records in defined circumstances; must have sufficient qualified staff; must maintain a client/prospective-client grievance procedure; must provide an opportunity for public comment on goals and priorities; and, for specified governing-board structures, a majority of board members must be people with disabilities who are eligible for or have received services, or their family members/representatives. This makes the P&A example more than a generic "ombudsman" model: it combines legal independence from providers, investigative access, client grievance rights, public accountability and lived-experience representation in governance. It is still a US statutory structure with its own eligibility, funding, prioritisation and capacity limits.
+
 The mechanism is worth studying because it combines rights advocacy, access to records/places, investigation and legal or administrative remedies. It also raises design questions for LCSP: how to protect an advocate's independence, ensure adequate staffing and resources, avoid conflicts with service providers or funders, make communication accessible, protect complainants from retaliation, and ensure a person can obtain support without being forced to disclose publicly.
 
 Sources:
-- [42 U.S.C. §15043 — Protection and Advocacy system required](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section15043&num=0&edition=prelim)
+- [42 U.S.C. §15043 — Protection and Advocacy system required](https://uscode.house.gov/us/usc/t42/chapter144-subchapterI-partC.html)
 - [Administration for Community Living, Protection & Advocacy Systems](https://acl.gov/programs/pa-programs)
 - [Administration for Community Living, State Protection & Advocacy Systems](https://acl.gov/programs/aging-and-disability-networks/state-protection-advocacy-systems)
 
