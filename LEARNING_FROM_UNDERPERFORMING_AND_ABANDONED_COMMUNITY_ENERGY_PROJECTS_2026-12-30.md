@@ -42,8 +42,9 @@ These are findings for this particular grant portfolio and evaluation period—n
 The evaluation authors suggest that funders consider support for sustained operation, not only initial capital. That recommendation is still framed within funding/subsidy models; it does not establish how a money-free system would organise lifetime resources.
 
 Source:
-- Duthie, Ankel-Peters, Mphasa & Bhat (September 2023), Duke University Energy Access Project, “The elusive quest for sustainable off-grid electrification: new evidence from Indonesia,” summarising the ex-post evaluation of the MCC/Indonesia Community-Based Off-Grid Renewable Energy portfolio: https://energyaccess.duke.edu/the-elusive-quest-for-sustainable-off-grid-electrification-new-evidence-from-indonesia/
-- The underlying evaluation is linked from the Duke article: MCC/Social Impact ex-post performance evaluation and lessons-learned memorandum.
+- Millennium Challenge Corporation (October 2022), *Understanding the Sustainability of Off-grid Energy in Indonesia*, Final Evaluation Brief: https://www.mcc.gov/resources/doc/evalbrief-111422-idn-off-grid-renewable-energy/
+- ICPSR/MCC evaluation catalogue, *Indonesia Compact - Green Prosperity: Community-Based Off-Grid Renewable Energy Grant Portfolio*: https://mcc.icpsr.umich.edu/evaluations/index.php/catalog/207 (describes the original 26-grant programme and US$85.3m; final brief explains the reduction to 23 evaluated grants).
+- Duthie, Ankel-Peters, Mphasa & Bhat (September 2023), Duke University Energy Access Project, “The elusive quest for sustainable off-grid electrification: new evidence from Indonesia”: https://energyaccess.duke.edu/the-elusive-quest-for-sustainable-off-grid-electrification-new-evidence-from-indonesia/ (secondary summary; its 24-grant/US$56.4m description differs from the final MCC evaluation brief and is not used for the final evaluation denominator).
 
 ## 3. Nepal: operational, governance and service-chain failures in a 12-site field assessment
 
