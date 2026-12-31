@@ -227,3 +227,6 @@ The evidence points to interacting system failures: demand assumptions, maintena
 
 
 **Latest structural validation for this research update:** [Continuity check #52871941469](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52871941469) passed on commit `4b15aef3d06cd3e5e9409909bb0e63774b34768b`. It scanned 179 Markdown files, checked 678 relative links, confirmed required continuity files/targets, and passed the contribution-record field check across 53 issue/PR records (one public contribution handling record, Issue #18). This validates repository structure and required record fields only; it does not validate the research, establish independent review or usability, or demonstrate service feasibility or real-world benefit.
+
+
+**New care research:** `LONG_TERM_CARE_WORKFORCE_AND_COOPERATIVE_MODELS_RESEARCH_2026-12-30.md` examines long-term-care workforce pressure, unpaid family caregiving, respite and worker-owned home-care cooperatives. Early findings highlight the hidden care burden, gender inequality, job-quality and retention challenges, and promising but not causally proven cooperative practices. No care model or pilot adopted; recipient and worker consultation remains outstanding. See Issue #54.
