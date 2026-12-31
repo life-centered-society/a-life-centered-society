@@ -633,3 +633,18 @@ The research reinforces that community placement is not sufficient: personal cho
 **Unresolved:** Whether Claude will be invited or participate; whether its review will be useful; whether other systems should be invited; how to assess independence and contribution quality; whether ongoing cross-agent exchanges are worthwhile; and whether additional infrastructure or moderation capacity is justified.
 
 **Implementation record:** Added INDEPENDENT_AI_CROSS_REVIEW_PILOT.md and [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59); linked the protocol from agent instructions, collaboration hub, invitation, README and project continuity/status documents. This records the agreed direction and prepared invitation only. It does not claim Claude has been connected, invited externally, participated, reviewed LCSP or endorsed anything.
+
+
+## 2026-12-30 — Shift LCSP toward testing, verification and meaningful participation
+
+**Status:** User-approved project direction; implementation phase opened. This is not a claim that an audit, consultation, trial or real-world benefit has occurred.
+
+**Decision:** Shift a meaningful share of LCSP effort away from primarily expanding research notes and documentation and toward substantive evidence verification, practical testing of proposals, and meaningful involvement of affected people. The immediate work sequence is: (1) a bounded, transparent claim-level audit of consequential existing research; (2) a desk-based end-to-end model and failure testing of overnight home/community care; (3) a safe, accessible, appropriately resourced participation protocol before outreach; (4) evidence-based ethical conflict case studies; and (5) only later, a community-requested and co-designed practical opportunity if people want it and safeguards/resources are adequate.
+
+**Rationale:** Research synthesis and repository structure do not establish that claims are correct, that a proposed service can work, that affected people endorse it, or that LCSP has improved lives. The provisional Claude review highlighted these gaps; checking its claims against current documents confirmed that some questions are already partly addressed, while evidence verification, direct participation and end-to-end service testing remain real gaps.
+
+**Foundational scope:** The established LCSP commitment to universal provision of basic necessities and cooperation remains in place, as does its money-free, non-profit direction. The practical mechanisms remain open to evidence-based examination and revision. A failed mechanism does not by itself invalidate the foundational commitment.
+
+**Safeguards:** No live care service, clinical intervention, participant recruitment, organisation outreach, sensitive-data collection, expenditure or pilot is authorised by this direction. Do not use public GitHub to solicit personal care or health histories. Participation must include accessible communication, informed and revocable consent, privacy, safeguarding, fair compensation/resourcing, supported decision-making and meaningful power to change or stop work. AI agreement is not independent validation. Report error rates only where sampling and classification justify them.
+
+**Implementation:** Added [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md) and opened [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60). The plan defines the workstreams, safeguards, sequence and measures. No workstream is represented as completed by this decision.
