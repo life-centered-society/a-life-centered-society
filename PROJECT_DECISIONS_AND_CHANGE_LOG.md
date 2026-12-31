@@ -569,3 +569,12 @@ Added a bounded evidence note and Issue #55. The evidence distinguishes particip
 Added a targeted synthesis and Issue #56. Evidence includes NCIL's Independent Living and supported decision-making positions; a 2025 participatory realist review of English Individual Service Funds; and Applied Self-Direction's 2023 stakeholder survey of 691 participants, representatives and workers. Findings reinforce that genuine control requires more than a nominal budget or choice: accessible information, flexible support, trusting relationships, administrative infrastructure, adequate workers, continuity, independent advocacy and disabled people's influence over system governance matter. The survey reports workforce and administrative barriers but is network-recruited, not representative, and discloses corporate sponsorship.
 
 **Status:** Research addition only. No new foundational decision, policy, service model, numerical threshold or pilot adopted. No direct LCSP consultation or independent review. Existing systems are money-based and do not validate money-free provision.
+
+
+### Research update: institutionalisation, coercive care and community living (2026-12-30)
+
+Added a targeted research note and Issue #57. The evidence supports a careful distinction between moving people into a community address and enabling genuine community living. A systematic review found community transition associated with improved quality of life; a later longitudinal study emphasised ongoing decision-making opportunities. UN guidance and disability-led analysis warn that institutional control and coercive practices can persist in small or nominally community settings. DOJ investigations in Iowa and Maine document how inadequate community support and oversight can perpetuate institutionalisation.
+
+The note also records the 2026 US legal developments: the DOJ Office of Legal Counsel opinion, the September 2026 judgment vacating specified HHS Section 504 integration regulations, the Congressional Research Service account, and disability-rights organisations' objections. These are distinguished rather than collapsed into a claim that the ADA or *Olmstead* was repealed or overruled.
+
+**Status:** Research addition only. No foundational principle, policy, service model, threshold or pilot adopted. No affected-person consultation, independent review or legal opinion. See the new research note and Issue #57.
