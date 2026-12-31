@@ -845,3 +845,23 @@ The research reinforces that community placement is not sufficient: personal cho
 **Next bounded work:** Conduct a methods-and-measures audit of the selected cases, then add a small set of functional outcomes beyond structure or composition (for example, nutrient cycling, reproductive success or survival where directly measured). Seek counterevidence and specialist review before making broader claims.
 
 **Accountability test:** Are we identifying evidence that could help protect living systems, or simply accumulating more descriptions of damage? Keep practical benefit and the distinction between survival and flourishing central.
+
+
+## 2026-12-31 — Distinguish functional compensation from biological recovery
+
+**Status:** User-approved continuation of bounded comparative research; new primary-study comparison added to the resilience evidence matrix. This is a research-framework clarification, not a universal ecological law or a formal claim that any particular ecosystem has recovered.
+
+**Research action:** Compared four studies: a 30-year desert-rodent removal experiment (Diaz & Ernest, 2022); a seven-year salt-marsh plant species-loss experiment with and without fertiliser (Hiddink & Davies, 2024); a field manipulation of dominant ant species in Australia (Yeeles et al., 2025); and a 13-year Tibetan alpine grassland dominant-species removal experiment (Li et al., 2026).
+
+**Provisional findings:** Functional compensation can maintain or partly replace a measured function without restoring prior composition or the wider system. Compensation depends on resource context, species identity, colonisation, competition and time. It can weaken over time; it can remain incomplete after more than a decade; and higher present multifunctional performance can coexist with increased sensitivity to further species loss. Resource additions have context-dependent effects: fertiliser supported compensation in the salt-marsh experiment, while nitrogen addition did not improve it in the Tibetan alpine grassland study.
+
+**Research vocabulary clarified:** Distinguish functional compensation, restoration of a specified function, structural/compositional restoration, broader system recovery and reorganisation into an alternative state. These are working LCSP research definitions and must be operationalised in each study; they are not presented as universally standardised terms.
+
+**Qualifications:** Endpoints are non-equivalent: community energy use, biomass, gross primary production, ant multifunctionality and vegetation cover (used as a productivity proxy). These cannot be combined into a common score. The studies do not establish a universal measure of ecosystem health or flourishing. The Tibetan study's cover proxy is not a direct measurement of every productivity or ecosystem process. Findings are context-specific and do not prove a societal design principle.
+
+**Recorded document:** [Comparative Biological Resilience — Primary-Study Evidence Matrix](COMPARATIVE_BIOLOGICAL_RESILIENCE_PRIMARY_STUDY_MATRIX.md), section “Compensation versus restoration: functional continuity, hidden costs and future vulnerability.”
+
+**Next bounded work:** Audit the methods, controls, uncertainty and supplementary material for these cases; seek examples where a reorganised community remains viable or improves selected functions; and identify restoration studies that directly measure multiple functions, composition, costs and response to subsequent disturbance. Keep the research tied to practical ecological protection rather than expanding terminology for its own sake.
+
+**Accountability test:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might? A useful practical outcome would be a better way to detect when a restoration project is declaring success from one recovered metric while important losses or future vulnerabilities remain.
+
