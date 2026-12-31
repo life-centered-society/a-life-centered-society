@@ -202,3 +202,8 @@ Read `SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md` and [Issue #
 ## Latest care research — disability-led perspectives (2026-12-30)
 
 Read `DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md` and [Issue #56](https://github.com/life-centered-society/a-life-centered-society/issues/56). It examines NCIL's Independent Living and supported decision-making positions, a 2025 participatory realist review of English Individual Service Funds, and a 2023 network-recruited US stakeholder survey. Central lesson: a right to choose must not become a duty to administer. Meaningful control requires accessible information, supported decision-making, adequate administrative and workforce support, continuity, advocacy and disabled people's governance power. No direct LCSP consultation, independent review, model or pilot.
+
+
+## Latest research checkpoint — institutionalisation and community living (2026-12-30)
+
+Read `INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-30.md` and Issue #57. The note compares systematic and longitudinal quality-of-life evidence, UN CRPD Committee guidance, disability-led analyses, DOJ investigations of institutional and community-system failures, restrictive practices and 2026 US legal changes. Central distinction: community placement is not the same as community living; person-led control and adequate support are necessary. Research only; no direct consultation, independent review, legal opinion, model, threshold or pilot. Next: survivor-led evidence, high-support-needs capacity, independent advocacy/oversight, crisis response and failed transitions.
