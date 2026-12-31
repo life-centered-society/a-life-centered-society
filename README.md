@@ -174,3 +174,6 @@ The institutionalisation research has also been expanded with NCI-IDD measures o
 ## Community living and support workforce research
 
 Latest care research: [Community Living, Lived Experience and the Support Workforce](COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md), tracked in [Issue #58](https://github.com/life-centered-society/a-life-centered-society/issues/58). It examines first-person and staff accounts, transition outcomes for people with extensive support needs, continuity of support, workforce capacity and restrictive-practice measurement. Research only; no model or pilot adopted.
+
+
+**Current phase — testing, verification and meaningful participation:** The user-approved direction and work sequence are in [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md), tracked in [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60). This phase prioritises claim-level source audits, practical failure testing and accessible participation before any live trial. No affected-person consultation, pilot or real-world benefit is yet claimed.
