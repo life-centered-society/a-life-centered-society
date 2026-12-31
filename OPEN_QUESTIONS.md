@@ -213,3 +213,16 @@ Related evidence note: `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_F
 - How can undesirable tasks be redesigned, shared fairly, rotated safely or reduced without making contribution compulsory?
 - How can meaningful work and supportive relationships be strengthened without romanticising low pay, insecurity, overwork or unpaid labour?
 - Which findings from wage-based employment can and cannot inform voluntary contribution when basic necessities are unconditionally provided?
+
+
+## Long-term care, unpaid care and cooperative provision (2026-12-30)
+
+- How can every person receive safe, dignified, person-centred care regardless of purchasing power, family availability, employment or contribution?
+- How can care recipients exercise choice, consent, privacy and the right to challenge or change care arrangements while ensuring continuity and safety?
+- What staffing, training, specialist backup and emergency/night coverage are needed, and how could they be sustained without compulsion?
+- How can the system prevent unpaid family care—often disproportionately carried by women—from becoming an invisible substitute for adequate provision?
+- What respite, training, equipment, counselling and practical supports do carers need, and are those supports actually accessible and trusted?
+- Which cooperative mechanisms (worker voice, control over assignments, peer support, training, shared governance) improve retention or quality, and what independent evidence exists?
+- How are care recipients represented in worker-owned or provider-led governance, and what independent safeguards prevent abuse, neglect, discrimination or internal capture?
+- How should care work account for travel, emotional demands, intimate care, night shifts, continuity, documentation and other burdens that routine staffing totals may conceal?
+- Which older-adult LTC findings apply to disability support, childcare, mental-health, palliative and end-of-life care—and which require distinct research?
