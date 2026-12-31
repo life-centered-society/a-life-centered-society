@@ -770,3 +770,21 @@ The research reinforces that community placement is not sufficient: personal cho
 **Next bounded work:** Compare the ecology and life cycles of clonal, aggregative, facultative and mixed multicellular lineages; examine cell adhesion, signalling, differentiation, genetic bottlenecks, kin recognition and mechanisms that constrain within-group conflict. Inspect primary studies and seek independent specialist criticism.
 
 **Limitations:** Selected-source desk synthesis only. Full methods and supplementary materials have not all been independently reanalysed; no systematic review or independent specialist review has occurred.
+
+
+
+## 2026-12-31 — Investigate cellular coordination, homeostasis, and organismal integrity
+
+**Status:** User-approved continuation of the living-world research programme; preliminary selected-source note published. The accompanying emphasis on understanding flourishing as well as survival is a guiding research principle, not an empirical conclusion that biology always produces flourishing.
+
+**Research direction:** Examine how cells and organs communicate, coordinate, maintain tissue function, respond to damage, renew and repair; include maladaptive outcomes and failure modes.
+
+**Evidence considered:** Selected reviews on cell–cell communication, inter-organ regeneration, plant electrical signalling, tissue homeostasis and inflammation, damage-associated molecular patterns, cell competition, and programmed cell death in regeneration.
+
+**Key qualifications:** Cell signalling is not necessarily intentional communication. Homeostasis can preserve a pathological state. Inflammation, cell competition, programmed cell death and regeneration can be protective or harmful depending on context. Repair does not always restore original structure or function. Animal mechanisms must not be generalised to all life.
+
+**Recorded document:** [Research Note — Cellular Coordination, Homeostasis, and Organismal Integrity](RESEARCH_NOTE_CELLULAR_COORDINATION_HOMEOSTASIS_AND_ORGANISMAL_INTEGRITY.md).
+
+**Next bounded work:** Select comparative cases across animals, plants, fungi and microbial systems; inspect primary studies behind key review claims; compare how coordination, repair, resource distribution and failure are measured. Develop explicit distinctions among survival, functional recovery, resilience and flourishing.
+
+**Limitations:** Selected-source desk synthesis only; no systematic review, primary-study reanalysis, or independent specialist review. Biological observations do not directly prescribe human social arrangements.
