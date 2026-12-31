@@ -1066,3 +1066,6 @@ The Indonesia evaluation found six grants non-operational four years after commi
 
 
 **Source correction — Indonesia portfolio scope:** The comparative review was corrected after checking the underlying MCC final evaluation brief. MCC's October 2022 brief reports 23 evaluated grants (6 non-operational, 13 suboptimal, 4 functioning optimally) and US$85.3m; the ICPSR catalogue describes the original 26-grant programme. The Duke 2023 summary's 24-grant/US$56.4m figures differ and are flagged as unresolved scope/amount discrepancies, not treated as the final evaluation totals. The research note records this correction.
+
+
+**California demonstration evidence extension — 2026-12-30:** Inspected the full CEC/Navigant report on seven EPIC-funded microgrids. It reports early energy-cost and demand-charge savings for some systems, but explicitly cautions that long-term O&M evidence was limited because several demonstrations had not operated long or were not yet operational. It identifies specialist service dependence, software/control maintenance, vendor failures, standards gaps and lengthy interconnection. This is facility demonstration evidence, not proof of universal provision or a money-free model.
