@@ -510,3 +510,8 @@ The school food case now includes worker and director survey evidence on turnove
 ### Long-term care research — first bounded comparison (2026-12-30)
 
 The essential-services research now includes long-term care, unpaid caregiving, respite and worker-owned home-care cooperatives. Next priorities: independent longitudinal evidence on care quality, continuity, retention and cooperative sustainability; Medicaid HCBS and unmet-need/waiting-list data; disability-led and self-directed support; and meaningful, consent-based review by care recipients, family carers and frontline workers. Do not generalise older-adult LTC findings to all care domains. Do not treat cooperative-sector comparisons or small qualitative studies as causal proof. No care model or pilot adopted.
+
+
+### Self-directed care research — autonomy versus service capacity (2026-12-30)
+
+A follow-on note and Issue #55 examine CMS self-direction guidance, the Cash and Counseling randomised demonstration, a 2024 systematic review and 2026 HCBS waiting-list data. The next phase should distinguish participant control, actual service capacity and support infrastructure; investigate broker independence, administrative burden, worker availability, contingency cover and recipient-defined outcomes. Self-direction cannot be treated as a solution to waiting lists or workforce shortages. Existing programmes are money-based. No care model or pilot adopted. Seek disability-led review before drawing wider conclusions.
