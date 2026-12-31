@@ -1123,3 +1123,8 @@ Added `DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md` and I
 New note: `INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-30.md`; Issue #57. It examines systematic and longitudinal quality-of-life evidence, disability-led perspectives, UN CRPD Committee guidance, coercive/restrictive practices, DOJ findings on community-service gaps, and the changing US legal context in 2026. Main distinction: community placement is not the same as community living. Autonomy, decision-making, continuity, adequate support, accessible housing, independent advocacy and oversight matter. Community-service failures can themselves drive institutionalisation; coercion can persist outside traditional institutions.
 
 **Status:** Targeted desk research only. No direct consultation with disabled people, institutional survivors, care recipients, families or workers; no independent review, legal opinion, policy, model, threshold or pilot. Existing monetary programmes do not validate LCSP's money-free direction.
+
+
+### Institutionalisation research refinement — choice and independent advocacy (2026-12-30)
+
+The note now includes NCI-IDD survey indicators on choice of home/housemates, privacy, daily activities and relationships, plus US Protection and Advocacy statutory authority and ACL-reported 2024 activity. These show why actual lived control and independent remedy need measurement. They are system-survey and programme-activity data, not proof of universal access or causal effectiveness. See Sections 6A–6B of the research note. No model or pilot adopted.
