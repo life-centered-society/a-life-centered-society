@@ -703,3 +703,18 @@ The research reinforces that community placement is not sufficient: personal cho
 **Rationale:** Respect the owner's wish to pause project work and have an ordinary conversation. Avoid allowing the project to consume every interaction.
 
 **No claim:** This pause does not imply that the research portfolio is complete, that the strategic recommendations have all been formally adopted, or that independent participation or real-world outcomes have been achieved.
+
+
+## 2026-12-31 — Correct source metadata during living-world portfolio audit
+
+**Status:** Source correction verified against the journal record and PubMed; repository update committed.
+
+**Finding:** The mycorrhizal research note incorrectly described the New Phytologist review *The mycorrhizal symbiosis: research frontiers in genomics, ecology, and agricultural application* as a 2023 publication and attributed it to Genre et al. The journal and PubMed records identify Francis M. Martin and Marcel G. A. van der Heijden as authors and 31 January 2024 as its first-publication date (DOI: 10.1111/nph.19541).
+
+**Correction:** Updated the publication year, author attribution and journal citation in `RESEARCH_NOTE_MYCORRHIZAL_NETWORKS.md`. No scientific conclusion was changed by this metadata correction.
+
+**Research context checked:** The source comparison also confirmed that the note represents a contested field fairly only if its scope limits remain explicit: Karst, Jones & Hoeksema (2023) criticise overgeneralised forest-network claims; Rillig (2024) proposes a broader CMN terminology distinguishing networks with hyphal continuity; Merckx et al. (2024) argue from mycoheterotrophic plants for wider occurrence and carbon transfer; and Lehmann, Tang & Rillig (2025) report mostly neutral or inconsistent effects for the specific arbuscular-mycorrhizal parameters in their meta-analysis. These sources address different definitions, evidence and outcomes and should not be collapsed into one consensus claim.
+
+**Scope and limits:** This is one verified source correction within the file-level portfolio audit, not a completed audit of the mycorrhizal literature or the wider living-world portfolio. Primary studies, search methods, study quality and field generalisability remain to be assessed. The crosswalk remains preliminary.
+
+**Next step:** Continue the file-by-file audit, recording source accuracy, methods, evidence maturity, counterevidence and missing taxa, habitats, regions and scales before selecting the next bounded research question.
