@@ -753,3 +753,20 @@ The research reinforces that community placement is not sufficient: personal cho
 **Next bounded work:** Build a source-and-claims matrix for cellular machinery that predates nervous systems; then investigate the repeated evolution of multicellularity and organism-level coordination. A separate review is needed for prebiotic chemistry and the origin of life.
 
 **Limitations:** Preliminary selected-source desk synthesis only. The cited primary studies have not all been inspected, no reproducible systematic search has been completed, and no independent specialist review has occurred. Biological findings do not directly prescribe human social arrangements; any societal relevance requires separate evidence and ethical scrutiny.
+
+
+## 2026-12-31 — Begin focused research on the evolution of multicellularity and organismal integration
+
+**Status:** User-approved continuation of the living-world research programme; preliminary research note published. This is a research direction and working synthesis, not a settled account of multicellularity or a new societal principle.
+
+**Research direction:** Investigate how cells became associated, coordinated, specialised, interdependent and, in some lineages, integrated evolutionary individuals. Compare clonal, aggregative, facultative and mixed routes rather than assuming one universal sequence.
+
+**Evidence considered:** Selected reviews on repeated origins and evolutionary pathways; phylogenomic and fossil-calibrated studies of volvocine algae; experimental evolution in yeast; research on cooperation and conflict in aggregative systems; and a 2026 *Nature* report that *Choanoeca flexa* can form multicellular sheets clonally, aggregatively or through a combination of both, with reversible transitions associated with environmental cycles.
+
+**Qualifications:** Counts of independent origins depend on definitions and phylogenetic reconstruction. Laboratory evolution demonstrates possible mechanisms under specified conditions, not necessarily the actual historical route of any major lineage. Cancer-as-cheating is an evolutionary analogy, not conscious intent or moral wrongdoing. Biological findings do not prescribe human social arrangements.
+
+**Recorded document:** [Research Note — Evolution of Multicellularity and Organismal Integration](RESEARCH_NOTE_EVOLUTION_OF_MULTICELLULARITY_AND_ORGANISMAL_INTEGRATION.md).
+
+**Next bounded work:** Compare the ecology and life cycles of clonal, aggregative, facultative and mixed multicellular lineages; examine cell adhesion, signalling, differentiation, genetic bottlenecks, kin recognition and mechanisms that constrain within-group conflict. Inspect primary studies and seek independent specialist criticism.
+
+**Limitations:** Selected-source desk synthesis only. Full methods and supplementary materials have not all been independently reanalysed; no systematic review or independent specialist review has occurred.
