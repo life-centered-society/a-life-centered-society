@@ -262,3 +262,10 @@ Added a bounded research note and Issue #57. The note compares quality-of-life e
 ### Supplemental evidence: measuring lived choice and independent advocacy (2026-12-30)
 
 Added NCI-IDD data on choice, privacy, relationships and community participation, plus the US Protection and Advocacy system as a concrete rights-oversight mechanism. The NCI figures show that community placement does not guarantee choice over home or housemates. ACL's P&A activity totals show a substantial investigative function but do not establish access, timeliness, independence in every case or prevention of recurrence. Next: examine direct outcome measures, proxy/communication limitations, P&A capacity and accessible independent advocacy.
+
+
+## Community living: lived experience and support workforce (2026-12-30)
+
+Added a follow-on evidence note and Issue #58. It compares first-person and staff accounts, studies of people with extensive support needs after transition, persistent disadvantages after institutionalisation, direct support workforce stability and restrictive-practice research. Main provisional learning: a community address is not enough; relationships, privacy, real choice, the person's own account and reliable support continuity matter. NCI-IDD workforce data report a 37.1% weighted DSP turnover ratio in 2024 across participating states; provider surveys also report staffing shortages and services turned away or discontinued. These data do not establish a single cause or remedy.
+
+Next: accessible communication, supported decision-making, overnight/emergency and specialist backup, worker conditions, family burden, independent restrictive-practice auditing and transition failure. Existing wage-based service evidence does not validate LCSP's money-free direction. No model, threshold or pilot adopted.
