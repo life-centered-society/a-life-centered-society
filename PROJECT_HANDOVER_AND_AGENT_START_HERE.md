@@ -173,3 +173,8 @@ Read `INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-3
 ### Supplemental handover — choice measurement and independent advocacy
 
 The institutionalisation note now includes NCI-IDD reported choice/privacy data and US Protection and Advocacy authority/activity (Sections 6A–6B). Do not equate a community address with autonomy. Measure home, housemate, staff, privacy, routine and relationship choice; examine whether independent advocates are accessible, resourced and able to investigate and secure remedies. Figures are state-system survey and programme activity data, not causal proof.
+
+
+## Latest research handover — community living and support workforce (2026-12-30)
+
+Read `COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md` and Issue [#58](https://github.com/life-centered-society/a-life-centered-society/issues/58). Key findings: self-reports and staff reports can diverge; community transition studies show benefits for people with extensive support needs but continuing restrictions; formerly institutionalised US adults may retain disadvantages; stable, respectful support matters; workforce turnover/vacancies are substantial; positive behaviour support is not proof of reduced restraint/seclusion. This is targeted desk research, not consultation or independent review. No model or pilot adopted. Next: accessible communication, overnight/emergency capacity, specialist backup, worker conditions, family burden and independent restrictive-practice measurement.
