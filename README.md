@@ -162,3 +162,6 @@ The latest research examines [institutionalisation, coercive care and genuine co
 
 
 The institutionalisation research has also been expanded with NCI-IDD measures of lived choice and privacy, and the US Protection and Advocacy system as an example of investigation and rights-remedy infrastructure. See Sections 6A–6B of the [research note](INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-30.md).
+
+
+**Structural validation:** Continuity workflow [#52879332885](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52879332885) passed on commit `ac6ebb951844217808edf420611fbdf339081411`: 183 Markdown files scanned, 684 relative links checked, required continuity files/targets present, and the contribution-record check passed across 57 issue/PR records (one public handling record, Issue #18). This validates repository structure and required record fields only; it does not validate research claims, legal analysis, independent review, usability or real-world outcomes.
