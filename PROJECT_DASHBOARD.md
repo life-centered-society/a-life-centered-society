@@ -197,3 +197,6 @@ The evidence points to interacting system failures: demand assumptions, maintena
 
 
 **Evidence qualification:** The California Energy Commission's seven-project demonstration report records early value but says long-term O&M evidence was limited; specialist support, software maintenance, supplier failure and interconnection delays remained important. Also, the Indonesia source reconciliation uses the MCC final evaluation brief's 23 evaluated grants; a Duke secondary summary's different 24-grant/US$56.4m figures are explicitly flagged in the research note.
+
+
+**New comparative research:** Rural water and food systems have been added to the essential-service investigation. Preliminary evidence highlights lifecycle asset management, reliable specialist support, clear responsibility, community participation, competent coordination, governance and workload distribution. Positive cases and limitations are both preserved. See `LEARNING_FROM_RURAL_WATER_SYSTEMS_AND_FOOD_HUB_CLOSURES_2026-12-30.md`. Desk research only; no model or pilot adopted.
