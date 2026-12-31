@@ -256,3 +256,6 @@ Research only; no direct affected-person consultation, independent review, legal
 ### Additional evidence: lived choice and independent advocacy
 
 The institutionalisation note now includes NCI-IDD measures of choice, privacy and relationships, and the US Protection and Advocacy system's investigative/remedial role. Community placement alone is not enough; measure who chooses home, housemates, staff, routines and relationships, and whether people can reach independent advocates. Survey and activity totals have stated limitations.
+
+
+The P&A comparison has been strengthened using the official US Code: statutory provider-independence, investigative access, staffing, grievance procedures, public input and lived-experience governance safeguards are recorded in the research note. No LCSP oversight architecture is adopted.
