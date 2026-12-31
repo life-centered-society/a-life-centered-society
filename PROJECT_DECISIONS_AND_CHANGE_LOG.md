@@ -590,3 +590,12 @@ Expanded the institutionalisation research note with NCI-IDD reported choice/pri
 ### Clarification: independent advocacy safeguards (2026-12-30)
 
 Refined the P&A section of the institutionalisation note after checking the official US Code. The statutory model includes independence from service providers, qualified staffing, access to people/records, client grievance procedures, public input and lived-experience representation in specified governance structures. This is a more specific institutional safeguard than simply having an ombudsman or complaints channel. No LCSP oversight model adopted.
+
+
+### Research addition: community living, lived experience and workforce continuity (2026-12-30)
+
+Added `COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md` and Issue #58. The note brings together first-person and staff accounts, community transition studies involving people with extensive support needs, US post-institutionalisation outcomes, direct support worker stability and restrictive-practice research.
+
+The research reinforces that community placement is not sufficient: personal choice, relationships, privacy, communication, continuity of support and actual reductions in coercive practices need direct measurement. Workforce evidence shows substantial turnover and vacancies in participating state systems, while provider surveys report service capacity constraints. These are different kinds of evidence and are not proof of one universal cause or solution.
+
+**Status:** Evidence synthesis only. No foundational principle, service model, threshold or pilot adopted. No direct affected-person consultation or independent review.
