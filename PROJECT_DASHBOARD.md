@@ -58,6 +58,7 @@ This is a working shortlist, not the complete backlog or a formally ranked prior
 |---|---|---|
 | Live site and first-time path | [Issue #32](https://github.com/life-centered-society/a-life-centered-society/issues/32) — open | Independent test of live links, navigation, accessibility and first-time-reader path. |
 | First bounded research contribution | [Issue #33](https://github.com/life-centered-society/a-life-centered-society/issues/33) — open | One short, source-backed evidence note on one essential service in one geography. Five-item deliverable; long template optional; direct source-document links provided. Shelter has no dedicated LCSP continuity plan yet. |
+| Essential work and money-free coordination | [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52) — open | Compare practical mechanisms; current bounded case is community energy. Preliminary note distinguishes technical control from governance and finds no existing money-free validation. |
 | Ecosystem information networks | [Issue #44](https://github.com/life-centered-society/a-life-centered-society/issues/44) — open | Deepen primary-study extraction, test alternative explanations and improve claim-level evidence records. Preliminary framework only, not a systematic review or global map. |
 | Public contribution record | [Issue #45](https://github.com/life-centered-society/a-life-centered-society/issues/45) — open | Initial approach formally adopted 2026-12-29 and implemented in part; operational completeness remains unproven. |
 | Human/AI continuity | [Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46) — open | Use the continuity desk for handovers; test whether a new agent can resume without prior-chat access. |
@@ -70,6 +71,10 @@ Other active work includes subject-specific reviews (#11–#16), measuring flour
 ### Start with one small contribution
 
 A first contribution does not need to be a research report. One useful question, public source, correction, counterexample, or navigation/accessibility observation can be enough. See the [Small First Contributions guide](SMALL_FIRST_CONTRIBUTIONS.md) and [open invitation in Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50). This is an invitation and a test of the participation process, not evidence of broad engagement or guaranteed response capacity.
+
+### Current bounded case: community energy
+
+The first comparative case is [Community Energy Coordination: Mechanisms, Governance, and Evidence](COMMUNITY_ENERGY_COORDINATION_MECHANISMS_COMPARATIVE_RESEARCH_2026-12-30.md). It compares centralized, distributed and decentralized control, examines three real-world cases, and records a layered/federated design only as a research hypothesis. It is not a pilot or validated model.
 
 ## 5. How to participate
 
