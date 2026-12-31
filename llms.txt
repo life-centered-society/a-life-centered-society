@@ -91,3 +91,8 @@ Standing accountability question: **Are we actually helping life flourish, or ar
 ## Long-term care research (2026-12-30)
 
 - `LONG_TERM_CARE_WORKFORCE_AND_COOPERATIVE_MODELS_RESEARCH_2026-12-30.md` — preliminary research on older-adult long-term care, unpaid caregiving, respite and worker-owned home-care cooperatives. See Issue #54. It distinguishes descriptive sector benchmarks and small qualitative studies from causal evidence; existing cooperatives are money-based and do not validate money-free care. No care model or pilot adopted.
+
+
+## Self-directed care research (2026-12-30)
+
+- [SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md](SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md) — targeted research on participant control, support infrastructure, Cash and Counseling, family-carer outcomes and HCBS waiting lists. See [Issue #55](https://github.com/life-centered-society/a-life-centered-society/issues/55). Existing programmes are money-based; self-direction does not itself guarantee entitlement or workforce capacity. No care model or pilot adopted.
