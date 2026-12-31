@@ -123,3 +123,5 @@ Start with the [Project Handover](PROJECT_HANDOVER_AND_AGENT_START_HERE.md), the
 
 
 Current research: [Essential Work and Money-Free Coordination Research Programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md) · [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52) · [Community Energy Coordination case study](COMMUNITY_ENERGY_COORDINATION_MECHANISMS_COMPARATIVE_RESEARCH_2026-12-30.md).
+
+- [Community Energy Coordination — Operational Failure Modes, Control Algorithms, and Replication Limits](COMMUNITY_ENERGY_OPERATIONAL_FAILURES_AND_DISTRIBUTED_CONTROL_RESEARCH_2026-12-30.md) — failure cases, maintenance dependencies and distributed-control limits.
