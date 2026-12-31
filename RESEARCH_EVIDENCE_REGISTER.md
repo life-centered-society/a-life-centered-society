@@ -264,3 +264,10 @@ Added [Initial Claim-Checking Pilot: Community-Living and Care Research](INITIAL
 Findings: one factual wording error corrected in the community-living workforce note (NCI-IDD 2024 comprised 27 jurisdictions total: 26 states plus DC, not “27 states and DC”); one material participant-selection qualification added to the Esteban et al. (2023) community-home study (13 of 47 people moving were interviewed directly, those with sufficient spoken-language ability for that interview method); NCI workforce figures, ANCOR provider-survey figures and Kueakomoldej et al. systematic-review summary were supported at the level checked, with source/method limitations preserved. The Navas et al. 2025 article was not audited in this sample because full-text access was unavailable.
 
 The audit note records source access, exact claim groups, classifications, limitations and next checks. No numerical error rate is justified. This AI-assisted check is not independent specialist or human review.
+
+
+## Strategic portfolio mapping — 2026-12-30
+
+The strategic review [LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md) identifies the need to map the existing living-world research portfolio before starting many new topics. The initial atlas register already distinguishes agendas/frameworks from source-backed research and warns that project documents are not independent scientific evidence. Preserve and extend that discipline.
+
+**Next register task:** crosswalk each living-world topic against existing LCSP materials, evidence maturity (agenda/framework, exploratory note, source-checked synthesis, systematic review, independent review, field evidence), primary-source audit state, geographic/taxonomic/ecological coverage, major gaps and next bounded question. Do not upgrade a status merely because a document exists. Keep societal research visible as a second connected purpose; do not let one service-design strand dominate.
