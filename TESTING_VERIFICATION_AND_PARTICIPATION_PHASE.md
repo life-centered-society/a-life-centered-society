@@ -175,3 +175,8 @@ These are proposed measures, not pre-approved numerical targets. Establish basel
 This phase is a user-approved direction and work plan. It is not a claim that evidence audits, independent human reviews, direct consultations, community partnerships, service trials or real-world benefits have already occurred. No new foundational economic commitment is made here. Each substantive decision, correction and implementation step must be dated, recorded, fetched back and verified.
 
 **Standing test:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?
+
+
+## Initial source-checking pilot completed (2026-12-30)
+
+The first small purposive check is documented in [INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md). It checked five claim groups, corrected one NCI jurisdiction-count wording error, and added an important participant-selection limitation to the Esteban et al. (2023) study. Three other claim groups were supported at the level checked, with qualifications. This is not a representative audit, an overall error-rate estimate or independent human review. Continue with a transparent sample and independent specialist scrutiny where feasible.
