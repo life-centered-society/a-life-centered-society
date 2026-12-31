@@ -245,3 +245,8 @@ Added `INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-
 ### Supplemental evidence — lived choice and independent advocacy (2026-12-30)
 
 The institutionalisation note now includes NCI-IDD 2022–23 reported choice data (only 24% of respondents chose where they lived; 23% chose housemates) and the 2023–24 NCI-IDD national report's large state-system dataset. These are survey/system-monitoring measures, not population census or causal evaluation. It also documents the US Protection and Advocacy system under 42 U.S.C. §15043; ACL reports 1,700+ investigations and 900 facilities monitored in 2024, with important limits on what activity counts establish. See the institutionalisation note, Section 6A–6B.
+
+
+### P&A statutory safeguards — clarification (2026-12-30)
+
+The institutionalisation note now records that 42 U.S.C. §15043 requires P&A independence from service-providing agencies, qualified staffing, defined access to people and records, client/prospective-client grievance procedures and public comment on priorities. Related §15044 includes lived-experience representation requirements for specified governing-board structures. See Sections 6B and the official [US Code](https://uscode.house.gov/us/usc/t42/chapter144-subchapterI-partC.html). These are US-specific legal arrangements, not a ready-made LCSP governance model.
