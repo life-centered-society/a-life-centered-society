@@ -534,3 +534,10 @@ Published `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_FOOD_2026-12-3
 Expanded the existing comparative water/food research note using the full 2026 *Nutrients* systematic review and AASA's 2026 practitioner survey. The evidence supports a bounded finding: removing household-income tests is associated with higher school-meal participation and reduced stigma, with food-security benefits reported in several studies; however, service capacity, staffing, procurement, kitchen infrastructure, adequate meal time and sustained resources remain material constraints. The systematic review did not meta-analyse due to heterogeneity and includes studies with high and very high risk of bias. The AASA survey is self-reported practitioner evidence, not a representative causal evaluation.
 
 **Status:** Research synthesis expanded; no new foundational principle, formal service design, threshold or pilot adopted. The foundational direction of universal provision remains unchanged. The evidence does not validate money-free provision because the school-meal examples depend on public reimbursement and monetary budgets. The relevant research note records the detail and limitations.
+
+
+### Research update: essential-work retention and frontline worker experience (2026-12-30)
+
+Added the Child Trends analysis of two school food workforce surveys. The evidence highlights the need to examine turnover, workload, burnout, benefits, predictable hours, worker voice, supervision, workplace culture and meaningfulness together. It also shows why manager-only accounts are insufficient: workers and directors identified different workplace problems. The report's samples are not nationally representative, rely on self-report, and identify associations rather than causation. These findings concern wage-based employment and do not establish how people would contribute under LCSP's money-free direction.
+
+**Status:** Research addition only. No new principle, staffing mechanism, threshold or pilot adopted. See the rural water/food comparative research note.
