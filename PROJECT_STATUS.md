@@ -1101,3 +1101,8 @@ Added `LONG_TERM_CARE_WORKFORCE_AND_COOPERATIVE_MODELS_RESEARCH_2026-12-30.md`. 
 
 
 **Latest structural validation:** [Continuity check #52875824527](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52875824527) passed on commit `95033f3245fe9a6e467a286ad8740d4920b1609e`. It scanned 180 Markdown files, checked 678 relative links, confirmed required continuity files/targets, and passed contribution-record checks across 54 issue/PR records (one public contribution handling record, Issue #18). This run included the care research note and core project records, but preceded the final `llms.txt` link addition. Structural validation only; it does not validate research, establish independent review/usability, or demonstrate real-world outcomes.
+
+
+## 2026-12-30 — Self-directed care and unmet need
+
+Added `SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md` and Issue #55. Preliminary findings: self-direction can improve recipient control and satisfaction and may improve family-carer wellbeing, but it requires support brokers, financial administration, contingency plans and public quality oversight. A systematic review found no apparent reduction in caregiving hours. KFF's 2026 analysis estimates almost 650,000 people on HCBS waiting/interest lists, with important data limitations. Self-direction does not by itself create entitlement, worker capacity, adequate hours or emergency backup. Existing programmes are monetary and do not validate money-free provision. No model, policy, threshold or pilot adopted; no disability-led consultation or independent review of this synthesis.
