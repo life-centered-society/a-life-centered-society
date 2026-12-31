@@ -1157,3 +1157,12 @@ Targeted desk research only; no direct consultation, independent review, systema
 **Direction:** User-agreed direction is to welcome independent AI systems as contributors who can challenge LCSP and one another, with evidence and traceable reasoning taking precedence over model identity or agreement. The first implementation is a bounded, read-only Claude cross-review pilot: [protocol](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). Existing coordination hub: [AI_AGENT_COLLABORATION_HUB.md](AI_AGENT_COLLABORATION_HUB.md), [Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51).
 
 **Current status:** Protocol and issue prepared; relevant entry documents linked. Claude has not been connected, invited externally, or asked to review LCSP. No external AI participation, independent validation, cross-model agreement or result is claimed. No write access, automated workflow, API credential, paid usage or permission expansion is authorised. The first review is intended to be read-only and human-mediated.
+
+
+## Testing, verification and meaningful participation — 2026-12-30
+
+**User-approved direction:** Shift effort from primarily expanding documents toward checking existing claims, testing practical proposals against failure scenarios, and involving affected people in shaping the work. The plan is [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md), tracked in [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60).
+
+**Immediate sequence:** (1) bounded claim-level evidence audit of consequential existing research; (2) desk-based end-to-end overnight home/community care model and failure-mode tests; (3) accessible, consent-based and appropriately resourced participation protocol before outreach; (4) concrete ethical conflict cases; (5) only later, a community-requested and co-designed practical activity if appropriate.
+
+**Limits:** No audit sample has yet been completed under the new protocol; no direct affected-person consultation or organisation outreach has occurred; no live service, pilot, recruitment, sensitive-data collection or expenditure is authorised. No real-world benefit is claimed. Structural link checks remain distinct from substantive evidence verification.
