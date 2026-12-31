@@ -284,3 +284,7 @@ Immediate work: bounded claim-level audit; desk-based overnight care service and
 
 
 **First evidence check completed:** [Initial Claim-Checking Pilot](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md) checked five claim groups, corrected one jurisdiction-count wording error and added a significant participant-selection qualification. It is a small purposive AI-assisted check, not a representative audit or independent human review.
+
+## Overnight home/community support stress test (2026-12-30)
+
+[Service map and failure test](OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md) is the first practical mechanism stress test under the verification/participation phase. It is desk-based, maps the full support chain and examines ten hypothetical failure scenarios. It distinguishes overnight service patterns and identifies unresolved evidence about actual missed shifts, competent backup, specialist response, workforce fatigue, equipment/supply dependencies and recipient-defined outcomes. No consultation, independent validation, live service, pilot or adopted model is claimed.
