@@ -145,3 +145,6 @@ The school-meals case also examines the workforce that delivers the service: tur
 
 
 The essential-services research now includes an initial long-term-care comparison: workforce shortages and job quality, the scale and burdens of unpaid family care, respite access, and worker-owned home-care cooperatives. The research distinguishes promising organisational signals from causal proof and does not treat existing monetary cooperatives as evidence that money-free care has been demonstrated. See `LONG_TERM_CARE_WORKFORCE_AND_COOPERATIVE_MODELS_RESEARCH_2026-12-30.md` and Issue #54.
+
+
+The next care research layer examines [self-directed home and community care](SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md): participant autonomy, support brokers, administrative assistance, backup, randomised evidence and the gap between choice and actual service capacity. See Issue #55. Existing Medicaid models are money-based and do not validate money-free provision.
