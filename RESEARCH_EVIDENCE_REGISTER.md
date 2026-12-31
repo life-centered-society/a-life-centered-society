@@ -168,3 +168,14 @@ The evidence sharpens several design requirements: service reliability depends o
 
 
 A further lifecycle evidence section was added to the community-energy operational research note. It uses the IEA's solar PV supply-chain and critical-minerals recycling reports, IEA PVPS lifecycle work, and a 2025 *Nature Communications* battery-recycling life-cycle comparison. The findings reinforce that local generation does not equal material or supply-chain independence; mining, refining, manufacturing concentration, electricity used in manufacture/recycling, repairability and end-of-life recovery must be included. These sources do not constitute a lifecycle assessment of a proposed LCSP system or justify selecting a particular technology mix.
+
+
+## 2026-12-30 — Comparative review of underperforming and abandoned community-energy projects
+
+Added [Learning from Underperforming and Abandoned Community Energy Projects](LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md). The note reviews the MCC/Indonesia 24-grant portfolio evaluation, the GIZ/POSTED 12-site Nepal field assessment, 2025 research on abandoned mini-grid repurposing, and wider policy/evaluation evidence.
+
+Key evidence: serious long-term functionality problems in the Indonesia portfolio; demand/revenue assumptions, weak O&M resources, repair skills, spare parts, transport, equipment quality and severe weather interacted. Nepal cases document demand growth, governance/accounting trust problems, short operator contracts, unclear outage reporting, weak training, site/water-source errors and grid-arrival effects. The Nepal report's summary narrative and site table use different functional classifications; the note preserves this discrepancy rather than claiming a precise rate.
+
+Interpretation: failures are systemic and context-specific, not simply technology failures. Tariff-dependent sustainability can conflict with universal essential access where ability to pay is low. Removing payment as an access condition would not by itself solve maintenance, staffing, scarcity, governance or ecological limits.
+
+**Status:** targeted comparative desk review, not systematic review/meta-analysis, independent engineering review, community consultation, or validation of LCSP mechanisms.
