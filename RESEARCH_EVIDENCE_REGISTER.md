@@ -172,7 +172,7 @@ A further lifecycle evidence section was added to the community-energy operation
 
 ## 2026-12-30 — Comparative review of underperforming and abandoned community-energy projects
 
-Added [Learning from Underperforming and Abandoned Community Energy Projects](LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md). The note reviews the MCC/Indonesia 24-grant portfolio evaluation, the GIZ/POSTED 12-site Nepal field assessment, 2025 research on abandoned mini-grid repurposing, and wider policy/evaluation evidence.
+Added [Learning from Underperforming and Abandoned Community Energy Projects](LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md). The note reviews the MCC/Indonesia community off-grid portfolio evaluation, the GIZ/POSTED 12-site Nepal field assessment, 2025 research on abandoned mini-grid repurposing, and wider policy/evaluation evidence.
 
 Key evidence: serious long-term functionality problems in the Indonesia portfolio; demand/revenue assumptions, weak O&M resources, repair skills, spare parts, transport, equipment quality and severe weather interacted. Nepal cases document demand growth, governance/accounting trust problems, short operator contracts, unclear outage reporting, weak training, site/water-source errors and grid-arrival effects. The Nepal report's summary narrative and site table use different functional classifications; the note preserves this discrepancy rather than claiming a precise rate.
 
