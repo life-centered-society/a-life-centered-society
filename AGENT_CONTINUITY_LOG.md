@@ -540,3 +540,6 @@ The refreshed checkpoint now states universal provision and cooperation clearly.
 - Limits: targeted desk research, not systematic review, direct consultation, independent specialist review or pilot. No disabled people, survivors, recipients, families or workers directly consulted by LCSP for this note.
 - No foundational principle, service model, threshold or pilot adopted. Existing wage/budget services do not validate LCSP's money-free direction.
 - Next: accessible communication and supported decision-making; overnight/emergency support; specialist backup; staff continuity and worker conditions; family burden; independent restrictive-practice auditing; transition failure; accessible voluntary disability-led/survivor-led review.
+
+
+**Structural validation status for this session:** The research note and project indexes were fetched back from GitHub. A push-triggered continuity workflow run was not returned for commit `5779703e7df2577831cc9eba8c49a95326c33454`; structural validation of this latest update remains pending. Do not report the preceding run as validating this commit.
