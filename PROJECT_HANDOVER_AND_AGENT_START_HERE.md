@@ -168,3 +168,8 @@ Next: examine independent longitudinal cooperative outcomes/closures, Medicaid H
 ## Latest care research handover — institutionalisation and community living (2026-12-30)
 
 Read `INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-30.md` and Issue [#57](https://github.com/life-centered-society/a-life-centered-society/issues/57). This extends Issues #54–56. Key distinction: community placement is not the same as community living. Review quality-of-life evidence, person-led decision-making, institutional features in small settings, coercion/restrictive practices, service gaps, independent advocacy and current US legal developments. The note is targeted desk research, not direct consultation, independent review or legal advice. No model or pilot adopted. Next work: survivor-led evidence, high-support-needs capacity, independent oversight, private-home safeguarding and failed transitions.
+
+
+### Supplemental handover — choice measurement and independent advocacy
+
+The institutionalisation note now includes NCI-IDD reported choice/privacy data and US Protection and Advocacy authority/activity (Sections 6A–6B). Do not equate a community address with autonomy. Measure home, housemate, staff, privacy, routine and relationship choice; examine whether independent advocates are accessible, resourced and able to investigate and secure remedies. Figures are state-system survey and programme activity data, not causal proof.
