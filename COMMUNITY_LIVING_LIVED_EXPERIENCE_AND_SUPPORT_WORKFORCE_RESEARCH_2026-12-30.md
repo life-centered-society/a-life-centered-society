@@ -111,3 +111,8 @@ The next responsible step is to identify disability-led and survivor-led organis
 ## 12. Standing accountability question
 
 **Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?**
+
+
+## 13. Project tracking
+
+This research is tracked in [LCSP Issue #58 — Community living: lived experience, support continuity and workforce capacity](https://github.com/life-centered-society/a-life-centered-society/issues/58). Related prior work is in Issues #54–57.
