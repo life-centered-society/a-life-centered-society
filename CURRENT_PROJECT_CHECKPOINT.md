@@ -166,3 +166,8 @@ Latest prior structural validation: continuity check #52869802112 passed on comm
 
 
 Latest structural validation after the public/regional operating-model research: [continuity check #52870527746](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52870527746) passed on commit `e85a0d5077a874771a56b88e57d3eca368365095`: 179 Markdown files scanned, 678 relative links checked, required continuity files/targets present, and contribution-record field checks passed across 53 issue/PR records. This is structural validation only. It does not validate research claims, prove usability, establish independent review or demonstrate real-world benefit.
+
+
+## Latest research refinement — universal school meals and capacity (2026-12-30)
+
+The rural water/food comparative note has been strengthened using the full 2026 *Nutrients* systematic review and AASA's June–July 2026 survey of 429 district leaders across 43 states. The review reports associations with increased participation, reduced stigma and improved food-security outcomes, but is heterogeneous, has no meta-analysis and includes studies rated high/very high risk of bias. The AASA survey reports practitioner concerns about reimbursement, staffing, procurement, kitchens and reserves; it is not a representative causal evaluation. This supports the distinction between universal entitlement and the operational capacity required to honour it. It does not validate money-free provision. Fetch the research note and issue #53 for detail.
