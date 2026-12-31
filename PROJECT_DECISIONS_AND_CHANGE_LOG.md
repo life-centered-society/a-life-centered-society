@@ -673,3 +673,17 @@ The research reinforces that community placement is not sufficient: personal cho
 **Foundational direction preserved:** Basic necessities, including essential care/support, are provided for everyone; access is not conditional on economic competition; cooperation is the organising principle. The work tests mechanisms, not that commitment.
 
 **Limits and unresolved questions:** This is desk analysis, not a clinical or legal protocol, independent engineering/safety review, affected-person or worker consultation, live service, pilot or proof of a money-free mechanism. Actual overnight missed-shift rates, acceptable response windows, workforce availability, regional backup capacity, recipient-defined outcomes, specialist requirements and local supply dependencies remain to be established. No universal staffing ratio or numeric threshold is adopted. No outreach, recruitment, spending or external commitment is authorised.
+
+## 2026-12-30 — Strategic review of LCSP purpose and work balance
+
+**Status:** User-approved strategic review completed as a repository-based assessment; recommendations remain proposals for consideration, not a formally adopted new strategy.
+
+**Reason:** The project owner raised concern that LCSP may have drifted from its original purpose. The review compared governing purpose documents, the living-world research programme and register, current research records, status/dashboard summaries, and the testing/participation phase.
+
+**Finding:** The original two-part purpose remains intact in governing documents, but recent visible activity has concentrated on essential-service design, money-free coordination, care systems, workforce capacity, verification procedures and repository infrastructure. The living-world research base is meaningful but preliminary and incomplete. Project infrastructure and invitations do not amount to actual participation. Top-level status summaries require reconciliation.
+
+**Recommendation:** Map and audit the existing living-world research portfolio before opening many new topics; restore it as a substantial visible workstream; retain societal inquiry and the foundational commitment to universal necessities and cooperation while preventing one mechanism from dominating; treat participation as a real, accessible and appropriately resourced capability; simplify duplicated infrastructure; and connect knowledge to existing beneficial efforts without rushing into pilots.
+
+**Scope and limits:** The review is not a complete file-by-file audit, systematic scientific review, independent assessment, affected-person consultation or evidence of real-world benefit. It does not change foundational commitments, authorise outreach, set fixed workstream quotas, adopt a new social model or approve a pilot.
+
+**Record:** LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md and tracking Issue #61 (https://github.com/life-centered-society/a-life-centered-society/issues/61). Next deliverable: a crosswalk of living-world topics, existing materials, evidence maturity, source-audit state, gaps and next bounded questions.
