@@ -585,3 +585,8 @@ The note also records the 2026 US legal developments: the DOJ Office of Legal Co
 Expanded the institutionalisation research note with NCI-IDD reported choice/privacy data and US Protection and Advocacy system authority/activity. This strengthens the distinction between community placement and actual autonomy and identifies a concrete independent investigation/remedy function for further study. Survey and programme activity figures are not causal proof or evidence that every person can access effective remedies.
 
 **Status:** Evidence addition only. No new principle, model, threshold or pilot adopted.
+
+
+### Clarification: independent advocacy safeguards (2026-12-30)
+
+Refined the P&A section of the institutionalisation note after checking the official US Code. The statutory model includes independence from service providers, qualified staffing, access to people/records, client grievance procedures, public input and lived-experience representation in specified governance structures. This is a more specific institutional safeguard than simply having an ombudsman or complaints channel. No LCSP oversight model adopted.
