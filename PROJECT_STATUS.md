@@ -2,6 +2,20 @@
 
 **Status: Active, developing, and open for collaboration.**
 
+## Current strategic position — 2026-12-30
+
+A repository-based strategic review has been completed in [LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md) and is tracked in [Issue #61](https://github.com/life-centered-society/a-life-centered-society/issues/61). The original two connected purposes remain present in governing documents: understand the living world, and use that understanding to explore and test better ways of living together. However, recent visible work has been concentrated on essential-service design, money-free coordination, care systems, workforce capacity, verification and repository infrastructure. The living-world research base is meaningful but preliminary and incomplete; it needs a portfolio audit and stronger source-level verification.
+
+**Current recommendation, not yet a newly adopted strategy:** map the existing living-world research portfolio before adding many new topics; restore living-world understanding as a substantial visible workstream; retain societal inquiry and the foundational direction on universal necessities and cooperation; pause expansion of individual mechanisms except for necessary corrections or defined evidence checks; prepare meaningful participation before outreach; and simplify project infrastructure after the portfolio map.
+
+**Participation reality:** Invitations, contribution procedures and AI collaboration instructions are not evidence of participation. The current public route is GitHub and requires sign-in; it is not confidential. No staffed review service, secure private intake, or direct affected-person consultation for the recent care research is established.
+
+**Immediate next deliverable:** create a crosswalk of living-world topics, existing project material, evidence maturity, source-audit state, gaps and next bounded questions. Reconcile the dashboard, checkpoint, handover, roadmap and research register to the current state.
+
+**Do not infer:** this review is not a complete repository audit, systematic scientific review, independent validation, public consultation, pilot, or evidence of real-world benefit. No new economic direction, fixed research quota, external outreach or pilot is authorised by the review. LCSP's foundational direction remains unchanged: basic necessities are provided for everyone; access to survival and essentials is not conditional on economic competition; cooperation is the organising principle.
+
+Historical status entries below preserve earlier snapshots and should be read in their dated context.
+
 ## Current verified status — 2026-12-30
 
 **Initial source extraction — 2026-12-30:** Two evidence notes have been added and linked through the Research and Evidence Register. The volunteer-retention meta-analysis covers 117 studies/55,335 volunteers but is limited by predominantly cross-sectional designs and few actual-turnover measures; it does not establish society-wide essential staffing. The economic-planning note maps contemporary planning models and a decentralized money-free energy proposal. It also examines a separate cooperative energy-scheduling simulation using real historical data, which improved a modelled grid objective but retained tariffs/market remuneration and showed forecast-related imbalances. These are preliminary source extractions, not independent reviews or validation. Existing R-04/X-02 and X-01 research has been extended rather than replaced.
