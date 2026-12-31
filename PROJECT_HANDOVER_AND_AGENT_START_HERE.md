@@ -107,7 +107,7 @@ Do not start another broad rewrite by default. Continue with bounded tests and e
 7. **Evidence register improvement:** prioritize claim-level primary-source extraction and limitations over indiscriminate expansion of examples.
 8. **Participation accessibility:** identify practical non-GitHub routes and safeguards, but do not promise or announce a route until a real process, responsible capacity, and privacy protections exist.
 9. **Essential-work and money-free-coordination research (Issue #52):** use the [Essential Work and Money-Free Coordination Research Programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md); continue source-backed evidence extraction for voluntary essential work and the economic calculation/coordination debate. The first bounded case is documented in COMMUNITY_ENERGY_COORDINATION_MECHANISMS_COMPARATIVE_RESEARCH_2026-12-30.md; it is a research hypothesis and comparison, not a validated design or pilot. Do not treat initial source mapping as a systematic review or authorise pilots without affected participation, safety, oversight and reversal safeguards.
-
+The operational failure and distributed-control stress test is documented in COMMUNITY_ENERGY_OPERATIONAL_FAILURES_AND_DISTRIBUTED_CONTROL_RESEARCH_2026-12-30.md. 
 For every proposed next step, ask whether it addresses a real gap and whether it is proportionate to likely benefit.
 
 ## 8. Decision status and recordkeeping
