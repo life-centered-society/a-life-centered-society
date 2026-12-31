@@ -226,3 +226,13 @@ Related evidence note: `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_F
 - How are care recipients represented in worker-owned or provider-led governance, and what independent safeguards prevent abuse, neglect, discrimination or internal capture?
 - How should care work account for travel, emotional demands, intimate care, night shifts, continuity, documentation and other burdens that routine staffing totals may conceal?
 - Which older-adult LTC findings apply to disability support, childcare, mental-health, palliative and end-of-life care—and which require distinct research?
+
+
+## Self-directed care and meaningful control (2026-12-30)
+
+- How often do participants have a formal self-direction option but lack workers, authorised hours, accessible brokerage or practical administrative support?
+- How can support brokers be independent, accountable to the person, accessible and free of provider conflicts?
+- How can choice be meaningful for people who cannot or do not want to act as an employer or manage a budget?
+- What backup arrangements protect continuity without forcing people into unwanted providers or transferring the burden to relatives?
+- How do self-directed arrangements affect recipient-defined outcomes, worker conditions, unpaid-care hours, missed visits and safeguarding over time?
+- Which functions from Medicaid self-direction are transferable to money-free coordination, and which depend on wages, budgets, reimbursement and payroll?
