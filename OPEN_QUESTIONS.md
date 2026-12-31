@@ -189,3 +189,6 @@ Do not erase uncertainty simply to make the framework appear complete. Do not re
 - How can storage, processing, transport and procurement infrastructure be shared without excluding small producers or shifting risk onto them?
 - Which performance figures are independently verified, and which are provider-reported or limited to grant-funded pilot periods?
 - How can these operating mechanisms be adapted to LCSP's unconditional, money-free direction without importing tariffs, user fees, wage dependency or grant dependence as the organising rules?
+
+
+Related evidence note: `PUBLIC_AND_REGIONAL_SERVICE_OPERATING_MODELS_WATER_AND_FOOD_2026-12-30.md` records the actual operating examples behind these questions.
