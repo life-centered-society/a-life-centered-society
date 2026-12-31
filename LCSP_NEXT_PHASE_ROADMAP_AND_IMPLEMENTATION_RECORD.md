@@ -525,3 +525,8 @@ A follow-on note and Issue #55 examine CMS self-direction guidance, the Cash and
 ### Disability-led care research — governance and supported decision-making (2026-12-30)
 
 Issue #56 and `DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md` extend the self-direction work. Next research should examine disability-led critiques of institutionalisation and coercive care; supported decision-making; independent advocacy; how disabled people govern services; and comparisons of self-directed, Individual Service Fund, cooperative and agency arrangements. Develop accessible, consent-based and appropriately resourced ways for affected people to review LCSP research. No model or pilot adopted.
+
+
+### Care and disability-support research — institutionalisation and community living (2026-12-30)
+
+Added a bounded research note and Issue #57. Next research layer examines whether community living provides genuine autonomy rather than relocating institutional control; it compares quality-of-life studies, disability-led perspectives, UN guidance, coercive practices and official findings on service-system failures. This extends Issues #54–56. Next tasks: survivor-led evidence; high-support-needs staffing and crisis capacity; independent advocacy and oversight; safeguarding in private homes; restraint/seclusion reduction; and failed transitions. No model, policy, numeric threshold or pilot adopted. No direct consultation or independent review.
