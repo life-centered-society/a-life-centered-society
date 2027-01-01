@@ -193,3 +193,11 @@ A pilot is not evidence of an international network, scientific validation or ec
 This plan authorises planning and evaluation only. It does not authorise account creation, paid subscriptions, server deployment, domain purchases, external outreach, recruitment, transfer of personal or sensitive data, connection of external AI providers, or public claims that the system is operational. Each requires separate approval and appropriate safeguards.
 
 **Current status:** Plan prepared and linked to proposed tracking Issue #65 on the Science of Life programme review branch. No communication platform has been launched; no bot has been connected; no pilot or external participation is claimed.
+
+
+## 15. Related foundational documents
+
+- [Proposed LCSP Public Charter](LCSP_PUBLIC_CHARTER_2027-01-01.md) — principles and commitments for review; not formally adopted.
+- [Collaboration Platform Requirements and Evaluation Matrix](COLLABORATION_PLATFORM_REQUIREMENTS_AND_EVALUATION_MATRIX_2027-01-01.md) — criteria and decision gates for comparing candidate platforms.
+
+These documents are part of the draft programme package. They do not change the planning-only authorisations in this plan.
