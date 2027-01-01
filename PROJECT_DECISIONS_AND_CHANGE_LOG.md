@@ -1197,3 +1197,14 @@ Added [Predator Loss, Replacement and Trophic Regulation](PREDATOR_LOSS_REPLACEM
 Added [Host–Symbiont Loss, Partner Switching and Complete Life-Cycle Support](HOST_SYMBIONT_LOSS_PARTNER_SWITCHING_AND_COMPLETE_LIFE_CYCLE_2027-01-01.md), a targeted selected-source synthesis of orchid–fungal developmental partner shifts, experimental aphid *Buchnera* replacement, coral Symbiodiniaceae shuffling/inheritance and protist prey/symbiont dependencies. The note distinguishes natural ontogenetic shifts, shuffling, acquisition and replacement after partner loss, and evaluates evidence for function, development, survival, reproduction, offspring viability and multi-generation persistence.
 
 **Status:** research note created; repository updates and fetch-back verification are recorded in the session handover. No systematic review, fieldwork, consultation or independent review is claimed. The next research question is whether field-observed partner replacement yields durable functional and next-generation outcomes compared with laboratory compatibility results.
+
+
+## 2027-01-01 — Research implementation record: ecological recovery and succession
+
+**Record type:** research progress within the user-approved life-first inquiry; not a new foundational or societal-design decision.
+
+Added [Ecological Recovery, Succession and Long-Term Outcomes for Life](ECOLOGICAL_RECOVERY_SUCCESSION_AND_LONG_TERM_LIFE_OUTCOMES_2027-01-01.md). The selected-source synthesis compares global pulse-disturbance experiments, recovery debt, wetland restoration, forest succession, long-lived understory plant populations, repeated coral heat stress, coral recruitment and soil bacterial succession. It distinguishes resistance, recovery, resilience, succession and restoration, and tracks outcomes from individual condition and life-cycle completion to population, community and ecosystem processes.
+
+**Interpretation:** recovery is multidimensional and asynchronous; aggregate indicators can return while composition, population fitness, relationships or functions remain altered. No universal recovery timetable or single flourishing measure is inferred.
+
+**Status:** new note created; related project records are being updated and fetch-back verified. No systematic review, raw-data reanalysis, fieldwork, monitoring, consultation or independent review is claimed. Next: comparative case matrix across forest, wetland/freshwater, marine/coral and soil/microbial systems. This work does not replace the current lead Earth-system inquiry.
