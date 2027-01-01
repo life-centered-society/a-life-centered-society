@@ -216,3 +216,14 @@ This strategy operates under the Life-Centred Responsibility and Collaboration F
 Proactive suggestions are welcome from human and AI collaborators, but suggestion is not authorisation. No recruitment, external contact, partnership, account creation, paid service, data transfer or public commitment is authorised by this strategy. Any such action requires the relevant explicit approval and appropriate safeguards.
 
 **Status:** Proposed planning document only. No recruitment campaign, partnership, pilot or operational onboarding service is claimed.
+
+## 15. Initial readiness check and existing entry points
+
+A first check of the public starting points found two useful but currently unproven pathways:
+
+- [Issue #50 — Small first contributions](https://github.com/life-centered-society/a-life-centered-society/issues/50) offers a question, public source, claim check, access-barrier report or counterexample as a low-barrier first contribution.
+- [Issue #63 — Pesticide exposure and pollinator life-cycle transitions](https://github.com/life-centered-society/a-life-centered-society/issues/63) offers a bounded, read-only research task with explicit causal-chain and evidence requirements.
+
+At the time checked on 2027-01-01, both issues were open and had zero comments. This does not establish that nobody has contributed elsewhere; it means these two public threads do not yet demonstrate external participation or a functioning response cycle. Neither invitation should be described as staffed or actively underway.
+
+The next readiness work is tracked in [Issue #66](https://github.com/life-centered-society/a-life-centered-society/issues/66). The issue is a planning record only; it does not authorise outreach or recruitment.
