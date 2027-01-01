@@ -286,3 +286,12 @@ The audit adds five sources:
 - Loreau et al. (2021), biological insurance review: asynchronous responses can stabilise aggregate function, but the mechanism depends on environmental covariance, scale, interactions and measurement; some proposed mechanisms remain untested or restrictive.
 
 **Updated status:** R-09 remains **Draft findings**. This is a targeted source audit, not a systematic review, data reanalysis, independent specialist review or comprehensive assessment. It materially qualifies any universal positive claim. Next: audit marine and freshwater primary studies by habitat/function, compare diversity metrics, and distinguish aggregate ecosystem outcomes from population- and organism-level outcomes.
+
+
+## R-09 marine and freshwater habitat-context synthesis — 2026-12-31
+
+Added [Marine and Freshwater Biodiversity — Habitat Context and Organism-Level Evidence](MARINE_FRESHWATER_BIODIVERSITY_HABITAT_CONTEXT_2026-12-31.md). Selected studies include Moreton Bay coral reefs (Hill et al. 2025), global kelp-forest fish evidence (Pérez-Matus et al. 2025), a two-decade kelp-forest heatwave analysis (Liang et al. 2024), an ice-scoured eelgrass meadow (Presne-Poissant et al. 2025), middle Danube zooplankton (Tóth et al. 2026), Dongting Lake macroinvertebrates (2024), and Yangtze floodplain wetland plants (2025).
+
+**Provisional findings:** habitat structure/connectivity and environmental filtering shape both communities and processes; functional diversity can be informative but is not a universal predictor; diversity–stability responses can diverge among functional groups; functional redundancy can maintain a process without restoring the original habitat/community; local alpha and regional beta diversity can move in opposite directions; dominance may contribute to a specific measured function without being universally beneficial.
+
+**Status:** Draft findings; targeted desk synthesis only. Organism-level flourishing is not established by community richness, biomass, resource-use efficiency or aggregate stability. Next: targeted organism/population outcome studies and independent marine/freshwater specialist review.
