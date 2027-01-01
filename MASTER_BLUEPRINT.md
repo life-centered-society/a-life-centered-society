@@ -5,7 +5,15 @@
 **Provenance:** This document integrates recorded user-stated commitments and existing project material. Newly organized explanations are synthesis, not claims of verbatim recovery.  
 **Relationship to existing work:** This is an integrating blueprint. It does not replace individual chapters, the 48-subject Master Framework, the Recovery Register, or the separate recovered extended blueprint architecture. The [First-Pass Cross-Blueprint Integration Audit](CROSS_BLUEPRINT_INTEGRATION_AUDIT_2026-12-28.md), [Common Protocol for Genuine Scarcity and Essential Allocation](COMMON_SCARCITY_AND_ESSENTIAL_ALLOCATION_PROTOCOL.md), [Cross-System Scenario Test Suite](CROSS_SYSTEM_SCENARIO_TEST_SUITE.md), [Polycentric Coordination and Anti-Capture Protocol](POLYCENTRIC_COORDINATION_AND_ANTI_CAPTURE_PROTOCOL.md), and [Companion-Paper Audit](COMPANION_PAPER_AUDIT_ECONOMY_COMMUNITY_AND_ESSENTIAL_WORK.md) provide current cross-part design, test, and audit support; all remain open working documents.
 
+## Document authority and relationship
+
+This is LCSP's **current eight-part integrated working blueprint**. It is a synthesis and design architecture, not a verbatim recovery of every earlier blueprint and not a replacement for detailed subject chapters or the 48-subject Master Framework. Use it to understand how the current eight domains connect and to test proposals across those domains.
+
+The separately recovered ten-part architectures are historical records of earlier, non-identical structures. They are not superseded source texts and must not be merged into this eight-part structure without original-source evidence and an explicit, documented reconciliation. The Recovery Register governs provenance labels and recovered-material limitations; the Master Framework remains the subject inventory.
+
 ---
+
+## 1. Purpose---
 
 ## 1. Purpose
 
