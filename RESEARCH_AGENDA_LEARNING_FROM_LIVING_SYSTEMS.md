@@ -237,3 +237,8 @@ Added [Ecological Dependency, Partner Loss, Functional Redundancy and Cascading 
 ## 2027-01-01 — Research agenda: pollinator replacement and plant reproductive continuity
 
 Added [Pollinator Loss, Replacement Effectiveness and Plant Reproduction](POLLINATOR_LOSS_REPLACEMENT_EFFECTIVENESS_AND_PLANT_REPRODUCTION_2027-01-01.md). First case under partner-loss workstream. Next examine predator loss and trophic regulation, then host/symbiont loss and dependent-organism development. For pollination, priority gaps are multi-year evidence linking replacement partners to seed viability, seedling establishment, adult recruitment and genetic diversity; do not treat visits or seed counts alone as population recovery.
+
+
+## 2027-01-01 — Research agenda: predator loss and trophic regulation
+
+Added [Predator Loss, Replacement and Trophic Regulation](PREDATOR_LOSS_REPLACEMENT_AND_TROPHIC_REGULATION_2027-01-01.md). Second bounded case under partner loss. Next examine host/symbiont loss and whether alternative partners support complete development, survival, reproduction and next-generation recruitment. Preserve predator findings on identity, timing, behavioural effects, intraguild predation and context-dependent restoration; do not infer a universal cascade.
