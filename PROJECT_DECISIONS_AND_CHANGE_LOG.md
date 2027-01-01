@@ -1234,3 +1234,8 @@ Added [Ecological Capacities That Maintain Life Across Generations](ECOLOGICAL_C
 ## 2027-01-01 — Genetic diversity and adaptive persistence (research synthesis; no new foundational decision)
 
 Added [Genetic Diversity, Effective Population Size and Adaptive Persistence](GENETIC_DIVERSITY_EFFECTIVE_POPULATION_SIZE_AND_ADAPTIVE_PERSISTENCE_2027-01-01.md). This selected-source synthesis distinguishes census size from effective population size, genetic from demographic/evolutionary rescue, gene flow from successful reproduction, and short-term hybrid fitness from multi-generation persistence. Evidence includes a cross-taxon meta-analysis and contrasting wild fish studies. It does not recommend population translocation or genetic intervention, alter foundational principles, or authorise external commitments. Next research gap: comparative genetic/demographic persistence across plants, insects, fungi and microbes.
+
+
+## 2027-01-01 — Cross-taxon genetic persistence and dormancy (research comparison; no new foundational decision)
+
+Added [Cross-Taxon Genetic Persistence, Dormancy and Population Renewal](CROSS_TAXON_GENETIC_PERSISTENCE_DORMANCY_AND_RENEWAL_2027-01-01.md). It compares plant seed-bank resurrection, microbial experimental evolution and lake field time series, bacteria–phage interactions, fungal pathogen mating/gene flow, and the current insect evidence gap. The 2024 arthropod meta-analysis was identified but quantitative findings were not extracted. This is a bounded selected-source comparison, not a systematic review or universal taxonomic conclusion. No new foundational principle or intervention follows.
