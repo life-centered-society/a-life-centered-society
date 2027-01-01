@@ -1425,3 +1425,16 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Implementation:** Added the proactive-suggestion instruction to `AGENTS.md` and the proposed `LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md`. Both changes remain on the existing draft programme branch. The framework remains proposed and is not formally adopted. No external outreach, recruitment, partnership, spending or operational service is claimed.
 
 **Unresolved:** How to make proactive suggestions useful without creating noise or undue workload; how to prioritise suggestions; and how to record accepted, deferred or declined suggestions proportionately.
+
+
+## 2027-01-01 — Confirm the collaborative working commitments and proactive improvement approach
+
+**Status:** User-confirmed working agreement for ongoing LCSP collaboration. This confirms the collaboration approach; it does not formally adopt every proposed framework or resolve its outstanding questions.
+
+**Agreement:** The user explicitly agreed to the preceding commitments: proactively surface worthwhile suggestions, risks, missing questions and alternative approaches; explain their reasoning, evidence, uncertainty, limitations and alternatives; welcome disagreement and correction; preserve inclusive participation regardless of credentials; maintain scientific and ethical standards; distinguish suggestions from decisions; and respect the existing approval boundaries for consequential actions.
+
+**Application:** Apply this approach across LCSP research, documentation, governance, participation, human–AI collaboration, practical proposals and evaluation. Suggestions should be relevant and proportionate, not create unnecessary workload or noise. Where useful, record whether a suggestion is accepted, deferred, declined or remains open, with reasons proportionate to its significance.
+
+**Safeguards and status:** This agreement does not grant AI or other collaborators independent decision authority, permission for external outreach, spending, account creation, publication, permission changes, sensitive-data sharing or merging. Existing project principles and stronger task-specific safeguards remain in force. The Life-Centred Responsibility and Collaboration Framework and related charter remain proposals for review unless separately adopted through the project's appropriate process.
+
+**Implementation:** This confirmation is recorded on the existing draft programme branch. No external action, recruitment, partnership, operational service or real-world outcome is implied.
