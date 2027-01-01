@@ -287,3 +287,8 @@ See [Genetic Diversity, Effective Population Size and Adaptive Persistence](GENE
 ## Cross-taxon genetic persistence and dormant reserves
 
 See [Cross-Taxon Genetic Persistence, Dormancy and Population Renewal](CROSS_TAXON_GENETIC_PERSISTENCE_DORMANCY_AND_RENEWAL_2027-01-01.md). Next, deepen plant and insect evidence, extract the full quantitative findings of the 2024 arthropod meta-analysis, broaden fungal evidence beyond plant pathogens to mutualistic/decomposer fungi, and connect microbial strain-level genetic change to ecological function. Keep four outcomes distinct: genetic variation retained/changed; organisms survived/emerged; individuals reproduced/recruited; populations and ecological functions renewed over multiple generations.
+
+
+## Connect genetic variation to organismal performance and ecological function
+
+See [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD_GENETIC_PERFORMANCE_AND_MUTUALISTIC_FUNGAL_VARIATION_2027-01-01.md). A 2024 wild-arthropod meta-analysis found only a weak, nonsignificant overall association between neutral genetic diversity and performance; longevity was positively associated, while reproduction was not statistically conclusive. AMF studies show genotype-by-host/phosphorus effects. Next, test the full chain empirically: genetic variation → organismal traits → interactions and reproduction → recruitment → population renewal → ecological function. Do not infer downstream outcomes from upstream proxies.
