@@ -66,3 +66,12 @@ Selected evidence now includes marine bryozoan individual survival, marine fish 
 The evidence reinforces context dependence: neighbour density, habitat structure, host composition, disease, contaminants and microbial partners can shift outcomes. It also reinforces the interpretive safeguard: ecosystem-function stability is not direct evidence of every organism's condition or flourishing. In particular, microbial process studies are not treated as direct evidence of individual microbial wellbeing.
 
 **R-09 remains Draft findings.** This is targeted selected-source desk research, not systematic review, LCSP meta-analysis, comprehensive taxonomic coverage, fieldwork or independent specialist validation. Next: prioritize integrated long-term studies measuring both ecosystem processes and organism/population outcomes, particularly for fungi and microbes, and seek independent specialist review.
+
+
+## R-09 integrated measurement audit — 2026-12-31
+
+Added [R-09 — Audit of Studies Measuring Ecosystem Processes Alongside Population Outcomes](R09_INTEGRATED_ECOSYSTEM_AND_POPULATION_MEASUREMENT_AUDIT_2026-12-31.md).
+
+Selected studies show partial integration of ecosystem processes with population-level stability or demographic rates. Examples include an eight-year marine damselfish study of survival, fecundity, recruitment and persistence; a 17-year grassland experiment linking community productivity/stability with population stability; and multilevel grassland and fungal-function experiments. These designs remain incomplete for organismal flourishing: population stability is not individual survival, and ecosystem multifunctionality is not the condition of every microbial taxon.
+
+The audit does not claim that comprehensive integrated studies are absent. It recommends recording exactly which organizational levels and endpoints each study measures and prioritizing paired long-term process and organism/population measurements. R-09 remains Draft findings.
