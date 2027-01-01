@@ -10,13 +10,17 @@
 
 > **Recurring reality check:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?
 
-## Current strategic emphasis — 2026-12-31
+## Current strategic emphasis — 2027-01-01
 
-A repository-based review found that LCSP's purpose still includes two connected strands, but recent activity has become weighted toward essential-service design, money-free coordination, care systems and project infrastructure. The living-world research portfolio is real but preliminary and incomplete.
+LCSP's current lead direction is life-first inquiry: understand living organisms and systems, their interdependencies, and the Earth-system conditions that sustain and shape them. Human societal design remains a connected purpose, but it must not displace or narrow the study of life itself. The foundational commitment to universal provision of basic necessities and cooperation remains unchanged.
 
-**Current lead work:** the first-pass [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md) is published; its coverage is preliminary and not a complete file-level or scientific audit. The owner subsequently confirmed life-first research as the current priority. R-09 research on biodiversity, ecosystem functioning and context dependence remains **Draft findings**; current work includes checking underlying dataset provenance and distinguishing organism-level outcomes from ecosystem-function measures. The broader recommendations in the strategic review are not all formally adopted. Human societal inquiry remains connected, and the foundational commitment to universal necessities and cooperation is unchanged.
+**Current active research workstream:** Earth-system conditions sustaining and shaping life. The present lead sequence is to deepen evidence on water and life-stage exposure windows, then paired water-chemistry/organism studies, groundwater-dependent ecosystems, temporary waters and marine/coastal linkages. The current resume point and evidence boundaries are in the [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md) and [Earth-System Orientation Map](EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md).
 
-See the [Strategic Review](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md) and [Issue #61](https://github.com/life-centered-society/a-life-centered-society/issues/61). This review does not establish independent validation, affected-person consultation, or real-world benefit. See the [Repository Housekeeping Audit](REPOSITORY_HOUSEKEEPING_AUDIT_2026-12-31.md) for the current cleanup scope and confirmed corrections.
+**Research completed in the connected climate/marine strand:** selected-source desk syntheses now examine climate/energy exchanges, marine early-life thermal exposure, field-based marine cohort and nursery evidence, and marine reproduction/recruitment and pelagic–benthic connections. These are bounded selected-study notes, not systematic reviews, meta-analyses, comprehensive assessments or independent specialist reviews. Their findings must not be treated as the current lead queue or as proof of universal biological responses. See the [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md).
+
+**Parallel work:** R-09 biodiversity/ecosystem-functioning findings remain draft; underlying data and longitudinal identifiers still require the checks specified in the checkpoint. Earlier essential-service, community-energy, care and money-free coordination inquiries remain connected project material, not the current lead research priority. The programme architecture in [PR #64](https://github.com/life-centered-society/a-life-centered-society/pull/64) remains a draft package for review, not adopted operating policy.
+
+No systematic review, complete literature search, independent scientific review, fieldwork, consultation or ecological outcome is claimed by this status update.
 
 ## 1. Start here
 
@@ -60,7 +64,7 @@ LCSP is also a public process for questioning assumptions and comparing existing
 
 ## 4. Current work and useful contributions
 
-This is a working shortlist, not the complete backlog or a formally ranked priority list. All issue states in this shortlist were individually re-fetched on 2026-12-31 UTC and were open at that check. This is still a manual snapshot; verify the live issue before acting.
+This is a working shortlist of connected records, not the current lead research queue or a formally ranked priority list. The issue states below were individually checked on 2026-12-31 UTC and were open at that check; this is a historical snapshot, so verify live state before acting. The current lead research sequence is stated above and in the Current Project Checkpoint.
 
 | Area | Current record | Useful next contribution |
 |---|---|---|
@@ -80,7 +84,7 @@ Other connected open invitations include subject-specific reviews (#11–#16), m
 
 A first contribution does not need to be a research report. One useful question, public source, correction, counterexample, or navigation/accessibility observation can be enough. See the [Small First Contributions guide](SMALL_FIRST_CONTRIBUTIONS.md) and [open invitation in Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50). This is an invitation and a test of the participation process, not evidence of broad engagement or guaranteed response capacity.
 
-### Current bounded case: community energy
+### Connected earlier case: community energy (not the current lead)
 
 The first comparative case is [Community Energy Coordination: Mechanisms, Governance, and Evidence](COMMUNITY_ENERGY_COORDINATION_MECHANISMS_COMPARATIVE_RESEARCH_2026-12-30.md). It compares centralized, distributed and decentralized control, examines three real-world cases, and records a layered/federated design only as a research hypothesis. It is not a pilot or validated model.
 
@@ -122,7 +126,7 @@ See [Independent Participation and Outreach Plan](INDEPENDENT_PARTICIPATION_OUTR
 - **Website deployment:** [Run #52692163146](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692163146) succeeded after upgrading Pages actions. The deployment log reported success and the public Pages URL. Direct visual inspection remains unverified because the available browser could not render the page.
 - **Contribution handling:** one small external navigation correction was recorded, responded to and verified. This is not broad participation or independent review of substantive proposals.
 
-## Current research priority — essential work and coordination
+## Connected societal research — essential work and coordination (not the current lead)
 
 The [Essential Work and Money-Free Coordination Research Programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md) sets out the current research priorities: reliable essential work without compulsion, and coordination without money prices or profit as organising purposes. It also identifies gaps in defining necessity, scarcity remedies, external economic relationships, practical provision for all life, and explicit revision criteria. Follow [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52) for research coordination. Initial source notes now extend existing R-04/X-02 and X-01 work: a volunteer-retention meta-analysis and a planning-debate/energy-coordination evidence note. They identify relevant findings and significant limits; they are not independent reviews or systematic reviews conducted by LCSP. No pilot is authorised, and no mechanism or whole model is validated. See the [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md).
 
