@@ -575,3 +575,13 @@ Added [Predator Loss, Replacement and Trophic Regulation](PREDATOR_LOSS_REPLACEM
 - **Evidence maturity:** selected meta-analyses, long-term/chronosequence studies, field observations, controlled microcosm experiment and standards guidance. Evidence is heterogeneous and not a single comparable global recovery estimate.
 - **Next question:** comparative case matrix across forest, wetland/freshwater, marine/coral and soil/microbial systems, with individual/population and process endpoints.
 - **Limits:** no systematic review, LCSP meta-analysis, raw-data reanalysis, field study, monitoring, consultation, Indigenous knowledge-holder engagement or independent specialist review.
+
+
+## 2027-01-01 — Comparative ecological recovery case matrix
+
+- **Research note:** [Comparative Ecological Recovery Case Matrix — Forest, Wetland, Marine and Soil Systems](COMPARATIVE_ECOLOGICAL_RECOVERY_CASE_MATRIX_2027-01-01.md).
+- **Cases:** central Panama 40–120-year secondary forests; northern Michigan 14–101-year post-fire soil-invertebrate chronosequence; 621-site wetland restoration synthesis; Waiau River mouth wetland refugia after drought; eight-year restoration/flow-extremes experiment in three intermittent streams; five-year Moorea reef recovery; Great Barrier Reef fish persistence after coral loss; Florida Keys coral outplant restoration; Moab dryland soil bacterial recovery 6–7 years after experimental disturbances; temperate grassland plant–soil/fungal decomposer legacies.
+- **Findings:** forest structure/tree diversity can recover before rare species and composition; wetland hydrology can recover before plant/invertebrate communities; deep-water refuges supported eel persistence while smaller fish returned later; drought constrained riparian restoration and aquatic-invertebrate response; some reef fish recruited using alternative habitats despite coral loss; coral cover enhancement did not automatically restore broader community/process feedbacks; soil communities and functions depend on habitat legacies and time.
+- **Interpretation:** recovery is context- and taxon-specific, asynchronous and sometimes redirected. Habitat flexibility, refugia and biological legacies can buffer loss but do not establish full functional replacement or population recovery.
+- **Next question:** inspect one longitudinal case in depth, ideally with individual/population outcomes and ecosystem-process measurements together.
+- **Limits:** selected case matrix only; no systematic review, formal grading, LCSP meta-analysis, raw-data reanalysis, fieldwork, monitoring, consultation or independent review.
