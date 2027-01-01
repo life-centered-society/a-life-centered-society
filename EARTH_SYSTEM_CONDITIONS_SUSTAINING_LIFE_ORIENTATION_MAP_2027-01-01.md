@@ -172,3 +172,8 @@ Added [Ecological Relationships: Food Webs, Mutualisms and Ecosystem Processes](
 ## 2027-01-01 — Earth-system/water research: life-cycle dependencies
 
 Added [Life-Cycle Dependencies and Stage-Specific Ecological Requirements](LIFE_CYCLE_DEPENDENCIES_AND_STAGE_SPECIFIC_ECOLOGICAL_REQUIREMENTS_2027-01-01.md). This links hydrological variability to life-stage transitions and recruitment, while extending beyond water to partner and habitat dependencies. A stream salamander study associated discharge variability with lower metamorphic survival and adult recruitment; orchid examples show pollinator and fungal partners can be required at different stages; seed arrival alone does not ensure establishment. Life-cycle requirements vary among taxa and reproductive modes. No universal hydrological threshold or life-cycle template is inferred.
+
+
+## 2027-01-01 — Earth-system/water and cross-taxon life-cycle dependencies
+
+Added [Cross-Taxon Life-Cycle Dependencies: Insects, Marine Life, Fungi and Protists](CROSS_TAXON_LIFE_CYCLE_DEPENDENCIES_INSECTS_MARINE_LIFE_FUNGI_PROTISTS_2027-01-01.md). This broadens beyond aquatic vertebrates and plants. Insects may require distinct larval host plants and adult food; marine fishes can depend on linked juvenile and adult habitats; fungi depend on suitable substrates and sometimes stage-specific partners; protist life histories are incompletely known. Environmental timing, habitat mosaics, resource quantity and partner identity can all matter. Juvenile density, arrival and detection are not equivalent to adult recruitment or life-cycle completion.
