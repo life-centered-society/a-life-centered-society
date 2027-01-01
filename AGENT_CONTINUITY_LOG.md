@@ -880,3 +880,12 @@ Reviewed the README, Project Status, Current Project Checkpoint, Project Handove
 ### 2026-12-31 — Seven-part blueprint overlap scan and scope clarification
 
 Fetched and compared all seven detailed blueprint parts (II–VIII). No exact repeated paragraphs longer than 120 characters were found across the seven parts. Their primary subjects are distinct, with intentional interface overlap around care, food, water, work, information, governance, infrastructure, ecology and transition. Added a clarification to MASTER_BLUEPRINT.md that the eight-part blueprint is a societal-design architecture, not the complete scope map for LCSP's life-first scientific/ecological inquiry. Updated the housekeeping audit and fetched it back. No blueprint part was merged, deleted or substantively rewritten.
+
+
+### 2026-12-31 — Companion-document authority and exact-duplication pass
+
+Compared the blueprint family and life-first research navigation documents. Confirmed their distinct roles: current eight-part societal-design blueprint; 48-subject inventory; recovery-oriented synthesis; provenance/recovery register; archival earlier ten-part architectures; life-first research programme; atlas topic register; preliminary portfolio crosswalk; evidence work-control register; and exploratory living-systems research agenda. Their subject overlap is intentional and their authority statements are sufficiently differentiated for this pass; no broad merge or deletion was justified.
+
+Found and removed one verbatim duplicate “Self-directed home and community care” entry from RESEARCH_EVIDENCE_REGISTER.md, retaining one copy; fetched back and verified. Removed malformed duplicate heading “## 1. Purpose---” from MASTER_BLUEPRINT.md, retaining the correct heading; fetched back and verified. A targeted scan of the eight blueprint files found no other headings with that malformed trailing-dash pattern.
+
+Validation: workflow run #53076204060 passed on earlier commit 4a259e28ef318ce964d9a9ce3f8a4ac5c42ea3f3; the two editorial commits in this session are later and not covered by that run. New workflow status must be checked. This was a targeted comparison, not a full audit of all 210 Markdown files. No research finding, principle or historical source was changed.
