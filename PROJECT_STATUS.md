@@ -2,7 +2,9 @@
 
 **Status: Active project; active work temporarily paused at the project owner's request (2026-12-30).**
 
-The owner asked to pause LCSP work after the strategic review and first-pass living-world portfolio crosswalk, and to continue with an ordinary conversation. Do not initiate further LCSP research, repository edits, outreach, recruitment, pilots or project tasks unless the owner asks to resume. This is a temporary pause, not project closure or abandonment.
+The owner asked to pause LCSP work after the strategic review and first-pass living-world portfolio crosswalk, and to continue with an ordinary conversation. On 2026-12-31 the owner expressly requested a narrow continuity record clarifying that LCSP's primary subject is life itself and that societal/economic design must remain connected but subordinate to that wider inquiry. That documentation request does not resume general project activity. Do not initiate further LCSP research, outreach, recruitment, pilots or other project tasks unless the owner asks to resume. This is a temporary pause, not project closure or abandonment.
+
+**Life-first direction for the next resumption:** Re-check and deepen the living-world research portfolio first: organisms and living systems across the diversity of life, interdependence, Earth-system and ecological conditions, survival and flourishing, threats, and protection/restoration. Then consider how human society can support life. The established societal direction, including universal provision of necessities, cooperation and a money-free, non-profit-driven economy, remains intact; money-free coordination must not become the whole or primary subject of LCSP. See the dated entry in [Decisions and Change Log](PROJECT_DECISIONS_AND_CHANGE_LOG.md) and [Agent Continuity Log](AGENT_CONTINUITY_LOG.md).
 
 ## Resume point
 
