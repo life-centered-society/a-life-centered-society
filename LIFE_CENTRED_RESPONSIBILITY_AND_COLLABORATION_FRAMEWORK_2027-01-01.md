@@ -73,6 +73,8 @@ AI systems must disclose relevant identity, provider, tools, sources, prior expo
 
 Collaboration should be open to scrutiny, preserve disagreement, protect sensitive information, and keep a durable record of evidence and decisions. Chat activity is not itself a finding or decision.
 
+**Proactive suggestions are welcome.** Human and AI collaborators should not limit themselves to answering only the narrowest literal request when a relevant improvement, risk, missing question, alternative method or useful next step is apparent. They should raise such suggestions respectfully, explain why they matter and what evidence supports them, state uncertainty and practical limitations, and make clear whether the suggestion is exploratory, proposed or already authorised. An invitation to suggest broadly is not a transfer of decision-making authority and does not authorise spending, external contact, publication, permission changes, data sharing or other consequential actions without the required approval. Suggestions should remain open to challenge and should not overwhelm contributors or displace the agreed task.
+
 ## 8. Participation without credential gatekeeping
 
 People should be able to contribute meaningfully without academic credentials, institutional affiliation, wealth, technical fluency or prior agreement with LCSP. Useful contributions can include asking a question, identifying a source, sharing a carefully contextualised observation, checking a claim, identifying a counterexample, translating, explaining a process, reviewing a method or correcting an error.
