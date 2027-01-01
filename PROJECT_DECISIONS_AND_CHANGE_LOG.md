@@ -1299,3 +1299,18 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Unresolved:** Whether any suitable independent agents or human reviewers will respond; how independent their analyses will be; whether the tasks prove appropriately scoped; and what corrections or further case studies the findings warrant.
 
 **Implementation status:** Invitations published. Awaiting participants. No external participation, completed review, fieldwork, consultation or independent scientific validation is claimed.
+
+
+## 2027-01-01 — Prepare a coordinated collaborative living-world research programme package
+
+**Status:** User-authorised preparation of a coordinated draft publication set for review. The programme's life-first research direction is established in LCSP; the detailed programme architecture and operating arrangements in this package remain working proposals pending review and any separate formal adoption decision.
+
+**Direction:** Prepare an integrated research programme package covering the Science of Life, Interdependence and Flourishing; ten connected research areas; twelve bounded initial research assignments; a common research method; evidence and review procedures; a Global Living-World Knowledge Atlas specification; human and AI contributor expectations; ethical and ecological safeguards; governance; and a phased implementation approach.
+
+**Rationale:** LCSP needs a coherent, navigable research structure that deepens evidence-based understanding of life and interdependence while connecting that understanding to the effects of human activities and the investigation of less harmful ways to meet human needs. The programme must not narrow life research to human environmental impacts or allow societal design to displace understanding of living systems.
+
+**Scope and qualifications:** The package supplements existing LCSP research, evidence, participation, AI collaboration and correction resources rather than replacing them. The twelve assignments are a proposed pool, not twelve launched studies. The suggested initial priority set is a proposal only. Evidence classifications are qualitative descriptions, not numerical probabilities. AI assistance is not independent validation. Indigenous and community-held knowledge remains subject to appropriate authority and consent. Fieldwork, interviews, sampling, contact with people, personal-data collection and interventions require separate permissions and safeguards. No zero-impact assumption or universal ecological prescription is made.
+
+**Unresolved questions:** Task prioritisation and capacity; reviewer suitability and independence; field-observation and accessible contribution routes; contributor recognition and compensation where relevant; technical atlas implementation; sensitive-data stewardship; review and moderation capacity; and programme evaluation.
+
+**Implementation status:** Five coordinated draft documents were created on branch `draft/science-of-life-programme-blueprint-2027-01-01` and links were added to the README, existing research programme, evidence register and dashboard. The changes are proposed for review and have not been merged into `main`. No external participation, staffing, independent review, fieldwork, consultation, pilot or ecological benefit is claimed. Formal adoption remains pending.
