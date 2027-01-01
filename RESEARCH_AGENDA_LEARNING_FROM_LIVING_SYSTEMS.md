@@ -277,3 +277,8 @@ See [Cross-Taxon Evidence on Repeated Disturbance and Next-Generation Renewal](C
 ## Long-term ecological maintenance and evolutionary capacity
 
 See [Ecological Capacities That Maintain Life Across Generations](ECOLOGICAL_CAPACITIES_MAINTAINING_LIFE_ACROSS_GENERATIONS_2027-01-01.md). The next bounded investigation is genetic diversity, effective population size, gene flow, local adaptation and evolutionary capacity as distinct contributors to persistence. Connect genetic evidence to actual demographic outcomes: survival, reproductive success, recruitment, multi-generation persistence and responses to changing conditions. Keep gene flow distinct from demographic rescue, plasticity distinct from heritable adaptation, and short-term survival distinct from evolutionary persistence. The current seven-capacity framework is provisional, not a settled universal model.
+
+
+## Genetic variation, demographic persistence and evolutionary capacity
+
+See [Genetic Diversity, Effective Population Size and Adaptive Persistence](GENETIC_DIVERSITY_EFFECTIVE_POPULATION_SIZE_AND_ADAPTIVE_PERSISTENCE_2027-01-01.md). Continue by comparing genetic and demographic persistence across long-lived plants with seed banks, insects with high reproductive skew, fungi with complex mating systems and dispersal, microbes with dormancy/rapid generations/horizontal gene transfer, and vertebrates with overlapping generations. Link genetic indicators to actual survival, reproduction, recruitment and multi-generation population trajectories. Preserve distinctions among census size and effective size, plasticity and heritable adaptation, gene flow and rescue, and local adaptation and maladaptive gene flow.
