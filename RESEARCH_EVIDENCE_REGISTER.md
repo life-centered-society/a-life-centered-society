@@ -336,3 +336,16 @@ Selected evidence includes:
 **Interpretive synthesis:** Density, host composition, disease, contaminant exposure, habitat architecture and microbial partners can change outcomes. Individual survival, growth, recruitment, population persistence and ecosystem function are distinct endpoints. Microbial process stability must not be treated as evidence of individual microbial flourishing.
 
 **Status:** Draft findings; targeted selected-source desk synthesis. Not a systematic review, new LCSP meta-analysis, comprehensive taxonomic survey, fieldwork or independent specialist validation. Next: seek studies jointly measuring ecosystem process persistence and organism-level outcomes over meaningful time periods, especially for fungi and microbes.
+
+
+## R-09 integrated ecosystem/population measurement audit — 2026-12-31
+
+Added [R-09 — Audit of Studies Measuring Ecosystem Processes Alongside Population Outcomes](R09_INTEGRATED_ECOSYSTEM_AND_POPULATION_MEASUREMENT_AUDIT_2026-12-31.md).
+
+The targeted audit identifies partial multi-level studies:
+- Hixon et al. 2012: eight-year, multigeneration marine fish study measuring recruitment, mortality, survival to adulthood, fecundity, growth and population persistence in relation to habitat complexity; did not independently quantify a broad suite of ecosystem processes.
+- 17-year grassland biodiversity experiment (2022): measured community productivity/stability alongside species/population stability; population stability is not individual survival or flourishing.
+- Proulx et al. 2010: measured 42 variables across 12 ecological functions and stability at community/ecosystem and component levels, including populations; temporal stability does not establish individual condition.
+- 2025 soil-fungal diversity experiment: manipulated fungal diversity in 190 experimental plant communities and measured ten ecosystem functions; did not thereby measure survival or condition of each fungal taxon.
+
+**Audit conclusion:** Selected examples show partial integration across levels, but no one example above provides a complete account of individual condition, population viability and ecosystem-process persistence across taxa. This targeted audit does not establish that such studies are absent from the literature. Future evidence records should identify which levels and endpoints are measured and explicitly name those left unknown.
