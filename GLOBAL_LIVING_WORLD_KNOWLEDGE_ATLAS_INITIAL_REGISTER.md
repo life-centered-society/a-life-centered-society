@@ -206,3 +206,9 @@ See [Water Systems — Comparative Evidence Map Across Four Hydrological Setting
 ### EARTH-01 primary-study exposure–outcome matrix pointer — 2027-01-01
 
 See [Primary-Study Water Exposure–Outcome Matrix](PRIMARY_STUDY_WATER_EXPOSURE_OUTCOME_MATRIX_2027-01-01.md). The first extraction includes groundwater fauna, ciliates, microbial eukaryotes, aquifer microbial communities, aquatic plant seedlings, marine gastropod larvae and soil protists. It distinguishes experimentally manipulated organism/habitat exposure from observational environmental association and molecular community proxies. Important gap: fungi/protists and microbial eukaryotes still need more direct individual-level activity, growth, survival and reproductive endpoints; no flagship case is selected.
+
+
+
+### EARTH-01 direct life-history endpoint extension — 2027-01-01
+
+See [Water Exposure and Direct Life-History Endpoints — Targeted Primary-Study Extension](WATER_DIRECT_LIFE_HISTORY_ENDPOINTS_2027-01-01.md). It adds direct fungal development/sporulation, soil-fauna reproduction, marine larval carry-over into juvenile performance, oyster source-population differences and wetland mycorrhizal responses. The comparison reinforces that survival, growth, metabolic activity, reproduction and recruitment are distinct; results are taxon- and design-specific. Direct protist viability/feeding/reproduction, field-paired groundwater fauna/porewater, and aquatic-plant reproduction remain gaps. No flagship case is selected.
