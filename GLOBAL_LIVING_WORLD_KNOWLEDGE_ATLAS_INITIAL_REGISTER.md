@@ -225,3 +225,11 @@ See [Protist Dormancy, Drying and Rewetting — Direct Life-History Evidence](PR
 ### EARTH-01 source-attribution methods — 2027-01-01
 
 Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and Inference Guide](SOURCE_ATTRIBUTION_METHODS_FOR_POST_DISTURBANCE_RECOVERY_2027-01-01.md). It compares eDNA/sedimentary DNA, genetic assignment, parentage, strain-resolved metagenomics, mark–recapture/telemetry, dormant-stage emergence assays and dispersal experiments. The main safeguard is that detection, viability, source, establishment, demographic contribution and flourishing are separate evidentiary claims. No universal method or flagship case selected; selected-source methods synthesis only.
+
+
+## DORMANT-01 — Dormant biological reserves: replenishment, maintenance and depletion
+
+- **Scope:** production, deposition, viability, dormancy release, emergence, establishment, reproduction and replenishment of local dormant biological reserves across plants, zooplankton, aquatic invertebrates and microbes.
+- **Current project material:** [Dormant Biological Reserves evidence note](DORMANT_BIOLOGICAL_RESERVES_REPLENISHMENT_MAINTENANCE_DEPLETION_2027-01-01.md); [local persistence and recolonisation map](LOCAL_PERSISTENCE_DORMANT_EMERGENCE_RECOLONISATION_EVIDENCE_MAP_2027-01-01.md); [protist dormancy evidence](PROTIST_DORMANCY_AND_REWETTING_LIFE_HISTORY_EVIDENCE_2027-01-01.md); [source-attribution methods](SOURCE_ATTRIBUTION_METHODS_FOR_POST_DISTURBANCE_RECOVERY_2027-01-01.md).
+- **Evidence state:** Targeted selected-source synthesis. Studies show finite and taxon-specific persistence, reductions in germinable/hatchable reserves under some prolonged or repeated drying regimes, and contributions from both local dormant banks and external dispersal. Evidence is not comprehensive and does not establish a universal reserve lifetime or safe disturbance interval.
+- **Next bounded action:** Examine longitudinal field studies that jointly measure propagule production, viable bank size, emergence, recruitment and next-generation replenishment; prioritise protists, fungi and groundwater-dependent organisms as gaps.
