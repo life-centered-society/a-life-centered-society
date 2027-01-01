@@ -242,3 +242,8 @@ Added [Pollinator Loss, Replacement Effectiveness and Plant Reproduction](POLLIN
 ## 2027-01-01 — Research agenda: predator loss and trophic regulation
 
 Added [Predator Loss, Replacement and Trophic Regulation](PREDATOR_LOSS_REPLACEMENT_AND_TROPHIC_REGULATION_2027-01-01.md). Second bounded case under partner loss. Next examine host/symbiont loss and whether alternative partners support complete development, survival, reproduction and next-generation recruitment. Preserve predator findings on identity, timing, behavioural effects, intraguild predation and context-dependent restoration; do not infer a universal cascade.
+
+
+## Host–symbiont dependency and partner switching
+
+A new bounded research note, [Host–Symbiont Loss, Partner Switching and Complete Life-Cycle Support](HOST_SYMBIONT_LOSS_PARTNER_SWITCHING_AND_COMPLETE_LIFE_CYCLE_2027-01-01.md), compares orchid–fungal partner shifts, obligate insect symbiont replacement, coral symbiont shuffling/inheritance and protist prey/symbiont dependencies. The research asks whether a changed partner supports more than initial association or one improved trait: it tracks development, survival, reproduction, offspring viability and multi-generation persistence. Findings are context-specific; no universal partner-substitution rule is supported. Next, compare field replacement with laboratory compatibility and seek longitudinal evidence of natural acquisition and next-generation outcomes.
