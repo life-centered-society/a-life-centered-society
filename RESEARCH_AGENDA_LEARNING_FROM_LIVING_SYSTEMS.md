@@ -217,3 +217,8 @@ Added [Connected Habitats, Refugia and Ecological Support for Recovery](CONNECTE
 ## 2027-01-01 — Research agenda: ecological relationships
 
 Added [Ecological Relationships: Food Webs, Mutualisms and Ecosystem Processes](ECOLOGICAL_RELATIONSHIPS_FOOD_WEBS_MUTUALISMS_AND_ECOSYSTEM_PROCESSES_2027-01-01.md). Next inquiry broadens from habitat networks to the relationships that sustain life: food webs, pollination, symbiosis, host relationships, competition, facilitation, decomposition, nutrient transformations and ecosystem engineering. Measure both partners and non-participants, individual life-history outcomes, population renewal and ecosystem processes. Keep field, experimental and model evidence distinct; do not assume more links, greater complexity or mutualism always improves stability.
+
+
+## 2027-01-01 — Research agenda: life-cycle dependencies
+
+Added [Life-Cycle Dependencies and Stage-Specific Ecological Requirements](LIFE_CYCLE_DEPENDENCIES_AND_STAGE_SPECIFIC_ECOLOGICAL_REQUIREMENTS_2027-01-01.md). Next work broadens beyond amphibians and orchids to insects/host plants, marine nursery and spawning habitats, fungi, protists and microbes. Seek longitudinal field evidence following cohorts across transitions into reproduction; compare specialist/generalist dependencies and alternative life histories. Measure successful next-generation establishment, not propagule production alone.
