@@ -6,6 +6,12 @@ This document records additional blueprint information recovered from earlier pr
 
 **Important provenance rule:** some material below is recorded from earlier assistant outputs summarizing project work. Where the available record does not establish the user's explicit approval, it is labelled as a recovered outline or proposal rather than a settled user decision. Exact wording is quoted only where the retrieved record preserves it.
 
+## Document authority and relationship
+
+This is an **archival recovery record**, not the current integrated blueprint and not a definitive or complete table of contents. It preserves two non-identical ten-part architecture states and associated chapter-range summaries because the available records do not establish a reliable full reconciliation. Missing parts, titles, original wording, and approval status must remain unresolved rather than be filled by inference.
+
+For current project navigation, use the [Master Blueprint](MASTER_BLUEPRINT.md) and [Master Framework](MASTER_FRAMEWORK.md). For provenance labels and recovery limitations, use the [Recovery Register](RECOVERY_REGISTER.md). This archive should be changed only when stronger source material or a carefully documented correction becomes available.
+
 ## Two recorded architecture states
 
 The recovered conversation records contain two related but non-identical architecture states. They should not be silently merged.
