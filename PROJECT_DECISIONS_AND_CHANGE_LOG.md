@@ -1688,3 +1688,14 @@ Extended the existing [Water Systems — Comparative Evidence Map](WATER_SYSTEMS
 **Implementation:** Added a host-dependent mussel life-cycle section to the comparative water-systems map and updated the evidence register, checkpoint, dashboard and continuity record on the existing draft branch. Allard et al. (2017) is flagged for full-text retrieval; its full text was not obtained in this pass.
 
 **Unresolved:** Effective host identity and local adaptation; annual synchrony between glochidial release and fish age/size classes; infestation and metamorphosis rates in the wild; juvenile settlement/survival; delayed recruitment signals in long-lived adults; and species-specific flow needs.
+
+
+## 2027-01-01 — Refine the evidence boundary for Oregon western pearlshell host relationships
+
+**Status:** Research-record correction based on further source inspection; not a new policy decision.
+
+**New evidence:** O’Brien et al. (2013) studied three mussel species in the Middle Fork John Day River from 2005–2011. *M. falcata* were gravid in early May, but no glochidia were observed on wild-caught fish. Salmonids were excluded from field and laboratory host testing to avoid potential impacts on listed native salmonids; consequently the study could not confirm *M. falcata* hosts locally. Allard et al. (2017) examined 1,389 mussels and tagged 415 over four years in a 250 m Merrill Creek reach. Glochidia were detected April–mid-June with temperature-linked detection boundaries; growth was very slow and recapture numbers were low. Abstract inspected, not full text.
+
+**Correction:** Allard et al. (2017) was previously described as bibliographic-record-only. Correct its access status to abstract and bibliographic record inspected; full text not retrieved. Do not infer successful local host attachment from coho–mussel co-occurrence in the 2023 watershed study.
+
+**Implication:** Host identity, local adaptation, release/host synchrony, actual attachment, metamorphosis, juvenile settlement and recruitment remain separate unresolved steps. Non-detection of glochidia on sampled fish is not proof that host interactions do not occur.
