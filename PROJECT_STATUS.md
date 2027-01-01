@@ -26,8 +26,7 @@ The strategic review's recommendations remain recommendations for consideration,
 - First-pass living-world research crosswalk published.
 - Decision history, status, dashboard, checkpoint, handover, roadmap, research register and continuity records updated.
 - Structural continuity workflow [#52894053304](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52894053304) passed for the status-update commit. A later continuity-log update was fetched back, but separate structural validation for that final update was not confirmed.
-
-No further project work should be undertaken until the owner asks to resume.
+ 
 
 
 ## Latest life-centred research update — R-09 counterevidence and aquatic evidence (2026-12-31)
@@ -54,7 +53,6 @@ Selected evidence illustrates divergent outcomes among life stages and taxa: med
 
 **R-09 remains Draft findings.** This is targeted desk research, not a systematic review, meta-analysis, independent specialist review or comprehensive account of life. Evidence remains weighted toward fish and aquatic invertebrates. Next: broaden to marine systems and less-studied taxa, include disease/physiological condition/behaviour, and seek independent specialist review. Structural repository checks do not validate scientific conclusions.
 
-The earlier pause instruction (“No further project work should be undertaken until the owner asks to resume”) applied before the owner's subsequent explicit request to resume and continue; it is no longer the current status.
 
 
 ## R-09 update — marine, amphibian, fungal and microbial outcomes (2026-12-31)
