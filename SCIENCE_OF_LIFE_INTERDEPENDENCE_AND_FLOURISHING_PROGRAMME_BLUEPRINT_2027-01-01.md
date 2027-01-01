@@ -283,3 +283,8 @@ The initial architecture proposal is to evaluate Zulip for structured, topic-bas
 The detailed [International Human–AI Collaboration Environment Plan](INTERNATIONAL_HUMAN_AI_COLLABORATION_ENVIRONMENT_PLAN_2027-01-01.md) sets out platform comparison, stream structure, human and AI identities, least-privilege access, privacy and data classification, moderation, accessibility, phased testing, pilot acceptance criteria and unresolved decisions. Tracking issue: [#65](https://github.com/life-centered-society/a-life-centered-society/issues/65).
 
 **Status and limits:** Planning and evaluation only. No account, subscription, server, domain, bot or external AI-provider integration has been created or authorised. No pilot, international network or external participation is claimed. Hosting, spending, recruitment, external outreach, data transfer and provider connections require separate approval. The recommendation to evaluate Zulip first is provisional, not a final platform decision.
+
+
+## Appendix B. Proposed public charter and platform evaluation
+
+Two supporting documents have been prepared for review: the [proposed LCSP Public Charter](LCSP_PUBLIC_CHARTER_2027-01-01.md), which sets out life-first research and collaboration commitments, and the [Collaboration Platform Requirements and Evaluation Matrix](COLLABORATION_PLATFORM_REQUIREMENTS_AND_EVALUATION_MATRIX_2027-01-01.md), which provides transparent criteria for evaluating communication infrastructure. Both remain proposals, not formally adopted policy. No platform has been selected or launched.
