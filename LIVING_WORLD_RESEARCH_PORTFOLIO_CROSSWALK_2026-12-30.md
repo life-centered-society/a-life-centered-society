@@ -123,3 +123,16 @@ The selected primary studies add direct endpoints that are not captured by ecosy
 **User-approved cross-cutting safeguard:** An ecosystem’s continued functioning is not, by itself, evidence that the organisms within it are surviving well or flourishing. Assess ecosystem function alongside organism- and population-level outcomes; do not substitute one for the other.
 
 **Evidence maturity:** Targeted desk synthesis of selected primary studies; draft findings only. It is not systematic, meta-analytic, independently reviewed or taxonomically comprehensive. Current coverage is weighted toward fish and aquatic invertebrates. Next: broaden marine and underrepresented taxonomic coverage and seek independent specialist criticism.
+
+
+## 12. R-09 marine, amphibian, fungal and microbial outcomes — 2026-12-31
+
+Added [R-09 — Marine, Amphibian, Fungal and Microbial Relationships: Direct Outcomes and Limits of Ecosystem Metrics](MARINE_AMPHIBIAN_FUNGAL_MICROBIAL_OUTCOMES_2026-12-31.md).
+
+This selected-source synthesis extends organism/population evidence to marine bryozoans and fish, amphibians exposed to disease and contaminant stressors, and fungal/microbial relationships affecting plant recruitment and ecosystem processes. It includes a coastal nursery meta-analysis and a kelp/fish meta-analysis; these are explicitly distinguished from primary experiments.
+
+Key observations: increased neighbour density reduced survival of individual bryozoan colonies; habitat structure altered marine fish mortality and recruitment; amphibian survival and metapopulation persistence were constrained by chytrid disease and by disease–contaminant interactions; host composition altered ranavirus mortality in an experimental assemblage; fungal community dissimilarity predicted some plant biomass feedbacks but not survival feedback in one field study's models; microbial diversity supported selected ecosystem processes, without demonstrating that every microbial taxon flourished.
+
+**User-approved safeguard:** Ecosystem functioning alone does not establish that organisms within the system are surviving well or flourishing. Examine ecosystem processes alongside organism- and population-level outcomes.
+
+**Evidence maturity:** Targeted selected-source desk synthesis; not systematic, not an LCSP meta-analysis, not comprehensive and not independently reviewed. Next: prioritize long-term integrated studies measuring process persistence and organism-level outcomes together, particularly for fungi and microbes.
