@@ -26,6 +26,12 @@ Human societal design remains a connected purpose, but it must not define or cro
 
 **Do not mistake this for completed science:** the initial web orientation is selective; domain-specific primary-study extraction, comprehensive search, systematic synthesis, raw-data analysis, fieldwork, consultation and independent review remain outstanding. Keep Earth-system mechanisms separate from Gaia-related hypotheses and speculative planetary-intelligence ideas; do not infer planetary consciousness. Keep survival distinct from context-dependent flourishing.
 
+### Groundwater-dependent ecosystem evidence extension — 2027-01-01
+
+The comparative water-systems map now includes a targeted groundwater evidence extension: three-year spring surveys linking stygobiont occurrence with hydroperiod/flooding; four Mexican wetlands with depth-resolved groundwater chemistry and vegetation zoning; California riparian woodland analysis pairing field groundwater levels with canopy-greenness proxy data; an aquifer-column experiment on taxon-specific stranding/drying responses; and Swiss groundwater-amphipod monitoring comparing repeated organism sampling with one-time eDNA metabarcoding. These sources differ in design and endpoints; occurrence, vegetation zoning, canopy greenness, eDNA detection and experimental survival are not interchangeable. The evidence does not yet establish multi-generation population persistence or a universal groundwater threshold.
+
+Continue by building the paired exposure–outcome study matrix, with special attention to groundwater fauna and microbial/fungal/protist life. Seek studies that measure water level/chemistry in the actual organism microhabitat and follow survival, development, reproduction or subsequent generations. The current extension is targeted desk synthesis only; no raw data reanalysis, systematic review, fieldwork, consultation or independent review is claimed. See [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md).
+
 ## Current resume point
 
 1. Use the [Project Dashboard](PROJECT_DASHBOARD.md) for the public-facing overview and this checkpoint for the operational snapshot.
