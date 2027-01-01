@@ -286,11 +286,11 @@ Use these labels precisely when adding to or summarising the portfolio:
 **Scope limitation:** This pass is index-led and selective. It does not establish the absence of research on any taxon, habitat, region or life stage; it identifies where LCSP's currently mapped materials are thin or not yet traceable. No external review, new literature search, raw-data analysis, consultation or fieldwork was performed as part of this housekeeping pass.
 
 
-## 17. File-traceable coverage evidence map and recommended next direction — 2027-01-01
+## 17. File-traceable coverage evidence map — 2027-01-01
 
-The first-pass coverage matrix in Section 16 is now supported by a separate [Living-World Coverage Evidence Map](LIVING_WORLD_COVERAGE_EVIDENCE_MAP_2027-01-01.md). That document links the principal taxonomic, habitat, life-stage, scale and Earth-system coverage claims to exact existing LCSP files, states what each file actually contains, and records its maturity and boundaries. It also identifies where programme scope is not yet matched by substantive evidence, including Earth-system processes.
+The first-pass coverage matrix in Section 16 is supported by a separate [Living-World Coverage Evidence Map](LIVING_WORLD_COVERAGE_EVIDENCE_MAP_2027-01-01.md). That document links the principal taxonomic, habitat, life-stage, scale and Earth-system coverage claims to exact existing LCSP files, states what each file actually contains, and records its maturity and boundaries. It identifies where programme scope is not yet matched by substantive evidence, including Earth-system processes.
 
-**Recommended next direction (not yet an adopted research selection):** create a bounded, source-and-claims orientation map of Earth-system conditions that sustain and shape life. Begin with water/hydrology; climate and energy; geology, soils and nutrient cycles; biosphere–Earth feedbacks; and limits, thresholds and timescales. Keep established Earth-system science distinct from debated Gaia-related hypotheses and speculative planetary-intelligence proposals. Search existing repository material before adding new notes, and trace effects to organisms, populations, habitats and life stages where evidence permits. The recommendation is made because Earth-system domains are broad in LCSP's stated scope but comparatively thin in its traceable evidence map; it is not a new owner-approved decision or a claim that Earth-system science has not been researched elsewhere.
+The project owner subsequently confirmed the Earth-system direction on 2027-01-01; see Section 18 for the adopted priority and implementation sequence. The evidence map is a portfolio traceability aid, not a global scientific census or comprehensive review.
 
 
 ## 18. Owner-adopted Earth-system research direction — 2027-01-01
