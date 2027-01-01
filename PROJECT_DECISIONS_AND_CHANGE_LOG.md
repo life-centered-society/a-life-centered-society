@@ -882,3 +882,22 @@ The research reinforces that community placement is not sufficient: personal cho
 **Accountability tests:** Keep asking, “Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?” Also ask, “Are we genuinely learning more about life itself, or allowing the design of human society to become the whole subject?”
 
 **Rationale:** The owner explicitly corrected a drift in the conversation in which the moneyless-society question had again become the headline. The project must preserve the larger life-centred ambition and the correct relationship between understanding life and designing human systems.
+
+
+## 2026-12-31 — Resume life-centred research and select a first bounded question
+
+**Status:** Work resumed at the owner's explicit request to continue in the life-first direction. The operational research question below is an assistant-selected working task within that authorization, not a new user-approved foundational principle or a formally adopted comprehensive strategy.
+
+**Direction reaffirmed:** LCSP's primary subject is life itself across the diversity of organisms and living systems, their relationships and interdependencies, and the Earth-system and ecological conditions that sustain them. Understand life, survival, development, adaptation, threats and flourishing before allowing human societal or economic design to define the research agenda. Keep survival and flourishing distinct and context-dependent.
+
+**First bounded research task:** Investigate under what conditions biodiversity supports ecosystem functioning and resistance to environmental change, and where these relationships are context-dependent. A preliminary targeted desk synthesis was published as [Biodiversity, Ecosystem Functioning, and Context Dependence — 2026-12-31](BIODIVERSITY_ECOSYSTEM_FUNCTIONING_AND_CONTEXT_DEPENDENCE_2026-12-31.md).
+
+**Rationale:** The existing portfolio identifies biodiversity and ecosystem function as a major gap with a feasible evidence base. This question can connect organismal relationships, multiple trophic levels, ecological processes and environmental pressures without reducing LCSP to societal design. It also makes it possible to examine counterexamples and context dependence.
+
+**Scope and qualifications:** The first note is preliminary, not systematic or independently reviewed, and is weighted toward plants, microbes, phytoplankton, soil organisms and forests. It does not represent all life or establish a universal rule that greater biodiversity always improves every function or every organism's flourishing. Ecosystem functioning must not be reduced to human ecosystem services.
+
+**What remains open:** Counterevidence and neutral/negative findings; distinctions among genetic, species, functional and phylogenetic diversity; animal, freshwater and marine evidence; individual organism needs and welfare; long-term and multi-stressor dynamics; independent specialist scrutiny.
+
+**Implementation:** Added the research note; updated the living-world portfolio crosswalk and research/evidence register. Updated status, checkpoint and continuity records to reflect the owner's request to resume. Fetch-back and structural validation remain to be completed.
+
+**Foundational societal direction unchanged:** Universal provision of basic necessities and cooperation remain established commitments. Money-free coordination remains part of the societal inquiry, not the primary subject or organizing focus of the living-world research programme.
