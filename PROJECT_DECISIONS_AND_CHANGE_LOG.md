@@ -1163,3 +1163,8 @@ Added [Connected Habitats, Refugia and Ecological Support for Recovery](CONNECTE
 ## 2027-01-01 — Research record: ecological relationships and ecosystem processes
 
 Added [Ecological Relationships: Food Webs, Mutualisms and Ecosystem Processes](ECOLOGICAL_RELATIONSHIPS_FOOD_WEBS_MUTUALISMS_AND_ECOSYSTEM_PROCESSES_2027-01-01.md) as implementation of the existing life-first research direction. This is not a new foundational decision or policy adoption. The note extends the water/habitat work to trophic and non-trophic interactions, pollination, soil carbon transfer, decomposers, nutrient cycling and ecosystem engineering. It distinguishes experimental, field, review and model evidence and avoids assuming more complexity or connectivity is always beneficial. No systematic review, fieldwork, consultation or independent review occurred.
+
+
+## 2027-01-01 — Research record: life-cycle dependencies
+
+Added [Life-Cycle Dependencies and Stage-Specific Ecological Requirements](LIFE_CYCLE_DEPENDENCIES_AND_STAGE_SPECIFIC_ECOLOGICAL_REQUIREMENTS_2027-01-01.md) as implementation of the established life-first research direction and the user's agreement to examine complete life-cycle dependencies. This is not a new foundational decision or policy adoption. The note distinguishes developmental transitions, habitat changes, biotic partners, reproduction and next-generation establishment, using selected amphibian, orchid and plant recruitment evidence. It makes no universal life-cycle or dependency claim. No systematic review, fieldwork, consultation or independent review occurred.
