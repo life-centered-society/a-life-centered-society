@@ -1296,3 +1296,8 @@ Added [Genetic Diversity, Effective Population Size and Adaptive Persistence](GE
 ## 2027-01-01 — Cross-taxon genetic persistence and dormancy
 
 Added [Cross-Taxon Genetic Persistence, Dormancy and Population Renewal](CROSS_TAXON_GENETIC_PERSISTENCE_DORMANCY_AND_RENEWAL_2027-01-01.md). Selected evidence: *Oenothera biennis* seed-bank resurrection after >5 years; *Bacillus subtilis* dormancy and molecular evolution over >700 days; bacteria–phage seed-bank experiment; multi-year lake bacterioplankton time series; fungal pathogen mixed mating and long-distance gene flow; arthropod meta-analysis located but quantitative findings not extracted. Next: deepen plant/insect field evidence, broaden fungi beyond pathogens and link microbial genetic change to ecological function. No systematic review, fieldwork, consultation or independent review claimed.
+
+
+## 2027-01-01 — Arthropod performance and mutualistic fungal variation
+
+Added [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD_GENETIC_PERFORMANCE_AND_MUTUALISTIC_FUNGAL_VARIATION_2027-01-01.md). Quantitatively inspected Ho et al. (2024): 14 studies, 14 arthropod species, 286 wild populations; overall neutral diversity/performance association weak and nonsignificant (r=0.15), longevity positive, reproduction inconclusive, immunity/morphology no clear association. Added selected AMF genotype-by-host/phosphorus and decomposer fungal substrate-use evidence. Next: directly test the chain from genetic variation through traits/interactions/reproduction to recruitment, population renewal and ecological function. No fieldwork or independent review claimed.
