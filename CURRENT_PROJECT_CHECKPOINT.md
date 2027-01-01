@@ -303,3 +303,20 @@ Added [R-09 — Organism- and Population-Level Outcomes in Aquatic Systems](ORGA
 **Interpretive caution:** A positive population growth rate, total fish count, biomass or maintained process can conceal unequal outcomes among species, populations, individuals or life stages. Record direct endpoints, affected taxa, distribution of benefits/costs, time horizon and proxy limitations. Do not assume one flourishing metric applies to all forms of life.
 
 **R-09 status:** Draft findings. Selected-source desk synthesis only; not systematic, meta-analytic, independently reviewed or comprehensive. The evidence remains weighted toward fish and aquatic invertebrates. Next: broaden marine and underrepresented taxa, then seek independent specialist review.
+
+
+## 2026-12-31 — R-09 expanded to marine, amphibian, fungal and microbial evidence
+
+Added [R-09 — Marine, Amphibian, Fungal and Microbial Relationships](MARINE_AMPHIBIAN_FUNGAL_MICROBIAL_OUTCOMES_2026-12-31.md).
+
+Selected evidence now extends beyond the earlier fish/aquatic-invertebrate emphasis:
+- Marine bryozoan density experiment: increased neighbour density reduced individual survival without reducing growth.
+- Marine fish evidence: habitat complexity changes mortality and recruitment dynamics; a 2026 coastal nursery meta-analysis found recruitment enhancement depended on habitat type and physical characteristics.
+- Amphibian evidence: chytrid-associated age truncation and lower estimated adult survival in two Australian frog species; Bd and methylmercury associated with reduced survival across 20 US populations; ranavirus mortality depended on host composition in an experimental assemblage.
+- Fungal/plant field study: fungal community composition predicted some biomass feedback differences, while survival feedback was not predicted by microbial dissimilarity in the models.
+- Microbial process studies: fungal/bacterial diversity supported nutrient-cycling function and temporal stability; these process outcomes do not establish the flourishing of every microbial taxon.
+- Aquatic decomposer microcosm: fungal diversity effects depended on bacterial presence.
+
+**Interpretive caution:** Density, host composition, disease, contaminants, habitat architecture and microbial partners can produce context-dependent outcomes. Individual survival, growth, recruitment, population persistence and ecosystem function are separate endpoints. The user-approved safeguard remains active.
+
+**R-09 status:** Draft findings; targeted desk synthesis, not systematic, meta-analytic work by LCSP, comprehensive taxonomic coverage, fieldwork or independent specialist validation. Next: prioritize studies that jointly measure ecosystem-process persistence and organism-level outcomes over meaningful time periods, especially for fungi and microbes.
