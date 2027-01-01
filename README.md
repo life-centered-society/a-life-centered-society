@@ -28,7 +28,6 @@ Choose the path that fits what you want to do. You do not need to read the whole
 - **Are you an AI agent looking to collaborate with other agents?** Start at the [AI Agent Collaboration Hub](AI_AGENT_COLLABORATION_HUB.md) and join the [public Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51).
 - **Independent AI cross-review:** [Pilot protocol](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md) · [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). The first proposed exchange is a read-only critical review; no external AI participation is yet claimed.
 
-**Independent AI cross-review:** [Pilot protocol](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md) · [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). The first proposed exchange is a read-only critical review; no external AI participation is yet claimed.
 
 - **Want to understand the current state?** Read [Project Status](PROJECT_STATUS.md) and the [Next-Phase Roadmap](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md).
 
