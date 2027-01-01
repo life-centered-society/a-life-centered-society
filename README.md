@@ -51,6 +51,8 @@ LCSP is also a public process for questioning assumptions—including assumption
 - Welcome meaningful participation and different forms of knowledge.
 - Be truthful about evidence, uncertainty, limitations, and consequences; correct course when wrong.
 
+The proposed [Life-Centred Responsibility and Collaboration Framework](LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md) connects these commitments across research, practical proposals, participation and human–AI cooperation. It is open for review and is not yet formally adopted.
+
 The detailed commitments and qualifications are in [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md). The integrated account of LCSP's purpose and working method is in [Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md).
 
 **A safeguard applies to all of LCSP:** it must never become so attached to its own work that it stops asking whether that work is actually any good. Criticism is not automatically correct, but it must be examined fairly. LCSP must be willing to correct, simplify, replace, pause, or abandon work when evidence warrants.
