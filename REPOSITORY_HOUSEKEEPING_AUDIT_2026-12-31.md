@@ -1,0 +1,74 @@
+# Repository Housekeeping Audit — 2026-12-31
+
+**Purpose:** Reduce duplication, stale status wording and navigation confusion before further LCSP research.
+**Scope of this pass:** Repository structure and a targeted review of front-door, status, handover, checkpoint and roadmap/navigation records. This is a first-pass editorial/structural audit, not a line-by-line review of every file, a scientific audit, or authorization to discard project history.
+
+## 1. Repository size and structure observed
+
+At the time of this audit, the default-branch Git tree contained **218 files**, including **209 Markdown files**. The Markdown documents are all at repository root rather than arranged in subject directories. The open-issue listing returned **61 open issues**. These counts describe the retrieved repository snapshot and can change.
+
+The size itself is not proof of waste: many files are distinct evidence notes, foundational chapters, templates, recovery records or operational protocols. The more immediate maintainability problems are overlapping navigation/status documents, a large number of root-level files, and some stale or duplicated passages.
+
+## 2. Confirmed cleanup completed
+
+1. **README duplicate navigation item:** removed the second identical “Independent AI cross-review” link in the Start Here section.
+2. **Project handover duplicate section:** removed the second identical “Independent AI collaboration — current next step” section.
+3. **Project handover stale orientation:** updated its verification date and replaced the superseded “create the first crosswalk” immediate task with the owner-confirmed life-first research direction and current R-09 state. The AI cross-review route is now described as optional rather than the current next step.
+4. **Project status obsolete pause wording:** removed the old “No further project work should be undertaken until the owner asks to resume” line and its later explanatory correction. The current status already records the owner's explicit 2026-12-31 resumption; the historical pause remains preserved in the decision/continuity record.
+5. **Dashboard:** updated the check date and current emphasis. It now distinguishes the completed first-pass portfolio crosswalk from the current life-first R-09 research and avoids implying that the broad strategic-review recommendations were all adopted.
+6. **Current checkpoint:** updated the date and issue-list check note, replaced its earlier resume instructions with the latest R-09/FAB2 evidence state, and linked this audit.
+
+No substantive research note, decision record, historical recovery document, issue or source file was deleted. No scientific finding or project principle was changed.
+
+## 3. Candidate overlap clusters — review before any consolidation
+
+These are **candidates for role clarification or navigation consolidation**, not findings that the files are duplicates. Their contents and authority must be compared before merging, archiving or deleting anything.
+
+| Cluster | Files with overlapping roles | Recommended canonical distinction |
+|---|---|---|
+| Public entry and project status | `README.md`, `PROJECT_DASHBOARD.md`, `PROJECT_STATUS.md`, `CURRENT_PROJECT_CHECKPOINT.md`, `PROJECT_HANDOVER_AND_AGENT_START_HERE.md` | README = entry map; Dashboard = public overview; Checkpoint = single current operational snapshot; Status = concise project-state summary or pointer; Handover = how to resume, not a second status history. |
+| Decisions and continuity | `PROJECT_DECISIONS_AND_CHANGE_LOG.md`, `AGENT_CONTINUITY_LOG.md`, `RECOVERY_REGISTER.md`, `MASTER_PROJECT_RECORD_AND_RECOVERY_HANDOVER_2026-12-29.md`, recovered-decision notes | Decisions log = dated decision authority; Continuity log = concise session handovers; Recovery Register = provenance of recovered historical material; recovery documents = historical reconstruction. Avoid copying full research summaries into all of them. |
+| Research indexing | `RESEARCH_EVIDENCE_REGISTER.md`, `LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md`, `GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_INITIAL_REGISTER.md`, `GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md`, `RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md` | Programme = approved scope/mandate; crosswalk/atlas = topic navigation and gap map; evidence register = evidence inventory and maturity; source notes = detailed research. Clarify the boundary and prevent parallel catalogues from drifting. |
+| Roadmaps and phase plans | `LCSP_IMPLEMENTATION_ROADMAP.md`, `LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md`, `TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md` | Compare status, authority and scope before choosing one current roadmap. Keep phase-specific protocols as linked implementation documents rather than duplicating whole roadmaps. |
+| Blueprint architecture | `MASTER_BLUEPRINT.md`, `MASTER_BLUEPRINT_PART_II...` through `PART_VIII...`, `MASTER_FRAMEWORK.md`, `CONSOLIDATED_WORKING_FRAMEWORK.md` | Establish which document is the current integrated blueprint, which are its canonical parts, and whether the other two are earlier snapshots, companion syntheses or still-current documents. Preserve version history. |
+| Open questions and problem intake | `OPEN_QUESTIONS.md`, `OPEN_PROBLEM_REGISTER.md`, `OPEN_PROBLEM_RESEARCH_TASKS.md`, `OPEN_PROBLEM_REVIEW_AND_TRIAGE_METHOD.md` | Keep a broad question bank distinct from a structured problem register and task invitations; state which one controls active task status. |
+
+## 4. Potential stale or confusing material requiring a second pass
+
+- **Dashboard and status snapshots:** historical sections may still describe older next steps, completed tasks or earlier priorities. They should be labelled as dated history or moved behind a concise current-state summary.
+- **Issue backlog:** 61 issues were listed open. This audit did not inspect every issue's body, comments, dependencies or current relevance. Do not close issues based on title or age alone. A separate issue-by-issue triage should classify active, blocked, superseded, duplicate, historical/reference and awaiting-owner-decision states.
+- **Roadmap status:** the two roadmap files appear to cover overlapping implementation/phase territory. Their detailed authority and completion claims need comparison before any consolidation.
+- **Root-level navigation:** 209 Markdown files at root make discovery difficult. A future folder migration could improve structure, but only after checking all relative links, website generation, workflow assumptions, external links and file references. No move is made in this pass.
+- **Repeated summaries:** the large decision, evidence and continuity logs contain useful records, but future updates should avoid pasting full findings into every status document. Use short dated pointers to the authoritative research note and record only what each document is meant to own.
+
+## 5. Proposed document-authority rules for future maintenance
+
+These are editorial recommendations for this cleanup, not new substantive LCSP policy:
+
+1. One current operational snapshot: `CURRENT_PROJECT_CHECKPOINT.md`.
+2. One dated decision history: `PROJECT_DECISIONS_AND_CHANGE_LOG.md`.
+3. One chronological handover log: `AGENT_CONTINUITY_LOG.md`, with concise entries and links rather than repeated full research summaries.
+4. One evidence inventory: `RESEARCH_EVIDENCE_REGISTER.md`; individual research notes retain methods, sources, limitations and findings.
+5. One public front door: `README.md`, linking to the dashboard rather than repeating it.
+6. Historical/recovery records remain preserved but must be labelled historical and not treated as current instructions.
+7. No deletion or consolidation of substantive material until content, provenance, inbound links and authority have been checked. Prefer redirects, archive labels or explicit supersession notes where practical.
+
+## 6. Remaining work before declaring the repository clean
+
+- Compare the two roadmap documents and the phase plan in full.
+- Compare the blueprint family and identify authoritative current versions.
+- Review the full public navigation path from README to dashboard, participation and research materials.
+- Triage the 61 open issues against current project direction and actual state; retain unresolved decisions and dissent.
+- Search for duplicated paragraphs and stale “next step”, “current phase”, “not yet resumed”, “planned”, or “awaiting” statements in top-level documents.
+- Inspect links and workflows before any directory reorganisation.
+- After each substantive edit, fetch the changed files back and run structural checks; report workflow state accurately. Structural checks do not validate scientific claims.
+
+## 7. Current project orientation to preserve
+
+LCSP's primary subject is life itself across the diversity of living organisms and systems, their interdependencies, and the Earth-system/ecological conditions sustaining them. Research should deepen understanding of life, survival, development, adaptation, threats and context-dependent flourishing before societal design takes the lead. Human societal inquiry remains connected. The established commitment to universal provision of necessities and cooperation remains intact.
+
+R-09 remains **Draft findings**. Recent Cedar Creek/FAB2 work is targeted desk research and source cross-checking; EDI raw tables have not been inspected, no cohort reconstruction or integrated raw-data analysis has been completed, and no independent specialist validation is claimed.
+
+The user-approved safeguard remains in force: an ecosystem's continued functioning is not, by itself, evidence that the organisms within it are surviving well or flourishing. Examine ecosystem-level functions alongside organism- and population-level outcomes.
+
+No outreach, recruitment, fieldwork, pilot, expenditure or consequential external action is authorized by this housekeeping audit.
