@@ -1185,3 +1185,15 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Limits:** Selected-source synthesis only; no systematic review, raw-data reanalysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent review.
 - **Next action:** Prioritise multigeneration cohort studies, marine nursery-to-adult contribution, free-living fungal decomposer life histories and field-observed protist life cycles.
 - **Do not assume:** host-plant records prove successful larval development; juvenile abundance proves adult contribution; all fungi are plant symbionts; culture behaviour represents natural protist ecology; or any selected taxon represents all life.
+
+
+## 2027-01-01 — Ecological dependency, partner loss and cascading effects
+
+- **Research question:** What happens when an ecological partner, resource-provider, predator, host or habitat-forming organism declines or disappears, and when can another organism compensate?
+- **Evidence:** Added [Ecological Dependency, Partner Loss, Functional Redundancy and Cascading Effects](ECOLOGICAL_DEPENDENCY_PARTNER_LOSS_REDUNDANCY_AND_CASCADING_EFFECTS_2027-01-01.md). Includes empirical network data, pollination rewiring simulations, systematic review of mutualism disruption, plant–disperser dependence evidence, predator-exclusion field experiment, forest interaction meta-analysis and multi-habitat food-web simulations.
+- **Interpretation:** Species may persist while interactions disappear. Partner switching is not necessarily functional substitution; partner diversity must be considered alongside dependence, effectiveness, timing and context. Predator identity and phenology matter. Indirect effects can propagate through networks. Distinguish empirical findings from modelled scenarios.
+- **Changes:** Added new note and updated checkpoint, evidence register, agenda, Atlas register, decision log and housekeeping audit.
+- **Decision status:** Research implementation within established life-first direction; no new foundational decision.
+- **Limits:** Selected-source synthesis only; no LCSP systematic review, raw-data reanalysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent review.
+- **Next action:** Compare pollinator loss, predator loss and host/symbiont loss with direct functional and next-generation endpoints; then assess restoration of functional interactions.
+- **Do not assume:** interaction counts prove function; alternate partners are equally effective; redundancy is universal; every interaction loss causes coextinction; or network simulations predict certain futures.
