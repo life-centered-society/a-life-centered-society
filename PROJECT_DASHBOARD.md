@@ -404,3 +404,8 @@ Extended the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARAT
 Added a targeted case study to the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md), tracing western pearlshell and comparative mussel life cycles from adult reproduction and larval release through host-fish encounter, parasitic development, juvenile settlement and recruitment.
 
 **Main refinement:** Host fish are both a reproductive dependency and a dispersal pathway. Co-occurrence does not prove host compatibility or successful recruitment; long-lived adults can conceal recruitment deficits; hydrological relationships differ among mussel life-history strategies. Targeted synthesis only, not systematic review, raw-data analysis, fieldwork, consultation or independent review.
+
+
+### Western pearlshell evidence refinement — 2027-01-01
+
+Added O’Brien et al. (2013) Middle Fork John Day River reproductive/host observations and Allard et al. (2017) Merrill Creek reproductive timing, growth and movement abstract to the mussel case study. The Oregon field evidence does not yet establish local *M. falcata* host identity: O’Brien et al. found no glochidia on sampled fish and excluded salmonids from host tests; the later coho association is not proof of infection. Allard et al. found glochidia April–mid-June and very slow growth, but only abstract-level evidence was available. Local timing, host compatibility, attachment and juvenile recruitment remain open questions.
