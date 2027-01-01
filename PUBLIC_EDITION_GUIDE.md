@@ -57,7 +57,7 @@ The public edition should consistently explain and apply these commitments:
 
 - Life and the flourishing of all life are the purpose; economic output, profit, institutional survival, and technology are not ends in themselves.
 - Protect dignity, fundamental rights, freedom, privacy, consent, and safety.
-- Life's basic essentials are the shared inheritance of life. Access must not be used as leverage or made conditional on money, employment, wealth, obedience, competition, or personal favor.
+- Life's basic essentials are the shared inheritance of life. Access must not be used as leverage or made conditional on money, employment, wealth, obedience, competition, or personal favor. LCSP's recorded societal direction is a money-free, non-profit-driven economy, with free contribution and receipt; practical coordination, scarcity, quality, specialist work, innovation, reserves, ecological limits and transition remain open research and design questions.
 - No consolidated power of any kind. Prevent domination, monopoly, dependency, capture, and unchecked authority.
 - Everyone affected must have a meaningful opportunity to be heard, and their rights, knowledge, circumstances, and interests must be genuinely considered. Participation does not create an automatic veto, and majorities cannot vote away fundamental rights.
 - Prevent corruption by design: remove enabling conditions and incentives, distribute responsibilities, make consequential decisions reviewable, and provide independent oversight, due process, safe reporting, and remedies.
