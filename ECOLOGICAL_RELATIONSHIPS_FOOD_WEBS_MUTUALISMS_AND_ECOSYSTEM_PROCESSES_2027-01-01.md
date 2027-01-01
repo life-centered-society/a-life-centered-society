@@ -207,3 +207,8 @@ This is a targeted selected-source desk synthesis, not a systematic review, exha
 - Wright, J. P., Jones, C. G. & Flecker, A. S. (2002). An ecosystem engineer, the beaver, increases species richness at the landscape scale. *Oecologia*, 132, 96–101. https://doi.org/10.1007/s00442-002-0929-1
 - Anderson, C. B. & Rosemond, A. D. (2007). Ecosystem engineering by invasive exotic beavers reduces in-stream diversity and enhances ecosystem function in Cape Horn, Chile. *Oecologia*, 154, 141–153. https://doi.org/10.1007/s00442-007-0757-4
 - Network rewiring conserves the topology of drought-impaired food webs (2025). https://pmc.ncbi.nlm.nih.gov/articles/PMC12644991/
+
+
+## Long-term maintenance of ecological relationships and processes
+
+See [Ecological Capacities That Maintain Life Across Generations](ECOLOGICAL_CAPACITIES_MAINTAINING_LIFE_ACROSS_GENERATIONS_2027-01-01.md). Long-term biodiversity experiments and plant–soil legacy research show that organismal diversity and community history can alter nutrient stocks, soil carbon, microbial composition and mineralisation over time. These effects are context-dependent and do not replace direct measurement of food-web interactions, organismal condition or population renewal. Functional redundancy and spatial connectivity are qualified possibilities, not guarantees of substitute function or stability.
