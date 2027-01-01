@@ -421,3 +421,8 @@ Extended the mussel case study beyond host attachment to juvenile settlement and
 ### Human land-use exposure during a sensitive mussel life stage — 2027-01-01
 
 Added Scully-Engelmeyer et al. (2021), an Oregon coastal watershed study detecting pesticide residues in bivalve tissues (including western pearlshell) and current-use herbicides in passive water samplers during spring sampling. The authors identify a possible overlap with western pearlshell glochidial release (April–mid-June), but explicitly leave toxicity consequences speculative. This is exposure evidence, not proof of reproductive damage or recruitment effects; water and tissue sampling differed in year and chemical suite.
+
+
+### Mussel pesticide exposure versus toxic effect — 2027-01-01
+
+Compared Oregon bivalve exposure observations with controlled freshwater unionid toxicology and a 90-day estuarine soft-shell clam study. Evidence shows chemical/formulation/species/duration-specific effects, including sensitivity to some fungicides and formulation surfactants; the estuarine clam findings cannot be assumed to apply to western pearlshell. Corrected the Oregon interpretation: indaziflam detection in five of eight watersheds was pooled across three bivalve species; western pearlshell specifically was positive in 1/14 summer-2017 tissue samples and 0/9 spring-2018 samples. Passive sampler units (ng/POCIS) are not direct water concentrations. Field exposure is not proof of reproductive harm or recruitment impact.
