@@ -1209,3 +1209,15 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Limits:** Selected-source synthesis only; no LCSP systematic review, raw-data reanalysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent review.
 - **Next action:** Study predator loss and food-web regulation, then host/symbiont loss and dependent-organism development.
 - **Do not assume:** flower visits prove effective pollination; honeybees replace all wild pollinators; higher species counts always produce greater complementarity; seed number proves seed quality; or seed output proves population recovery.
+
+
+## 2027-01-01 — Predator loss, replacement and trophic regulation
+
+- **Research question:** Can remaining predators maintain prey regulation and downstream ecosystem processes when a predator declines or disappears?
+- **Evidence:** Added [Predator Loss, Replacement and Trophic Regulation](PREDATOR_LOSS_REPLACEMENT_AND_TROPHIC_REGULATION_2027-01-01.md). Selected evidence includes Sierra Nevada predator-exclusion experiment; coastal marsh predator-diversity field/mesocosm study; 51-study functional-diversity meta-analysis; 46-experiment predator-richness meta-analysis; behavioural experiment; 113-experiment vertebrate insectivore meta-analysis; 30-year sea-otter datasets/model; Yellowstone riparian restoration study; and Washington kelp time series.
+- **Interpretation:** Predator identity, traits and timing matter. Functional diversity can improve prey suppression, but intraguild predation/interference can dampen cascades. Behavioural risk effects matter alongside consumption. The same predator can have different effects across places and time. Predator return does not guarantee ecosystem recovery if hydrology/habitat and feedbacks have changed.
+- **Changes:** Added predator note and updated checkpoint, evidence register, agenda, Atlas register, decision log, housekeeping audit and parent partner-loss note.
+- **Decision status:** Second bounded research case within established partner-loss workstream; no new foundational decision.
+- **Limits:** Selected-source synthesis only; no LCSP systematic review, raw-data reanalysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent review.
+- **Next action:** Examine host/symbiont loss and whether alternative partners support complete life cycles and next-generation recruitment.
+- **Do not assume:** more predator species always strengthen cascades; predator richness equals functional diversity; prey suppression proves plant recovery; predator return reverses removal; or a famous trophic cascade is universal.
