@@ -1589,3 +1589,20 @@ Extended the existing [Water Systems — Comparative Evidence Map](WATER_SYSTEMS
 
 **Status:** Targeted selected-source desk synthesis. Full text inspected for the Quebec article and subterranean food-web review; abstract/indexed material inspected for other sources. No raw sequence/metagenomic data or field measurements were reanalysed. No systematic review, formal evidence grading, LCSP fieldwork, consultation or independent review is claimed. Next questions concern active process rates, protist grazing, viruses, fungal life histories, seasonal dynamics and transfer of microbial energy to larger food webs.
 
+
+
+### 2027-01-01 — Groundwater protists, viruses and measured microbial activity
+
+**Status:** Targeted selected-source research extension within the current Earth-system/water workstream; no new foundational or policy decision.
+
+**Question:** Beyond which microbes and viruses occur in groundwater, what evidence demonstrates feeding, transcriptional activity, cell-level metabolism and transfer through subterranean food webs?
+
+**Sources inspected:** Risse-Buhl et al. (2013) groundwater phagotrophic protist diversity (PubMed abstract); 2002 Cape Cod contaminated-aquifer protist field/incubation study (accessible abstract); Gios et al. (2024) groundwater virus metagenomes (indexed abstract/article record); Pratama et al. (2026) Hainich groundwater virome metagenomics/metatranscriptomics (accessible abstract); 2024 Death Valley single-cell sulfate-reduction study (indexed open-access article record/abstract).
+
+**Findings recorded:** Cultivable protists occur in a sampled karst aquifer, with bacterial grazing proposed but not quantified in situ. A contaminated aquifer plume showed field protist patterns consistent with bacterial grazing, and bottle incubations showed protist-associated changes in bacterial growth under some carbon amendments. Groundwater-virus studies report high viral diversity, transcriptional evidence in one study, and predicted host/metabolic interactions; these do not directly quantify infection, lysis or nutrient flux. A deep Death Valley study measured cell-specific sulfate-reduction rates and linked active cells to taxa, providing stronger direct process-rate evidence in that specific hot, anoxic setting.
+
+**Interpretive safeguards:** Distinguish detection, cultivation, transcription, predicted host association, direct infection, measured activity, process rate, trophic transfer and population/ecosystem consequence. The contaminated plume and deep Death Valley aquifer are context-specific, not universal models. More microbial activity is not inherently equivalent to better ecosystem condition.
+
+**Limits:** Abstract/indexed records only for these five additions; full texts were not independently inspected in this pass. No raw data were downloaded or reanalysed, no systematic review or formal quality appraisal was conducted, and no LCSP fieldwork, consultation or independent review is claimed.
+
+**Next action:** Prioritise full-text primary studies and repeated field measurements pairing hydrology/chemistry with direct microbial activity, protist grazing, viral infection/lysis and trophic transfer to meiofauna or larger consumers. Focus on seasonal and event-scale dynamics rather than adding sequence catalogues without functional measurements.
