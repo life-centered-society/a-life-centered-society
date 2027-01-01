@@ -1,0 +1,62 @@
+# PR #64 Pre-Merge Editorial and Status Audit — 2027-01-01
+
+**Status:** Initial internal desk audit in progress. This is not an independent review, scientific peer review, formal governance review, systematic literature review or approval to merge PR #64.
+
+## Purpose and scope
+
+Review the 28 files changed in [Draft PR #64](https://github.com/life-centered-society/a-life-centered-society/pull/64) for clarity of status, consistency of current priorities, duplication, unsupported readiness claims, navigation and safeguards. The audit is being conducted on the existing draft branch. It does not alter the main branch or authorise operational activity.
+
+## Live PR state checked
+
+At the time of this audit, PR #64 was open, marked draft, unmerged and reported mergeable by GitHub. The branch contained 28 changed files. The GitHub mergeability result and automated repository-record/link check do not establish scientific accuracy, governance adequacy, completeness or readiness for adoption. No independent PR review or inline review thread was recorded in the latest available PR metadata.
+
+## Initial findings
+
+### 1. Established direction and proposed implementation are generally distinguished
+
+The programme blueprint, contributor guide, research operating framework, Atlas specification, recruitment strategy, collaboration-environment plan, public charter and responsibility framework consistently describe their detailed architectures as proposals or drafts. They generally avoid claiming that tasks are staffed, a platform is deployed, recruitment is active, independent review has occurred or ecological outcomes have been demonstrated.
+
+The foundational research principle is separately marked as user-confirmed direction. This distinction should be retained in any later revision or adoption discussion.
+
+### 2. The dashboard's lead-priority summary had become stale and internally inconsistent
+
+The dashboard's strategic-emphasis paragraph named R-09 as current lead work, while later material in the same dashboard described the Earth-system workstream as active. The dashboard also presented the older essential-work/community-energy inquiry as a current research priority and labelled community energy as the current bounded case. This did not match the later owner-confirmed life-first priority and the current checkpoint's Earth-system/water sequence.
+
+**Correction made on the draft branch:** the dashboard's strategic-emphasis section now identifies the water-and-life-stage Earth-system sequence as the current lead; records the marine/climate notes as connected completed selected-study syntheses; keeps R-09 as parallel draft work; and labels earlier essential-service/community-energy inquiry as connected rather than current lead. The historical issue shortlist is explicitly described as a dated snapshot, not the current lead queue.
+
+### 3. The research notes use appropriate bounded-evidence qualifications
+
+The climate, marine early-life, field cohort, marine recruitment and water-life-stage notes identify themselves as selected-source or selected-study desk syntheses and state that they are not systematic reviews, comprehensive assessments, raw-data reanalyses, field programmes or independent reviews. They distinguish experimental and observational evidence and avoid treating growth, settlement, survival, recruitment and population renewal as interchangeable endpoints.
+
+This audit has not rechecked every cited paper, supplementary method, data table or underlying measurement. It therefore does not certify the scientific findings.
+
+### 4. The continuity and dashboard records are large and carry historical layers
+
+The checkpoint, dashboard, continuity log and decision log contain extensive accumulated material. Some older recommendations and research snapshots remain useful as history but can be mistaken for current instructions when read without chronology. The project should preserve history while making one concise, clearly dated current-resume section authoritative. Avoid repeatedly appending overlapping summaries where a dated replacement or supersession note would be clearer.
+
+### 5. Adoption and operational safeguards are appropriately explicit
+
+The draft package generally states that PR #64 is not an adoption decision. Platform selection, hosting, account creation, spending, AI integration, recruitment, external invitations, data transfer, publication and merge remain subject to separate approval. These gates must not be collapsed into a general approval of the programme documents.
+
+## Corrections made
+
+- Updated PROJECT_DASHBOARD.md to align its current lead research description with the latest checkpoint and owner-confirmed Earth-system sequence.
+- Reclassified the earlier community-energy case and essential-work coordination section as connected work, not the current lead.
+- Clarified that the older issue shortlist is a dated snapshot and not the current lead queue.
+- Added this audit record so the reason and scope of the correction remain traceable.
+
+## Remaining audit work
+
+1. Check all internal links in the 28 changed files against the branch tree; distinguish broken links from links to files that exist only in other branches or are intentionally external.
+2. Compare current-priority statements across the checkpoint, dashboard, orientation map, evidence register and continuity handover.
+3. Review the programme blueprint and task directory for duplication or task briefs that could accidentally compete with existing task-specific invitations.
+4. Review the Atlas and operating frameworks for implementability, record provenance, permissions, privacy and community/Indigenous knowledge safeguards.
+5. Check contributor and recruitment language against actual participation capacity and the current GitHub-only limitations.
+6. Check decision-log and continuity entries for chronology, duplicated summaries and statements that might imply verification beyond what occurred.
+7. Re-fetch all corrected files and run available repository checks before treating the audit as complete.
+
+## Limits and next decision
+
+This is an internal AI-assisted editorial and status audit. It is not independent scrutiny and cannot substitute for appropriate specialist, community or affected-person review. No external reviewer has been contacted. No recruitment, platform pilot, spending, new account, external data transfer, merge or public adoption has occurred.
+
+**Recommendation remains:** keep PR #64 open and draft until the internal consistency audit is completed and appropriate independent scrutiny can be considered. A clean technical mergeability state is not sufficient reason to merge.
