@@ -726,3 +726,13 @@ The dated decision record is in [PROJECT_DECISIONS_AND_CHANGE_LOG.md](PROJECT_DE
 - **Method implication:** Each evidence record must identify measured organizational levels, endpoints, duration and unmeasured outcomes. Prioritize studies measuring process persistence alongside organism/population outcomes in the same system.
 - **Correction:** Hixon et al. DOI verified as 10.1890/11-1525.1.
 - **Status:** Draft audit, targeted search only; no systematic review or independent specialist validation.
+
+### 2026-12-31 — R-09 long-term and life-stage integrated evidence audit
+
+- **New audit:** [R-09 — Long-term and Life-Stage-Aware Evidence Audit](R09_LONG_TERM_LIFE_STAGE_INTEGRATED_EVIDENCE_AUDIT_2026-12-31.md).
+- **French grunt:** Juvenile nursery habitats showed higher survival for small fish while reef habitat supported faster growth; survival differences narrowed with fish growth. This demonstrates life-stage-specific habitat trade-offs, not a universal reef-fish rule.
+- **Spatial context:** Six-year reef-fish study across 16 sites found juvenile microhabitat predicted later abundance, but predictive relationships varied by location.
+- **Long-term platform:** Cedar Creek E120 (planted 1994) is designed to measure plant productivity and species abundance alongside insects, small mammals, soil organisms and nutrient dynamics. Verify actual dataset completeness before claiming integrated analysis.
+- **Long-term outcome:** A 17-year grassland study distinguished community productivity/stability from population stability; neither establishes individual survival or flourishing.
+- **Method rule:** Record life stages, spatial scale, time horizon, endpoints, proxies, and unmeasured outcomes. Distinguish research objectives from completed datasets and analyses.
+- **Limits/status:** Targeted desk audit only; R-09 remains Draft findings, not systematic review or independent specialist validation.
