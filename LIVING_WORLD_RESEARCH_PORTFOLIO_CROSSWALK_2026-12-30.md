@@ -145,3 +145,11 @@ Added [R-09 — Audit of Studies Measuring Ecosystem Processes Alongside Populat
 The selected literature includes partial multi-level designs: long-term marine fish demography and habitat context; grassland studies measuring community productivity/stability alongside population stability; and fungal-diversity experiments measuring ecosystem multifunctionality. These are not interchangeable endpoints. Population stability does not equal individual survival or condition, and process stability does not prove that each microbial taxon flourishes.
 
 The targeted audit does not establish that comprehensive integrated studies are absent. It adds a method requirement to record measured and unmeasured organizational levels/endpoints explicitly and prioritize paired process/demographic studies.
+
+## 14. R-09 long-term and life-stage integrated evidence audit — 2026-12-31
+
+Added [R-09 — Long-term and Life-Stage-Aware Evidence Audit](R09_LONG_TERM_LIFE_STAGE_INTEGRATED_EVIDENCE_AUDIT_2026-12-31.md).
+
+This audit adds evidence that habitat suitability can differ across life stages: French grunt juveniles had higher survival in nursery habitats while growth was faster on reefs; a reef-fish nursery-microhabitat study found spatially variable prediction of later abundance. It identifies Cedar Creek E120 as a long-term multi-level research platform designed to monitor plant productivity/species abundance and multiple organism groups, while emphasizing that platform objectives do not prove dataset completeness or integrated analyses. A 17-year grassland study further distinguishes community from population stability.
+
+Method implication: track life stage, spatial scale, duration, endpoints, proxies and unknowns. Abundance and population stability are not direct measures of individual flourishing. R-09 remains Draft findings; targeted desk audit only.
