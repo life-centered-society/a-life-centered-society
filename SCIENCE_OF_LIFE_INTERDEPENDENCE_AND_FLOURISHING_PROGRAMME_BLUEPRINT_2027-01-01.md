@@ -35,7 +35,13 @@ The ten connected research areas are:
 
 These are connected fields, not isolated silos. A study may contribute to several areas.
 
-## 3. Research boundaries
+## 3. Cross-project responsibility framework
+
+The proposed [Life-Centred Responsibility and Collaboration Framework](LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md) is intended to carry the programme's wider purpose through research design, human-needs inquiry, collaboration and evaluation. It asks contributors to understand affected life and ecological relationships, trace direct and indirect effects, prevent avoidable harm, reduce unavoidable impacts, investigate repair where appropriate, examine who controls resources and bears consequences, and assess outcomes over time.
+
+This framework does not replace the programme's evidence standards or rights and ecological safeguards. It is a proposal for review, not formally adopted policy. It does not imply that all organisms can always be preserved, all damage can be reversed, or all ecological conflicts have simple solutions.
+
+## 4. Research boundaries
 
 The programme must not assume that all competition is harmful, all cooperation beneficial, all human activity harmful in the same way, or every intervention beneficial. It must not infer social rules directly from biological observations; treat correlation as proof of causation; generalise beyond the evidence; assume zero human impact is achievable; or equate AI agreement with independent validation.
 
