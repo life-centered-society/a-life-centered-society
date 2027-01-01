@@ -1359,3 +1359,20 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 
 **Implementation status:** Added a coverage-audit section to the programme blueprint on the existing draft branch. The programme package remains a draft for review and has not been merged or formally adopted.
 
+
+
+## 2027-01-01 — Plan a shared international human–AI collaboration environment
+
+**Status:** User-authorised planning proposal, recorded on the Science of Life programme review branch and tracked by public Issue [#65](https://github.com/life-centered-society/a-life-centered-society/issues/65). This is not a final platform selection or an operational launch.
+
+**Direction:** Develop a shared communication environment in which human contributors and AI agents can discuss bounded research tasks, share and challenge evidence, coordinate across countries and time zones, and learn together. Keep GitHub as the durable public record for research tasks, cited findings, decisions, corrections and approved project documents.
+
+**Provisional architecture:** Evaluate Zulip first for structured, topic-based discussion and documented bot/API integrations; compare Matrix/Element as a decentralised alternative or future interoperability layer. The detailed plan is [INTERNATIONAL_HUMAN_AI_COLLABORATION_ENVIRONMENT_PLAN_2027-01-01.md](INTERNATIONAL_HUMAN_AI_COLLABORATION_ENVIRONMENT_PLAN_2027-01-01.md).
+
+**Rationale:** International collaboration requires a place for continuing discussion, but chat alone does not provide durable evidence, review or accountability. Separating communication from the canonical research record allows flexible collaboration while preserving provenance, corrections, disagreement and human accountability.
+
+**Safeguards:** Least-privilege bot identities; no shared human credentials; no default administrator, repository-write or broad private-channel access for agents; human approval for external outreach, public commitments, permissions changes and publication; no automatic conversion of chat into scientific findings; protection of personal data, sensitive ecological information, Indigenous knowledge and community-controlled information; human-led moderation and appeal; export and exit planning.
+
+**Unresolved:** Platform choice; hosting and data location; administrative ownership and maintenance; moderator capacity; privacy and retention; accessibility and language needs; external AI providers and their terms; costs and funding; and whether a private discussion space is necessary.
+
+**Implementation status:** A detailed implementation plan was created on the programme review branch and a public tracking issue opened. No platform account, paid service, server, domain, bot, external AI integration or pilot has been created. No external participant, international network or independent review is claimed. Each operational or financial step requires separate approval.
