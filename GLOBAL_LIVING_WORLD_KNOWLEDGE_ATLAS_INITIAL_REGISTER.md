@@ -365,3 +365,11 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Current project material:** `GENETIC_DIVERSITY_EFFECTIVE_POPULATION_SIZE_AND_ADAPTIVE_PERSISTENCE_2027-01-01.md` and `ECOLOGICAL_CAPACITIES_MAINTAINING_LIFE_ACROSS_GENERATIONS_2027-01-01.md`.
 - **Evidence state:** Targeted synthesis. Includes cross-taxon meta-analysis of heritability/selection vs census size, two contrasting wild-fish gene-flow studies, genetic-rescue meta-analysis and methods/reviews of effective population size. Outcomes vary; evidence across taxa and long time spans remains uneven.
 - **Next bounded action:** Compare genetic and demographic persistence across plants, insects, fungi and microbes; seek multi-generation field evidence rather than treating genetic metrics as proxies for complete population viability.
+
+
+### CROSS-TAXON-GENETIC-01 — Genetic persistence, dormancy and renewal
+
+- **Scope:** Dormant genetic reserves, seed banks, microbial endospores, seasonal microbial diversity, fungal mating and dispersal, arthropod genetic performance.
+- **Current project material:** `CROSS_TAXON_GENETIC_PERSISTENCE_DORMANCY_AND_RENEWAL_2027-01-01.md`.
+- **Evidence state:** Targeted selected-source comparison. Plant field experiment, microbial laboratory experiments and lake time series, fungal pathogen spatial genetics; arthropod meta-analysis identified but not quantitatively extracted. Taxonomic and ecological scope remains uneven.
+- **Next bounded action:** Deepen plant and insect field evidence, broaden fungi beyond pathogens, and link microbial genetic change to ecological function and multi-generation renewal.
