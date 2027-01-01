@@ -1421,3 +1421,11 @@ Added [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD
 - **Evidence maturity and limits:** Three selected sources only. One older sucker study was checked via the USGS record, one full-text ex-situ mussel study and one full-text review. No systematic search/screening, raw-data analysis, fieldwork, consultation or independent review.
 - **Next action:** Verify all changed files and post this handover on Issue #46. Then identify field studies pairing water chemistry at organism-relevant microhabitats and developmental windows with later life-stage outcomes. Continue the adopted water sequence before returning to marine cohort work.
 - **Do not assume:** This note establishes universal water-quality thresholds, a complete recruitment model, field causality or population recovery. No merge or external action was taken.
+
+### 2027-01-01 — Upper Klamath counterevidence added to water/life-stage note
+
+- **Purpose:** Test the initial water-quality interpretation against field monitoring and contrary/qualifying evidence.
+- **Sources inspected:** USGS 2002–04 continuous water-quality monitoring report; Burdick et al. (2020) age-1 Lost River sucker mesocosm study; Burdick et al. (2020) harmful-algal-bloom/water-quality review and monitoring synthesis.
+- **Key qualification:** The mesocosm study found no plausible modelled association between measured water variables and mortality; hypoxia preceded higher-mortality periods at two of three sites but did not coincide. The broader synthesis suggests chronic stress and interactions may contribute, rather than a single direct lethal mechanism explaining large-scale mortality.
+- **Changes made:** Extended WATER_LIFE_STAGE_EXPOSURE_AND_AQUATIC_RECRUITMENT_2027-01-01.md and appended counterevidence notes to the research evidence register, checkpoint, dashboard and decisions log.
+- **Next:** Fetch back and verify all updated files. Preserve the distinction between controlled tolerance tests, field exposure monitoring, mesocosm evidence and wild cohort outcomes. Continue paired field exposure/outcome research without assuming a single causal driver.
