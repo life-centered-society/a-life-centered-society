@@ -528,3 +528,8 @@ Added [ECOLOGICAL_RELATIONSHIPS_FOOD_WEBS_MUTUALISMS_AND_ECOSYSTEM_PROCESSES_202
 ## 2027-01-01 — Life-cycle dependencies audit entry
 
 Added [LIFE_CYCLE_DEPENDENCIES_AND_STAGE_SPECIFIC_ECOLOGICAL_REQUIREMENTS_2027-01-01.md](LIFE_CYCLE_DEPENDENCIES_AND_STAGE_SPECIFIC_ECOLOGICAL_REQUIREMENTS_2027-01-01.md). This selected-source note examines stage-specific habitat, resource and partner dependencies; metamorphic survival and adult recruitment; orchid pollinator/mycorrhizal requirements; and the gap between seed arrival and seedling establishment. It distinguishes evidence types and avoids a universal life-cycle template. Desk synthesis only.
+
+
+## 2027-01-01 — Cross-taxon life-cycle dependencies audit entry
+
+Added [CROSS_TAXON_LIFE_CYCLE_DEPENDENCIES_INSECTS_MARINE_LIFE_FUNGI_PROTISTS_2027-01-01.md](CROSS_TAXON_LIFE_CYCLE_DEPENDENCIES_INSECTS_MARINE_LIFE_FUNGI_PROTISTS_2027-01-01.md). Selected-source comparison covers insect host plants/adult resources, marine nursery and adult habitat links, fungal spore/substrate/partner requirements, and protist life-history knowledge gaps. It separates resource use, arrival, juvenile density, development and adult recruitment. Not systematic or independently validated.
