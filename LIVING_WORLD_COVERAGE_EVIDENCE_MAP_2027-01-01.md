@@ -36,9 +36,9 @@ Read each entry at the maturity level actually stated. A programme listing is no
 6. **Earth-system evidence:** major Earth-system domains are explicitly in scope but do not yet have a corresponding comprehensive, traceable source map.
 7. **Knowledge and participation:** local/Indigenous knowledge is acknowledged in project methods, but no knowledge-holder consultation or independent validation is claimed.
 
-## Recommended next direction
+## Adopted next research direction
 
-The strongest next bounded research direction is **Earth-system conditions that sustain and shape life**, beginning with a source-and-claims map rather than a grand unified theory. It addresses a conspicuous foundational gap in the current coverage map and connects all organism groups without allowing societal design to displace the study of life.
+The project owner confirmed this direction on 2027-01-01. **Earth-system conditions that sustain and shape life** are now the active bounded research workstream, beginning with a source-and-claims map rather than a grand unified theory. It addresses a conspicuous foundational gap in the current coverage map and connects all organism groups without allowing societal design to displace the study of life. The first-pass orientation map is [here](EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md).
 
 Start by mapping five connected but distinct domains:
 
@@ -55,8 +55,8 @@ This should be a **bounded orientation map**, not a claim to cover all Earth sci
 ## Next-agent instructions
 
 - Re-fetch this file, the atlas register, current checkpoint, research agenda and evidence register before acting.
-- Treat the recommended Earth-system direction as a research recommendation, not an adopted project decision, until the owner confirms selection.
-- Before creating new source notes, search the repository for existing Earth-system, climate, hydrology, soil, nutrient-cycle, ocean-circulation and biosphere-feedback material.
+- Treat the Earth-system direction as an adopted active research priority confirmed by the owner on 2027-01-01; follow the orientation map and preserve its stated completion boundaries.
+- Before creating new source notes, search the repository for existing Earth-system, climate, hydrology, soil, nutrient-cycle, ocean-circulation and biosphere-feedback material. The first orientation map already records the initial repository review and selective source anchors.
 - Build source provenance and counterevidence before writing synthesis. Prefer authoritative assessments and primary research; label reviews, models, observations and hypotheses distinctly.
 - Do not conflate Earth-system functioning with the flourishing of all organisms. Trace consequences across taxa, life stages and scales where evidence allows.
 - Do not present Gaia hypotheses or planetary-intelligence ideas as established science; distinguish empirical Earth-system mechanisms from theoretical interpretations.
