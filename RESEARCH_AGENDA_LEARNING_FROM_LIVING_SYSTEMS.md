@@ -190,3 +190,8 @@ Added [Protist Dormancy, Drying and Rewetting — Direct Life-History Evidence](
 ### EARTH-01 local persistence and recolonisation — 2027-01-01
 
 See [Local Persistence, Dormant-Stage Emergence and Recolonisation After Drying — Selected Evidence Map](LOCAL_PERSISTENCE_DORMANT_EMERGENCE_RECOLONISATION_EVIDENCE_MAP_2027-01-01.md). Selected evidence spans bacterioplankton, temporary-stream macroinvertebrates, wetland plant seed banks and prior protist community observations. It distinguishes active refuge persistence, local dormant-stage emergence, external recolonisation and mixed assembly. Similarity of community composition after refill does not establish same-individual survival or source. Local propagule banks are valuable but finite; external dispersal may contribute to taxa and functional recovery. No flagship case selected; no systematic review or independent assessment.
+
+
+### 2027-01-01 — Source attribution methods for recovery
+
+See [Source Attribution Methods for Post-Disturbance Recovery — Evidence and Inference Guide](SOURCE_ATTRIBUTION_METHODS_FOR_POST_DISTURBANCE_RECOVERY_2027-01-01.md). It compares DNA detection, population/strain assignment, parentage, individual tracking, local dormant-bank emergence assays and dispersal experiments. It explicitly distinguishes presence from viability, source, establishment, demographic contribution and flourishing. No single method is sufficient across taxa; repeated sampling and independent evidence are needed. No flagship case selected; no systematic review or independent assessment.
