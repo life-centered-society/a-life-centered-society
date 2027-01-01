@@ -757,3 +757,8 @@ The dated decision record is in [PROJECT_DECISIONS_AND_CHANGE_LOG.md](PROJECT_DE
 - Small-mammal records exist under other experiments (e.g. E172); do not relabel as E120.
 - EDI links were not accessible in this pass. No raw data, metadata tables, harmonization or joins. R-09 remains Draft findings.
 - Next: inspect package metadata/tables; resolve both discrepancies; assess plot/subplot/date/taxon keys and direct demographic endpoints.
+
+
+### E249 ant-community publication cross-check — 2026-12-31
+
+A publication cross-check adds a direct E249 organism-community result: Clark, Eisenhauer & Tilman, “Experimental warming weakens positive plant diversity effects on pitfall trap sampled ant diversity” (Soil Organisms 94(1), DOI 10.25674/so94iss1id177). Sampled ant diversity increased with plant richness, but that positive relationship weakened under experimental warming. This is a community-sampling outcome, not individual ant survival, condition, colony persistence or reproduction; the article page said data download was not yet available, while the catalogue separately lists EDI package knb-lter-cdr.600.newest. No raw-data inspection occurred.
