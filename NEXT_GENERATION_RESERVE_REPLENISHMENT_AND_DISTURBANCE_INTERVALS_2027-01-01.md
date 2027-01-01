@@ -142,3 +142,8 @@ This is a targeted selected-source synthesis, not a systematic review, exhaustiv
 - Fernández-Zamudio, R., García-Murillo, P. & Díaz-Paniagua, C. (2018). Effect of the filling season on aquatic plants in Mediterranean temporary ponds. *Journal of Plant Ecology*, 11(3), 502–510. https://doi.org/10.1093/jpe/rtx026
 - Olmo, C., Armengol, X. & Ortells, R. (2012). Re-establishment of zooplankton communities in temporary ponds after autumn flooding: Does restoration age matter? *Limnologica*, 42(4), 310–319. https://doi.org/10.1016/j.limno.2012.08.005
 - Braunberger, P. G., Abbott, L. K. & Robson, A. D. (1996). Infectivity of arbuscular mycorrhizal fungi after wetting and drying. *New Phytologist*, 134(4), 673–684. https://doi.org/10.1111/j.1469-8137.1996.tb04933.x
+
+
+## Cross-taxon extension — renewal evidence beyond aquatic plants and zooplankton
+
+See [Cross-Taxon Evidence on Repeated Disturbance and Next-Generation Renewal](CROSS_TAXON_REPEATED_DISTURBANCE_AND_NEXT_GENERATION_RENEWAL_2027-01-01.md). The extension includes protist community recovery after recurrent desiccation, fungal drought effects on hyphal density/spores/root colonisation and legacy effects, and bacterial/fungal growth responses after repeated soil drying–rewetting. These sources broaden the taxonomic scope but do not close the full multi-generation gap. A community profile, biomass or activity response is not a substitute for viable propagule production, reproduction and next-generation persistence.
