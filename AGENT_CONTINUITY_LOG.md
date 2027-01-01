@@ -1291,3 +1291,8 @@ Added [Ecological Capacities That Maintain Life Across Generations](ECOLOGICAL_C
 ## 2027-01-01 — Genetic diversity, effective population size and adaptive persistence
 
 Added [Genetic Diversity, Effective Population Size and Adaptive Persistence](GENETIC_DIVERSITY_EFFECTIVE_POPULATION_SIZE_AND_ADAPTIVE_PERSISTENCE_2027-01-01.md). It synthesises genome-wide genetic variation and conservation, a 1,735-estimate heritability meta-analysis, two contrasting wild-fish gene-flow studies (Trinidadian guppies and Kerguelen brown trout), genetic-rescue meta-analysis/reviews and effective-population-size methods. Explicitly separates Nc/Ne, gene flow/reproductive gene flow, genetic/demographic/evolutionary rescue, local adaptation/plasticity and short-term/multi-generation outcomes. Next bounded direction: compare genetic and demographic persistence across plants, insects, fungi and microbes. No intervention, fieldwork, consultation or independent review claimed.
+
+
+## 2027-01-01 — Cross-taxon genetic persistence and dormancy
+
+Added [Cross-Taxon Genetic Persistence, Dormancy and Population Renewal](CROSS_TAXON_GENETIC_PERSISTENCE_DORMANCY_AND_RENEWAL_2027-01-01.md). Selected evidence: *Oenothera biennis* seed-bank resurrection after >5 years; *Bacillus subtilis* dormancy and molecular evolution over >700 days; bacteria–phage seed-bank experiment; multi-year lake bacterioplankton time series; fungal pathogen mixed mating and long-distance gene flow; arthropod meta-analysis located but quantitative findings not extracted. Next: deepen plant/insect field evidence, broaden fungi beyond pathogens and link microbial genetic change to ecological function. No systematic review, fieldwork, consultation or independent review claimed.
