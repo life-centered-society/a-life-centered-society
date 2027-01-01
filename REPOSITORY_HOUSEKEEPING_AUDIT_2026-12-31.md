@@ -543,3 +543,8 @@ Added [ECOLOGICAL_DEPENDENCY_PARTNER_LOSS_REDUNDANCY_AND_CASCADING_EFFECTS_2027-
 ## 2027-01-01 — Pollinator replacement research audit entry
 
 Added [POLLINATOR_LOSS_REPLACEMENT_EFFECTIVENESS_AND_PLANT_REPRODUCTION_2027-01-01.md](POLLINATOR_LOSS_REPLACEMENT_EFFECTIVENESS_AND_PLANT_REPRODUCTION_2027-01-01.md). Selected-source note compares pollinator loss, functional complementarity, honeybee substitution limits, plant mating systems, pollen quality and seed/fruit outcomes. It identifies the gap between reproductive measures and multi-generation recruitment. Desk synthesis only.
+
+
+## 2027-01-01 — Predator loss and trophic regulation audit entry
+
+Added [PREDATOR_LOSS_REPLACEMENT_AND_TROPHIC_REGULATION_2027-01-01.md](PREDATOR_LOSS_REPLACEMENT_AND_TROPHIC_REGULATION_2027-01-01.md). Selected-source synthesis covers predator identity/diversity, functional complementarity, intraguild predation, behavioural effects, trophic cascades and restoration limits. It distinguishes field experiments, meta-analyses, long-term observations and community models. Desk synthesis only.
