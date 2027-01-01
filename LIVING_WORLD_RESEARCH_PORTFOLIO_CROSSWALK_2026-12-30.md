@@ -153,3 +153,11 @@ Added [R-09 — Long-term and Life-Stage-Aware Evidence Audit](R09_LONG_TERM_LIF
 This audit adds evidence that habitat suitability can differ across life stages: French grunt juveniles had higher survival in nursery habitats while growth was faster on reefs; a reef-fish nursery-microhabitat study found spatially variable prediction of later abundance. It identifies Cedar Creek E120 as a long-term multi-level research platform designed to monitor plant productivity/species abundance and multiple organism groups, while emphasizing that platform objectives do not prove dataset completeness or integrated analyses. A 17-year grassland study further distinguishes community from population stability.
 
 Method implication: track life stage, spatial scale, duration, endpoints, proxies and unknowns. Abundance and population stability are not direct measures of individual flourishing. R-09 remains Draft findings; targeted desk audit only.
+
+## 15. R-09 Cedar Creek E120 public dataset coverage audit — 2026-12-31
+
+Added [R-09 — Cedar Creek E120 Public Dataset Coverage Audit](R09_CEDAR_CREEK_E120_PUBLIC_DATASET_COVERAGE_AUDIT_2026-12-31.md).
+
+The current public catalogue lists plant aboveground biomass for 1996–2023 (28 data years), arthropod sweep-net sampling for 1996–2006 (10), root biomass for 1997–2017 (11), and soil carbon/nitrogen datasets with eight data years each. A published supplementary dataset pairs plant biomass and soil nitrate with insect sample counts and richness. This is partial process/organism integration, not direct individual survival, condition or reproductive measurement.
+
+The experiment description also names small mammals, fungi, bacteria, earthworms and other soil organisms among its intended research scope, but matching records were not visible in the E120 public catalogue listing inspected. Do not infer global absence. Record catalogue coverage separately from experiment aims; distinguish date spans from sampling years. The current catalogue's plant biomass coverage differs from an older indexed record, and the live page was used. Next: inspect EDI metadata/data tables and search related experiment identifiers. R-09 remains Draft findings; no raw-data reanalysis or comprehensive archive audit yet.
