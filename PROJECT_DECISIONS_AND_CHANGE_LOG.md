@@ -1712,3 +1712,16 @@ Extended the existing [Water Systems — Comparative Evidence Map](WATER_SYSTEMS
 **Implementation:** Added post-host bottleneck evidence to the comparative water-systems map and updated the evidence register, checkpoint and dashboard. Source access levels and limitations are recorded. No raw data reanalysis, fieldwork, consultation or independent review.
 
 **Unresolved:** How often ammonia or other interstitial contaminants explain recruitment failure across taxa; which hydraulic variables predict settlement in field conditions; how long juvenile mussels remain undetected; and how habitat rejuvenation affects complete life-cycle success over multiple generations.
+
+
+## 2027-01-01 — Add human land-use contaminant exposure as a possible life-stage pressure, not a demonstrated reproductive effect
+
+**Status:** Research interpretation added during user-authorised desk research; not a new policy decision.
+
+**Finding:** Scully-Engelmeyer et al. (2021) measured pesticide residues in bivalve tissues, including western pearlshell, across eight Oregon coastal watersheds and detected current-use herbicides in passive water samplers during spring sampling. The authors note a possible overlap between spring herbicide runoff and the April–mid-June period when western pearlshell glochidia have been observed in Oregon.
+
+**Qualification:** This is exposure evidence only. The study did not measure glochidial viability, reproductive toxicity, host attachment or juvenile recruitment. Tissue and water samples were collected in different years; exact spray timing and time-weighted water concentrations were unavailable; chemical detections in water and tissue differed; and the authors state that overlap with reproduction and toxicity remained speculative.
+
+**Implication:** LCSP should trace human pressures through actual exposure windows and biological endpoints, while distinguishing presence, uptake, toxic effect, reproductive consequence and population-level outcome. Avoid attributing every detected pesticide to forestry or inferring damage from detection alone.
+
+**Implementation:** Added this source and its limits to the comparative water-systems map, evidence register, checkpoint and dashboard on the existing draft branch.
