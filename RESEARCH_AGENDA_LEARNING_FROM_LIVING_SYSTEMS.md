@@ -170,3 +170,11 @@ Added [Water Systems — Comparative Evidence Map Across Four Hydrological Setti
 Added [Primary-Study Water Exposure–Outcome Matrix](PRIMARY_STUDY_WATER_EXPOSURE_OUTCOME_MATRIX_2027-01-01.md), extracting selected studies on subterranean fauna, temporary-pond ciliates and microbial eukaryotes, groundwater microbial communities, aquatic plant seedlings, marine gastropod larvae and soil protists. The matrix distinguishes direct experimental exposure from habitat-level observational association and proxy-based community metrics. It explicitly separates community recovery after rewetting from survival of the same organisms.
 
 **Next bounded work:** deepen fungi/protists using direct activity, growth, survival and reproduction endpoints; pair groundwater porewater conditions with stygofauna outcomes in field settings; follow marine invertebrate larvae through settlement and juvenile survival; and follow aquatic plants from germination through reproduction. No flagship case selected. Evidence remains targeted and incomplete.
+
+
+
+### 2027-01-01 — Direct water-exposure life-history endpoints
+
+Added [Water Exposure and Direct Life-History Endpoints](WATER_DIRECT_LIFE_HISTORY_ENDPOINTS_2027-01-01.md), extending the primary-study matrix with direct fungal development/sporulation, soil springtail reproduction, marine larval-to-juvenile carry-over, oyster source-population differences and wetland mycorrhizal responses. The evidence shows why survival, growth, metabolic activity, reproduction and recruitment must be tracked separately. In one springtail study reproduction was more sensitive than growth/body water; in one fungal in-vitro study development/sporulation were impaired while most hyphae remained metabolically active and total short-term phosphorus uptake was unchanged. These are bounded, taxon-specific findings.
+
+**Next bounded work:** seek direct protist viability, feeding and reproduction across drying/rewetting; field-paired groundwater porewater and stygofauna outcomes; aquatic-plant follow-up through flowering, seed production and recruitment; and broader fungal taxa and soil contexts. No flagship case selected. Evidence remains targeted, not systematic or independently reviewed.
