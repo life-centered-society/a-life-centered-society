@@ -216,3 +216,8 @@ No new foundational LCSP principle or societal-design decision is made by this r
 ## Comparative recovery matrix follow-up
 
 The cross-system comparison is now recorded in [Comparative Ecological Recovery Case Matrix — Forest, Wetland, Marine and Soil Systems](COMPARATIVE_ECOLOGICAL_RECOVERY_CASE_MATRIX_2027-01-01.md). It adds selected forest, wetland/freshwater, marine/coral and soil/microbial cases. The matrix reinforces that physical recovery, organismal condition, population renewal, community composition and ecological processes can be asynchronous. Next inspect one longitudinal case with organism/population and process endpoints together. This is a selected-source extension, not systematic review or independent validation.
+
+
+## Further synthesis: capacities maintaining life across generations
+
+See [Ecological Capacities That Maintain Life Across Generations](ECOLOGICAL_CAPACITIES_MAINTAINING_LIFE_ACROSS_GENERATIONS_2027-01-01.md). It extends the recovery/succession work by examining long-term biodiversity experiments, plant–soil microbial legacies, spatial metacommunity processes, functional redundancy and ecological memory. It reinforces that resilience is multidimensional and depends on population renewal and ecological processes, not simply the return of abundance or biomass. The integrative seven-capacity framework is provisional and requires broader taxonomic and field validation.
