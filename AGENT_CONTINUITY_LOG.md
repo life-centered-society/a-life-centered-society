@@ -1077,3 +1077,14 @@ Updated checkpoint, research agenda, evidence register, Atlas register, Earth-sy
 ### 2027-01-01 — Life-history extension verification
 
 Fetched back the new research note and all eight linked project records after writing. The note is present; each of the eight linked records contains the new note pointer. Coordination Issue #61 received progress comment 8287514930: https://github.com/life-centered-society/a-life-centered-society/issues/61#issuecomment-8287514930. A commit-associated workflow lookup for the continuity-log commit returned no runs for the push event; this is not evidence of a passing workflow. The earlier workflow run 53177545342 was previously reported as in progress and has not been reverified in this pass. Do not claim CI passed.
+
+
+### 2027-01-01 — Protist dormancy/rewetting research extension
+
+Added [Protist Dormancy, Drying and Rewetting — Direct Life-History Evidence](PROTIST_DORMANCY_AND_REWETTING_LIFE_HISTORY_EVIDENCE_2027-01-01.md). It compares *Acanthamoeba polyphaga* wet–dry encystment in soil microcosms; *Colpoda inflata* and *Meseres corlissi* resting-cyst desiccation/freezing survival with soil-matrix effects; and *Bromeliothrix metopoides* motile-population collapse, encystment, cyst viability, excystment and food-dependent proliferation. A food-driven ciliate encystment paper is explicitly not treated as a drought experiment, and semi-field soil moisture community data are not treated as individual viability evidence.
+
+The central distinctions are encystment versus active feeding/growth, cyst abundance versus viability, cyst survival versus excystment, and excystment versus sustained population recovery. Outcomes are taxon-, matrix-, food- and context-dependent. No universal protist threshold or recovery pattern is established.
+
+Updated checkpoint, research agenda, evidence register, Atlas register, Earth-system orientation map, decision implementation record and housekeeping audit. This is implementation of the already-agreed water research direction, not a new foundational decision. Completion boundary remains selected-study desk research; no systematic review, exhaustive search, formal evidence grading, meta-analysis, raw-data reanalysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent specialist review is claimed.
+
+**Next bounded work:** field-linked cyst viability and post-rewetting feeding/division; distinguish local resting-stage emergence from dispersal/recolonisation; pair microhabitat water potential/chemistry with prey and food-web measures; and assess repeated-cycle effects on reproductive output. No flagship case selected.
