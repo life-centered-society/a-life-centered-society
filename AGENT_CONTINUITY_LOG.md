@@ -1117,3 +1117,18 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Unresolved questions:** Complete multi-year field balances from propagule production through next-generation replenishment; disturbance frequency relative to maturity/reproduction; protist and fungal reserve dynamics; groundwater-dependent organisms; sediment redistribution; reserve genetic composition.
 - **Next action:** Target longitudinal field studies that measure viable bank size, recruitment and replenishment across multiple cycles, beginning with the underrepresented protist/fungal and groundwater-dependent systems.
 - **Do not assume:** dormant propagule abundance equals viability; hatching equals establishment; local banks are the only source; all taxa share longevity; a larger bank is always better; one drought interval is safe everywhere; or a selected-source note is a systematic review or independent validation.
+
+
+### 2027-01-01 — Next-generation reserve replenishment and disturbance intervals
+
+- **Agent/session:** ChatGPT-assisted LCSP research session.
+- **Purpose:** Continue the dormant-reserves work by examining whether organisms can complete reproduction and replenish viable reserves between disturbance events.
+- **Starting point:** Newly verified dormant-reserves note, local persistence/recolonisation map, protist dormancy note and existing water/hydrology evidence.
+- **Sources inspected:** Brown & Branstrator (2011) three-year *Bythotrephes* resting-egg field study; 2016 *Ruppia maritima* seed-bank viability study; Fernández-Zamudio et al. (2021) aquatic plant terrestrial morphotypes; Fernández-Zamudio et al. (2018) pond filling-season experiment; Olmo et al. (2012) temporary-pond zooplankton re-establishment; Braunberger et al. (1996) arbuscular mycorrhizal fungal infectivity after wetting/drying. Full references and limits are in the new note.
+- **Work performed:** Compared full-cycle evidence from propagule production through emergence, post-emergence survival, reproduction and next-generation bank renewal; identified where timing/hydroperiod can interrupt replenishment; retained distinctions among taxa and propagule types.
+- **Changes made:** Added [NEXT_GENERATION_RESERVE_REPLENISHMENT_AND_DISTURBANCE_INTERVALS_2027-01-01.md](NEXT_GENERATION_RESERVE_REPLENISHMENT_AND_DISTURBANCE_INTERVALS_2027-01-01.md); updated this checkpoint, research/evidence register, research agenda, Atlas register, Earth-system orientation map, decision/change log, housekeeping audit and continuity log.
+- **Verification:** Prior project notes and eight navigation/continuity records were fetched before editing. Updated records still require fetch-back verification after writes. No CI/workflow pass is claimed.
+- **Decision status:** Research implementation of the existing owner-confirmed life-first Earth-system/water direction; no new foundational decision.
+- **Unresolved questions:** Multi-year field reserve balances; hydroperiod thresholds relative to species-specific maturity and reproduction; protist/fungal and groundwater-dependent reserve dynamics; genetic/compositional changes under repeated cycles; external dispersal contributions.
+- **Next action:** Prioritise longitudinal field studies that measure production, viable bank size, emergence, recruitment and replenishment in the same system over multiple disturbance cycles.
+- **Do not assume:** germination equals recruitment; hatching equals adult survival; a recovered community proves local-bank renewal; all propagules respond alike; a short wet phase permits reproduction; or any universal safe disturbance interval exists.
