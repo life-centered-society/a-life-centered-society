@@ -533,3 +533,8 @@ Added [LIFE_CYCLE_DEPENDENCIES_AND_STAGE_SPECIFIC_ECOLOGICAL_REQUIREMENTS_2027-0
 ## 2027-01-01 — Cross-taxon life-cycle dependencies audit entry
 
 Added [CROSS_TAXON_LIFE_CYCLE_DEPENDENCIES_INSECTS_MARINE_LIFE_FUNGI_PROTISTS_2027-01-01.md](CROSS_TAXON_LIFE_CYCLE_DEPENDENCIES_INSECTS_MARINE_LIFE_FUNGI_PROTISTS_2027-01-01.md). Selected-source comparison covers insect host plants/adult resources, marine nursery and adult habitat links, fungal spore/substrate/partner requirements, and protist life-history knowledge gaps. It separates resource use, arrival, juvenile density, development and adult recruitment. Not systematic or independently validated.
+
+
+## 2027-01-01 — Partner loss and ecological cascades audit entry
+
+Added [ECOLOGICAL_DEPENDENCY_PARTNER_LOSS_REDUNDANCY_AND_CASCADING_EFFECTS_2027-01-01.md](ECOLOGICAL_DEPENDENCY_PARTNER_LOSS_REDUNDANCY_AND_CASCADING_EFFECTS_2027-01-01.md). Selected-source synthesis covers interaction loss, partner substitution, pollination and seed-dispersal networks, predator identity/phenology, habitat-mediated mutualism disruption and modelled network cascades. Evidence types and limits are stated; simulations are not field observations. Desk synthesis only.
