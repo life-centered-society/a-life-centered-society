@@ -325,3 +325,9 @@ The [proposed public LCSP charter](LCSP_PUBLIC_CHARTER_2027-01-01.md) and [colla
 The proposed [Life-Centred Responsibility and Collaboration Framework](LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md) has been added to connect LCSP's life-first research, human–nature inquiry, cooperative provision of necessities, anti-exploitation safeguards, prevention and repair of harm, inclusive participation, evidence integrity and accountable human–AI collaboration. It is intended to work alongside existing principles rather than override them.
 
 **Status:** Proposed for review on the existing programme draft branch; not formally adopted. No new policy, operational service, external partnership, recruitment or real-world outcome is claimed.
+
+## International contributor recruitment and onboarding — proposed
+
+The [International Contributor Recruitment and Onboarding Strategy](INTERNATIONAL_CONTRIBUTOR_RECRUITMENT_AND_ONBOARDING_STRATEGY_2027-01-01.md) now documents who may contribute, small first steps, staged recruitment, accessible onboarding, AI-agent safeguards, draft invitation language and readiness gates. The immediate priority is to make a few bounded tasks genuinely ready for review and ensure that the current GitHub-only route and its limitations are clear.
+
+**Status:** Planning document on the draft programme branch only. No external invitations, recruitment campaign, partnerships, staffed response service or operational onboarding system are claimed. Any outreach or pilot requires separate approval.
