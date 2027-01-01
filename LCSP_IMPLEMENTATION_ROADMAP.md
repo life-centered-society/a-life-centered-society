@@ -36,11 +36,11 @@ Evidence of progress: people can locate a question, understand how to contribute
 
 **Aim:** Test whether LCSP can help diverse contributors investigate a concrete problem responsibly.
 
-First pilot: [Reliable drinking-water access during disruptions](FIRST_OPEN_COLLABORATION_PILOT_WATER_CONTINUITY.md).
+Proposed first collaboration case: [Reliable drinking-water access during disruptions](FIRST_OPEN_COLLABORATION_PILOT_WATER_CONTINUITY.md).
 
 Near-term actions:
 1. Keep the pilot bounded and allow independent task-sized contributions.
-2. Seek public evidence and practitioner/community perspectives through appropriate, consent-based channels.
+2. Use publicly available evidence and existing published practitioner/community perspectives. Any external outreach or recruitment requires separate explicit user authorisation.
 3. Invite independent review of the problem framing and the existing water continuity plan.
 4. Record missing evidence and avoid operational recommendations beyond contributor competence.
 5. Publish a synthesis only when the evidence and review are sufficient, with limitations explicit.
@@ -142,7 +142,7 @@ The project may have limited volunteer capacity, low visibility, uneven particip
 
 Review this roadmap whenever a pilot produces material learning, a significant new risk appears, or a contributor identifies a better direction. Record what changed and why. Do not treat the roadmap as a fixed plan or authority over local communities.
 
-**Current status:** Roadmap published as a working guide. The water pilot is open; external participation, independent review, and operational impact remain unverified.
+**Current status:** Roadmap published as a broad working guide. The water collaboration document is an invitation and research scope only; no external participation, community consultation, independent review, or real-world operational testing is claimed. It is not the current lead activity. The [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md) governs sequencing. No external outreach, recruitment, or operational pilot activity is authorised without separate explicit user approval.
 
 
 ## Independent roadmap review
