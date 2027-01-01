@@ -747,3 +747,14 @@ A targeted cohort/life-stage extension has been added to the [Water Systems — 
 **Next bounded step:** Seek repeated field studies that follow identified cohorts or age/size classes through growth, maturation, reproduction and juvenile recruitment over multiple seasons, with hydrology and chemistry measured at occupied microhabitats. Prioritise taxa with complex life cycles (amphibians, fish and freshwater mussels), taxa with aerial adult stages, and groundwater/subterranean organisms with restricted dispersal. Separate direct tracking from abundance inference and modelled population projections.
 
 **Boundary:** Targeted selected-source synthesis only. Full texts inspected for Nakagawa & Mori (2026) and Cushway et al. (2025); article summaries/abstracts for Boulton (2003), Falke et al. (2010) and McCaffery et al. (2014). No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review.
+
+
+## Next research priority — timing of interactions across species and ecosystem boundaries (2027-01-01)
+
+A targeted extension has been added to the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md). It compares long-term plant–pollinator timing and seed-set evidence; community-level partner-overlap trends in drought-affected Mediterranean scrublands; asymmetric pollinator/flowering timing effects; drought effects on aquatic insect emergence and resource subsidies; a mesocosm test that found no detectable terrestrial food-web cascade; and flow–recruitment relationships for fish, mussels and trees.
+
+**Main refinement:** A shift in timing or partner overlap is not by itself proof of ecological harm. The evidence includes both reproductive associations and null/counterexamples. Measure the interaction itself, organism performance, reproductive output and subsequent recruitment rather than inferring consequences from calendar dates, abundance or overlap indices alone.
+
+**Next bounded step:** Identify studies pairing environmental cues/hydrology with both interacting partners' phenology, actual interaction/host/prey availability, condition/performance, reproductive output and later recruitment. Prioritise host-dependent mussels, pollination networks, aquatic insect emergence and terrestrial consumers, and aquatic–terrestrial resource transfers. Separate field observation, experiment, model and proxy evidence.
+
+**Boundary:** Targeted selected-source synthesis only. Full texts inspected for Montes-Perez et al. (2025), Kripp et al. (2026) and Winemiller et al. (2024); abstracts/records for Kudo & Ida (2013), Wang et al. (2024) and Siders et al. (2025). No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review.
