@@ -219,3 +219,5 @@ These documents are proposals on the programme review branch and do not establis
 ## International contributor recruitment and onboarding
 
 The [International Contributor Recruitment and Onboarding Strategy](INTERNATIONAL_CONTRIBUTOR_RECRUITMENT_AND_ONBOARDING_STRATEGY_2027-01-01.md) sets out inclusive contribution pathways, a staged recruitment approach, draft invitation language, onboarding steps, safeguards and readiness gates. It is planning guidance only: no recruitment campaign, external invitation or partnership is claimed or authorised. Wider outreach should wait until tasks, review capacity, moderation and contribution handling are ready.
+
+**Contributor readiness tracking:** [Issue #66 — Verify contributor onboarding and recruitment readiness before outreach](https://github.com/life-centered-society/a-life-centered-society/issues/66). Existing low-barrier and bounded research invitations are [Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50) and [Issue #63](https://github.com/life-centered-society/a-life-centered-society/issues/63); their publication is not evidence of external participation or staffed review.
