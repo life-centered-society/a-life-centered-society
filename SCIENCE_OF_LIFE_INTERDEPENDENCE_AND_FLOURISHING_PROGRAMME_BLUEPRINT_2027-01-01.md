@@ -41,7 +41,7 @@ The proposed [Life-Centred Responsibility and Collaboration Framework](LIFE_CENT
 
 This framework does not replace the programme's evidence standards or rights and ecological safeguards. It is a proposal for review, not formally adopted policy. It does not imply that all organisms can always be preserved, all damage can be reversed, or all ecological conflicts have simple solutions.
 
-## 4. Research boundaries
+## 3A. Research boundaries
 
 The programme must not assume that all competition is harmful, all cooperation beneficial, all human activity harmful in the same way, or every intervention beneficial. It must not infer social rules directly from biological observations; treat correlation as proof of causation; generalise beyond the evidence; assume zero human impact is achievable; or equate AI agreement with independent validation.
 
