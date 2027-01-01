@@ -1132,3 +1132,18 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Unresolved questions:** Multi-year field reserve balances; hydroperiod thresholds relative to species-specific maturity and reproduction; protist/fungal and groundwater-dependent reserve dynamics; genetic/compositional changes under repeated cycles; external dispersal contributions.
 - **Next action:** Prioritise longitudinal field studies that measure production, viable bank size, emergence, recruitment and replenishment in the same system over multiple disturbance cycles.
 - **Do not assume:** germination equals recruitment; hatching equals adult survival; a recovered community proves local-bank renewal; all propagules respond alike; a short wet phase permits reproduction; or any universal safe disturbance interval exists.
+
+
+### 2027-01-01 — Connected habitats, refugia and ecological support for recovery
+
+- **Agent/session:** ChatGPT-assisted LCSP research session.
+- **Purpose:** Continue the water–life/reserve-renewal work by examining how habitat networks, refuges, source populations, resources and species interactions support persistence and recovery.
+- **Starting point:** Previously verified water, dormant-reserve, full-cycle replenishment and source-attribution notes.
+- **Sources inspected:** Datry, Larned & Tockner (2014) temporary rivers; Davey & Kelly (2007) fish movement and refuge landscape; Waiau wetland deep-channel refuge study (2020); Carey et al. (2024) dry-season refuges and flow-regime change; Coccia et al. (2024) temporary pond hydroperiod and zooplankton diversity; Van Looy et al. (2019) resources/recruitment/refugia; Lake (2003) drought effects on resources and species interactions. See the note for full citations and limitations.
+- **Work performed:** Compared refuge occupancy, source contribution, hydrological/biological connectivity, hydroperiod, environmental quality and food/interactions; recorded a counterexample where newly formed refuges did not significantly supply recovery while a perennial stream likely did.
+- **Changes made:** Added [CONNECTED_HABITATS_REFUGIA_AND_ECOLOGICAL_SUPPORT_FOR_RECOVERY_2027-01-01.md](CONNECTED_HABITATS_REFUGIA_AND_ECOLOGICAL_SUPPORT_FOR_RECOVERY_2027-01-01.md); updated this checkpoint, evidence register, research agenda, Atlas register, Earth-system orientation map, decision/change log, housekeeping audit and continuity log.
+- **Verification:** Existing project notes and eight continuity/navigation records were fetched before writing. Updated records must be fetched back after writes; no CI/workflow pass is claimed.
+- **Decision status:** Implementation of existing owner-confirmed life-first Earth-system/water research direction; no new foundational decision.
+- **Unresolved questions:** Network connectivity across surface/subsurface/aerial pathways; refuge quality under compound stress; source attribution; food-web and host/mutualist dependencies; effects on protists, fungi, plants, microbes and terrestrial life stages; persistence of reproductive capacity across cycles.
+- **Next action:** Identify longitudinal, multi-taxon field studies that jointly measure refuge use, source contribution, resources/interactions and life-history outcomes before/during/after drying.
+- **Do not assume:** refuge equals source; surface connection equals biological access; more connectivity always helps; similar community composition proves source; abundance recovery equals flourishing; or evidence from fish/invertebrates applies to all life.
