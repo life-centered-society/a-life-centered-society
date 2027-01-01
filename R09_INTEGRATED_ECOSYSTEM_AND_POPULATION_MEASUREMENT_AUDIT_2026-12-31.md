@@ -14,7 +14,7 @@ A study that measures community productivity and population stability is more in
 
 ### A. Long-term marine fish demography connects habitat conditions to survival, fecundity and population regulation
 
-**Hixon, M. A. et al. (2012).** “Density dependence and population regulation in marine fish: a large-scale, long-term field manipulation.” *Ecological Monographs* 82(4):467–489. DOI: https://doi.org/10.1890/11-1475.1.
+**Hixon, M. A. et al. (2012).** “Density dependence and population regulation in marine fish: a large-scale, long-term field manipulation.” *Ecological Monographs* 82(4):467–489. DOI: https://doi.org/10.1890/11-1525.1.
 
 An eight-year, multigeneration study of bicolor damselfish (*Stegastes partitus*) on four large Bahamian coral reefs measured recruitment, mortality, survival to adulthood, fecundity, growth and population persistence. On two naturally high-settlement reefs with greater structural complexity, local populations showed temporal density dependence in several demographic rates and components of population regulation. Low-settlement reefs showed no evidence of regulation, and one population experienced temporary local extirpation. Habitat complexity and the availability of refuges were important to survival at low densities.
 
