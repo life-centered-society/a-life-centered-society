@@ -212,3 +212,7 @@ This is a first bounded synthesis of selected meta-analyses, long-term/chronoseq
 The cited studies differ in disturbance type, endpoint, reference condition, time scale, ecosystem, geographic representation and design. Chronosequences do not equal continuous observation; microcosm studies do not establish field recovery; pooled meta-analysis estimates are not universal predictions; restoration standards are guidance rather than proof of outcome. No universal recovery time, resilience threshold or single measure of flourishing is inferred.
 
 No new foundational LCSP principle or societal-design decision is made by this research note.
+
+## Comparative recovery matrix follow-up
+
+The cross-system comparison is now recorded in [Comparative Ecological Recovery Case Matrix — Forest, Wetland, Marine and Soil Systems](COMPARATIVE_ECOLOGICAL_RECOVERY_CASE_MATRIX_2027-01-01.md). It adds selected forest, wetland/freshwater, marine/coral and soil/microbial cases. The matrix reinforces that physical recovery, organismal condition, population renewal, community composition and ecological processes can be asynchronous. Next inspect one longitudinal case with organism/population and process endpoints together. This is a selected-source extension, not systematic review or independent validation.
