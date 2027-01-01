@@ -266,3 +266,16 @@ Read [OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-
 ## 2026-12-31 — Research resumption
 
 The owner explicitly asked to continue work in the life-first direction. Research has resumed with a preliminary targeted desk synthesis on biodiversity, ecosystem functioning and context dependence. See the dated research note and the latest Agent Continuity Log entry. This work does not establish a comprehensive understanding of life, independent scientific review, or real-world benefit.
+
+
+## 2026-12-31 — R-09 counterevidence and aquatic evidence checkpoint
+
+The first biodiversity-function note now has a companion audit: [Biodiversity and Ecosystem Functioning — Counterevidence, Scale, and Aquatic Evidence Audit](BIODIVERSITY_ECOSYSTEM_FUNCTIONING_COUNTEREVIDENCE_2026-12-31.md).
+
+**Newly checked evidence:** Naturally assembled communities (van der Plas 2019); a 2026 global synthesis of 423 studies (Moffett et al.); a freshwater multiple-stressor meta-analysis (Schäfer et al., 2026 issue); a 2021 meta-analysis separating ecosystem from population temporal stability; and Loreau et al.'s (2021) review of biological insurance mechanisms.
+
+**Updated understanding:** Positive biodiversity effects are common but not universal. Neutral relationships are frequent for some functions in naturally assembled communities; effects differ among ecosystem types and functions; richness alone can be less informative than functional composition and abiotic conditions. Aggregate ecosystem stability must not be mistaken for population stability or individual flourishing. Aquatic coverage is expanding but remains uneven, and much freshwater multiple-stressor evidence is short-term and experimental.
+
+**Next bounded action:** Audit marine and freshwater primary studies by habitat/function; compare richness with functional and phylogenetic diversity; and identify organism-level outcomes. Keep ecosystem services distinct from ecological functioning and both distinct from organism flourishing. Seek independent aquatic-ecology and biodiversity-functioning review before upgrading claims.
+
+**Validation:** Workflow #607 has now completed successfully on the preceding continuity handover commit. This confirms repository continuity/navigation and contribution-record checks only. The new companion note and these follow-on updates require their own fetch-back and workflow validation.
