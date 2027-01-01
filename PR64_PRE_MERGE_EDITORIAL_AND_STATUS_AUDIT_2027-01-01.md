@@ -34,7 +34,11 @@ This audit has not rechecked every cited paper, supplementary method, data table
 
 The checkpoint, dashboard, continuity log and decision log contain extensive accumulated material. Some older recommendations and research snapshots remain useful as history but can be mistaken for current instructions when read without chronology. The project should preserve history while making one concise, clearly dated current-resume section authoritative. Avoid repeatedly appending overlapping summaries where a dated replacement or supersession note would be clearer.
 
-### 5. Adoption and operational safeguards are appropriately explicit
+### 5. Duplicate instructions were present in two collaboration records
+
+The same first-stage independent AI cross-review instruction appeared twice in AGENTS.md, and the same pilot description appeared twice in AI_AGENT_COLLABORATION_HUB.md. The duplicated text did not create a new permission, but it added noise and risked inconsistent future edits. Removed one exact duplicate from each file while preserving the remaining instruction and pilot description.
+
+### 6. Adoption and operational safeguards are appropriately explicit
 
 The draft package generally states that PR #64 is not an adoption decision. Platform selection, hosting, account creation, spending, AI integration, recruitment, external invitations, data transfer, publication and merge remain subject to separate approval. These gates must not be collapsed into a general approval of the programme documents.
 
@@ -42,6 +46,7 @@ The draft package generally states that PR #64 is not an adoption decision. Plat
 
 - Updated PROJECT_DASHBOARD.md to align its current lead research description with the latest checkpoint and owner-confirmed Earth-system sequence.
 - Reclassified the earlier community-energy case and essential-work coordination section as connected work, not the current lead.
+- Removed exact duplicate cross-review pilot sections from AGENTS.md and AI_AGENT_COLLABORATION_HUB.md.
 - Clarified that the older issue shortlist is a dated snapshot and not the current lead queue.
 - Added this audit record so the reason and scope of the correction remain traceable.
 
