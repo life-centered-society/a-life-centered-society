@@ -1178,3 +1178,8 @@ Added [Cross-Taxon Life-Cycle Dependencies: Insects, Marine Life, Fungi and Prot
 ## 2027-01-01 — Research record: ecological partner loss and cascading effects
 
 Added [Ecological Dependency, Partner Loss, Functional Redundancy and Cascading Effects](ECOLOGICAL_DEPENDENCY_PARTNER_LOSS_REDUNDANCY_AND_CASCADING_EFFECTS_2027-01-01.md) as continuation of the established life-first research direction and user-approved inquiry into consequences of lost ecological relationships. This is not a new foundational decision or policy adoption. The note distinguishes species loss, interaction loss, partner switching, functional redundancy, partial compensation and coextinction; it separates empirical findings from simulations. No systematic review, fieldwork, consultation or independent review by LCSP occurred.
+
+
+## 2027-01-01 — Research record: pollinator loss and plant reproduction
+
+Added [Pollinator Loss, Replacement Effectiveness and Plant Reproduction](POLLINATOR_LOSS_REPLACEMENT_EFFECTIVENESS_AND_PLANT_REPRODUCTION_2027-01-01.md) as the first case in the user-approved partner-loss research sequence. This continues the established life-first research direction and is not a new foundational decision or policy adoption. The note distinguishes flower visitation from effective pollen transfer and seed production from viable offspring and population renewal. It records evidence types and limits. No LCSP systematic review, fieldwork, consultation or independent review occurred.
