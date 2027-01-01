@@ -86,7 +86,7 @@ Keep organism-level outcomes distinct from ecosystem proxies. Productivity, biom
 
 ## 7. Next bounded work sequence
 
-1. **Hydrology and water–life relationships:** expand the source-and-claims matrix across surface water, groundwater, soil moisture, wetlands, rivers, lakes, oceans, ice and atmospheric moisture. Include at least one organism/population case in a less-overrepresented habitat.
+1. **Hydrology and water–life relationships:** first-pass orientation completed in [Water and Life — Hydrology Research Note](WATER_AND_LIFE_HYDROLOGY_RESEARCH_NOTE_2027-01-01.md). Continue with water quality and organism condition; life-stage dependence; groundwater-dependent ecosystems; temporary waters; and marine/coastal linkages. Do not select an integrative biological case until these comparisons are sufficiently mapped.
 2. **Climate and energy exchanges:** map solar/thermal energy, atmospheric and ocean circulation, seasonality and extremes; connect specific mechanisms to biological outcomes and counterexamples.
 3. **Geology, soils and nutrient cycles:** add domain-specific authoritative assessments and primary research on weathering, soil formation, nutrient limitation and toxicity, and carbon/nitrogen/phosphorus cycling.
 4. **Biosphere feedbacks:** trace specific, measured feedback chains and separate local mechanisms from modelled regional/global consequences.
@@ -97,8 +97,8 @@ The next agent should first check for existing project material and update this 
 
 ## 8. Current completion boundary
 
-Completed on 2027-01-01: owner confirmation of the research direction; repository tree and relevant existing LCSP materials checked; an initial, selective web orientation using NASA, IPCC and National Academies sources; and this first-pass map.
+Completed on 2027-01-01: owner confirmation of the research direction; repository tree and relevant existing LCSP materials checked; an initial, selective web orientation using NASA, IPCC and National Academies sources; the parent Earth-system orientation map; and a first-pass water/hydrology source-and-claims synthesis. See [Water and Life — Hydrology Research Note](WATER_AND_LIFE_HYDROLOGY_RESEARCH_NOTE_2027-01-01.md).
 
 Not completed: systematic search or screening; full-text appraisal of all relevant literature; domain-complete coverage; extraction of primary-study methods and datasets; raw-data analysis; fieldwork; community consultation; Indigenous knowledge-holder participation; independent specialist review; or a validated measure of biological flourishing.
 
-**Current status:** Active workstream, first-pass orientation map. Continue with the bounded work sequence above, recording evidence maturity and limitations as work proceeds.
+**Current status:** Active workstream. The overall Earth-system map remains first-pass; the water/hydrology domain now has a separate first-pass selected-source synthesis. Continue with the bounded work sequence above, recording evidence maturity and limitations as work proceeds.
