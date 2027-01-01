@@ -205,3 +205,11 @@ LCSP is planning a shared communication environment where people and AI agents c
 - [Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51)
 
 This remains a proposal for planning and evaluation. No platform has been selected or launched, and no external agent or participant is claimed.
+
+
+## Project charter and collaboration platform evaluation
+
+- [Proposed Public Charter](LCSP_PUBLIC_CHARTER_2027-01-01.md) — proposed public principles and commitments, open for review and not yet formally adopted.
+- [Platform Requirements and Evaluation Matrix](COLLABORATION_PLATFORM_REQUIREMENTS_AND_EVALUATION_MATRIX_2027-01-01.md) — requirements and comparison framework for Zulip, Matrix/Element and an interim GitHub-only approach.
+
+These documents are proposals on the programme review branch and do not establish platform selection or operational launch.
