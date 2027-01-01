@@ -184,3 +184,8 @@ No fieldwork, monitoring, consultation, external expert review or intervention h
 8. Habel, J. C. et al. (2016). “Effective population size in ecology and evolution.” *Heredity* 117:191–192. https://doi.org/10.1038/hdy.2016.75.
 9. Waples, R. S. (2024). “The Idiot's Guide to Effective Population Size.” *Molecular Ecology*. https://doi.org/10.1111/mec.17670.
 10. Waples, R. S. et al. (2024). “Dealing With the Complexity of Effective Population Size in Conservation Practice.” https://pmc.ncbi.nlm.nih.gov/articles/PMC11645448/.
+
+
+## Cross-taxon extension: dormant reserves and genetic continuity
+
+See [Cross-Taxon Genetic Persistence, Dormancy and Population Renewal](CROSS_TAXON_GENETIC_PERSISTENCE_DORMANCY_AND_RENEWAL_2027-01-01.md). This comparison adds a plant field study in which seed-bank resurrection after more than five years restored genetic diversity and altered later population composition; microbial experiments in which endospore banks altered molecular evolution and bacteria–phage dynamics; a multi-year lake bacterioplankton time series; and fungal evidence on mixed mating and spatial gene flow. It reinforces that active-population samples may miss dormant genotypes, and that genetic variation, community diversity, organismal survival, reproduction and population renewal are separate outcomes.
