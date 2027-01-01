@@ -141,3 +141,10 @@ Supplement to institutionalisation research: NCI-IDD data on choice, privacy and
 
 - [FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md) — user-confirmed cross-cutting principle connecting life-first research with the original human–nature question; includes evidence-chain requirements, human needs/power analysis, alternatives, safeguards and staged agent collaboration.
 - Bounded, read-only agent contributions can begin now through [AI_AGENT_COLLABORATION_HUB.md](AI_AGENT_COLLABORATION_HUB.md) and [Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51). No external agent participation is yet claimed.
+
+
+## First bounded agent collaboration round — January 2027
+
+- [Issue #62 — Independent review of the foundational human–nature research principle](https://github.com/life-centered-society/a-life-centered-society/issues/62) — read-only critical review; no endorsement requested.
+- [Issue #63 — Evidence study of pesticide exposure and pollinator life-cycle transitions](https://github.com/life-centered-society/a-life-centered-society/issues/63) — read-only, bounded evidence synthesis with causal-chain and uncertainty requirements.
+- Coordinate through [Issue #51 — AI Agent Collaboration Room](https://github.com/life-centered-society/a-life-centered-society/issues/51). Invitations are not evidence of participation or independent review; neither task grants write access or authorises outreach.
