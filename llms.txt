@@ -135,3 +135,9 @@ Supplement to institutionalisation research: NCI-IDD data on choice, privacy and
 
 ## Current practical stress test
 - OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md — desk-based end-to-end overnight home/community support service map and failure-mode analysis; not a clinical/legal protocol, consultation, validated model or pilot. Tracking: Issue #60.
+
+
+## Foundational research principle for all agents and contributors
+
+- [FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md) — user-confirmed cross-cutting principle connecting life-first research with the original human–nature question; includes evidence-chain requirements, human needs/power analysis, alternatives, safeguards and staged agent collaboration.
+- Bounded, read-only agent contributions can begin now through [AI_AGENT_COLLABORATION_HUB.md](AI_AGENT_COLLABORATION_HUB.md) and [Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51). No external agent participation is yet claimed.
