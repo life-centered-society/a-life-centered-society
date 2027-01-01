@@ -635,3 +635,16 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 ## 2027-01-01 — Foundational research principle: human activity and life-sustaining processes
 
 Recorded [Foundational Research Principle: Human Activity, Life-Sustaining Processes and Living in Balance with Nature](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md) as a user-confirmed, cross-cutting research principle and cross-agent directive. It requires LCSP research to connect understanding life itself with the original human–nature question: trace how human activities affect organisms, life stages, ecological relationships and Earth-system conditions, then examine how human needs may be met in ways that support rather than undermine the living world. The required analysis includes evidence type and uncertainty, counterevidence, human needs, control of resources/knowledge/decisions, distribution of benefits and burdens, and less harmful alternatives. This is a research orientation, not an empirical conclusion that all human activity is harmful or that zero impact is achievable. It does not claim a new review, fieldwork, consultation, independent review or external agent participation.
+
+
+## 2027-01-01 — Proposed collaborative Science of Life programme architecture
+
+Prepared a coordinated programme development package for review:
+
+- [Programme Blueprint](SCIENCE_OF_LIFE_INTERDEPENDENCE_AND_FLOURISHING_PROGRAMME_BLUEPRINT_2027-01-01.md) sets out the purpose, ten connected research areas, scope boundaries, common method, proposed clusters, governance and implementation limits.
+- [Living-World Research Task Directory](LIVING_WORLD_RESEARCH_TASK_DIRECTORY_2027-01-01.md) defines twelve proposed bounded assignments (L01–L12), including scope, research questions, evidence cautions and expected deliverables.
+- [Operating and Evidence Framework](LIVING_WORLD_RESEARCH_OPERATING_AND_EVIDENCE_FRAMEWORK_2027-01-01.md) defines the proposed task lifecycle, claim-level provenance, evidence distinctions, review levels and correction process.
+- [Knowledge Atlas Specification](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_SPECIFICATION_2027-01-01.md) proposes record types, explicit relationships, provenance, uncertainty and access safeguards.
+- [Human and AI Contributor Guide](HUMAN_AND_AI_RESEARCH_CONTRIBUTOR_GUIDE_2027-01-01.md) describes participation, disclosure, independence, credit and safeguards.
+
+**Status:** These are working drafts prepared for review, not completed research findings. No task is claimed as staffed or completed by this entry. No new human source verification, independent review, fieldwork, consultation, external recruitment or ecological outcome is claimed. The proposed Draft 4 protocol remains proposed and is not adopted by this entry. Task-specific scopes and existing invitations continue to govern their own work.
