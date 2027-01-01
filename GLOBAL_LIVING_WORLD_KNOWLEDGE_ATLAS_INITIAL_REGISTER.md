@@ -307,3 +307,12 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 **Evidence maturity:** targeted selected-source synthesis; includes experimental symbiont replacement, field-linked orchid seed-baiting/partner identification, review evidence and coral transgenerational symbiont-composition observations.  
 **Key caution:** ontogenetic partner shifts, shuffling, acquisition and replacement after partner loss are not interchangeable. Partner presence or a single improved trait does not establish full life-cycle support or population recovery.  
 **Gaps:** field rates and causes of replacement; partner persistence and functional equivalence; offspring viability, recruitment and multi-generation host outcomes.
+
+
+## ECO-REC-01 — Ecological recovery, succession and long-term outcomes
+
+- **Scope:** Individual condition, life-cycle completion, population renewal, community composition, ecological relationships, ecosystem processes, physical conditions and landscape context after disturbance.
+- **Project note:** [Ecological Recovery, Succession and Long-Term Outcomes for Life](ECOLOGICAL_RECOVERY_SUCCESSION_AND_LONG_TERM_LIFE_OUTCOMES_2027-01-01.md).
+- **Evidence state:** Selected global meta-analyses, restoration/wetland syntheses, forest chronosequences, long-term/field coral studies and soil microcosm evidence. Abundance, biomass and univariate diversity can recover more than community composition; some biological and functional deficits persist for decades or longer.
+- **Key caution:** visible cover or aggregate indicators do not establish organismal condition, population fitness, full life-cycle completion or restoration of ecological relationships. Chronosequences, microcosms and pooled meta-analyses have distinct inference limits.
+- **Next bounded action:** compare well-documented forest, wetland/freshwater, marine/coral and soil/microbial cases using common life-centred dimensions and explicit timescales.
