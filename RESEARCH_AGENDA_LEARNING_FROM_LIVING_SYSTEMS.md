@@ -301,3 +301,8 @@ The life-first inquiry is the evidence foundation for, not a replacement of, LCS
 ### Reproductive bottlenecks and population renewal
 
 See [Reproductive Bottlenecks, Population Renewal and the Human–Nature Question](REPRODUCTIVE_BOTTLENECKS_POPULATION_RENEWAL_AND_HUMAN_NATURE_QUESTION_2027-01-01.md). Continue tracing the distinct transitions from reproductive interaction through viable offspring, dispersal, establishment, maturation and next-generation replacement. Expand direct insect, fungal, protist and microbial field evidence; distinguish stage-specific proxies from multi-generation outcomes. Then connect identified human pressures to the life-cycle stages and ecological relationships affected, without assuming that every human use is harmful in the same way or that all impacts can be eliminated.
+
+
+### Insect and fungal reproductive bottlenecks
+
+See [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Dependence and Propagule Function](INSECT_FUNGAL_REPRODUCTIVE_BOTTLENECKS_FIELD_DEMOGRAPHY_AND_PROPAGULE_FUNCTION_2027-01-01.md). Evidence now includes multi-generation field demography in a butterfly, a specialist butterfly host-plant limitation experiment (with projected rather than observed wild population decline), a long-diapause gall midge field study, fungal propagule viability/infectivity tests, host-dependent ectomycorrhizal germination, a reconstructed-prairie field manipulation and a field population-genetic study of the oomycete pathogen *Phytophthora capsici*. Continue distinguishing propagule/spore counts from viability, germination, infectivity, host colonisation and multi-generation renewal. Next compare human pressures against specific reproductive and developmental transitions across taxa.
