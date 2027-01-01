@@ -47,13 +47,17 @@ The draft package generally states that PR #64 is not an adoption decision. Plat
 
 ## Remaining audit work
 
-1. Check all internal links in the 28 changed files against the branch tree; distinguish broken links from links to files that exist only in other branches or are intentionally external.
+1. Finish the remaining editorial checks described below; the relative-link check is complete for all 28 original changed files and the new audit record.
 2. Compare current-priority statements across the checkpoint, dashboard, orientation map, evidence register and continuity handover.
 3. Review the programme blueprint and task directory for duplication or task briefs that could accidentally compete with existing task-specific invitations.
 4. Review the Atlas and operating frameworks for implementability, record provenance, permissions, privacy and community/Indigenous knowledge safeguards.
 5. Check contributor and recruitment language against actual participation capacity and the current GitHub-only limitations.
 6. Check decision-log and continuity entries for chronology, duplicated summaries and statements that might imply verification beyond what occurred.
 7. Re-fetch all corrected files and run available repository checks before treating the audit as complete.
+
+## Link-check result
+
+Checked relative Markdown links in all 28 original changed files and the new audit record against the current draft-branch tree (274 tracked paths at the time of the check). No missing relative targets were found. This verifies target existence only; it does not validate external URLs, anchors, page rendering, or the factual accuracy of linked content.
 
 ## Limits and next decision
 
