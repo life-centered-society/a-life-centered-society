@@ -679,3 +679,15 @@ The dated decision record is in [PROJECT_DECISIONS_AND_CHANGE_LOG.md](PROJECT_DE
 - **Records to update:** R-09 evidence register, decision log, project status, crosswalk and checkpoint.
 - **Limits:** Targeted source audit only; no systematic review, underlying-data reanalysis, independent specialist review, fieldwork, consultation or practical intervention.
 - **Next:** Marine and freshwater primary-study comparisons by habitat/function; diversity-metric comparisons; organism/population outcomes; then independent aquatic/ecology methods review.
+
+
+### 2026-12-31 — R-09 marine/freshwater habitat-context synthesis
+
+- **Authorization:** User approved continued work after the counterevidence/aquatic audit.
+- **New note:** [Marine and Freshwater Biodiversity — Habitat Context and Organism-Level Evidence](MARINE_FRESHWATER_BIODIVERSITY_HABITAT_CONTEXT_2026-12-31.md).
+- **Studies:** Hill et al. 2025 coral reef seascape; Pérez-Matus et al. 2025 kelp/fish meta-analysis; Liang et al. 2024 kelp heatwave; Presne-Poissant et al. 2025 eelgrass meadow; Tóth et al. 2026 Danube zooplankton; Dongting Lake macroinvertebrates 2024; Yangtze floodplain wetland plants 2025.
+- **Findings:** Habitat context can influence diversity and processes separately; functional diversity is not a universal predictor; responses to heatwaves differ among functional groups; functional redundancy may preserve one process without restoring a community; alpha and beta diversity can move in opposite directions; dominance can contribute to a particular measured function.
+- **Safeguard:** Do not infer organism flourishing from aggregate function, biomass, resource-use efficiency or community stability.
+- **Records:** Evidence register, decision log, project status, crosswalk and checkpoint updated. New note and all modified files must be fetched back and latest workflow checked.
+- **Limits:** Selected-source desk synthesis only; no systematic review, data reanalysis, independent review, fieldwork or consultation.
+- **Next:** Direct organism/population outcomes and less-observed taxa; independent marine/freshwater specialist review.
