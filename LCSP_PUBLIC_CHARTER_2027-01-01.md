@@ -62,6 +62,12 @@ AI systems may assist with research discovery, translation, analysis, evidence e
 
 We welcome respectful challenge. Minority findings and unresolved disagreements should be preserved rather than erased to manufacture consensus. Errors should be corrected transparently, with a record of what changed and why.
 
+### 13. Life-centred responsibility across decisions
+
+We seek a world in which human society becomes a responsible participant in the community of life: meeting human needs without treating people, other organisms, ecosystems, knowledge or essential resources as things to deplete, abuse, coerce or exploit. We seek to prevent avoidable harm, reduce unavoidable impacts, repair damage where possible, and assess consequences over time. Valuing life does not erase ecological realities such as predation, disease, competition, death and change, nor does it imply that every organism can always be preserved. Decisions require context-specific evidence, rights, accountability and attention to trade-offs.
+
+The [Life-Centred Responsibility and Collaboration Framework](LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md) provides the proposed cross-project questions and safeguards for applying this commitment. It is a working proposal, not formally adopted policy.
+
 ## How we work
 
 - Define bounded questions and explicit scopes.
