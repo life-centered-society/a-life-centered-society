@@ -339,3 +339,11 @@ Added [R-09 — Long-term and Life-Stage-Aware Evidence Audit](R09_LONG_TERM_LIF
 New examples include a French grunt growth/survival trade-off between nursery and reef habitats across life stages; spatial variation in how juvenile microhabitat predicts later reef-fish abundance; Cedar Creek E120's long-term multi-level biodiversity research design; and a 17-year grassland study that separates community stability from population stability.
 
 **Interpretation:** Habitat value is life-stage-dependent; spatial setting and time horizon matter. Platform aims do not establish actual data completeness or integrated analysis. Abundance and population stability do not establish individual condition or flourishing. Record measured and unmeasured levels/endpoints, duration, taxa/life stages, proxies and context. R-09 remains Draft findings; targeted desk research only.
+
+## 2026-12-31 — R-09 Cedar Creek E120 public dataset coverage audit
+
+Added [R-09 — Cedar Creek E120 Public Dataset Coverage Audit](R09_CEDAR_CREEK_E120_PUBLIC_DATASET_COVERAGE_AUDIT_2026-12-31.md).
+
+The current public catalogue lists 28 data years of aboveground plant biomass (1996–2023), ten years of arthropod sweep-net sampling (1996–2006), eleven years of root biomass, and eight data years each for soil carbon and soil nitrogen across broader date spans. Clark et al. (2015) supplementary data pair plot-level plant biomass and soil nitrate with sweep-net insect counts and richness. This is meaningful partial integration, but not individual insect survival, condition or reproduction.
+
+E120's objectives include small mammals and soil fungi, bacteria, earthworms and other soil organisms; corresponding datasets were not visible in the E120 public catalogue listing inspected. This does not prove those observations are absent elsewhere. Catalogue year spans are not equivalent to annual data. A current biomass listing (to 2023/28 data years) differs from an older indexed result (to 2021/26); current live catalogue used. Next: inspect EDI metadata/raw tables and search other Cedar Creek experiment identifiers. No raw-data analysis or complete archive audit has occurred. R-09 remains Draft findings.
