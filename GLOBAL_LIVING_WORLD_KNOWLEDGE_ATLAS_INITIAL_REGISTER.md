@@ -200,3 +200,9 @@ See [Water, Life Stages and Exposure Windows](WATER_LIFE_STAGE_DEPENDENCE_AND_EX
 ### EARTH-01 comparative water-system pointer — 2027-01-01
 
 See [Water Systems — Comparative Evidence Map Across Four Hydrological Settings](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md). It adds a setting-level comparison across groundwater-dependent ecosystems, temporary waters, river/floodplain/hyporheic systems, and estuarine/coastal transitions. The examples show why hydrological event sequence, life stage and actual microhabitat must be traced together. The evidence is selected and uneven; groundwater, fungi, protists, microbial eukaryotes, groundwater fauna, aquatic plants and marine invertebrates remain priority gaps. No flagship case is selected.
+
+
+
+### EARTH-01 primary-study exposure–outcome matrix pointer — 2027-01-01
+
+See [Primary-Study Water Exposure–Outcome Matrix](PRIMARY_STUDY_WATER_EXPOSURE_OUTCOME_MATRIX_2027-01-01.md). The first extraction includes groundwater fauna, ciliates, microbial eukaryotes, aquifer microbial communities, aquatic plant seedlings, marine gastropod larvae and soil protists. It distinguishes experimentally manipulated organism/habitat exposure from observational environmental association and molecular community proxies. Important gap: fungi/protists and microbial eukaryotes still need more direct individual-level activity, growth, survival and reproductive endpoints; no flagship case is selected.
