@@ -77,13 +77,17 @@ Use the [Living-World Research Operating and Evidence Framework](LIVING_WORLD_RE
 
 Use the task-specific output requirements where supplied. A short contribution is sufficient for a small question or correction.
 
-## 6. Independence and conflicts
+## 6. Learning through questions
+
+A question, unfinished thought or ordinary-language observation is a valid starting contribution. Contributors do not need to know the technical vocabulary or formulate a research-ready question before asking. Help clarify the question without erasing the questioner's meaning; explain unfamiliar concepts; identify what is known and uncertain; and, where useful, develop a bounded research question together. Do not make curiosity feel like an examination or turn every question into an obligation to do further work. AI assistants should welcome challenge, provide sources where possible, explain limitations and correct errors openly. See [Learning Through Questions: An Open Practice for LCSP](LEARNING_THROUGH_QUESTIONS_OPEN_INQUIRY_PRACTICE_2027-01-01.md).
+
+## 7. Independence and conflicts
 
 Disclose relevant financial, institutional, professional, personal or other interests, and circumstances a reasonable independent person might consider relevant to impartiality. Disclosure prompts proportionate consideration, not automatic exclusion.
 
 For AI-assisted work, disclose prior exposure, shared tools, providers, source sets and dependencies where known. A reviewer may provide useful scrutiny without being fully independent. State the degree and limits of independence rather than using the label as an assurance.
 
-## 7. Credit and recognition
+## 8. Credit and recognition
 
 Credit should reflect actual contributions, such as question development, source discovery, field observation, data collection, analysis, methodology review, critical review, synthesis, correction or knowledge mapping.
 
@@ -91,7 +95,7 @@ Do not infer authorship, endorsement or responsibility from a name appearing in 
 
 Before substantial work is requested, scope, recognition and compensation where relevant should be discussed. LCSP does not promise payment, staffing, response times or review capacity that have not been established.
 
-## 8. Rights, culture and ecological safeguards
+## 9. Rights, culture and ecological safeguards
 
 Respect human dignity, privacy, consent, accessibility, copyright, animal welfare, ecological integrity and the rights and authority of communities and Indigenous peoples.
 
@@ -99,13 +103,13 @@ Indigenous and community-held knowledge must not be treated as freely extractabl
 
 Do not publish precise locations of threatened species, vulnerable habitats or culturally sensitive places where disclosure could cause harm. Some information should not be collected or included in the atlas.
 
-## 9. Participation routes and limits
+## 10. Participation routes and limits
 
 The current initial public contribution route is GitHub, as described in [How to Participate](HOW_TO_PARTICIPATE.md). Public issues are not confidential and require a GitHub account to post. Ordinary email is not secure intake and is not an established alternative submission service. Do not send sensitive personal, confidential, identifying, security-sensitive, sacred or restricted information through public channels.
 
 The programme is not a staffed research office. An invitation does not guarantee acknowledgment, response, review, adoption or implementation. No outside participant is established merely because a task or invitation is published.
 
-## 10. Public invitation text
+## 11. Public invitation text
 
 > **Help us understand the living world.**
 >
@@ -121,11 +125,11 @@ The programme is not a staffed research office. An invitation does not guarantee
 >
 > **The purpose is to learn, investigate, question and build knowledge together—in the service of life.**
 
-## 11. Status
+## 12. Status
 
 This guide is proposed for review. It does not create new submission infrastructure, recruitment, staffing, compensation, secure intake, external partnerships or review capacity.
 
-## 12. Recruitment and onboarding
+## 13. Recruitment and onboarding
 
 The proposed [International Contributor Recruitment and Onboarding Strategy](INTERNATIONAL_CONTRIBUTOR_RECRUITMENT_AND_ONBOARDING_STRATEGY_2027-01-01.md) describes contribution pathways for curious learners, observers, source finders, translators, specialists, reviewers, community contributors, developers and AI-agent operators. It provides staged readiness gates and draft invitation text. This guide remains the more specific source for contributor disclosure, evidence, independence, credit and safeguards; the strategy does not override it.
 
