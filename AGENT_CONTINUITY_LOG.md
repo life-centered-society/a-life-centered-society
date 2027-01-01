@@ -857,7 +857,7 @@ Clarified that the 2026-12-29 Phase 1 sequence is historical planning rather tha
 
 Screened the 61 open issues by title/body and selected recent comment histories and linked records. Recorded a first-pass classification in [Repository Housekeeping Audit](REPOSITORY_HOUSEKEEPING_AUDIT_2026-12-31.md): current maintenance/continuity (#61, #46, #45); life-first research (#38, #40, #44); blocked off-platform backup (#49); connected but not lead workstreams (#60, #52–58, #41–43, #1–8); passive invitations awaiting contributors/reviewers/owner action (#9, #10–37, #47–48, #50–51, #59); and #39 as a potential duplicate of #49 requiring transfer/confirmation of its second-copy and recurring-schedule requirements. Checked overlap candidates including #10/#34, #17/#31, #30/#35/#50, #32/#48, #18/#59 and #21/#22; related scope is not automatically duplication.
 
-Added status clarifications to Issues #36, #39 and #60. No issues were closed, deleted, relabelled or reassigned. This is not a full comment-by-comment audit of every issue; no external outreach or recruitment was undertaken.
+Added status clarifications to Issues #36, #39 and #60, and later to #52, #53 and #58. At the initial triage point no issues were closed. Issue #39 was subsequently reconciled against the backup runbook and closed as a duplicate of #49; no other issue was closed, deleted, relabelled or reassigned. This is not a full comment-by-comment audit of every issue; no external outreach or recruitment was undertaken.
 
 
 ### 2026-12-31 — Backup issue duplicate reconciled
