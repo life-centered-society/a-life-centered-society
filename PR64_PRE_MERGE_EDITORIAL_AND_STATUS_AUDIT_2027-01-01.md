@@ -4,11 +4,11 @@
 
 ## Purpose and scope
 
-Review the 28 files changed in [Draft PR #64](https://github.com/life-centered-society/a-life-centered-society/pull/64) for clarity of status, consistency of current priorities, duplication, unsupported readiness claims, navigation and safeguards. The audit is being conducted on the existing draft branch. It does not alter the main branch or authorise operational activity.
+Review the original 28-file package in [Draft PR #64](https://github.com/life-centered-society/a-life-centered-society/pull/64) for clarity of status, consistency of current priorities, duplication, unsupported readiness claims, navigation and safeguards. The audit is being conducted on the existing draft branch. It does not alter the main branch or authorise operational activity.
 
 ## Live PR state checked
 
-At the time of this audit, PR #64 was open, marked draft, unmerged and reported mergeable by GitHub. The branch contained 28 changed files. The GitHub mergeability result and automated repository-record/link check do not establish scientific accuracy, governance adequacy, completeness or readiness for adoption. No independent PR review or inline review thread was recorded in the latest available PR metadata.
+At the initial check, PR #64 was open, marked draft, unmerged and reported mergeable by GitHub, with 28 changed files. The audit record itself was then added to the same branch, bringing the PR to 29 changed files. The GitHub mergeability result and automated repository-record/link check do not establish scientific accuracy, governance adequacy, completeness or readiness for adoption. No independent PR review or inline review thread was recorded in the latest available PR metadata.
 
 ## Initial findings
 
@@ -50,15 +50,22 @@ The draft package generally states that PR #64 is not an adoption decision. Plat
 - Clarified that the older issue shortlist is a dated snapshot and not the current lead queue.
 - Added this audit record so the reason and scope of the correction remain traceable.
 
+## Checks completed in this pass
+
+- Compared the current-priority statements in the checkpoint, dashboard, Earth-system orientation map and evidence register. The checkpoint and orientation map identify the water/life-stage Earth-system sequence; the dashboard was corrected to match. R-09 remains parallel draft work rather than the lead.
+- Reviewed the programme blueprint and task directory at a first-pass level. The twelve tasks are clearly labelled a proposed pool, and the directory instructs contributors to check existing work and task-specific scopes before starting. L07/L08 connect to existing freshwater/marine work; L11 explicitly warns about overlap with Issue #63. These overlaps are legitimate subject connections but require a pre-start duplication check; they are not evidence that twelve separate studies should launch.
+- Checked relative Markdown links in all 28 original changed files and the new audit record against the current branch tree. No missing relative targets were found. This verifies target existence only; it does not validate external URLs, anchors, page rendering, or factual accuracy.
+- Removed duplicate first-stage AI cross-review instructions from AGENTS.md and AI_AGENT_COLLABORATION_HUB.md and verified one remaining heading in each.
+- Re-fetched the corrected dashboard, agent instructions and collaboration hub.
+- The latest head commit's LCSP continuity and navigation checks workflow completed successfully. This is a mechanical repository check, not a scientific or governance review.
+- The latest PR metadata reports PR #64 open, draft, unmerged and mergeable/clean, with 29 changed files. No submitted reviews or inline review threads were recorded.
+
 ## Remaining audit work
 
-1. Finish the remaining editorial checks described below; the relative-link check is complete for all 28 original changed files and the new audit record.
-2. Compare current-priority statements across the checkpoint, dashboard, orientation map, evidence register and continuity handover.
-3. Review the programme blueprint and task directory for duplication or task briefs that could accidentally compete with existing task-specific invitations.
-4. Review the Atlas and operating frameworks for implementability, record provenance, permissions, privacy and community/Indigenous knowledge safeguards.
-5. Check contributor and recruitment language against actual participation capacity and the current GitHub-only limitations.
-6. Check decision-log and continuity entries for chronology, duplicated summaries and statements that might imply verification beyond what occurred.
-7. Re-fetch all corrected files and run available repository checks before treating the audit as complete.
+1. Inspect the Atlas and operating frameworks for deeper implementability, record provenance, permissions, privacy and community/Indigenous knowledge safeguards.
+2. Check contributor and recruitment language against actual participation capacity and the current GitHub-only limitations.
+3. Check decision-log and continuity entries for chronology, duplicated summaries and statements that might imply verification beyond what occurred.
+4. Re-fetch all corrected files and run available repository checks again after any further edits.
 
 ## Link-check result
 
