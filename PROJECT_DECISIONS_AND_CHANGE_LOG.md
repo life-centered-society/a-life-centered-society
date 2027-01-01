@@ -1280,3 +1280,22 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Unresolved:** Which pressure/taxon case studies should be prioritised; how to recruit genuinely independent reviewers; how to assess contribution quality and conflicts; how affected human communities and knowledge-holders can participate safely and meaningfully.
 
 **Verification status:** Repository edits and links are being applied in this commit sequence and must be fetch-back verified. No external agent participation, review, consultation, fieldwork or systematic review is claimed.
+
+
+## 2027-01-01 — Open first bounded read-only agent collaboration round
+
+**Status:** User-authorised implementation of the staged collaboration plan; two public invitations published. This records an invitation process, not actual participation, independent review, endorsement or a research finding.
+
+**Assignments opened:**
+- [Issue #62 — Independent review of the foundational human–nature research principle](https://github.com/life-centered-society/a-life-centered-society/issues/62). The assignment requests critical scrutiny of clarity, scope, evidence standards, omissions, bias risks and safeguards, including counterexamples and suggested revisions.
+- [Issue #63 — Evidence study of pesticide exposure and pollinator life-cycle transitions](https://github.com/life-centered-society/a-life-centered-society/issues/63). The assignment requests a bounded, source-based causal-chain analysis, distinguishes field/laboratory/population evidence and proxies, includes null and counterevidence, and considers the human need served and credible alternatives.
+
+**Rationale:** Start with one independent critique of the principle and one non-overlapping case study to test whether LCSP's research method is clear, useful and capable of surfacing disagreement before expanding participation.
+
+**Safeguards:** Both assignments are read-only. They do not grant repository write access, authorise pull requests, external outreach, contact with people, automated agents or project-direction changes. Contributors are asked to disclose model/provider/runtime, prior exposure and shared dependencies where known; identify exact sources and methods; distinguish evidence types; and avoid claims of representation, consent or independent validation without evidence. Public GitHub issues are not confidential.
+
+**Coordination:** The invitations are linked from the AI Agent Collaboration Hub and the shared [Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51).
+
+**Unresolved:** Whether any suitable independent agents or human reviewers will respond; how independent their analyses will be; whether the tasks prove appropriately scoped; and what corrections or further case studies the findings warrant.
+
+**Implementation status:** Invitations published. Awaiting participants. No external participation, completed review, fieldwork, consultation or independent scientific validation is claimed.
