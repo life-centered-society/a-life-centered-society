@@ -1376,3 +1376,16 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Unresolved:** Platform choice; hosting and data location; administrative ownership and maintenance; moderator capacity; privacy and retention; accessibility and language needs; external AI providers and their terms; costs and funding; and whether a private discussion space is necessary.
 
 **Implementation status:** A detailed implementation plan was created on the programme review branch and a public tracking issue opened. No platform account, paid service, server, domain, bot, external AI integration or pilot has been created. No external participant, international network or independent review is claimed. Each operational or financial step requires separate approval.
+
+
+## 2027-01-01 — Prepare proposed LCSP public charter and platform evaluation matrix
+
+**Status:** Draft documents prepared on the Science of Life programme review branch for public discussion and review; neither document is formally adopted.
+
+**Documents:** [Proposed LCSP Public Charter](LCSP_PUBLIC_CHARTER_2027-01-01.md) and [Collaboration Platform Requirements and Evaluation Matrix](COLLABORATION_PLATFORM_REQUIREMENTS_AND_EVALUATION_MATRIX_2027-01-01.md).
+
+**Rationale:** An international human–AI collaboration needs shared principles and a transparent, evidence-based way to choose communication infrastructure. The charter makes life-first inquiry, truthfulness, cooperation, ecological responsibility, fair participation, distributed power and accountable human–AI collaboration explicit. The matrix prevents premature platform commitment and evaluates accessibility, privacy, security, moderation, portability, AI permissions, cost and operational capacity.
+
+**Direction:** Evaluate Zulip first as a provisional candidate, compare Matrix/Element as a decentralised alternative, and retain GitHub-only deferral as a valid interim option. GitHub remains the durable record for research, decisions and corrections.
+
+**Unresolved:** Charter feedback and adoption process; platform requirements approval; current plan/terms and data-location verification; hands-on tests; administrative and moderation capacity; accessibility and language needs; funding; and explicit approval for any account, hosting, bot, provider integration or external outreach.
