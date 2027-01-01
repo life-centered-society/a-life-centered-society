@@ -38,6 +38,19 @@ For each task, produce a proportionate report with: question and scope; living s
 
 ## Cluster B — Plants and pollinators
 
+
+### L09 — Soil and nutrient cycles
+
+**Question:** How do living organisms and physical-chemical processes interact to form, maintain and change soils and the cycling of nutrients in a specified ecosystem?
+
+**Scope:** Select a defined soil type, habitat, land-use context or nutrient pathway, with a stated geography and time period. Do not treat all soils, nutrients or land uses as interchangeable.
+
+**Investigate:** Soil formation and horizons; mineral and organic matter; microbial, fungal, plant and animal contributions; decomposition and nutrient transformations; carbon and nitrogen pathways, and other nutrients where relevant; root and soil-fauna interactions; soil structure, water movement and retention; disturbance, erosion, compaction, contamination and recovery.
+
+**Evidence cautions:** Distinguish nutrient concentration, availability, flux and biological uptake. Record sampling depth, season, spatial variation, soil properties and analytical method. Do not infer whole-ecosystem carbon storage, soil health or long-term fertility from one indicator without supporting evidence. Separate short-term changes from durable changes and account for off-site movement.
+
+**Deliverable:** A bounded process map showing organisms, soil conditions and nutrient pathways, with measured indicators, relevant pressures, evidence limits, counterexamples and links to microbial, fungal, plant, freshwater and recovery research.
+
 ### L03 — Plant development
 
 **Question:** What conditions affect plant germination, development, reproduction and population persistence in a specified context?
