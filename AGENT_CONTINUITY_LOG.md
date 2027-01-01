@@ -1095,3 +1095,10 @@ Updated checkpoint, research agenda, evidence register, Atlas register, Earth-sy
 Added [Local Persistence, Dormant-Stage Emergence and Recolonisation After Drying — Selected Evidence Map](LOCAL_PERSISTENCE_DORMANT_EMERGENCE_RECOLONISATION_EVIDENCE_MAP_2027-01-01.md). This extends protist dormancy research to bacterioplankton, stream macroinvertebrates and wetland plants. It distinguishes active local refuge persistence, emergence from local dormant banks, external dispersal and mixed assembly; records how post-refill similarity alone cannot identify source or same-individual survival; and specifies stronger source-attribution designs combining time-series sampling, sediment viability tests, source-habitat sampling, dispersal manipulations and genetic/source tracking.
 
 **Next:** compare source-attribution methods by taxon; repeated-cycle seed-bank depletion; post-emergence feeding/growth/reproduction/recruitment. No flagship case selected. Selected-source desk research only.
+
+
+### 2027-01-01 — Source-attribution methods extension
+
+Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and Inference Guide](SOURCE_ATTRIBUTION_METHODS_FOR_POST_DISTURBANCE_RECOVERY_2027-01-01.md). It evaluates what eDNA/sedDNA, population assignment, parentage, microbial strain sequencing, individual tags/telemetry, local propagule emergence, experimental exclusions/additions and hydrological mapping can establish and where each inference fails. The evidence ladder distinguishes detection, viability, origin, establishment, demographic contribution and flourishing.
+
+**Next:** field-tested designs in temporary ponds and intermittent streams; dormant-bank replenishment/depletion; strain-resolved microbial source tracking; evidence gaps for fungi, protists and groundwater-dependent life. No flagship case selected. Targeted methods desk synthesis only.
