@@ -202,3 +202,10 @@ See [Ecological Capacities That Maintain Life Across Generations](ECOLOGICAL_CAP
 ## Population genetic and evolutionary dimensions
 
 See [Genetic Diversity, Effective Population Size and Adaptive Persistence](GENETIC_DIVERSITY_EFFECTIVE_POPULATION_SIZE_AND_ADAPTIVE_PERSISTENCE_2027-01-01.md). Environmental change alters selection pressures, while habitat fragmentation and altered movement can change gene flow and effective population size. Genetic effects must be interpreted alongside physical habitat, ecological interactions, demographic rates and disturbance history; genomic metrics alone do not establish ecological persistence.
+
+
+### 2027-01-01 — Climate and energy exchanges connected to biological outcomes
+
+Added [Climate, Energy Exchanges and Life — Selected-Source Research Note](CLIMATE_ENERGY_EXCHANGES_AND_LIFE_RESEARCH_NOTE_2027-01-01.md). It links the Earth energy budget and ocean heat storage (IPCC AR6 WG1) to assessed terrestrial and freshwater biological responses (IPCC AR6 WGII), including phenology, range shifts, life-stage timing and species-specific exceptions. It emphasises that physical climate indicators do not directly establish organism exposure or demographic outcomes, and that phenological mismatch is a plausible pathway requiring case-specific evidence rather than an automatic inference of population decline.
+
+This is a targeted synthesis of NASA and IPCC orientation/assessment sources, not a systematic review, primary-data analysis or independent review. Next: select primary studies pairing measured exposure or environmental cues with organism-level life-history endpoints, including marine examples and interacting stressors. Link this with the existing water/hydrology and water-life-stage notes rather than treating climate and hydrology as separate silos.
