@@ -31,6 +31,8 @@ A closer inspection already clarifies several relationships and argues against t
 - `OPEN_QUESTIONS.md` is a broad question bank; `OPEN_PROBLEM_REGISTER.md` frames seven provisional problems; `OPEN_PROBLEM_RESEARCH_TASKS.md` turns those into bounded desk-research invitations. These are different levels of abstraction, although cross-links and status authority need checking.
 - `GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md` sets the research mandate; `GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_INITIAL_REGISTER.md` indexes topics and existing project material; the portfolio crosswalk is a strategic coverage/gap map. Their functions are complementary, but future updates should avoid maintaining duplicate evidence summaries in all three.
 
+The two roadmap files now contain short role statements and cross-links clarifying their distinct purposes and directing readers to the Current Project Checkpoint for present sequencing.
+
 
 | Cluster | Files with overlapping roles | Recommended canonical distinction |
 |---|---|---|
