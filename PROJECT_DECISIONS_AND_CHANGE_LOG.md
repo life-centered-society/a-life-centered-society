@@ -1208,3 +1208,14 @@ Added [Ecological Recovery, Succession and Long-Term Outcomes for Life](ECOLOGIC
 **Interpretation:** recovery is multidimensional and asynchronous; aggregate indicators can return while composition, population fitness, relationships or functions remain altered. No universal recovery timetable or single flourishing measure is inferred.
 
 **Status:** new note created; related project records are being updated and fetch-back verified. No systematic review, raw-data reanalysis, fieldwork, monitoring, consultation or independent review is claimed. Next: comparative case matrix across forest, wetland/freshwater, marine/coral and soil/microbial systems. This work does not replace the current lead Earth-system inquiry.
+
+
+## 2027-01-01 — Research implementation record: comparative ecological recovery matrix
+
+**Record type:** research progress, not a new foundational or societal-design decision.
+
+Added [Comparative Ecological Recovery Case Matrix — Forest, Wetland, Marine and Soil Systems](COMPARATIVE_ECOLOGICAL_RECOVERY_CASE_MATRIX_2027-01-01.md). Selected cases compare secondary forest succession, post-fire soil invertebrates, restored wetlands, wetland refugia after drought, intermittent-stream restoration under flow extremes, coral reef recovery, reef fish habitat flexibility, coral restoration and soil microbial/plant–soil legacies.
+
+**Interpretation:** physical and biological recovery are not synonymous; taxa, life stages and functions follow different trajectories; refugia and alternate habitats can support some organisms without proving equivalence for all; interventions may fail where enabling conditions remain unsuitable.
+
+**Status:** comparative selected-source matrix created; connected records are being updated and fetch-back verified. No systematic review, raw-data reanalysis, fieldwork, monitoring, consultation or independent review is claimed. Next: inspect one longitudinal case in depth. No new foundational decision.
