@@ -981,3 +981,16 @@ The research reinforces that community placement is not sufficient: personal cho
 **Open questions:** Can studies be found that jointly measure ecosystem process persistence and the survival, reproduction, condition or population persistence of the organisms sustaining or depending on those processes? What taxon-appropriate measures are needed for fungi and microbes? How can longer time horizons be incorporated?
 
 **Next:** Target integrated long-term studies and seek independent specialist criticism. R-09 remains Draft findings.
+
+
+## 2026-12-31 — R-09 integrated ecosystem/population measurement audit
+
+**Status:** Research-method audit within the authorized R-09 continuation; draft findings, not a new foundational decision.
+
+**Record:** [R-09 — Audit of Studies Measuring Ecosystem Processes Alongside Population Outcomes](R09_INTEGRATED_ECOSYSTEM_AND_POPULATION_MEASUREMENT_AUDIT_2026-12-31.md).
+
+**Selected evidence:** An eight-year marine damselfish demographic field manipulation; 17-year grassland experiment tracking community productivity and population stability; a multi-function grassland stability study; and a soil-fungal diversity experiment measuring ten ecosystem functions.
+
+**Finding:** Integrated designs exist, but the endpoints are partial and non-equivalent. Population stability is not individual survival; community productivity is not the condition of each organism; ecosystem multifunctionality is not the flourishing of every fungal or microbial taxon. This targeted search does not establish that comprehensive integrated studies are absent.
+
+**Method implication:** For every R-09 study, explicitly record the organizational levels and endpoints measured, the time horizon and which important outcomes remain unmeasured. Prioritize research that jointly measures ecosystem processes and individual/population outcomes in the same system.
