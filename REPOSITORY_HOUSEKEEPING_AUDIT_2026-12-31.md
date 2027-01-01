@@ -126,7 +126,7 @@ No research finding, foundational principle, historical event or user decision w
 
 ## 10. First-pass open-issue triage — 2026-12-31
 
-The default-branch open-issue API returned **61 open issues**. Titles and issue bodies were screened; selected comment histories and linked project records were checked for current activity, completion evidence, overlap and authorization boundaries. This is a first-pass triage, not a full comment-by-comment audit of all 61 threads. No issues were closed or deleted.
+The initial default-branch open-issue API snapshot returned **61 open issues**. Titles and issue bodies were screened; selected comment histories and linked project records were checked for current activity, completion evidence, overlap and authorization boundaries. This is a first-pass triage, not a full comment-by-comment audit of all threads. After the backup-issue reconciliation below, **Issue #39 was closed as a duplicate of #49**, leaving 60 open issues at the latest check.
 
 | Proposed classification | Issues | Current interpretation |
 |---|---|---|
@@ -135,7 +135,7 @@ The default-branch open-issue API returned **61 open issues**. Titles and issue 
 | **Blocked or awaiting owner-dependent configuration** | #49 | Off-platform backup destination and off-platform restore remain outstanding. Same-platform backup integrity and restoration tests are verified; they do not establish provider independence. |
 | **Connected workstreams, not current lead priorities** | #60, #52, #53, #54–58, #41–43, #1–8 | These concern testing/participation, essential work and money-free coordination, comparative essential services, care/disability research, comparative societies, AI, and earlier research assignments. Their relevance is not erased, but current sequencing should follow the life-first checkpoint. Issues #54–58 have bounded research outputs published; those outputs are not independent review or consultation. Issues #1–8 are older task invitations and should be checked against current programme scope before being treated as active assignments. |
 | **Passive invitations awaiting contributors, reviewers, submissions or owner approval** | #9, #10–37, #47, #48, #50, #51, #59 | These issues do not establish that an invitation was acted upon or that a reviewer, participant, partner or AI agent engaged. #9 explicitly says no invitations have been sent and awaits maintainer action. #47–48 await independent walkthroughs; #59 awaits the user's choice about any Claude invitation. #51 is a standing coordination room, not evidence of agent participation. #36 remains a research/collaboration invitation only, not an operational pilot. |
-| **Potential duplicate / supersession candidate requiring reconciliation** | #39 in relation to #49 | Both address independent repository backup and recovery. #49 is the more detailed and current execution record, with repeated same-platform restore tests and an explicit off-platform gap. Issue #39 also includes a second separately controlled/offline copy and recurring backup/restore schedule. Those requirements must be transferred or confirmed before #39 can safely be closed as duplicate. A comment was added to #39; no closure was made. |
+| **Resolved duplicate** | #39 → #49 | Both addressed independent repository backup and recovery. Before closing #39 as a duplicate, the runbook was checked and confirmed to preserve its additional requirements for a second separately controlled/offline copy, backup frequency, restoration checks and retention. Issue #49 remains the active execution record for the outstanding off-platform destination and restore. A reconciliation comment was added to #49 and #39 was closed with GitHub's duplicate reason. |
 
 ### Overlap checks — do not assume every related issue is a duplicate
 
@@ -152,7 +152,7 @@ The default-branch open-issue API returned **61 open issues**. Titles and issue 
 1. Keep #61, #46, #45, #49, #38, #40 and #44 visible as current maintenance, continuity or life-first research pointers.
 2. Keep connected societal and care research issues available, but do not let their older sequence override the current life-first priority.
 3. Treat unclaimed invitation issues as passive invitations, not active tasks or evidence of participation. Do not send invitations or recruit reviewers without explicit authorization.
-4. Reconcile #39 against #49 before closing either; preserve the second-copy and recurring-schedule requirements.
+4. Continue #49 as the active backup task; the second-copy and recurring-schedule requirements remain in the backup runbook.
 5. Check inbound links and contribution history before marking any broad invitation issue superseded. No issue should be closed solely because it is old or has no comments.
 
-The three status-sensitive threads #36, #39 and #60 received dated clarification comments. No issue was closed, deleted, relabelled or reassigned in this pass.
+The status-sensitive threads #36, #39 and #60 received dated clarification comments. #39 was then closed as a duplicate of #49 after its distinct requirements were confirmed in the runbook. No other issue was closed, deleted, relabelled or reassigned.
