@@ -69,7 +69,7 @@ Issue #46 is a coordination/handover thread, not the authority for project decis
 
 ## 5. Current work and live task pointers
 
-All issues below were fetched on 2026-12-30; states can change.
+Selected issue states below were rechecked on 2026-12-31; see the [Repository Housekeeping Audit](REPOSITORY_HOUSEKEEPING_AUDIT_2026-12-31.md) for first-pass triage of the open-issue list. States can change.
 
 | Issue | Purpose | Current status / next step |
 |---|---|---|
