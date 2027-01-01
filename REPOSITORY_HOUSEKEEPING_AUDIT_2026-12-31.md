@@ -233,3 +233,13 @@ Fetched the full issue bodies and all available comments for selected overlap gr
 - #21 vs #22: #21 invites review of four sector continuity plans; #22 invites review of the underlying evidence synthesis and failure-mode audit as well as the plans. #22 has three comments recording subsequent evidence/protocol additions; #21 has zero comments. Scope overlaps, but the review targets differ. Do not close either without further evidence of supersession.
 
 No issue in this batch was closed, relabelled or reassigned. Comment counts are a snapshot of the retrieved histories. The findings do not establish that an invitation has been acted upon beyond the explicitly recorded contribution in #18 and the one submission in #30; they do not establish broad participation or independent specialist review.
+
+## 15. Older research invitations #1–8 — status and scope check — 2026-12-31
+
+Fetched all eight issue bodies and complete available comment histories. All eight remain open and had zero comments in the retrieved histories. Their original scopes are:
+
+- #1 community food systems; #2 clean-water protection/restoration; #3 housing access through existing capacity; #4 reliable essential services without coercive work requirements; #5 local autonomy and wider emergency coordination; #6 connecting/repurposing existing systems; #7 measuring whether life is flourishing; #8 AI contribution and accountability.
+
+These are broad research invitations, not evidence that the work was performed. They overlap thematically with newer research notes, programme areas and current workstreams, but the overlap is not enough to prove that any task is fully answered or duplicated. In particular, #7's broad measurement question remains relevant to the life-first inquiry, while #4 and #5 are connected societal-design questions rather than the current lead research priority. #8 is connected to AI research/participation safeguards, not proof of AI review or validation. #1–3 and #6 also remain useful topic pointers, but their present task status should be checked against the current portfolio crosswalk before any future work is assigned.
+
+No issue in this batch was closed, relabelled or reassigned. Do not treat the absence of comments as evidence that a task is obsolete or completed. The next useful maintenance step is to add cross-links or explicit supersession only where a current source document demonstrably answers the original bounded question; that comparison has not yet been completed.
