@@ -306,3 +306,10 @@ A coordinated set of working drafts has been prepared on review branch `draft/sc
 - [Human and AI Contributor Guide](HUMAN_AND_AI_RESEARCH_CONTRIBUTOR_GUIDE_2027-01-01.md)
 
 **Status:** Draft package prepared for review; not merged into the default branch and not formally adopted. The twelve tasks are proposed, not claimed as staffed or completed. No new external participation, independent review, fieldwork, consultation or ecological outcome is claimed. Existing public tasks and issue-specific scopes remain authoritative for their own work.
+
+
+## International human–AI collaboration environment
+
+A proposed development priority is being planned and tracked in [Issue #65](https://github.com/life-centered-society/a-life-centered-society/issues/65). The [implementation plan](INTERNATIONAL_HUMAN_AI_COLLABORATION_ENVIRONMENT_PLAN_2027-01-01.md) recommends evaluating Zulip for structured topic-based collaboration while retaining GitHub as the canonical record, and comparing Matrix/Element as a decentralised alternative.
+
+**Status:** Planning only on the Science of Life programme review branch. No platform account, hosting, bot, provider integration or pilot exists. No external participants or operational international network are claimed. Platform selection, hosting, spending, outreach, data transfer and external integrations require separate approval.
