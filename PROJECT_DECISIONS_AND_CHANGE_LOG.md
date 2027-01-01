@@ -1006,3 +1006,15 @@ The research reinforces that community placement is not sufficient: personal cho
 **Method implication:** Record life stages, spatial context, duration, measured organizational levels, endpoints, proxies and missing outcomes. A research platform's stated aims do not prove complete or jointly analysed data. Abundance and population stability are not measures of individual flourishing.
 
 **Status/limits:** R-09 remains Draft findings. Targeted desk audit only; no systematic review, comprehensive dataset audit, fieldwork or independent specialist validation. No new foundational LCSP decision is made.
+
+## 2026-12-31 — R-09 Cedar Creek E120 public dataset coverage audit
+
+**Status:** Supplementary evidence audit within the authorized R-09 continuation; draft findings, not a new foundational decision.
+
+**Record:** [R-09 — Cedar Creek E120 Public Dataset Coverage Audit](R09_CEDAR_CREEK_E120_PUBLIC_DATASET_COVERAGE_AUDIT_2026-12-31.md).
+
+**Finding:** The current public catalogue lists 28 data years of aboveground plant biomass (1996–2023), ten years of arthropod sweep-net sampling (1996–2006), eleven years of root biomass, and soil carbon/nitrogen records with eight data years each. A published supplementary dataset pairs plant biomass and soil nitrate with insect sample counts and richness. These are partial process/organism integrations, not direct measures of individual survival, condition or reproduction.
+
+**Qualification:** Small mammals, fungi, bacteria, earthworms and other soil organisms are among E120's stated research objectives, but corresponding datasets were not visible in the E120 catalogue listing inspected. Do not infer that measurements are absent from all archives. Catalogue spans do not mean annual sampling. A current catalogue biomass record extends to 2023/28 data years; an older indexed record showed 2021/26, so the live catalogue was used and the discrepancy documented.
+
+**Next:** Inspect dataset metadata and tables, search other Cedar Creek experiment identifiers for the stated taxa, and test whether datasets can be linked by plot and sampling date. No raw-data analysis or comprehensive archive audit has yet occurred. R-09 remains Draft findings.
