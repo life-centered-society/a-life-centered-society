@@ -175,9 +175,9 @@ The [Living-World Research Portfolio Crosswalk, Section 16](LIVING_WORLD_RESEARC
 This is a first-pass map of LCSP's current materials, not a census of global scientific knowledge or a complete repository audit. Its gaps describe thin or untraceable project coverage, not proof that research does not exist. The matrix deliberately does not impose equal paper quotas or select a new flagship question. Agents should use it to guide careful source tracing and portfolio balancing while preserving evidence maturity and the distinction between ecosystem functioning and organism/population outcomes.
 
 
-## 4. File-traceable coverage map and next-direction pointer — 2027-01-01
+## 4. File-traceable coverage map — 2027-01-01
 
-See the [Living-World Coverage Evidence Map](LIVING_WORLD_COVERAGE_EVIDENCE_MAP_2027-01-01.md) for a file-traceable inventory of current LCSP material, evidence maturity, and coverage gaps. The map recommends a bounded orientation map of Earth-system conditions that sustain and shape life as the next possible research direction. This is a recommendation for owner consideration, not an adopted research selection.
+See the [Living-World Coverage Evidence Map](LIVING_WORLD_COVERAGE_EVIDENCE_MAP_2027-01-01.md) for a file-traceable inventory of current LCSP material, evidence maturity, and coverage gaps. The project owner subsequently adopted the Earth-system direction; the active workstream and orientation map are recorded in Section 5.
 
 
 ## 5. Owner-adopted Earth-system workstream — 2027-01-01
