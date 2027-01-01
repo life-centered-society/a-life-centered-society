@@ -518,3 +518,8 @@ Added [NEXT_GENERATION_RESERVE_REPLENISHMENT_AND_DISTURBANCE_INTERVALS_2027-01-0
 ## 2027-01-01 — Connected habitats and ecological support audit entry
 
 Added [CONNECTED_HABITATS_REFUGIA_AND_ECOLOGICAL_SUPPORT_FOR_RECOVERY_2027-01-01.md](CONNECTED_HABITATS_REFUGIA_AND_ECOLOGICAL_SUPPORT_FOR_RECOVERY_2027-01-01.md). The note extends the water/reserve-renewal thread to networks of refuges, source populations, resources and ecological interactions. It explicitly records the counterexample that a refuge can support resident persistence without supplying recolonists, and that perennial sources may be critical. Connectivity can carry organisms/resources and also stressors; no universal benefit is inferred. Selected-source desk synthesis only.
+
+
+## 2027-01-01 — Ecological relationships audit entry
+
+Added [ECOLOGICAL_RELATIONSHIPS_FOOD_WEBS_MUTUALISMS_AND_ECOSYSTEM_PROCESSES_2027-01-01.md](ECOLOGICAL_RELATIONSHIPS_FOOD_WEBS_MUTUALISMS_AND_ECOSYSTEM_PROCESSES_2027-01-01.md). This selected-source note covers food webs, mutualisms/pollination, decomposition and nutrient transfer, and ecosystem engineering. It distinguishes interaction networks from ecosystem functions and organism/population outcomes. Counterweights include drought-related food-web flow reduction despite preserved network properties, context-dependent pollinator effects, and beaver engineering that increased landscape plant richness in one setting but reduced local stream invertebrate richness while increasing production in another. Targeted desk synthesis only.
