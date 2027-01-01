@@ -1056,3 +1056,8 @@ Key safeguards: distinguish exact microhabitat exposure from habitat-level measu
 Updated checkpoint, research agenda, evidence register, Atlas register, Earth-system orientation map, decision implementation status, housekeeping audit and continuity log. Fetch changed files back and check workflow status.
 
 Completion boundary: targeted selected-study extraction only; not systematic review, formal evidence grading, raw-data analysis, meta-analysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent specialist review. No external participation or real-world action is claimed.
+
+
+### 2027-01-01 — Primary-study matrix reconciliation
+
+Fetched back and verified the new primary-study matrix and all eight linked project records plus Earth-system orientation map; all contained the new matrix pointer where expected. Coordination Issue #61 received progress comment 8287440606: https://github.com/life-centered-society/a-life-centered-society/issues/61#issuecomment-8287440606. The continuity workflow triggered by the orientation-map update (run 53177545342) was in progress at verification; several immediately preceding runs were cancelled by subsequent rapid commits. Do not report a passing workflow until the final run is checked.
