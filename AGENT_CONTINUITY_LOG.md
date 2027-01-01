@@ -1313,3 +1313,13 @@ Added [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD
 - **Decision status:** User-confirmed strategic clarification; no new complete societal model or implementation mechanism adopted.
 - **Limits:** Targeted selected-source desk synthesis, not systematic review, meta-analysis, fieldwork, raw-data analysis, consultation, independent review or testing of a social model. No claim of literal zero impact or universal effectiveness of local/polycentric governance.
 - **Next action:** Extend direct field evidence for insect and fungal reproductive bottlenecks; then map specific human pressures to life-cycle stages and ecological relationships, alongside institutional research on preventing concentration of power, knowledge and resources.
+
+
+### 2027-01-01 — Insect and fungal reproductive bottlenecks
+
+- **Purpose:** Extend reproductive bottleneck research beyond plant and marine cases, as directed in the previous handover.
+- **Sources inspected:** Azerefegne et al. (2001) *Acraea acerata* field demography; Solbreck & Widenfalk (2020) gall-midge long diapause and patch census; 2025 *Luehdorfia chinensis* larval starvation study; AM fungal soil-spore viability/infectivity studies; ectomycorrhizal spore germination/infectivity study; Henning et al. (2018) prairie manipulation; 2017 *Phytophthora capsici* experimental field-population genetic study.
+- **Work performed:** Distinguished multi-stage insect field demography from lab treatment and projection; distinguished fungal spore presence from viability, germination, infectivity, host colonisation and genetic population change; recorded pathogen persistence as a biological outcome that is not inherently beneficial.
+- **Changes made:** Added [INSECT_FUNGAL_REPRODUCTIVE_BOTTLENECKS_FIELD_DEMOGRAPHY_AND_PROPAGULE_FUNCTION_2027-01-01.md](INSECT_FUNGAL_REPRODUCTIVE_BOTTLENECKS_FIELD_DEMOGRAPHY_AND_PROPAGULE_FUNCTION_2027-01-01.md); updated checkpoint, agenda, evidence register, Atlas and decision log.
+- **Limits:** Targeted selected-source desk synthesis, not systematic review, raw-data reanalysis, fieldwork, consultation or independent review. The 2025 butterfly population decline is a model projection relative to a control, not an observed wild decline. Fungal studies differ in design and taxon; they do not establish a universal fungal reproductive model.
+- **Next action:** Map human pressures to specific reproductive and developmental transitions across plants, insects, fungi, aquatic organisms and microbes, tracing evidence from exposure through population and ecological outcomes.
