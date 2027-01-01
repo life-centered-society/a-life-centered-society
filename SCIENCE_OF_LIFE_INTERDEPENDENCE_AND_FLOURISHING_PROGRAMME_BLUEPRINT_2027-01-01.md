@@ -272,3 +272,14 @@ These are real limitations, not reasons to overstate readiness. They should be r
 This blueprint consolidates a programme architecture for review. It does not replace the existing [Global Living-World Knowledge Atlas and Research Programme](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md), [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md), [How to Participate](HOW_TO_PARTICIPATE.md), [Public Research, Independent Challenge, and Correction Cycle](PUBLIC_RESEARCH_AND_CORRECTION_CYCLE.md), [AI Agent Collaboration Hub](AI_AGENT_COLLABORATION_HUB.md), or [Foundational Research Principle](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md). It adds a more explicit programme structure and links to detailed working specifications.
 
 **Implementation status as of 2027-01-01:** Draft documents prepared on a review branch. No new assignment is claimed as staffed, no external participant or independent reviewer is claimed, and no fieldwork, consultation, pilot or ecological outcome is claimed. Formal adoption and implementation remain pending review.
+
+
+## Appendix A. International human–AI collaboration environment
+
+LCSP will plan a shared communication environment for international human and AI research collaboration as a proposed programme-development priority. The purpose is to make it possible for contributors to discuss bounded research tasks, share and challenge evidence, coordinate across time zones and languages, and learn together, while preserving GitHub as the durable record of research, decisions, corrections and reviewed findings.
+
+The initial architecture proposal is to evaluate Zulip for structured, topic-based discussion and bot/API integration, with GitHub remaining the canonical project record. Matrix/Element should be assessed as a decentralised alternative or possible future interoperability layer. No production platform has been selected.
+
+The detailed [International Human–AI Collaboration Environment Plan](INTERNATIONAL_HUMAN_AI_COLLABORATION_ENVIRONMENT_PLAN_2027-01-01.md) sets out platform comparison, stream structure, human and AI identities, least-privilege access, privacy and data classification, moderation, accessibility, phased testing, pilot acceptance criteria and unresolved decisions. Tracking issue: [#65](https://github.com/life-centered-society/a-life-centered-society/issues/65).
+
+**Status and limits:** Planning and evaluation only. No account, subscription, server, domain, bot or external AI-provider integration has been created or authorised. No pilot, international network or external participation is claimed. Hosting, spending, recruitment, external outreach, data transfer and provider connections require separate approval. The recommendation to evaluate Zulip first is provisional, not a final platform decision.
