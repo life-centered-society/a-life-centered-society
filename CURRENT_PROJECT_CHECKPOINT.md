@@ -331,3 +331,11 @@ Selected long-term/multilevel studies provide partial integration: Hixon et al. 
 **Conclusion:** These studies bridge levels but do not establish all aspects of individual condition or flourishing. Population stability is not individual survival; multifunctionality is not microbial flourishing. The targeted search does not prove that no comprehensive studies exist.
 
 **Method rule:** Record exactly which levels/endpoints a study measures and which remain unknown. Seek paired, long-term ecosystem-process and organism/population measurements. R-09 remains Draft findings.
+
+## 2026-12-31 — R-09 long-term and life-stage integrated evidence audit
+
+Added [R-09 — Long-term and Life-Stage-Aware Evidence Audit](R09_LONG_TERM_LIFE_STAGE_INTEGRATED_EVIDENCE_AUDIT_2026-12-31.md).
+
+New examples include a French grunt growth/survival trade-off between nursery and reef habitats across life stages; spatial variation in how juvenile microhabitat predicts later reef-fish abundance; Cedar Creek E120's long-term multi-level biodiversity research design; and a 17-year grassland study that separates community stability from population stability.
+
+**Interpretation:** Habitat value is life-stage-dependent; spatial setting and time horizon matter. Platform aims do not establish actual data completeness or integrated analysis. Abundance and population stability do not establish individual condition or flourishing. Record measured and unmeasured levels/endpoints, duration, taxa/life stages, proxies and context. R-09 remains Draft findings; targeted desk research only.
