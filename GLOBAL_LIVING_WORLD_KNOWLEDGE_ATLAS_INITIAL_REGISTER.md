@@ -172,3 +172,8 @@ This register is an initial navigation layer and work plan. It does not mean eve
 The [Living-World Research Portfolio Crosswalk, Section 16](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md#16-living-world-coverage-and-balance-audit--2027-01-01) now records an index-led coverage matrix across major organism groups, habitats, scales, life stages, evolutionary processes, Earth-system conditions and geography. It distinguishes named programme scope from registered topics, selected-source syntheses, primary-study/data audits, systematic synthesis and actual independent review or participation.
 
 This is a first-pass map of LCSP's current materials, not a census of global scientific knowledge or a complete repository audit. Its gaps describe thin or untraceable project coverage, not proof that research does not exist. The matrix deliberately does not impose equal paper quotas or select a new flagship question. Agents should use it to guide careful source tracing and portfolio balancing while preserving evidence maturity and the distinction between ecosystem functioning and organism/population outcomes.
+
+
+## 4. File-traceable coverage map and next-direction pointer — 2027-01-01
+
+See the [Living-World Coverage Evidence Map](LIVING_WORLD_COVERAGE_EVIDENCE_MAP_2027-01-01.md) for a file-traceable inventory of current LCSP material, evidence maturity, and coverage gaps. The map recommends a bounded orientation map of Earth-system conditions that sustain and shape life as the next possible research direction. This is a recommendation for owner consideration, not an adopted research selection.
