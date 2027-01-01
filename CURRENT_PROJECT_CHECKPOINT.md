@@ -290,3 +290,16 @@ Added [Marine and Freshwater Biodiversity — Habitat Context and Organism-Level
 **Core methodological safeguard:** Do not infer organism-level flourishing from aggregate ecosystem functioning, biomass, resource-use efficiency or community stability. Record who is present, who is lost, which populations persist, and the scale and context of each measurement.
 
 **Next bounded task:** Identify primary studies that directly measure organism- and population-level outcomes (survival, recruitment, reproduction, disease, physiological condition and behaviour), including less-observed taxa. Seek independent marine and freshwater specialist review. R-09 remains draft findings.
+
+
+## 2026-12-31 — R-09 organism/population outcomes and explicit interpretive safeguard
+
+Added [R-09 — Organism- and Population-Level Outcomes in Aquatic Systems](ORGANISM_POPULATION_OUTCOMES_AQUATIC_SYSTEMS_2026-12-31.md), a targeted desk synthesis of selected primary studies measuring survival, behaviour, growth, fecundity, recruitment, mortality and population establishment.
+
+**User-approved safeguard:** An ecosystem’s continued functioning is not, by itself, evidence that the organisms within it are surviving well or flourishing. Examine ecosystem-level functions alongside organism- and population-level outcomes; do not treat one as a substitute for the other.
+
+**Evidence examples:** Medaka habitat-complexity experiment (age-0+ recruitment/survival increased while age-1+ survival estimates and food conditions moved adversely); 1996–2022 Conasauga River fish monitoring (uneven declines among taxa); *Gammarus lacustris* translocation (limited establishment); caddisfly source-population differences in salinity response; Macquarie perch growth/longevity/fecundity/mortality contrasts; tidewater goby reproductive timing and persistence under salinity disturbance.
+
+**Interpretive caution:** A positive population growth rate, total fish count, biomass or maintained process can conceal unequal outcomes among species, populations, individuals or life stages. Record direct endpoints, affected taxa, distribution of benefits/costs, time horizon and proxy limitations. Do not assume one flourishing metric applies to all forms of life.
+
+**R-09 status:** Draft findings. Selected-source desk synthesis only; not systematic, meta-analytic, independently reviewed or comprehensive. The evidence remains weighted toward fish and aquatic invertebrates. Next: broaden marine and underrepresented taxa, then seek independent specialist review.
