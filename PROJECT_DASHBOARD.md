@@ -353,3 +353,8 @@ A second climate/energy extension examines field-based marine cohort evidence on
 ## Learning through questions
 
 LCSP welcomes curiosity, ordinary-language questions, unfinished thoughts and observations as valid starting points. Contributors do not need to be trained in AI or already know the right terminology. The shared practice is to clarify what is being asked, explore evidence and uncertainty, identify what is missing, refine questions where useful, and check answers—including AI answers. This should be welcoming rather than intimidating, and proportionate rather than burdensome. See [Learning Through Questions: An Open Practice for LCSP](LEARNING_THROUGH_QUESTIONS_OPEN_INQUIRY_PRACTICE_2027-01-01.md). This is documented on the programme draft branch and has not been merged into the default branch.
+
+
+## Marine life-cycle research extension — 2027-01-01
+
+A new targeted desk synthesis examines coral reproduction and settlement, adult broodstock and larval supply, seasonal planktonic–benthic recruitment in an Arctic fjord, and spatial variation in coral recovery. It keeps larval production, settlement, early survival, recruitment and longer-term recovery distinct. The evidence is selected and preliminary, not a systematic review or independent assessment. See [Marine Reproduction, Recruitment and Pelagic–Benthic Connections](MARINE_REPRODUCTION_RECRUITMENT_PELAGIC_BENTHIC_CONNECTIONS_2027-01-01.md). This extends the marine/coastal connection within the adopted Earth-system research direction; it does not replace that workstream.
