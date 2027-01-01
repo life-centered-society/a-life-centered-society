@@ -215,3 +215,7 @@ This remains a proposal for planning and evaluation. No platform has been select
 - [Platform Requirements and Evaluation Matrix](COLLABORATION_PLATFORM_REQUIREMENTS_AND_EVALUATION_MATRIX_2027-01-01.md) — requirements and comparison framework for Zulip, Matrix/Element and an interim GitHub-only approach.
 
 These documents are proposals on the programme review branch and do not establish platform selection or operational launch.
+
+## International contributor recruitment and onboarding
+
+The [International Contributor Recruitment and Onboarding Strategy](INTERNATIONAL_CONTRIBUTOR_RECRUITMENT_AND_ONBOARDING_STRATEGY_2027-01-01.md) sets out inclusive contribution pathways, a staged recruitment approach, draft invitation language, onboarding steps, safeguards and readiness gates. It is planning guidance only: no recruitment campaign, external invitation or partnership is claimed or authorised. Wider outreach should wait until tasks, review capacity, moderation and contribution handling are ready.
