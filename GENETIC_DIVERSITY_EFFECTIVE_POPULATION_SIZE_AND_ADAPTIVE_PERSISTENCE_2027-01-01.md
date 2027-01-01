@@ -189,3 +189,8 @@ No fieldwork, monitoring, consultation, external expert review or intervention h
 ## Cross-taxon extension: dormant reserves and genetic continuity
 
 See [Cross-Taxon Genetic Persistence, Dormancy and Population Renewal](CROSS_TAXON_GENETIC_PERSISTENCE_DORMANCY_AND_RENEWAL_2027-01-01.md). This comparison adds a plant field study in which seed-bank resurrection after more than five years restored genetic diversity and altered later population composition; microbial experiments in which endospore banks altered molecular evolution and bacteria–phage dynamics; a multi-year lake bacterioplankton time series; and fungal evidence on mixed mating and spatial gene flow. It reinforces that active-population samples may miss dormant genotypes, and that genetic variation, community diversity, organismal survival, reproduction and population renewal are separate outcomes.
+
+
+## Empirical caution: neutral diversity and actual performance
+
+See [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD_GENETIC_PERFORMANCE_AND_MUTUALISTIC_FUNGAL_VARIATION_2027-01-01.md). The full quantitative findings of Ho et al. (2024) show that, across 14 arthropod species and 286 natural populations, the overall neutral-diversity/performance relationship was weak and nonsignificant (r = 0.15). Longevity showed a positive association; reproduction did not show a statistically conclusive association. This directly cautions against treating neutral diversity as a sufficient proxy for fitness or population renewal.
