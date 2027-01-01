@@ -241,3 +241,11 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Current project material:** [Next-generation reserve replenishment note](NEXT_GENERATION_RESERVE_REPLENISHMENT_AND_DISTURBANCE_INTERVALS_2027-01-01.md); [Dormant biological reserves note](DORMANT_BIOLOGICAL_RESERVES_REPLENISHMENT_MAINTENANCE_DEPLETION_2027-01-01.md); [local persistence/recolonisation evidence map](LOCAL_PERSISTENCE_DORMANT_EMERGENCE_RECOLONISATION_EVIDENCE_MAP_2027-01-01.md).
 - **Evidence state:** Selected evidence includes a three-year field study of a zooplankter's resting-egg turnover, aquatic plant studies separating germination from seedling/reproductive success, hydroperiod timing experiments, and fungal propagule-form-specific infectivity responses. Evidence is species- and system-specific; no universal replenishment rate or safe disturbance interval is established.
 - **Next bounded action:** Seek multi-year field studies that measure active population, propagule production, viable bank size, emergence, recruitment and next-generation replenishment in the same system. Extend the evidence for protists, fungi and groundwater-dependent organisms.
+
+
+### NETWORK-01 — Connected habitats, refugia and ecological support
+
+- **Scope:** Hydrological and biological connectivity; refuge accessibility; source populations; resources and ecological interactions; persistence and recovery across changing water regimes.
+- **Project note:** [Connected habitats and recovery evidence note](CONNECTED_HABITATS_REFUGIA_AND_ECOLOGICAL_SUPPORT_FOR_RECOVERY_2027-01-01.md).
+- **Evidence state:** Selected studies/reviews indicate that refuge location, species movement traits, perennial source habitats, hydroperiod, conductivity, depth and distance to colonist sources can shape recovery. A refuge may support resident persistence without materially supplying recolonists. Drought can alter food resources and interspecific interactions. No universal connectivity threshold or benefit is inferred.
+- **Next bounded action:** Compare multi-year, multi-taxon field studies that follow movement, refuge use, source contribution, food-web conditions and reproduction across disturbance cycles; retain microbes, protists, fungi and terrestrial life stages as coverage gaps.
