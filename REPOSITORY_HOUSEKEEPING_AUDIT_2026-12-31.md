@@ -523,3 +523,8 @@ Added [CONNECTED_HABITATS_REFUGIA_AND_ECOLOGICAL_SUPPORT_FOR_RECOVERY_2027-01-01
 ## 2027-01-01 — Ecological relationships audit entry
 
 Added [ECOLOGICAL_RELATIONSHIPS_FOOD_WEBS_MUTUALISMS_AND_ECOSYSTEM_PROCESSES_2027-01-01.md](ECOLOGICAL_RELATIONSHIPS_FOOD_WEBS_MUTUALISMS_AND_ECOSYSTEM_PROCESSES_2027-01-01.md). This selected-source note covers food webs, mutualisms/pollination, decomposition and nutrient transfer, and ecosystem engineering. It distinguishes interaction networks from ecosystem functions and organism/population outcomes. Counterweights include drought-related food-web flow reduction despite preserved network properties, context-dependent pollinator effects, and beaver engineering that increased landscape plant richness in one setting but reduced local stream invertebrate richness while increasing production in another. Targeted desk synthesis only.
+
+
+## 2027-01-01 — Life-cycle dependencies audit entry
+
+Added [LIFE_CYCLE_DEPENDENCIES_AND_STAGE_SPECIFIC_ECOLOGICAL_REQUIREMENTS_2027-01-01.md](LIFE_CYCLE_DEPENDENCIES_AND_STAGE_SPECIFIC_ECOLOGICAL_REQUIREMENTS_2027-01-01.md). This selected-source note examines stage-specific habitat, resource and partner dependencies; metamorphic survival and adult recruitment; orchid pollinator/mycorrhizal requirements; and the gap between seed arrival and seedling establishment. It distinguishes evidence types and avoids a universal life-cycle template. Desk synthesis only.
