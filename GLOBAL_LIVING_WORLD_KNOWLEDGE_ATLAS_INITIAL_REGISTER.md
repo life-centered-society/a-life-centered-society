@@ -281,3 +281,11 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Project note:** [Ecological dependency and cascading effects](ECOLOGICAL_DEPENDENCY_PARTNER_LOSS_REDUNDANCY_AND_CASCADING_EFFECTS_2027-01-01.md).
 - **Evidence state:** Selected pollination/seed-dispersal network analyses indicate that some interactions are disproportionately important; alternate partners can buffer some losses but not necessarily preserve function; predator identity and timing matter; habitat loss can disrupt mutualisms. Evidence mixes field studies, network data, reviews/meta-analyses and simulations.
 - **Next bounded action:** Compare pollinator, predator and host/symbiont loss with direct functional and next-generation endpoints; assess interaction restoration.
+
+
+### ECO-NET-02 — Pollinator replacement and plant reproductive continuity
+
+- **Scope:** Pollinator diversity loss, partner replacement, functional complementarity, pollen quality, mating systems and plant reproductive outcomes.
+- **Project note:** [Pollinator loss and replacement effectiveness](POLLINATOR_LOSS_REPLACEMENT_EFFECTIVENESS_AND_PLANT_REPRODUCTION_2027-01-01.md).
+- **Evidence state:** Selected global datasets, meta-analyses, controlled experiments and field studies show pollinator identity/behaviour and functional complementarity can matter beyond visit counts or species richness. Seed/fruit outcomes are better studied than full multi-generation recruitment.
+- **Next bounded action:** Compare predator and host/symbiont loss; seek longitudinal pollinator studies following seed viability through adult recruitment.
