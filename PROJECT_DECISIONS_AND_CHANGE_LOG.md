@@ -1481,3 +1481,19 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Limitations:** Targeted selected-study desk extraction; no systematic search/screening, formal evidence grading, raw-data reanalysis, meta-analysis, fieldwork, consultation or independent review. Some details were taken from abstracts and accessible study descriptions; full methods and supplementary materials remain to be checked.
 
 **Next:** Seek field studies pairing fine-scale exposure and prey/oxygen conditions with identified cohorts and later settlement/recruitment; broaden beyond fish and decapods.
+
+## 2027-01-01 — Add field-based marine cohort and nursery evidence
+
+**Status:** Draft research addition on the existing programme review branch; no new foundational decision.
+
+**Document:** [Field-Based Marine Cohort Evidence: Temperature, Growth, Dispersal and Nursery Outcomes](FIELD_BASED_MARINE_COHORT_EVIDENCE_TEMPERATURE_GROWTH_DISPERSAL_AND_NURSERY_OUTCOMES_2027-01-01.md).
+
+**Scope:** Selected marine field cohort/otolith and nursery studies, with a controlled temperature × prey experiment for comparison.
+
+**Rationale:** The previous thermal-exposure note identified the need to connect environmental conditions to actual cohorts, settlement and recruitment. This extension adds field-based evidence on larval duration/dispersal, growth, settlement, nursery function and life-stage-specific temperature relationships.
+
+**Interpretation safeguards:** Faster growth may shorten pelagic larval duration and dispersal; it is not automatically a benefit or harm. Growth is not a universal proxy for survival. Field associations do not isolate temperature-only causation. Distinguish settlement, recruitment, later survival and reproduction.
+
+**Limitations:** Selected-study desk synthesis from abstracts/article descriptions and accessible article material. No systematic search/screening, complete full-text extraction, raw-data reanalysis, formal evidence grading, meta-analysis, fieldwork, consultation or independent review.
+
+**Next:** Extend to coral/invertebrate recruitment and plankton-food-web timing; seek evidence connecting early exposure to later reproduction and population renewal.
