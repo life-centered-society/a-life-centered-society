@@ -390,3 +390,10 @@ Extended the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARAT
 Extended the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md) with selected evidence on insect seasonal population trajectories, delayed macroinvertebrate recruitment, brassy minnow larval cohorts, ten-year frog metamorph recruitment across pond hydroperiods, and the multi-stage reproductive pathway of freshwater mussels.
 
 **Main refinement:** Flow and aggregate abundance can recover before a population's normal seasonal trajectory or successful recruitment. Habitat heterogeneity can buffer recruitment variability, while complex life cycles can contain bottlenecks invisible in adult counts. This is a targeted selected-source synthesis, not systematic review, formal evidence grading, raw-data analysis, fieldwork, consultation or independent review. Full texts inspected for Nakagawa & Mori (2026) and Cushway et al. (2025); summary/abstract evidence for the other three sources.
+
+
+## Timing of interactions across species and ecosystem boundaries — 2027-01-01
+
+Extended the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md) with selected evidence on plant–pollinator timing and seed set, partner overlap in drought-affected scrublands, aquatic insect emergence during drought, aquatic–terrestrial food-web effects, and flow–recruitment relationships across fish, mussels and trees.
+
+**Main refinement:** Timing shifts and interaction overlap are not automatically harmful. Selected evidence includes direct reproductive associations, modelled/overlap indicators, taxon-specific flow–recruitment associations, and a mesocosm null result for terrestrial trophic cascades. Actual interaction rates and life-stage outcomes must be measured. Targeted synthesis only; not systematic review, formal evidence grading, raw-data analysis, fieldwork, consultation or independent review.
