@@ -464,3 +464,11 @@ Added [Water Quality and Aquatic Organism Condition](WATER_QUALITY_AND_AQUATIC_O
 Added [Water, Life Stages and Exposure Windows — First-Pass Research Note](WATER_LIFE_STAGE_DEPENDENCE_AND_EXPOSURE_WINDOWS_2027-01-01.md). Selected evidence spans amphibian hydroperiod/development, fish embryo and larval microhabitats, temporary-water insect strategies, aquatic-plant seed dormancy and germination, microbial/fungal drying–rewetting turnover, and estuarine fish-larval ecology. The note distinguishes exposure variables, timing/duration, life stage, biological endpoint, evidence type and scale. It cautions that dry phases and water-level fluctuation can be harmful, neutral, or part of an organism's life history; aggregate counts may conceal turnover; and no universal water threshold follows from the examples.
 
 **Status:** First-pass selected-source synthesis; not systematic review, formal evidence grading, new meta-analysis, raw-data analysis, fieldwork or independent review. **Next:** pair microhabitat exposure measurements with stage-specific outcomes; compare groundwater-dependent, temporary-water, floodplain, river and estuarine settings; extend taxonomic coverage and examine carry-over effects.
+
+
+
+### 2027-01-01 — X-11 comparative water-system evidence map
+
+Added [Water Systems — Comparative Evidence Map Across Four Hydrological Settings](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md). It compares groundwater-dependent ecosystems, temporary waters, rivers/floodplains/hyporheic zones, and estuarine/coastal transitions, using selected systematic-review, review, observational, field and mesocosm evidence. Key qualifications include geographical/ecological bias in groundwater vegetation research; species- and stage-dependent effects of drying and inundation; flow/temperature timing effects on fish recruitment; hyporheic refuge mechanisms; and estuarine stage-specific transport and settlement.
+
+**Status:** First-pass selected-source comparative synthesis; no formal evidence grading, systematic screening, raw-data analysis, fieldwork or independent review. **Next:** paired primary-study exposure–outcome matrix and broader taxonomic coverage; no flagship case selected.
