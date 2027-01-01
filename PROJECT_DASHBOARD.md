@@ -397,3 +397,10 @@ Extended the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARAT
 Extended the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md) with selected evidence on plant–pollinator timing and seed set, partner overlap in drought-affected scrublands, aquatic insect emergence during drought, aquatic–terrestrial food-web effects, and flow–recruitment relationships across fish, mussels and trees.
 
 **Main refinement:** Timing shifts and interaction overlap are not automatically harmful. Selected evidence includes direct reproductive associations, modelled/overlap indicators, taxon-specific flow–recruitment associations, and a mesocosm null result for terrestrial trophic cascades. Actual interaction rates and life-stage outcomes must be measured. Targeted synthesis only; not systematic review, formal evidence grading, raw-data analysis, fieldwork, consultation or independent review.
+
+
+## Host-dependent freshwater mussel reproduction and recruitment — 2027-01-01
+
+Added a targeted case study to the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md), tracing western pearlshell and comparative mussel life cycles from adult reproduction and larval release through host-fish encounter, parasitic development, juvenile settlement and recruitment.
+
+**Main refinement:** Host fish are both a reproductive dependency and a dispersal pathway. Co-occurrence does not prove host compatibility or successful recruitment; long-lived adults can conceal recruitment deficits; hydrological relationships differ among mussel life-history strategies. Targeted synthesis only, not systematic review, raw-data analysis, fieldwork, consultation or independent review.
