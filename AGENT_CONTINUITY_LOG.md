@@ -875,3 +875,8 @@ Removed a second exact duplicate care-research paragraph from README. Rechecked 
 ### 2026-12-31 — Top-level historical-status language review
 
 Reviewed the README, Project Status, Current Project Checkpoint, Project Handover, Dashboard and detailed next-phase roadmap for stale or confusing “current/next step” wording. Added reading rules to Project Status and Project Handover so dated research next-work entries are not mistaken for a live task queue. Clarified the detailed roadmap's 2026-12-29 Phase 1 status and the 2026-12-30 AI cross-review and testing/verification directions as dated connected workstreams, not today's lead subject. Fetched back all three changed files and verified the edits. No distinct historical or research content was removed. This remains a targeted review, not a line-by-line audit of all 210 Markdown files.
+
+
+### 2026-12-31 — Seven-part blueprint overlap scan and scope clarification
+
+Fetched and compared all seven detailed blueprint parts (II–VIII). No exact repeated paragraphs longer than 120 characters were found across the seven parts. Their primary subjects are distinct, with intentional interface overlap around care, food, water, work, information, governance, infrastructure, ecology and transition. Added a clarification to MASTER_BLUEPRINT.md that the eight-part blueprint is a societal-design architecture, not the complete scope map for LCSP's life-first scientific/ecological inquiry. Updated the housekeeping audit and fetched it back. No blueprint part was merged, deleted or substantively rewritten.
