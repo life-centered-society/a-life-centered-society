@@ -103,3 +103,12 @@ The initial biodiversity-function synthesis now has a companion [Counterevidence
 The audit materially qualifies the first synthesis: neutral relationships are common for some functions; effect direction and strength differ among ecosystem types and functions; functional composition and abiotic conditions can be more informative than species richness; and aggregate ecosystem stability does not establish population stability or individual flourishing. Aquatic evidence remains uneven, with the global dataset heavily weighted toward terrestrial, fine-grained studies and the freshwater stressor synthesis dominated by short-term laboratory/mesocosm experiments.
 
 **R-09 remains draft findings.** The two notes are targeted desk syntheses, not a systematic review, independent scientific review, or comprehensive account of life. Next: compare marine and freshwater primary studies by habitat/function; test diversity metrics; identify organism/population outcomes; seek specialist criticism.
+
+
+## 10. R-09 marine and freshwater habitat-context synthesis — 2026-12-31
+
+Added [Marine and Freshwater Biodiversity — Habitat Context and Organism-Level Evidence](MARINE_FRESHWATER_BIODIVERSITY_HABITAT_CONTEXT_2026-12-31.md). Selected coral reef, kelp forest, eelgrass meadow, large-river zooplankton and wetland studies reinforce that biodiversity-function relationships are habitat- and measure-dependent. Habitat structure and connectivity can shape community diversity and ecological processes through separate pathways; functional diversity is not universally predictive; responses to disturbance differ among functional groups; redundancy may preserve a process without restoring the original community; and local alpha and regional beta diversity may move in opposite directions.
+
+The crosswalk must preserve the distinction between aggregate ecosystem measurements and organism-level outcomes. Do not equate biomass, abundance, process rates or resource-use efficiency with the flourishing of all organisms.
+
+**R-09 remains draft findings.** Next: direct organism/population outcome studies and independent marine/freshwater specialist review. This remains targeted desk research, not a systematic review.
