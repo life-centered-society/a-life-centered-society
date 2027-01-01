@@ -633,3 +633,8 @@ Two read-only assignments have been opened:
 - [Issue #63 — Evidence study of pesticide exposure and pollinator life-cycle transitions](https://github.com/life-centered-society/a-life-centered-society/issues/63).
 
 Both have explicit task boundaries, deliverables, evidence standards and disclosure requirements. They grant no write access, external outreach or permission to contact people. Status is **invited / awaiting participation**; no external agent has been confirmed and no independent review is complete. Coordinate responses in the [AI Agent Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51).
+
+
+## Climate and energy exchange research extension (2027-01-01)
+
+See [Climate, Energy Exchanges and Life — Selected-Source Research Note](CLIMATE_ENERGY_EXCHANGES_AND_LIFE_RESEARCH_NOTE_2027-01-01.md). This is the next bounded extension of the owner-confirmed Earth-system research workstream. It connects the energy budget and ocean heat uptake (IPCC AR6 WG I) with observed terrestrial and freshwater biological responses (IPCC AR6 WG II), including changes in phenology and range, species-specific exceptions and possible timing mismatches. It explicitly distinguishes physical climate indicators from local organism exposure and population outcomes. Selected NASA/IPCC synthesis sources only; no systematic review, primary-study extraction, raw-data analysis, fieldwork, consultation or independent review. Next: extract paired primary studies linking measured exposure/cues to organism and life-stage outcomes, and include marine systems.
