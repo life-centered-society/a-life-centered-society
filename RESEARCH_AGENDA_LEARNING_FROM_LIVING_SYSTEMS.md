@@ -195,3 +195,10 @@ See [Local Persistence, Dormant-Stage Emergence and Recolonisation After Drying 
 ### 2027-01-01 — Source attribution methods for recovery
 
 See [Source Attribution Methods for Post-Disturbance Recovery — Evidence and Inference Guide](SOURCE_ATTRIBUTION_METHODS_FOR_POST_DISTURBANCE_RECOVERY_2027-01-01.md). It compares DNA detection, population/strain assignment, parentage, individual tracking, local dormant-bank emergence assays and dispersal experiments. It explicitly distinguishes presence from viability, source, establishment, demographic contribution and flourishing. No single method is sufficient across taxa; repeated sampling and independent evidence are needed. No flagship case selected; no systematic review or independent assessment.
+
+
+## 2027-01-01 — Research extension: dormant reserve maintenance
+
+The water and life research sequence now includes a bounded inquiry into how dormant biological reserves are replenished, maintained and depleted. See [Dormant Biological Reserves: Replenishment, Maintenance and Depletion](DORMANT_BIOLOGICAL_RESERVES_REPLENISHMENT_MAINTENANCE_DEPLETION_2027-01-01.md).
+
+Keep the full life-history sequence explicit: production, deposition, viable persistence, dormancy release, emergence, establishment, reproduction and next-generation replenishment. Compare local banks with external immigration; distinguish propagule counts from viability and field recruitment. The next priority is to understand disturbance frequency relative to maturation and reserve replenishment, not to infer a universal safe interval. Major gaps remain for protist and fungal banks, groundwater-dependent organisms and long-term field tracking.
