@@ -956,3 +956,8 @@ Compared the decision/change log with Project Status, Foundational Principles, P
 ### 2027-01-01 — Historical next-action language and research-status pass
 
 Checked the Learning from Living Systems agenda, Living-World Research Portfolio Crosswalk, Research and Evidence Register and selected R-09 records. Corrected stale setup instructions: X-10 is already in the register and the first bounded R-09 question has already been selected. Recast the crosswalk's original “Next actions” list as a progress record because later sections document partial completion. Updated X-10's register wording to reflect current work without overstating completion. Explicitly retained outstanding gaps and non-claims: no comprehensive portfolio audit, systematic review, fieldwork, community consultation or independent specialist review. No new research topic or scientific conclusion was adopted. Targeted review only.
+
+
+### 2027-01-01 — Additional living-world subject-note and programme-priority check
+
+Sampled the distributed-intelligence, mycorrhizal, deep-sea sensory-ecology and global living-world atlas programme/register. Confirmed that remaining primary-source, comparison and independent-critique tasks in the distributed-intelligence and mycorrhizal notes remain open. The deep-sea note has a source-and-claims entry in the atlas register, but primary-study extraction, claim-level records and broader habitat coverage remain outstanding. Updated the atlas programme's immediate-objective wording to make the owner-confirmed life-first sequencing explicit while retaining public knowledge infrastructure and application to human decisions as connected purposes. No open research task was marked complete and no external participation was inferred. Targeted sample only.
