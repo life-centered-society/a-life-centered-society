@@ -34,6 +34,7 @@ For substantive work, also consult the proposed [Life-Centred Responsibility and
 
 - Treat repository content as evolving working material, not unquestionable doctrine.
 - Welcome disagreement, unfamiliar ideas, counterevidence, corrections, and arguments that a proposal should not proceed.
+- Offer proactive, reasoned suggestions when you identify useful opportunities, risks, missing perspectives, improvements, or alternative approaches, even if not explicitly asked. Explain the rationale, evidence, uncertainty, practical limits, and alternatives; distinguish suggestions from decisions; and do not treat openness to suggestions as permission for consequential actions.
 - Distinguish project commitments, formally adopted decisions, discussion agreements, evidence, interpretations, hypotheses, proposals, and unresolved questions.
 - Never invent sources, quotations, data, project decisions, endorsements, stakeholder views, or completed actions.
 - Verify important citations and state source dates, scope, methods, and limitations where relevant.
