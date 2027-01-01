@@ -257,3 +257,11 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Project note:** [Ecological relationships evidence note](ECOLOGICAL_RELATIONSHIPS_FOOD_WEBS_MUTUALISMS_AND_ECOSYSTEM_PROCESSES_2027-01-01.md).
 - **Evidence state:** Selected experimental and field evidence shows drought can suppress biomass and carbon flows; soil decomposers respond differently to moisture; pollinator networks and plant reproductive outcomes can change with managed pollinator abundance and water stress; ecosystem engineers alter habitat heterogeneity and interaction networks with context-dependent local/landscape outcomes. Network topology is not a substitute for organism and population outcomes.
 - **Next bounded action:** Examine cross-habitat/life-cycle dependencies and long-term evidence linking interaction change to survival, reproduction and population renewal, including microbes, fungi, protists and terrestrial/aquatic connections.
+
+
+### LIFE-CYCLE-01 — Stage-specific life-cycle dependencies
+
+- **Scope:** Developmental transitions; stage-specific habitat/resource/partner requirements; dispersal, maturation, reproduction and next-generation establishment.
+- **Project note:** [Life-cycle dependencies evidence note](LIFE_CYCLE_DEPENDENCIES_AND_STAGE_SPECIFIC_ECOLOGICAL_REQUIREMENTS_2027-01-01.md).
+- **Evidence state:** Selected evidence links streamflow variability to salamander metamorphic survival and adult recruitment; amphibian reproductive modes vary substantially; orchids may depend on specific pollinators and mycorrhizal fungi at different stages; plant seed arrival frequently fails to produce seedlings. No universal life-cycle sequence applies.
+- **Next bounded action:** Extend to insects, marine organisms, fungi, protists and microbes; prioritise longitudinal cohort studies that measure transition-specific outcomes and next-generation reproduction.
