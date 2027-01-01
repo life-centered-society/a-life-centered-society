@@ -60,7 +60,7 @@ LCSP is also a public process for questioning assumptions and comparing existing
 
 ## 4. Current work and useful contributions
 
-This is a working shortlist, not the complete backlog or a formally ranked priority list. All listed issue states were fetched on 2026-12-29 local (2026-12-30 UTC); check them again before acting.
+This is a working shortlist, not the complete backlog or a formally ranked priority list. All issue states in this shortlist were individually re-fetched on 2026-12-31 UTC and were open at that check. This is still a manual snapshot; verify the live issue before acting.
 
 | Area | Current record | Useful next contribution |
 |---|---|---|
@@ -74,7 +74,7 @@ This is a working shortlist, not the complete backlog or a formally ranked prior
 | First-time human walkthrough | [Issue #48](https://github.com/life-centered-society/a-life-centered-society/issues/48) — open invitation | A newcomer navigates without coaching and reports confusion, barriers and whether a meaningful task is findable. No independent result yet. |
 | Off-platform backup and restoration | [Issue #49](https://github.com/life-centered-society/a-life-centered-society/issues/49) — open | Connect a separate provider, create an off-platform copy and test restoration from that copy. Same-platform restore is verified; off-platform backup is not. |
 
-Other active work includes subject-specific reviews (#11–#16), measuring flourishing (#7) and AI contribution/accountability (#8). Follow the [Roadmap](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md) and [Open Questions](OPEN_QUESTIONS.md) for more.
+Other connected open invitations include subject-specific reviews (#11–#16), measuring flourishing (#7) and AI contribution/accountability (#8); they are not necessarily current lead priorities. Follow the [Roadmap](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md) and [Open Questions](OPEN_QUESTIONS.md) for more.
 
 ### Start with one small contribution
 
