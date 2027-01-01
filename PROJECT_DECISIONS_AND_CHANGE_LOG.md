@@ -1452,3 +1452,16 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Implementation:** Created `INTERNATIONAL_CONTRIBUTOR_RECRUITMENT_AND_ONBOARDING_STRATEGY_2027-01-01.md` and linked it from the README, dashboard and Human and AI Research Contributor Guide. The document remains on the existing draft programme branch and has not been merged into `main`.
 
 **Unresolved:** Which bounded starter tasks have sufficient review capacity; what minimum moderation and acknowledgement capacity is realistic; what accessibility and language support can actually be provided; and when a small consent-based usability test would be appropriate.
+
+
+## 2027-01-01 — Extend the owner-confirmed Earth-system workstream into climate and energy exchanges
+
+**Status:** User-authorised continuation within the previously confirmed Earth-system research sequence; targeted selected-source synthesis added. This is not a new foundational decision, systematic review, climate attribution analysis or independent scientific review.
+
+**Rationale:** The existing Earth-system orientation map identified climate and energy exchanges as the next domain after the extensive water/hydrology work. Connecting energy balance and heat transport to organism-level responses helps keep physical Earth-system inquiry linked to life itself, rather than stopping at global physical indicators.
+
+**Work completed:** Created `CLIMATE_ENERGY_EXCHANGES_AND_LIFE_RESEARCH_NOTE_2027-01-01.md` using NASA Earth Observatory and IPCC AR6 Working Group I and II synthesis sources. The note covers the energy budget, ocean heat uptake, terrestrial/freshwater phenology and range responses, species-specific differences, timing mismatch pathways, evidence limits and next primary-study needs. Linked it from the Earth-system orientation map, research/evidence register, checkpoint and dashboard.
+
+**Qualifications:** Selected-source desk synthesis only. No systematic search/screening, primary-study extraction, raw-data analysis, new attribution work, fieldwork, consultation or independent review is claimed. IPCC assessment conclusions are not interchangeable with direct local organism measurements. Phenological mismatch is not automatically a demonstrated population decline.
+
+**Next:** Pair measured exposure or environmental cues with organism-level and life-stage outcomes in primary studies; broaden to marine cases and interactions with hydrology, habitat, pollution and other stressors. Avoid duplicating existing water-domain work.
