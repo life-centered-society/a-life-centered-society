@@ -2,6 +2,12 @@
 
 This is the working map of A Life-Centered Society. It organizes areas that need to be considered together. The chapter list is a guide, not a claim that the framework is complete or that every chapter is equally developed.
 
+## Document authority and relationship
+
+This file is the **48-subject inventory and navigation map** for LCSP. It identifies areas that require connected development; its numbering is organizational, not a priority order or a claim of completion. It is not a second narrative blueprint.
+
+Use the [Master Blueprint](MASTER_BLUEPRINT.md) for the current eight-part integrated architecture, the [Recovery Register](RECOVERY_REGISTER.md) for provenance and recovery status, and the [Recovered Blueprint Architecture](RECOVERED_BLUEPRINT_ARCHITECTURE.md) for earlier non-identical ten-part structures preserved as historical records. Do not merge those historical structures into this 48-subject map by inference.
+
 ## I. Foundational Philosophy
 1. Purpose and Philosophy of a Life-Centered Society
 2. Universal Principles and Shared Responsibilities
