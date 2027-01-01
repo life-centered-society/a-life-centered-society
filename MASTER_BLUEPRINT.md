@@ -13,8 +13,6 @@ The separately recovered ten-part architectures are historical records of earlie
 
 ---
 
-## 1. Purpose---
-
 ## 1. Purpose
 
 A Life-Centered Society explores how human systems can be organized so that people and the wider living world can live well together.
