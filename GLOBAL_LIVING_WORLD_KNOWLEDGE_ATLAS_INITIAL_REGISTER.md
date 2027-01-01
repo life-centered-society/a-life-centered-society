@@ -333,3 +333,11 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Current project material:** `FRESHWATER_REFUGE_RECOLONISATION_AND_POPULATION_RENEWAL_CASE_STUDY_2027-01-01.md`; connected refuge, source-attribution, dormant-reserve and comparative recovery notes.
 - **Evidence state:** Targeted primary-study synthesis of two field cases. Refuge-associated persistence and taxon-specific recolonisation are supported in the Waiau constructed wetland; an eight-year intermittent-stream experiment shows hydrological extremes and catchment context can constrain restoration responses. Neither case demonstrates full life-cycle completion or next-generation population renewal.
 - **Next bounded action:** Identify field studies that directly connect refuge/dormant-stage survival and source attribution to reproduction, offspring survival and next-generation recruitment across repeated drought cycles, including underrepresented microbes, fungi, protists and aquatic plants.
+
+
+### FRESHWATER-DEMOGRAPHY-01 — Fish survival, recolonisation and recruitment through drying
+
+- **Scope:** Individual fish survival, refuge quality, movement, immigration, reproduction, juvenile recruitment and longer-term population persistence in intermittent freshwater systems.
+- **Current project material:** `FRESHWATER_FISH_SURVIVAL_RECOLONISATION_AND_RECRUITMENT_EVIDENCE_2027-01-01.md` and `FRESHWATER_REFUGE_RECOLONISATION_AND_POPULATION_RENEWAL_CASE_STUDY_2027-01-01.md`.
+- **Evidence state:** Selected field evidence includes seven-year mark–recapture of juvenile Coho, post-drought fish/crayfish population structure consistent with both immigration and reproduction, and translocation-based apparent survival plus young-of-year evidence. These are distinct evidence levels; no selected study establishes complete multi-generation renewal. One source is informally refereed; translocation is not natural recolonisation.
+- **Next bounded action:** Search for multi-year natural-population studies combining mark–recapture, parentage or cohort tracking, reproductive output and offspring survival through maturity across repeated drying cycles.
