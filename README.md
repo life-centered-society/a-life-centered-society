@@ -66,6 +66,15 @@ The repository is large because the questions span many connected subjects. Thes
 - [Master Blueprint, Parts II–VIII](MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md) — everyday life and essentials; [economy](MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md); [governance](MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md); [education, knowledge, science and technology](MASTER_BLUEPRINT_PART_V_EDUCATION_KNOWLEDGE_SCIENCE_RESEARCH_TECHNOLOGY.md); [living-world stewardship](MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md); [infrastructure and resilience](MASTER_BLUEPRINT_PART_VII_HUMAN_SYSTEMS_AND_INFRASTRUCTURE.md); and [transition and implementation](MASTER_BLUEPRINT_PART_VIII_TRANSITION_AND_IMPLEMENTATION.md).
 
 ### Understanding the living world
+
+**Programme development package (working drafts, 2027-01-01):**
+- [Science of Life, Interdependence and Flourishing — Programme Blueprint](SCIENCE_OF_LIFE_INTERDEPENDENCE_AND_FLOURISHING_PROGRAMME_BLUEPRINT_2027-01-01.md) — purpose, scope, ten research areas, principles, programme governance and implementation status.
+- [Living-World Research Task Directory](LIVING_WORLD_RESEARCH_TASK_DIRECTORY_2027-01-01.md) — twelve proposed bounded research briefs and cross-task dependencies.
+- [Living-World Research Operating and Evidence Framework](LIVING_WORLD_RESEARCH_OPERATING_AND_EVIDENCE_FRAMEWORK_2027-01-01.md) — task lifecycle, evidence records, claim checking, review and correction.
+- [Global Living-World Knowledge Atlas Specification](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_SPECIFICATION_2027-01-01.md) — proposed record model, provenance, uncertainty, relationships and access safeguards.
+- [Human and AI Research Contributor Guide](HUMAN_AND_AI_RESEARCH_CONTRIBUTOR_GUIDE_2027-01-01.md) — participation, disclosure, credit, independence and safeguards.
+
+These are coordinated working drafts prepared for review, not a claim that the programme is fully operational, that the proposed tasks are staffed, or that independent review or fieldwork has occurred.
 - [Global Living-World Knowledge Atlas and Research Programme](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md) — the continuing research mandate.
 - [Initial Knowledge Atlas Register](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_INITIAL_REGISTER.md) — first navigation map and bounded research steps.
 - [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md) — existing material, evidence maturity, gaps and candidate next questions.
