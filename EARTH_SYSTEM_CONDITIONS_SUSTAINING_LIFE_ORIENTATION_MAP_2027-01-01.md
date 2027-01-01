@@ -187,3 +187,8 @@ Added [Ecological Recovery, Succession and Long-Term Outcomes for Life](ECOLOGIC
 ## 2027-01-01 — Comparative recovery across ecosystem settings
 
 Added [Comparative Ecological Recovery Case Matrix — Forest, Wetland, Marine and Soil Systems](COMPARATIVE_ECOLOGICAL_RECOVERY_CASE_MATRIX_2027-01-01.md). The selected comparisons show that water regime, habitat structure, biological legacies, source populations, disturbance sequence and ecological interactions jointly shape recovery. Wetland hydrology can improve before biological assemblages; forest structure can recover before rare species/composition; reef fish may use alternative habitats after coral loss; soil community/function responses depend on habitat legacies and time. This remains connected work and does not change the agreed Earth-system research sequence.
+
+
+## Cross-taxon water disturbance and biological renewal evidence
+
+See [Cross-Taxon Evidence on Repeated Disturbance and Next-Generation Renewal](CROSS_TAXON_REPEATED_DISTURBANCE_AND_NEXT_GENERATION_RENEWAL_2027-01-01.md). It extends hydrology–life research beyond fish to aquatic plants, zooplankton, protists, fungi and soil microbes. The evidence shows that hydroperiod, timing, depth, substrate, dispersal routes and drought history can affect germination, hatching, community reassembly, fungal colonisation and microbial activity differently. Rewetting does not erase disturbance history, and no universal disturbance interval can be inferred. The full sequence from survival through reproduction and next-generation replenishment remains a major evidence gap.
