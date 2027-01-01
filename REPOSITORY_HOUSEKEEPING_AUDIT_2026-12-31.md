@@ -513,3 +513,8 @@ The new note compares wetland plant seed banks, zooplankton resting eggs, tempor
 ## 2027-01-01 — Next-generation reserve replenishment evidence
 
 Added [NEXT_GENERATION_RESERVE_REPLENISHMENT_AND_DISTURBANCE_INTERVALS_2027-01-01.md](NEXT_GENERATION_RESERVE_REPLENISHMENT_AND_DISTURBANCE_INTERVALS_2027-01-01.md). This note follows the previous dormant-reserves synthesis and asks whether populations complete reproduction and replenish viable banks before the next disturbance. Evidence spans a three-year field resting-egg study, aquatic plant seedling/reproduction and hydroperiod experiments, and fungal propagule-form-specific infectivity. It reinforces that emergence is not establishment and that a short wet phase may permit recruitment but not replenishment. No universal interval is inferred. No systematic review, fieldwork, consultation or independent review is claimed.
+
+
+## 2027-01-01 — Connected habitats and ecological support audit entry
+
+Added [CONNECTED_HABITATS_REFUGIA_AND_ECOLOGICAL_SUPPORT_FOR_RECOVERY_2027-01-01.md](CONNECTED_HABITATS_REFUGIA_AND_ECOLOGICAL_SUPPORT_FOR_RECOVERY_2027-01-01.md). The note extends the water/reserve-renewal thread to networks of refuges, source populations, resources and ecological interactions. It explicitly records the counterexample that a refuge can support resident persistence without supplying recolonists, and that perennial sources may be critical. Connectivity can carry organisms/resources and also stressors; no universal benefit is inferred. Selected-source desk synthesis only.
