@@ -94,3 +94,12 @@ This is a working research selection made to advance the authorized life-centred
 The note's central caution is that biodiversity effects vary by organism group, ecosystem, function, environmental pressure and time. Do not turn a positive average relationship into a universal rule or equate ecosystem function with the flourishing of every individual organism.
 
 **Next:** deepen counterevidence and long-term/multi-trophic evidence; then extend the portfolio to underrepresented taxa and habitats before choosing another bounded question.
+
+
+## 9. R-09 counterevidence and aquatic evidence audit — 2026-12-31
+
+The initial biodiversity-function synthesis now has a companion [Counterevidence, Scale, and Aquatic Evidence Audit](BIODIVERSITY_ECOSYSTEM_FUNCTIONING_COUNTEREVIDENCE_2026-12-31.md). This adds evidence from naturally assembled communities, a 2026 global synthesis spanning terrestrial/freshwater/marine/estuarine datasets, a freshwater multiple-stressor meta-analysis, ecosystem-versus-population temporal stability, and biological-insurance mechanisms.
+
+The audit materially qualifies the first synthesis: neutral relationships are common for some functions; effect direction and strength differ among ecosystem types and functions; functional composition and abiotic conditions can be more informative than species richness; and aggregate ecosystem stability does not establish population stability or individual flourishing. Aquatic evidence remains uneven, with the global dataset heavily weighted toward terrestrial, fine-grained studies and the freshwater stressor synthesis dominated by short-term laboratory/mesocosm experiments.
+
+**R-09 remains draft findings.** The two notes are targeted desk syntheses, not a systematic review, independent scientific review, or comprehensive account of life. Next: compare marine and freshwater primary studies by habitat/function; test diversity metrics; identify organism/population outcomes; seek specialist criticism.
