@@ -127,3 +127,8 @@ A comparative evidence matrix should keep four outcome classes distinct:
 ## 10. Evidence status
 
 Targeted selected-source comparison, not systematic review, exhaustive search, formal evidence grading, raw-data reanalysis, fieldwork, monitoring, consultation or independent review. Some article access was limited to abstracts or indexed summaries. The arthropod meta-analysis was identified but its quantitative findings were not extracted. No generalisation to all members of any taxon is justified by this note.
+
+
+## Follow-on: arthropod performance and mutualistic fungal variation
+
+See [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD_GENETIC_PERFORMANCE_AND_MUTUALISTIC_FUNGAL_VARIATION_2027-01-01.md). The 2024 arthropod meta-analysis has now been inspected quantitatively: overall neutral diversity–performance association was weak and nonsignificant (r = 0.15); longevity was positively associated, but reproduction was not statistically conclusive. Mutualistic AMF studies show host/genotype/environment interactions, while decomposer fungal isolate assays examine substrate-use potential. These results reinforce that genetic variation cannot stand in for organismal performance, population renewal or ecosystem function.
