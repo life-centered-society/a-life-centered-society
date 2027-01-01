@@ -79,3 +79,18 @@ This is a preliminary repository map, not a comprehensive content audit, systema
 > **Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?**
 
 A companion test for this portfolio: **Are we genuinely learning more about life itself, or only adding more headings to a map of what we would like to understand?**
+
+
+## 8. First bounded research task selected — 2026-12-31
+
+Following the owner's explicit request to resume work in the life-first direction, the first bounded research question selected for a preliminary desk synthesis is:
+
+**Under what conditions does biodiversity support ecosystem functioning and resistance to environmental change, and where are these relationships context-dependent?**
+
+The initial note is [Biodiversity, Ecosystem Functioning, and Context Dependence — 2026-12-31](BIODIVERSITY_ECOSYSTEM_FUNCTIONING_AND_CONTEXT_DEPENDENCE_2026-12-31.md).
+
+This is a working research selection made to advance the authorized life-centred inquiry; it is not a new foundational principle or a claim that the owner has adopted a complete research strategy. The note is preliminary and weighted toward plants, microbes, phytoplankton, soil organisms and forest experiments. It does not represent all life or all ecosystems. Continue the wider portfolio audit and identify additional gaps across animals, freshwater, marine systems, evolution, individual organism needs and less-observed life.
+
+The note's central caution is that biodiversity effects vary by organism group, ecosystem, function, environmental pressure and time. Do not turn a positive average relationship into a universal rule or equate ecosystem function with the flourishing of every individual organism.
+
+**Next:** deepen counterevidence and long-term/multi-trophic evidence; then extend the portfolio to underrepresented taxa and habitats before choosing another bounded question.
