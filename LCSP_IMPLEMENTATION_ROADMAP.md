@@ -2,6 +2,8 @@
 
 **Status:** Active working roadmap; priorities and methods remain open to review.
 
+**Document role:** This is the broad, workstream-oriented roadmap for LCSP's shared knowledge, collaboration, review, human/AI cooperation and stewardship capabilities. It is not the dated phase-by-phase implementation history. For the more detailed phase sequence and recorded implementation history, see [LCSP Next-Phase Roadmap and Implementation Record](LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md). The current lead task is set by [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md), not by the age of a roadmap entry.
+
 ## Purpose
 
 This roadmap turns LCSP's agreed ambitions into a practical sequence of work. It does not promise that every outcome can be delivered immediately. Each workstream should produce visible artifacts, invite independent challenge, and report what has and has not been achieved.
