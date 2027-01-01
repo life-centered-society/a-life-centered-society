@@ -134,3 +134,10 @@ This document establishes a research agenda only. It does not claim that a syste
 No systematic review, comprehensive screening, fieldwork, raw-data analysis, community consultation or independent review is claimed as completed.
 
 The aim is not to extract simplistic lessons from nature. It is to become better students of the living world, and to make that understanding useful in protecting life.
+
+
+### Water and life — first research pass completed (2027-01-01)
+
+The first-pass hydrology/water–life source-and-claims synthesis is now recorded in [Water and Life — Hydrology Research Note](WATER_AND_LIFE_HYDROLOGY_RESEARCH_NOTE_2027-01-01.md). It builds on existing LCSP water-protection, aquatic biodiversity and organism/population notes rather than replacing them. It covers water pools and fluxes; quantity, timing, connectivity, quality and biological accessibility; flow-regime effects; groundwater-dependent ecosystems; temporary waters; and selected long-term river-invertebrate evidence.
+
+**Next bounded work:** deepen water quality and organism condition; life-stage dependence; groundwater-dependent life; temporary waters; and marine/coastal linkages. Do not select a flagship biological case prematurely. The selected-source synthesis is not a systematic review, data analysis, field study or independent review.
