@@ -265,3 +265,11 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Project note:** [Life-cycle dependencies evidence note](LIFE_CYCLE_DEPENDENCIES_AND_STAGE_SPECIFIC_ECOLOGICAL_REQUIREMENTS_2027-01-01.md).
 - **Evidence state:** Selected evidence links streamflow variability to salamander metamorphic survival and adult recruitment; amphibian reproductive modes vary substantially; orchids may depend on specific pollinators and mycorrhizal fungi at different stages; plant seed arrival frequently fails to produce seedlings. No universal life-cycle sequence applies.
 - **Next bounded action:** Extend to insects, marine organisms, fungi, protists and microbes; prioritise longitudinal cohort studies that measure transition-specific outcomes and next-generation reproduction.
+
+
+### LIFE-CYCLE-02 — Cross-taxon stage-specific dependencies
+
+- **Scope:** Insect host plants and adult resources; marine nursery-to-adult habitat shifts; fungal spores, substrates and mycorrhizal partners; protist life-cycle stages and symbiotic/prey dependencies.
+- **Project note:** [Cross-taxon life-cycle dependencies synthesis](CROSS_TAXON_LIFE_CYCLE_DEPENDENCIES_INSECTS_MARINE_LIFE_FUNGI_PROTISTS_2027-01-01.md).
+- **Evidence state:** Selected meta-analyses and studies show larval host suitability is not identical to adult oviposition preference; structured coastal habitats often support juvenile fish but adult contribution needs movement evidence; fungal partners can be stage-specific; protist life-cycle knowledge remains fragmentary. No universal dependency is inferred.
+- **Next bounded action:** Prioritise multigeneration cohort studies, nursery-to-adult contribution, free-living fungal life histories and field-based protist stage identification.
