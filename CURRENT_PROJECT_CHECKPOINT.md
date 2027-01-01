@@ -694,3 +694,14 @@ The evidence sharpens three cautions:
 - Aggregate abundance/richness recovery can conceal taxon-specific delays, missed seasonal generations or unresolved population recovery.
 
 This is a targeted selected-source extension, not a systematic review, meta-analysis, raw-data reanalysis, LCSP fieldwork or independent review. See [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md). The adopted water research sequence continues; no flagship case is selected.
+
+
+### Groundwater protists, viruses and measured microbial activity — 2027-01-01
+
+The comparative water-systems map now includes selected evidence on phagotrophic protists, groundwater viruses and single-cell microbial process rates. A German karst study cultured multiple protist groups and proposed feeding on bacterial biofilms/suspended bacteria; a contaminated Cape Cod aquifer study combined field protist patterns with bottle incubations; 2024 and 2026 groundwater-virus studies report diverse viral sequences, with transcriptional evidence in one and metagenomic/metatranscriptomic host/metabolic predictions in the other; and a 2024 Death Valley study measured single-cell sulfate-reduction rates in deep hot anoxic groundwater.
+
+**Interpretation:** The evidence establishes that groundwater microbial food webs can include active protists and viruses and that microbial process rates can be measured at single-cell resolution. It does not yet quantify the general contribution of grazing or viral activity to food-web energy transfer across aquifers. Predicted host links are not direct infection experiments; DNA/RNA detection, activity, process rate and ecosystem consequence remain separate evidence levels. The contaminated plume and deep Death Valley system are not representative of all groundwater settings.
+
+**Next step:** Seek full-text studies and repeated field measurements that pair groundwater chemistry/hydrology with microbial activity, protist grazing, viral infection/lysis and transfer to meiofauna or larger consumers. Prioritise seasonal/event-scale observations and direct rates over additional catalogues of sequence diversity alone.
+
+**Boundary:** Targeted abstract/indexed-source desk synthesis only for these additions; no raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review. See [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md).
