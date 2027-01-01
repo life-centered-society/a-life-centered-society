@@ -994,3 +994,15 @@ The research reinforces that community placement is not sufficient: personal cho
 **Finding:** Integrated designs exist, but the endpoints are partial and non-equivalent. Population stability is not individual survival; community productivity is not the condition of each organism; ecosystem multifunctionality is not the flourishing of every fungal or microbial taxon. This targeted search does not establish that comprehensive integrated studies are absent.
 
 **Method implication:** For every R-09 study, explicitly record the organizational levels and endpoints measured, the time horizon and which important outcomes remain unmeasured. Prioritize research that jointly measures ecosystem processes and individual/population outcomes in the same system.
+
+## 2026-12-31 — R-09 long-term and life-stage integrated evidence audit
+
+**Status:** Supplementary evidence/method audit within authorized R-09 continuation; draft findings, not a new foundational principle.
+
+**Record:** [R-09 — Long-term and Life-Stage-Aware Evidence Audit](R09_LONG_TERM_LIFE_STAGE_INTEGRATED_EVIDENCE_AUDIT_2026-12-31.md).
+
+**Evidence added:** French grunt habitat-specific growth/survival trade-off across life stages; a spatially variable relationship between juvenile microhabitat and later reef-fish abundance; Cedar Creek E120's stated long-term multi-level measurement design; and a 17-year grassland study distinguishing community and population stability.
+
+**Method implication:** Record life stages, spatial context, duration, measured organizational levels, endpoints, proxies and missing outcomes. A research platform's stated aims do not prove complete or jointly analysed data. Abundance and population stability are not measures of individual flourishing.
+
+**Status/limits:** R-09 remains Draft findings. Targeted desk audit only; no systematic review, comprehensive dataset audit, fieldwork or independent specialist validation. No new foundational LCSP decision is made.
