@@ -416,3 +416,8 @@ Added O’Brien et al. (2013) Middle Fork John Day River reproductive/host obser
 Extended the mussel case study beyond host attachment to juvenile settlement and buried post-settlement survival. Selected evidence includes California *M. falcata* age structure/discharge relationships, New York *Elliptio* recruitment failure associated with interstitial ammonia (not eel presence or low oxygen in that sample), Japanese floodplain habitat-age/inundation relationships with small mussels, and a review finding that juvenile settlement field evidence remains limited.
 
 **Main refinement:** Host availability is not the only possible bottleneck. Interstitial chemistry, substrate stability, shear/scour, hydrological connectivity and habitat age can shape recruitment. Evidence is species- and site-specific; no universal threshold or restoration prescription follows.
+
+
+### Human land-use exposure during a sensitive mussel life stage — 2027-01-01
+
+Added Scully-Engelmeyer et al. (2021), an Oregon coastal watershed study detecting pesticide residues in bivalve tissues (including western pearlshell) and current-use herbicides in passive water samplers during spring sampling. The authors identify a possible overlap with western pearlshell glochidial release (April–mid-June), but explicitly leave toxicity consequences speculative. This is exposure evidence, not proof of reproductive damage or recruitment effects; water and tissue sampling differed in year and chemical suite.
