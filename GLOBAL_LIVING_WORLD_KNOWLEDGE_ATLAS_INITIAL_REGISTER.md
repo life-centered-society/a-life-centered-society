@@ -220,3 +220,8 @@ See [Protist Dormancy, Drying and Rewetting — Direct Life-History Evidence](PR
 
 
 **Further implementation update (2027-01-01):** Added [Local Persistence, Dormant-Stage Emergence and Recolonisation After Drying — Selected Evidence Map](LOCAL_PERSISTENCE_DORMANT_EMERGENCE_RECOLONISATION_EVIDENCE_MAP_2027-01-01.md). This implements the existing owner-confirmed water research direction; it is not a new foundational decision. The synthesis separates active refuge persistence, local dormant-stage emergence, external recolonisation and mixed assembly. It records source-attribution limits and the finite/depletable nature of local seed banks. No general recovery mechanism or field source balance is established.
+
+
+### EARTH-01 source-attribution methods — 2027-01-01
+
+Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and Inference Guide](SOURCE_ATTRIBUTION_METHODS_FOR_POST_DISTURBANCE_RECOVERY_2027-01-01.md). It compares eDNA/sedimentary DNA, genetic assignment, parentage, strain-resolved metagenomics, mark–recapture/telemetry, dormant-stage emergence assays and dispersal experiments. The main safeguard is that detection, viability, source, establishment, demographic contribution and flourishing are separate evidentiary claims. No universal method or flagship case selected; selected-source methods synthesis only.
