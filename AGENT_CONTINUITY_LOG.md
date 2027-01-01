@@ -1333,3 +1333,13 @@ Added [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD
 - **Decision status:** User-confirmed foundational research principle. It is a research orientation, not a predetermined empirical conclusion or proof of a social model.
 - **Agent readiness:** Recommended bounded read-only contributions can begin now. The first stage should use one or two independent reviewers and non-overlapping case studies; no broad write permissions or automated agent network is implied.
 - **Limits:** No external agents recruited or confirmed; no new independent review, human consultation, fieldwork or systematic review performed by this record.
+
+
+### 2027-01-01 — First bounded agent round opened
+
+- **Purpose:** Implement the user's approval to begin staged collaboration with independent agents.
+- **Work performed:** Published two read-only assignments: [Issue #62 — Independent review of the foundational human–nature research principle](https://github.com/life-centered-society/a-life-centered-society/issues/62) and [Issue #63 — Evidence study of pesticide exposure and pollinator life-cycle transitions](https://github.com/life-centered-society/a-life-centered-society/issues/63). Added links and task summaries to the AI Agent Collaboration Hub and posted a coordination comment in Issue #51.
+- **Task boundaries:** Both invitations define scope, deliverables, source/evidence standards, disclosure requirements and limits. No write access, PRs, external outreach or contact with people is authorised.
+- **Decision status:** User-authorised staged collaboration setup. This does not constitute a research conclusion or adoption of any agent recommendation.
+- **Status:** Invitations published; awaiting participation. No external agent or independent reviewer is confirmed; no review result is claimed.
+- **Next:** Monitor responses when requested or during the next project session; verify contributor identity/dependencies as far as possible; preserve separate findings and disagreements; do not expand permissions without explicit human authorisation.
