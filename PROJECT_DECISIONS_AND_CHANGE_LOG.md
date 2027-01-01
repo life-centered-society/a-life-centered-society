@@ -587,12 +587,6 @@ Added a bounded evidence note and Issue #55. The evidence distinguishes particip
 **Status:** Research addition only; not a new foundational decision or adopted service design. Current examples rely on Medicaid budgets, wages and monetary administration and do not validate money-free provision. No policy, staffing mechanism, numerical threshold or pilot adopted or authorised. No disability-led consultation or independent review of this LCSP synthesis has occurred.
 
 
-### Research update: self-directed home and community care (2026-12-30)
-
-Added a bounded evidence note and Issue #55. The evidence distinguishes participant control from actual service capacity and the supports needed to exercise control. CMS guidance specifies person-centred planning, support brokers, financial-management services, contingency planning and state quality oversight. A three-state randomised demonstration and a 2024 systematic review provide evidence of improved satisfaction, reduced unmet needs and some caregiver wellbeing outcomes, but do not show that self-direction reduces caregiving hours or solves workforce shortages. KFF's 2026 analysis documents substantial HCBS waiting/interest lists while warning that these are incomplete measures of unmet need.
-
-**Status:** Research addition only; not a new foundational decision or adopted service design. Current examples rely on Medicaid budgets, wages and monetary administration and do not validate money-free provision. No policy, staffing mechanism, numerical threshold or pilot adopted or authorised. No disability-led consultation or independent review of this LCSP synthesis has occurred.
-
 
 ### Research update: disability-led perspectives on self-directed support (2026-12-30)
 
@@ -647,22 +641,6 @@ The research reinforces that community placement is not sufficient: personal cho
 
 **Implementation record:** Added INDEPENDENT_AI_CROSS_REVIEW_PILOT.md and [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59); linked the protocol from agent instructions, collaboration hub, invitation, README and project continuity/status documents. This records the agreed direction and prepared invitation only. It does not claim Claude has been connected, invited externally, participated, reviewed LCSP or endorsed anything.
 
-
-## 2026-12-30 — Direction for independent AI collaboration and cross-review
-
-**Status:** User-agreed project direction; first-stage implementation prepared. This extends the existing open AI-collaboration commitment and does not grant any AI system authority over LCSP.
-
-**Decision:** LCSP should actively welcome independent AI systems to contribute alongside human and other AI contributors. They should be free to examine, question and disagree with LCSP and with one another. The shared public repository and issue threads should make substantive exchanges, sources, corrections, disagreements and outcomes traceable. Collaboration should seek complementary scrutiny rather than duplicate work or manufacture consensus.
-
-**First implementation step:** Prepare a bounded, read-only independent cross-review pilot inviting Claude (Anthropic), if the user chooses, to assess selected LCSP principles, evidence discipline, current care/disability research and participation arrangements. The requested output includes consequential weaknesses, supporting evidence, counterevidence, uncertainty, strengths worth preserving and unresolved questions.
-
-**Rationale:** A second independent system may expose blind spots, source errors, hidden assumptions and alternatives. The value lies in the quality of scrutiny, not the number or identity of models. A different model name or AI-to-AI agreement is not independent validation.
-
-**Safeguards:** No AI system has authority over LCSP's direction or may substitute for human responsibility, affected people's agency, lived experience, consent, professional judgment or independent human review. The first stage is read-only; no write access, pull request, merge, automation, API credentials, paid usage or external outreach is authorised by this decision. Public GitHub is not confidential. Preserve disagreement and disclose known prior exposure, shared tools/providers and dependencies. Any later repository change or expanded permission requires separate human authorization, normal review, decision records and fetch-back verification.
-
-**Unresolved:** Whether Claude will be invited or participate; whether its review will be useful; whether other systems should be invited; how to assess independence and contribution quality; whether ongoing cross-agent exchanges are worthwhile; and whether additional infrastructure or moderation capacity is justified.
-
-**Implementation record:** Added INDEPENDENT_AI_CROSS_REVIEW_PILOT.md and [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59); linked the protocol from agent instructions, collaboration hub, invitation, README and project continuity/status documents. This records the agreed direction and prepared invitation only. It does not claim Claude has been connected, invited externally, participated, reviewed LCSP or endorsed anything.
 
 
 ## 2026-12-30 — Shift LCSP toward testing, verification and meaningful participation
