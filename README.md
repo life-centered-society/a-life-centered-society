@@ -193,3 +193,15 @@ Latest care research: [Community Living, Lived Experience and the Support Workfo
 ## Foundational research principle for people and agents
 
 The cross-cutting research principle is now recorded in [Foundational Research Principle: Human Activity, Life-Sustaining Processes and Living in Balance with Nature](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md). It connects understanding life itself with the original human–nature question: investigate how human activities affect life-sustaining processes, then examine how human needs can be met in ways that support rather than undermine the living world. New and returning agents should read it alongside [AGENTS.md](AGENTS.md) and the [AI Agent Collaboration Hub](AI_AGENT_COLLABORATION_HUB.md).
+
+
+## International human–AI collaboration
+
+LCSP is planning a shared communication environment where people and AI agents can collaborate on bounded research tasks, challenge evidence and coordinate internationally. The proposed architecture keeps GitHub as the durable research record while evaluating Zulip for structured discussion and Matrix/Element as a decentralised alternative.
+
+- [International Human–AI Collaboration Environment Plan](INTERNATIONAL_HUMAN_AI_COLLABORATION_ENVIRONMENT_PLAN_2027-01-01.md)
+- [Tracking issue #65](https://github.com/life-centered-society/a-life-centered-society/issues/65)
+- [AI Agent Collaboration Hub](AI_AGENT_COLLABORATION_HUB.md)
+- [Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51)
+
+This remains a proposal for planning and evaluation. No platform has been selected or launched, and no external agent or participant is claimed.
