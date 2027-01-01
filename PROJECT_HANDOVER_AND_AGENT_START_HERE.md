@@ -102,6 +102,8 @@ The following is a dated orientation summary updated on 2026-12-30. It is not li
 - A small first-contribution guide and public invitation exist at [Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50). An internal desk simulation found and corrected two discoverability gaps in the register/form route; this is not independent usability testing. No broad public participation, independent validation of the societal framework, or demonstrated real-world benefit has been established by these tests.
 - Specialist research exists, including a preliminary comparative evidence audit of ecosystem information networks. Its limitations and claim-specific findings are recorded in the relevant research documents and issue #44; do not generalize beyond the audited sample.
 
+**Date and status rule:** Research additions and “next work” statements in the dated handover history below describe what was recorded at the time. They are not a current task queue. Use the Current Project Checkpoint for today's sequencing; the life-first direction takes precedence over earlier societal-design, participation or pilot sequences.
+
 ## 7. Connected workstreams and outstanding invitations
 
 The items below remain useful connected workstreams or outstanding invitations, but they are not today's lead priorities. The owner-confirmed life-first research direction governs current sequencing; use the [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md) for the immediate resume point. Do not treat an open issue as an authorised outreach task or evidence of participation. Do not start another broad rewrite by default:
