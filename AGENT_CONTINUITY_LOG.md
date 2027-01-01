@@ -1323,3 +1323,13 @@ Added [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD
 - **Changes made:** Added [INSECT_FUNGAL_REPRODUCTIVE_BOTTLENECKS_FIELD_DEMOGRAPHY_AND_PROPAGULE_FUNCTION_2027-01-01.md](INSECT_FUNGAL_REPRODUCTIVE_BOTTLENECKS_FIELD_DEMOGRAPHY_AND_PROPAGULE_FUNCTION_2027-01-01.md); updated checkpoint, agenda, evidence register, Atlas and decision log.
 - **Limits:** Targeted selected-source desk synthesis, not systematic review, raw-data reanalysis, fieldwork, consultation or independent review. The 2025 butterfly population decline is a model projection relative to a control, not an observed wild decline. Fungal studies differ in design and taxon; they do not establish a universal fungal reproductive model.
 - **Next action:** Map human pressures to specific reproductive and developmental transitions across plants, insects, fungi, aquatic organisms and microbes, tracing evidence from exposure through population and ecological outcomes.
+
+
+### 2027-01-01 — Record foundational human–nature research principle and agent readiness
+
+- **Purpose:** Preserve the user's instruction that the human-activity/life-sustaining-process question is a key foundational point for all agents and contributors.
+- **Sources inspected:** README.md; AGENTS.md; PROJECT_HANDOVER_AND_AGENT_START_HERE.md; CURRENT_PROJECT_CHECKPOINT.md; RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md; RESEARCH_EVIDENCE_REGISTER.md; GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md; PROJECT_DECISIONS_AND_CHANGE_LOG.md; AI_AGENT_COLLABORATION_HUB.md; AI_AGENT_INVITATION_AND_TASK_PROMPT.md.
+- **Work performed:** Created [Foundational Research Principle: Human Activity, Life-Sustaining Processes and Living in Balance with Nature](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md) as a user-confirmed foundational research principle and cross-agent directive. It connects life-first evidence research with LCSP's original human–nature question and sets out causal-chain, evidence, power/distribution, alternative, uncertainty and counterevidence requirements.
+- **Decision status:** User-confirmed foundational research principle. It is a research orientation, not a predetermined empirical conclusion or proof of a social model.
+- **Agent readiness:** Recommended bounded read-only contributions can begin now. The first stage should use one or two independent reviewers and non-overlapping case studies; no broad write permissions or automated agent network is implied.
+- **Limits:** No external agents recruited or confirmed; no new independent review, human consultation, fieldwork or systematic review performed by this record.
