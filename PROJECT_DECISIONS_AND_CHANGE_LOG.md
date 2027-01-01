@@ -1148,3 +1148,8 @@ Updated checkpoint, research agenda, evidence register, Atlas register, Earth-sy
 A selected-source desk synthesis was added: [Dormant Biological Reserves: Replenishment, Maintenance and Depletion](DORMANT_BIOLOGICAL_RESERVES_REPLENISHMENT_MAINTENANCE_DEPLETION_2027-01-01.md).
 
 **Status:** research implementation of the already agreed life-first Earth-system/water workstream; not a new foundational societal decision and not an independently adopted policy. The note distinguishes production, deposition, viability, dormancy release, emergence, establishment, reproduction and replenishment. It records evidence of finite/taxon-specific reserves and potential depletion under repeated/prolonged drying, alongside external dispersal as a complementary source. It explicitly avoids universal thresholds and identifies major evidence gaps. No fieldwork, consultation or independent review occurred.
+
+
+## 2027-01-01 — Research record: next-generation reserve replenishment
+
+Added [Next-Generation Reserve Replenishment and Disturbance Intervals](NEXT_GENERATION_RESERVE_REPLENISHMENT_AND_DISTURBANCE_INTERVALS_2027-01-01.md) as a continuation of the already agreed life-first Earth-system/water workstream. This is research implementation, not a new foundational decision or policy adoption. The selected evidence separates germination/hatching from survival, establishment, reproduction and next-bank replenishment. It includes a three-year field study of *Bythotrephes* resting-egg turnover, aquatic plant studies of seedling success and hydroperiod timing, and fungal propagule-specific wetting/drying responses. No universal safe disturbance interval is claimed. No fieldwork, consultation or independent review occurred.
