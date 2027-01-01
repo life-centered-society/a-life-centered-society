@@ -292,3 +292,12 @@ See [Cross-Taxon Genetic Persistence, Dormancy and Population Renewal](CROSS_TAX
 ## Connect genetic variation to organismal performance and ecological function
 
 See [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD_GENETIC_PERFORMANCE_AND_MUTUALISTIC_FUNGAL_VARIATION_2027-01-01.md). A 2024 wild-arthropod meta-analysis found only a weak, nonsignificant overall association between neutral genetic diversity and performance; longevity was positively associated, while reproduction was not statistically conclusive. AMF studies show genotype-by-host/phosphorus effects. Next, test the full chain empirically: genetic variation → organismal traits → interactions and reproduction → recruitment → population renewal → ecological function. Do not infer downstream outcomes from upstream proxies.
+
+
+## Keep the original human–nature question explicit
+
+The life-first inquiry is the evidence foundation for, not a replacement of, LCSP's overarching question: how humans can live as part of nature while avoiding or reducing harm and preventing power, knowledge and resources from becoming concentrated. Maintain two connected lines of inquiry: (1) understand living systems, their interdependencies, life cycles and Earth-system conditions; (2) investigate how human needs, material use, infrastructure, knowledge, authority and decision-making can be organised to support life within ecological limits. The second line must be developed from, and continually checked against, the first. Do not reduce the goal to environmental protection alone or to social/economic design alone.
+
+### Reproductive bottlenecks and population renewal
+
+See [Reproductive Bottlenecks, Population Renewal and the Human–Nature Question](REPRODUCTIVE_BOTTLENECKS_POPULATION_RENEWAL_AND_HUMAN_NATURE_QUESTION_2027-01-01.md). Continue tracing the distinct transitions from reproductive interaction through viable offspring, dispersal, establishment, maturation and next-generation replacement. Expand direct insect, fungal, protist and microbial field evidence; distinguish stage-specific proxies from multi-generation outcomes. Then connect identified human pressures to the life-cycle stages and ecological relationships affected, without assuming that every human use is harmful in the same way or that all impacts can be eliminated.
