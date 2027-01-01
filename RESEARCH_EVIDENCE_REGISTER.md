@@ -315,3 +315,24 @@ Selected primary studies directly measured:
 
 
 **User-approved R-09 interpretive safeguard:** An ecosystem’s continued functioning is not, by itself, evidence that the organisms within it are surviving well or flourishing. Assess ecosystem functions alongside organism- and population-level outcomes; do not use one as a substitute for the other. This safeguard is recorded in the decision log and the organism/population outcome note.
+
+
+## R-09 marine, amphibian, fungal and microbial outcomes — 2026-12-31
+
+Added [R-09 — Marine, Amphibian, Fungal and Microbial Relationships: Direct Outcomes and Limits of Ecosystem Metrics](MARINE_AMPHIBIAN_FUNGAL_MICROBIAL_OUTCOMES_2026-12-31.md).
+
+Selected evidence includes:
+- *Bugula neritina* field experiments: higher neighbour density reduced individual colony survival, without reducing growth (Barnes & Burgess 2025).
+- Blue rockfish nearshore reef study: habitat complexity altered mortality and the relative role of recruitment (2007).
+- Coastal nursery meta-analysis: 102 studies/2,002 responses; structured habitats enhanced young-of-year fish abundance, with effects depending on habitat characteristics (Lee et al. 2026). This is a meta-analysis, not a primary experiment.
+- Kelp habitat meta-analysis: kelp forests supported fish abundance, richness and early recruitment, with effects varying by structure and traits (Pérez-Matus et al. 2025).
+- Australian amphibian chytrid study: age structures were truncated and estimated annual adult survival was approximately halved in remnant populations of two focal frog species (Heard et al. 2024).
+- US amphibian capture-mark-recapture study: Bd loads and methylmercury were associated with reduced survival across 20 populations/10 species; stressor effects varied (Kain et al. 2025).
+- Ranavirus host-composition experiments: outcomes differed by host species and assemblage composition (Ecology 2023).
+- Panama tropical-forest reciprocal transplant: fungal community composition predicted some plant biomass feedbacks, but microbial dissimilarity did not predict survival feedback in the models (Delavaux et al. 2024).
+- Soil microbiome experiments: fungal/bacterial diversity contributed to stability of nutrient-cycling functions (van der Heijden et al. 2019; Wagg et al. 2021); these are function-level results, not evidence of every microbe flourishing.
+- Aquatic decomposer microcosms: fungal diversity effects on colonization depended on bacterial presence (Ecology 2021).
+
+**Interpretive synthesis:** Density, host composition, disease, contaminant exposure, habitat architecture and microbial partners can change outcomes. Individual survival, growth, recruitment, population persistence and ecosystem function are distinct endpoints. Microbial process stability must not be treated as evidence of individual microbial flourishing.
+
+**Status:** Draft findings; targeted selected-source desk synthesis. Not a systematic review, new LCSP meta-analysis, comprehensive taxonomic survey, fieldwork or independent specialist validation. Next: seek studies jointly measuring ecosystem process persistence and organism-level outcomes over meaningful time periods, especially for fungi and microbes.
