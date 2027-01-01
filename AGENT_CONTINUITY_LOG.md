@@ -668,3 +668,14 @@ The dated decision record is in [PROJECT_DECISIONS_AND_CHANGE_LOG.md](PROJECT_DE
 - **Unresolved questions/blockers:** Counterevidence and neutral/negative results; broader evidence across animals, freshwater, marine systems, functional/phylogenetic/genetic diversity and individual organism flourishing; source-level and specialist review; portfolio completeness.
 - **Next action:** Fetch back all changed files; check structural workflow result; deepen counterevidence and multi-trophic/long-term evidence; extend the portfolio to underrepresented forms of life and habitats before selecting another question.
 - **Do not assume:** The note is systematic or independently reviewed; increased diversity universally improves every ecosystem function or each organism's wellbeing; all life is covered; the project has performed fieldwork, consultation, outreach or a pilot; or this desk research itself demonstrates improved outcomes for living systems.
+
+
+### 2026-12-31 — R-09 counterevidence and aquatic evidence audit
+
+- **Authorization:** The owner said “Ok do this” in response to the proposed next steps: verify the pending workflow, deepen the biodiversity synthesis with counterevidence and neutral/negative findings, and extend evidence to aquatic systems.
+- **Workflow verification:** Refreshed GitHub Actions run [#607](https://github.com/life-centered-society/a-life-centered-society/actions/runs/53069204243). It is now `completed` with conclusion `success`. Its job “Check required records and Markdown links” completed successfully, including “Check continuity files and relative links” and “Check public contribution handling records.” This is structural validation only, not scientific review.
+- **Research additions:** Reviewed van der Plas (2019), Moffett et al. (2026), Schäfer et al. (2026 issue), a 2021 diversity/temporal-stability meta-analysis, and Loreau et al. (2021). Important qualifications: neutral findings are common for some outcomes in naturally assembled communities; effects differ among ecosystem types/functions; functional composition and abiotic context may outperform species richness; aggregate stability is not population stability; much of the freshwater multiple-stressor evidence is short-term laboratory/mesocosm research.
+- **New file:** [Biodiversity and Ecosystem Functioning — Counterevidence, Scale, and Aquatic Evidence Audit](BIODIVERSITY_ECOSYSTEM_FUNCTIONING_COUNTEREVIDENCE_2026-12-31.md).
+- **Records to update:** R-09 evidence register, decision log, project status, crosswalk and checkpoint.
+- **Limits:** Targeted source audit only; no systematic review, underlying-data reanalysis, independent specialist review, fieldwork, consultation or practical intervention.
+- **Next:** Marine and freshwater primary-study comparisons by habitat/function; diversity-metric comparisons; organism/population outcomes; then independent aquatic/ecology methods review.
