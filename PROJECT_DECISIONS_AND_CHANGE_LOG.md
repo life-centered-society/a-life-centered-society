@@ -1141,3 +1141,10 @@ Added [Local Persistence, Dormant-Stage Emergence and Recolonisation After Dryin
 Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and Inference Guide](SOURCE_ATTRIBUTION_METHODS_FOR_POST_DISTURBANCE_RECOVERY_2027-01-01.md). The guide compares eDNA/sedDNA, genetic assignment, parentage/close kin, strain-resolved sequencing, mark–recapture/PIT/telemetry, dormant-stage emergence assays, experimental exclusion/addition and hydrological source mapping. It records the evidence each can support and major inference limits, including transported or legacy DNA, source-population differentiation, imperfect detection/emigration, assay versus field contribution and the need to measure establishment and reproduction.
 
 Updated checkpoint, research agenda, evidence register, Atlas register, Earth-system orientation map, decision implementation record and continuity log. This implements the established research direction; no new foundational decision. Selected-source methods synthesis only; no field attribution, systematic review, consultation or independent review.
+
+
+## 2027-01-01 — Research record: dormant biological reserves
+
+A selected-source desk synthesis was added: [Dormant Biological Reserves: Replenishment, Maintenance and Depletion](DORMANT_BIOLOGICAL_RESERVES_REPLENISHMENT_MAINTENANCE_DEPLETION_2027-01-01.md).
+
+**Status:** research implementation of the already agreed life-first Earth-system/water workstream; not a new foundational societal decision and not an independently adopted policy. The note distinguishes production, deposition, viability, dormancy release, emergence, establishment, reproduction and replenishment. It records evidence of finite/taxon-specific reserves and potential depletion under repeated/prolonged drying, alongside external dispersal as a complementary source. It explicitly avoids universal thresholds and identifies major evidence gaps. No fieldwork, consultation or independent review occurred.
