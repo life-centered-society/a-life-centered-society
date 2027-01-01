@@ -249,3 +249,11 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Project note:** [Connected habitats and recovery evidence note](CONNECTED_HABITATS_REFUGIA_AND_ECOLOGICAL_SUPPORT_FOR_RECOVERY_2027-01-01.md).
 - **Evidence state:** Selected studies/reviews indicate that refuge location, species movement traits, perennial source habitats, hydroperiod, conductivity, depth and distance to colonist sources can shape recovery. A refuge may support resident persistence without materially supplying recolonists. Drought can alter food resources and interspecific interactions. No universal connectivity threshold or benefit is inferred.
 - **Next bounded action:** Compare multi-year, multi-taxon field studies that follow movement, refuge use, source contribution, food-web conditions and reproduction across disturbance cycles; retain microbes, protists, fungi and terrestrial life stages as coverage gaps.
+
+
+### RELATIONSHIPS-01 — Ecological relationships and ecosystem processes
+
+- **Scope:** Trophic and non-trophic networks; mutualisms; pollination; decomposition and nutrient cycling; ecosystem engineering; disturbance-driven interaction change.
+- **Project note:** [Ecological relationships evidence note](ECOLOGICAL_RELATIONSHIPS_FOOD_WEBS_MUTUALISMS_AND_ECOSYSTEM_PROCESSES_2027-01-01.md).
+- **Evidence state:** Selected experimental and field evidence shows drought can suppress biomass and carbon flows; soil decomposers respond differently to moisture; pollinator networks and plant reproductive outcomes can change with managed pollinator abundance and water stress; ecosystem engineers alter habitat heterogeneity and interaction networks with context-dependent local/landscape outcomes. Network topology is not a substitute for organism and population outcomes.
+- **Next bounded action:** Examine cross-habitat/life-cycle dependencies and long-term evidence linking interaction change to survival, reproduction and population renewal, including microbes, fungi, protists and terrestrial/aquatic connections.
