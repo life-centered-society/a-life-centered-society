@@ -112,3 +112,8 @@ Targeted selected-source synthesis drawing on empirical network datasets, field 
 ## 10. Follow-up case: pollinator loss and plant reproduction
 
 The first bounded case is documented in [Pollinator Loss, Replacement Effectiveness and Plant Reproduction](POLLINATOR_LOSS_REPLACEMENT_EFFECTIVENESS_AND_PLANT_REPRODUCTION_2027-01-01.md). It adds evidence that a single pollinator's removal can alter remaining pollinators' floral fidelity and reduce plant reproduction; functional complementarity can matter more than species count; and honeybees are not universal substitutes for wild pollinators. It follows outcomes from visitation and pollen transfer through seed/fruit production, while identifying seed viability, seedling establishment and later-generation recruitment as under-studied endpoints. This is a selected-source case study, not proof of a universal response.
+
+
+## 11. Follow-up case: predator loss and trophic regulation
+
+The second bounded case is documented in [Predator Loss, Replacement and Trophic Regulation](PREDATOR_LOSS_REPLACEMENT_AND_TROPHIC_REGULATION_2027-01-01.md). It shows that predator identity, hunting traits, timing and interactions among predators shape prey regulation. Functional diversity can improve prey suppression, while intraguild predation and interference can dampen some cascades. Behavioural risk effects can change herbivory without direct prey killing. Long-term sea-otter evidence shows geographically and temporally variable cascades; Yellowstone evidence shows predator return alone may not restore riparian vegetation where hydrological conditions have changed. This selected-source case does not support a universal trophic-cascade rule.
