@@ -89,6 +89,27 @@ They are grouped into five connected clusters: (A) soil, fungi and microbial lif
 
 The full proposed briefs, boundaries, questions and deliverables are in [Living-World Research Task Directory](LIVING_WORLD_RESEARCH_TASK_DIRECTORY_2027-01-01.md). The tasks are a starting pool, not evidence that twelve studies have launched or been completed.
 
+
+## 6A. Scientific coverage audit and future research areas
+
+The twelve assignments are a **starter portfolio, not a complete or balanced map of the science of life**. Their presence must not be interpreted as evidence that the programme has adequately covered every major form of life, biological process or Earth-system condition.
+
+An initial desk review of the blueprint identifies areas that are named in the programme's broad scope but do not yet have a dedicated assignment in the twelve-task directory:
+
+- **Origins and evolution:** origins-of-life research, evolutionary mechanisms, diversification, speciation and extinction.
+- **Animal life beyond pollinators and predator–prey examples:** life histories, physiology, development, reproduction, behaviour, sensory systems, movement, migration and communication across different taxa.
+- **Disease and antagonistic biological relationships:** parasites, pathogens, host–microbe relationships, disease ecology and the context-dependent effects of infection.
+- **Terrestrial ecosystems as integrated systems:** forests, grasslands, shrublands, deserts, tundra, mountains and other biomes, including their organisms, processes and disturbance regimes.
+- **Earth-system dynamics:** atmosphere, climate, hydrology, geology, biogeochemical cycles, ocean circulation and feedbacks between these systems and living organisms.
+- **Long-term change:** range shifts, adaptation, population change, extinction, ecological transformation and the limits of recovery across relevant timescales.
+- **Organism-level functioning:** physiology, metabolism, energy budgets, homeostasis and organism–environment interactions.
+
+This is a preliminary coverage audit, not a claim that LCSP has no existing work on these subjects. Before creating new assignments, the programme should map relevant existing LCSP research, notes, inquiries and evidence records against these areas, identify what is already addressed, and distinguish a genuine gap from a topic that merely lacks a new task-directory entry. Existing work should be linked and assessed rather than duplicated.
+
+A later task portfolio should be developed from that map. Candidate areas may be combined or separated depending on the research question, scientific coherence, available evidence, expertise and capacity. No new task is launched, staffed or prioritised by this audit.
+
+**Review questions:** Are the listed areas sufficient to expose major blind spots? Which subjects require dedicated tasks and which are better treated as cross-cutting methods or dimensions? How should the programme balance microbial, plant, animal, fungal and other life; organism, population, community, ecosystem and Earth-system scales; and short- and long-term processes? Which existing LCSP documents already provide useful foundations, and where are their evidence and coverage limitations?
+
 ## 7. Proposed initial sequencing
 
 A manageable initial portfolio should be selected based on scientific importance, uncertainty, connections to other tasks, evidence availability, feasibility and the consequences of leaving a question unanswered. Popularity, political prominence, commercial importance and ease of AI summarisation are not sufficient reasons for priority.
