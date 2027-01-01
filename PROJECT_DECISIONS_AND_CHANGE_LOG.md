@@ -1438,3 +1438,17 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Safeguards and status:** This agreement does not grant AI or other collaborators independent decision authority, permission for external outreach, spending, account creation, publication, permission changes, sensitive-data sharing or merging. Existing project principles and stronger task-specific safeguards remain in force. The Life-Centred Responsibility and Collaboration Framework and related charter remain proposals for review unless separately adopted through the project's appropriate process.
 
 **Implementation:** This confirmation is recorded on the existing draft programme branch. No external action, recruitment, partnership, operational service or real-world outcome is implied.
+
+## 2027-01-01 — Add an international contributor recruitment and onboarding strategy
+
+**Status:** Proposed planning strategy; user has authorised continued priority work and documentation, but no external recruitment or outreach.
+
+**Rationale:** LCSP's international human–AI collaboration ambition requires a credible way for people with different experience, disciplines, languages and resources to understand the project and make proportionate contributions. An inclusive invitation must not overstate the project's maturity, create expectations of guaranteed response, exploit unpaid work, imply community representation or exceed review capacity.
+
+**Decision and scope:** Prepare a staged recruitment and onboarding strategy with contributor pathways, a bounded contributor journey, readiness gates, draft invitation text, accessibility principles, AI-agent disclosure and permission requirements, risks, progress measures and a staged approach from small usability testing to any later broader invitation.
+
+**Safeguards:** No credentials are required for basic questions, observations, source discovery or corrections; specialist expertise remains necessary for tasks that genuinely require it. Participation is voluntary and is not endorsement, partnership or representation. Current public contribution routes and limitations remain as documented in `HOW_TO_PARTICIPATE.md`. Public GitHub issues are not confidential. Do not imply staffed review, guaranteed response, secure intake or operational international participation. No recruitment, outreach, account creation, spending, partnership or data transfer is authorised by this strategy.
+
+**Implementation:** Created `INTERNATIONAL_CONTRIBUTOR_RECRUITMENT_AND_ONBOARDING_STRATEGY_2027-01-01.md` and linked it from the README, dashboard and Human and AI Research Contributor Guide. The document remains on the existing draft programme branch and has not been merged into `main`.
+
+**Unresolved:** Which bounded starter tasks have sufficient review capacity; what minimum moderation and acknowledgement capacity is realistic; what accessibility and language support can actually be provided; and when a small consent-based usability test would be appropriate.
