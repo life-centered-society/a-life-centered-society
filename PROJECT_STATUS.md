@@ -97,3 +97,8 @@ Added [Cedar Creek Cross-Experiment Organism and Process-Data Audit](R09_CEDAR_C
 ### E249 ant-community publication cross-check — 2026-12-31
 
 A publication cross-check adds a direct E249 organism-community result: Clark, Eisenhauer & Tilman, “Experimental warming weakens positive plant diversity effects on pitfall trap sampled ant diversity” (Soil Organisms 94(1), DOI 10.25674/so94iss1id177). Sampled ant diversity increased with plant richness, but that positive relationship weakened under experimental warming. This is a community-sampling outcome, not individual ant survival, condition, colony persistence or reproduction; the article page said data download was not yet available, while the catalogue separately lists EDI package knb-lter-cdr.600.newest. No raw-data inspection occurred.
+
+
+### R-09 update — E249 phenology and E284 microbial evidence (2026-12-31)
+
+Added [E249 Phenology and E284 Microbial Evidence Audit](R09_E249_PHENOLOGY_AND_E284_MICROBIAL_EVIDENCE_AUDIT_2026-12-31.md). E249 catalogue records separate individual and population phenology datasets for 2009–2011; a 2012 site proposal reports warming advanced monitored phenophases, especially flowering, but actual dataset variables and observation units remain unknown. Public design descriptions conflict on plot count and rainfall/heat treatments. E284 papers describe distinct 60-sample/five-richness and 48-sample/four-richness studies; sample overlap is unestablished. EDI/Dryad data not inspected; no raw-data analysis. R-09 remains Draft findings.
