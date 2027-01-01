@@ -64,13 +64,17 @@ A good next research task should be answerable in a limited scope, add something
 
 No candidate is selected by this crosswalk. Selection should follow review of existing notes and accessible primary sources.
 
-## 6. Next actions
+## 6. Progress against the initial crosswalk actions
 
-1. Re-fetch and inspect each listed living-world note; verify links, dates, methods, source lists and status.
-2. Expand this table with exact file paths, claim-level audit state, primary sources checked, and last verification date.
-3. Identify missing domains and duplicated material.
-4. Ask what independent scientific expertise would be needed for each candidate.
-5. Select one bounded research question and define its evidence, counterevidence and stopping criteria before writing a new note.
+The original actions below are retained as a progress record, but they should not be read as an unchanged current queue.
+
+1. **Re-fetch and inspect listed notes:** Partially completed through the 2026-12-31 living-world and R-09 audits. The review includes selected biodiversity, marine/freshwater, organism/population, integrated-outcome and Cedar Creek records. It is not a complete file-by-file audit of every item listed in the crosswalk.
+2. **Expand the table with exact paths and claim-level audit state:** Partially completed through the dated R-09 additions and linked evidence notes. A complete claim-by-claim matrix with source verification dates has not been built.
+3. **Identify missing domains and duplicated material:** Initial gaps have been identified, including underrepresented taxa, habitats, life stages, less-observed organisms and Earth-system subjects. The gap analysis remains incomplete; no broad deduplication has been authorised.
+4. **Identify independent expertise needed:** Relevant specialist areas have been named in research notes and the ecosystem-information framework. This is not evidence that independent specialists have been recruited or have reviewed the work.
+5. **Select one bounded question:** Completed for the first preliminary R-09 desk synthesis on biodiversity and ecosystem functioning. Further bounded questions should not be selected until existing evidence and portfolio gaps are checked.
+
+**Current direction:** Continue the life-first portfolio audit and strengthen the selected evidence base where material gaps remain. Preserve explicit distinctions among ecosystem processes, population outcomes, individual organism outcomes and context-dependent flourishing. Do not treat invitations as participation or targeted desk syntheses as systematic or independently reviewed research.
 
 ## 7. Limits and accountability
 
