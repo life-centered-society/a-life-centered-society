@@ -426,3 +426,14 @@ Added [Water, Life Stages and Exposure Windows — First-Pass Research Note](WAT
 **Next:** deepen primary studies pairing measured microhabitat exposure with stage-specific organism outcomes; compare groundwater-dependent, temporary-water, floodplain, river and estuarine systems; extend coverage to underrepresented life forms; and examine carry-over effects from early exposure to later reproduction and survival. No flagship case selected.
 
 Completion boundary: selected-source synthesis only; not a systematic review, formal evidence grading, raw-data analysis, fieldwork, consultation or independent specialist review.
+
+
+### 2027-01-01 — Comparative water-system evidence map
+
+Added [Water Systems — Comparative Evidence Map Across Four Hydrological Settings](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md). It compares groundwater-dependent ecosystems, temporary waters, rivers/floodplains/hyporheic zones, and estuaries/coastal transitions. Selected evidence includes groundwater-supported vegetation and subterranean/refuge habitats; amphibian, aquatic-plant and copepod responses in temporary waters; fish and plant recruitment across flood/low-flow sequences; hyporheic invertebrate refuge under warming; and estuarine fish larval transport and stage transitions, including historical Yaquina Bay evidence.
+
+Cross-setting findings: water exposure is a sequence; life stages can use different habitats; connectivity is conditional; one event can benefit one taxon while disadvantaging another; groundwater evidence is geographically and ecologically biased; and aggregate abundance/productivity cannot substitute for organism/population outcomes. No flagship case selected.
+
+**Next:** build a primary-study paired exposure–outcome matrix recording actual microhabitat measurement, life stage, timing/duration, endpoint, scale, design, confounders and carry-over outcomes. Expand fungi, protists, microbial eukaryotes, groundwater fauna, aquatic plants and marine invertebrates.
+
+Completion boundary: selected-source comparison only; not systematic review, formal evidence grading, raw-data analysis, fieldwork, consultation or independent specialist review.
