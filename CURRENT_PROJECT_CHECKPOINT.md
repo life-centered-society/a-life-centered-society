@@ -320,3 +320,14 @@ Selected evidence now extends beyond the earlier fish/aquatic-invertebrate empha
 **Interpretive caution:** Density, host composition, disease, contaminants, habitat architecture and microbial partners can produce context-dependent outcomes. Individual survival, growth, recruitment, population persistence and ecosystem function are separate endpoints. The user-approved safeguard remains active.
 
 **R-09 status:** Draft findings; targeted desk synthesis, not systematic, meta-analytic work by LCSP, comprehensive taxonomic coverage, fieldwork or independent specialist validation. Next: prioritize studies that jointly measure ecosystem-process persistence and organism-level outcomes over meaningful time periods, especially for fungi and microbes.
+
+
+## 2026-12-31 — R-09 integrated measurement audit
+
+Added [R-09 — Audit of Studies Measuring Ecosystem Processes Alongside Population Outcomes](R09_INTEGRATED_ECOSYSTEM_AND_POPULATION_MEASUREMENT_AUDIT_2026-12-31.md).
+
+Selected long-term/multilevel studies provide partial integration: Hixon et al. 2012 measured marine fish demographic rates and population persistence over eight years in relation to reef habitat complexity; a 17-year grassland experiment measured community productivity/stability and population stability; Proulx et al. 2010 examined 42 variables across 12 functions and stability at multiple organizational levels; a 2025 soil-fungal experiment measured ten ecosystem functions under manipulated fungal diversity.
+
+**Conclusion:** These studies bridge levels but do not establish all aspects of individual condition or flourishing. Population stability is not individual survival; multifunctionality is not microbial flourishing. The targeted search does not prove that no comprehensive studies exist.
+
+**Method rule:** Record exactly which levels/endpoints a study measures and which remain unknown. Seek paired, long-term ecosystem-process and organism/population measurements. R-09 remains Draft findings.
