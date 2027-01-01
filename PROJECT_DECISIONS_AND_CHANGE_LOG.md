@@ -1465,3 +1465,19 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Qualifications:** Selected-source desk synthesis only. No systematic search/screening, primary-study extraction, raw-data analysis, new attribution work, fieldwork, consultation or independent review is claimed. IPCC assessment conclusions are not interchangeable with direct local organism measurements. Phenological mismatch is not automatically a demonstrated population decline.
 
 **Next:** Pair measured exposure or environmental cues with organism-level and life-stage outcomes in primary studies; broaden to marine cases and interactions with hydrology, habitat, pollution and other stressors. Avoid duplicating existing water-domain work.
+
+## 2027-01-01 — Extend climate/energy work to marine early-life primary studies
+
+**Status:** Draft research addition on the existing Science of Life programme review branch; no new foundational project decision.
+
+**Document:** [Climate Exposure and Marine Early-Life Outcomes — Targeted Primary-Study Extension](CLIMATE_EXPOSURE_AND_MARINE_EARLY_LIFE_OUTCOMES_2027-01-01.md).
+
+**Scope:** Selected primary studies on thermal exposure and early-life outcomes in European sardine larvae, black rockfish, spiny damselfish and *Metacarcinus edwardsii*. The comparison includes laboratory exposure experiments and a field-based otolith/environmental analysis.
+
+**Rationale:** Assessment-level climate synthesis alone does not show how specific exposure conditions connect to organismal outcomes. These studies add measured endpoints and counterexamples while illustrating that temperature effects depend on taxon, developmental stage, duration, ecological context and the endpoint measured.
+
+**Interpretation safeguards:** Do not equate growth with survival, performance with realised fitness, larval survival with settlement, or settlement with population renewal. Do not treat laboratory exposures as direct forecasts of wild outcomes or field associations as temperature-only causal attribution.
+
+**Limitations:** Targeted selected-study desk extraction; no systematic search/screening, formal evidence grading, raw-data reanalysis, meta-analysis, fieldwork, consultation or independent review. Some details were taken from abstracts and accessible study descriptions; full methods and supplementary materials remain to be checked.
+
+**Next:** Seek field studies pairing fine-scale exposure and prey/oxygen conditions with identified cohorts and later settlement/recruitment; broaden beyond fish and decapods.
