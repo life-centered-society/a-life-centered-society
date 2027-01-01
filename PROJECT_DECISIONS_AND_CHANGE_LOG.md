@@ -1389,3 +1389,22 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Direction:** Evaluate Zulip first as a provisional candidate, compare Matrix/Element as a decentralised alternative, and retain GitHub-only deferral as a valid interim option. GitHub remains the durable record for research, decisions and corrections.
 
 **Unresolved:** Charter feedback and adoption process; platform requirements approval; current plan/terms and data-location verification; hands-on tests; administrative and moderation capacity; accessibility and language needs; funding; and explicit approval for any account, hosting, bot, provider integration or external outreach.
+
+
+## 2027-01-01 — Add a cross-project Life-Centred Responsibility and Collaboration Framework
+
+**Status:** User-authorised preparation of a proposed integrative framework on the existing Science of Life programme review branch. It is not formally adopted policy.
+
+**Direction:** Carry the project's overarching aspiration consistently through research, societal inquiry, practical proposals, contributor participation, human–AI collaboration and evaluation: help humanity become a responsible participant in the community of life; meet human needs cooperatively without depletion, abuse, coercion or exploitation; prevent avoidable harm; reduce unavoidable impacts; repair damage where possible; and assess consequences over time.
+
+**Rationale:** The project has established life-first research principles and connected societal commitments. A cross-project framework makes their relationship explicit so the aspiration is not lost or narrowed as separate workstreams and documents develop. It also makes clear that valuing all life requires ecological understanding and cannot be reduced to a simplistic promise to preserve every organism in every circumstance.
+
+**Scope and safeguards:** The framework preserves the established direction on universal provision of necessities and cooperation; it does not reopen that foundational direction. It does not claim that zero impact is achievable, that all damage is reversible, or that ecological conflicts have simple answers. It reinforces existing requirements for scientific integrity, uncertainty, counterevidence, human rights, consent, Indigenous sovereignty, community authority, privacy, animal welfare, distributed power, fair recognition, and human approval for consequential actions. It explicitly states that it supplements rather than overrides more specific or stronger existing safeguards.
+
+**Participation principle:** Meaningful contribution is not restricted to credentialled specialists. Questions, observations, sources, corrections and challenges can be valuable from people without formal qualifications or institutional affiliation. Task-specific expertise requirements remain appropriate where the work requires them; claims are assessed by evidence and method, not status alone.
+
+**Collaboration principle:** Human and AI capabilities can complement one another, but AI is not human experience, community representation, consent, independent validation or decision-making authority. Model agreement does not establish consensus. Participation and review capacity must not be overstated.
+
+**Unresolved:** How the framework should be reviewed and, if appropriate, formally adopted; how its questions should be translated into proportionate task-specific checks without creating burdensome bureaucracy; and what outcome measures are feasible for future practical work.
+
+**Implementation status:** Created `LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md` and linked it from the proposed charter, contributor guide, README and dashboard. Further cross-links to foundational research and operating standards are being added. All changes remain on the draft branch and have not been merged into `main`. No external consultation, adoption, recruitment, partnership, intervention or ecological benefit is claimed.
