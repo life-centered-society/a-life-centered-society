@@ -90,25 +90,71 @@ They are grouped into five connected clusters: (A) soil, fungi and microbial lif
 The full proposed briefs, boundaries, questions and deliverables are in [Living-World Research Task Directory](LIVING_WORLD_RESEARCH_TASK_DIRECTORY_2027-01-01.md). The tasks are a starting pool, not evidence that twelve studies have launched or been completed.
 
 
-## 6A. Scientific coverage audit and future research areas
+## 6A. Scientific coverage crosswalk and future research areas
 
 The twelve assignments are a **starter portfolio, not a complete or balanced map of the science of life**. Their presence must not be interpreted as evidence that the programme has adequately covered every major form of life, biological process or Earth-system condition.
 
-An initial desk review of the blueprint identifies areas that are named in the programme's broad scope but do not yet have a dedicated assignment in the twelve-task directory:
+### Existing LCSP coverage: connect before duplicating
 
-- **Origins and evolution:** origins-of-life research, evolutionary mechanisms, diversification, speciation and extinction.
-- **Animal life beyond pollinators and predator–prey examples:** life histories, physiology, development, reproduction, behaviour, sensory systems, movement, migration and communication across different taxa.
-- **Disease and antagonistic biological relationships:** parasites, pathogens, host–microbe relationships, disease ecology and the context-dependent effects of infection.
-- **Terrestrial ecosystems as integrated systems:** forests, grasslands, shrublands, deserts, tundra, mountains and other biomes, including their organisms, processes and disturbance regimes.
-- **Earth-system dynamics:** atmosphere, climate, hydrology, geology, biogeochemical cycles, ocean circulation and feedbacks between these systems and living organisms.
-- **Long-term change:** range shifts, adaptation, population change, extinction, ecological transformation and the limits of recovery across relevant timescales.
-- **Organism-level functioning:** physiology, metabolism, energy budgets, homeostasis and organism–environment interactions.
+The repository already contains a [Living-World Coverage Evidence Map](LIVING_WORLD_COVERAGE_EVIDENCE_MAP_2027-01-01.md) and a [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md). These are the starting point for this programme's crosswalk. They are first-pass inventories of project materials, not systematic reviews, a global biodiversity inventory, or independent scientific assessments. The [Global Living-World Knowledge Atlas Initial Register](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_INITIAL_REGISTER.md) supplies topic-level navigation and evidence-state notes.
 
-This is a preliminary coverage audit, not a claim that LCSP has no existing work on these subjects. Before creating new assignments, the programme should map relevant existing LCSP research, notes, inquiries and evidence records against these areas, identify what is already addressed, and distinguish a genuine gap from a topic that merely lacks a new task-directory entry. Existing work should be linked and assessed rather than duplicated.
+The following table links the proposed L01–L12 task pool to existing LCSP materials. “Existing material” means that a relevant document or research thread exists; it does **not** mean that the task is complete, comprehensively covered, or independently reviewed.
 
-A later task portfolio should be developed from that map. Candidate areas may be combined or separated depending on the research question, scientific coherence, available evidence, expertise and capacity. No new task is launched, staffed or prioritised by this audit.
+| Proposed task | Existing LCSP material to connect | Coverage judgement and boundary |
+|---|---|---|
+| L01 — Microbial communities | Biodiversity/ecosystem-function synthesis and counterevidence audit; marine/amphibian/fungal/microbial outcomes; freshwater multi-stressor evidence; Atlas LIFE-01 and OCEAN-01 | **Partial.** Selected microbial, algal, phytoplankton and host-associated examples. Archaea, many microbial groups, habitats, functions and long-term field dynamics remain unevenly mapped. |
+| L02 — Fungal relationships | Mycorrhizal-networks note; arthropod genetic performance and mutualistic fungal variation; marine/amphibian/fungal/microbial outcomes; insect–fungal reproductive bottleneck work | **Partial.** Selected symbioses, networks, disturbance and host outcomes. Not a broad account of fungal diversity, fungal life histories, pathogens, aquatic fungi or partner-specific effects. |
+| L03 — Plant development | Plant and ecosystem-function synthesis; Cedar Creek and tree growth/mortality audits; life-cycle dependencies; reproductive bottlenecks and plant reproduction evidence | **Partial.** Selected plant development, growth, reproduction and ecosystem-function examples. Broad coverage across plant lineages, full life histories, habitats and long-term population renewal remains incomplete. |
+| L04 — Pollinator relationships | Pollinator-loss/replacement-effectiveness and plant-reproduction research; reproductive-bottleneck synthesis; plant/pollinator task links in the Atlas | **Partial.** Pollination and selected reproductive transitions are represented. Pollinator diversity, non-pollinator plant partners, geographic variation and downstream recruitment require further bounded work. |
+| L05 — Predation and competition | Ecological relationships/food-webs synthesis; arthropod performance and fungal variation; distributed-intelligence and ecological recovery comparisons | **Partial.** Selected cases and conceptual coverage exist. Cross-taxon, multi-trophic, disease-related and context-dependent costs/benefits are not comprehensively mapped. |
+| L06 — Mutualism and cooperation | Mycorrhizal-networks note; ecological relationships synthesis; fungal and microbial outcome cases; reproductive bottleneck work | **Partial.** Selected symbioses and mutualistic relationships are represented. Partner dependence, cheating, conflict, parasitism, conditional outcomes and variation across taxa need wider coverage. |
+| L07 — Freshwater ecosystems | Marine/freshwater habitat-context synthesis; organism/population aquatic outcomes; freshwater biodiversity counterevidence; water and hydrology research note | **Partial.** Selected rivers, lakes, wetlands and aquatic organisms appear. Groundwater, caves, polar waters, broader regions, long-term ecosystem dynamics and many taxa remain thinly mapped. |
+| L08 — Marine ecosystems | Marine/freshwater habitat-context synthesis; marine/amphibian/fungal/microbial outcomes; deep-sea sensory ecology; reef/microbial/fungal information-network case maps | **Partial.** Selected reefs, coastal habitats, marine organisms and deep-sea sensory cases exist. Pelagic, abyssal, cold-seep, polar and open-ocean systems and their life histories remain unevenly represented. |
+| L09 — Soil and nutrient cycles | Biodiversity/ecosystem-function synthesis; Cedar Creek plant/soil dataset audit; tree growth and mortality audits; mycorrhizal and microbial work; water/hydrology note | **Partial.** Selected soil organisms, plant–soil processes and nutrient-related evidence exist. Soil types, nutrient fluxes, below-ground taxa, regions and long-term field processes need systematic mapping. |
+| L10 — Ecological recovery | Comparative ecological recovery case matrix; connected habitats/refugia; ecological recovery and succession; dependency/partner-loss and cascading-effects research | **Partial.** A meaningful set of selected recovery and resilience cases exists. Long-term, cross-biome, failed-recovery, extinction and social/ecological outcome comparisons remain incomplete. |
+| L11 — Human pressures on life | Foundational human-activity/life research principle; biodiversity counterevidence; ecosystem-function and aquatic multi-stressor work; selected habitat and life-cycle studies | **Partial.** The causal framework and selected pressure studies exist. A balanced, cross-pressure, cross-taxon and geographically broad synthesis has not been completed. |
+| L12 — Human needs and alternatives | Global Living-World programme; Inquiry 06; human–nature foundational principle; societal and essential-needs research portfolios | **Framework and connected societal research.** This task links life-science evidence to human needs and alternatives; it is not itself a substitute for the first eleven life-science inquiries or proof that any alternative works. |
 
-**Review questions:** Are the listed areas sufficient to expose major blind spots? Which subjects require dedicated tasks and which are better treated as cross-cutting methods or dimensions? How should the programme balance microbial, plant, animal, fungal and other life; organism, population, community, ecosystem and Earth-system scales; and short- and long-term processes? Which existing LCSP documents already provide useful foundations, and where are their evidence and coverage limitations?
+### Scientific dimensions not yet balanced
+
+The existing work and proposed task pool together show real breadth, but also substantial unevenness. The following are **partial-coverage or under-mapped areas**, not claims that the wider scientific fields lack research:
+
+- **Origins, evolution and diversification:** the Atlas includes origins/evolution and multicellularity topics, and selected evolutionary notes exist. A connected, source-traceable synthesis of origins of life, evolutionary mechanisms, speciation, extinction and cross-kingdom diversification is not yet recorded as complete.
+- **Organismal functioning and life histories:** selected cellular coordination, homeostasis, sensory ecology, development and reproductive transitions are represented. There is no integrated cross-taxon account of physiology, metabolism, energy budgets, ageing, behaviour, movement, migration, reproduction and full life-cycle completion.
+- **Animal diversity:** selected insects/arthropods, pollinators, amphibians, fish, marine invertebrates, octopuses and corvids appear. Many animal groups, terrestrial vertebrates, invertebrate lineages and geographic contexts do not have comparable focused syntheses.
+- **Disease and antagonistic relationships:** selected amphibian disease and fungal/pathogen-related material exists, but parasites, pathogens, host–microbe interactions and disease ecology across taxa and ecosystems remain unevenly mapped.
+- **Terrestrial biomes:** forests, grasslands, trees and soil systems have selected evidence. Deserts, shrublands, tundra, mountains, tropical systems, drylands and many island ecosystems remain thinly represented in the traceable portfolio.
+- **Earth-system conditions:** a dedicated Earth-system orientation map and water/hydrology work exist. The active Earth-system workstream is already recorded in the Coverage Evidence Map and Atlas Register; it should be connected to this programme rather than recreated. Climate/energy, geology, nutrient cycles, ocean circulation, biosphere feedbacks, thresholds and timescales still require deeper claim-level coverage.
+- **Long-term and multiscale change:** selected recovery, recruitment, mortality and monitoring studies exist. More integration is needed across seasons, generations, succession, evolutionary time, geographic range shifts and planetary history.
+- **Taxonomic and geographic balance:** bacteria, fungi, plants and selected animals are visible, but archaea, protists, many fungal/plant/animal lineages and regions remain underrepresented. The current material is not globally representative.
+- **Knowledge and participation:** local and Indigenous knowledge rights and protocols are recognised in project methods. No community or Indigenous knowledge-holder participation or consultation is claimed by this inventory.
+
+### Cross-cutting dimensions for every task
+
+The programme should not turn the above topics into isolated silos. Where relevant, map evidence across:
+
+1. **Levels of organisation:** molecular/cellular processes; organisms; populations; communities; ecosystems; landscapes/biomes; Earth systems.
+2. **Life stages and trajectories:** origin/development; juvenile or early life; maturity; reproduction; ageing; dormancy; dispersal; death; and population renewal.
+3. **Ecological relationships:** mutualism, symbiosis, competition, predation, parasitism, disease, facilitation, communication, dependence and indirect effects.
+4. **Time:** immediate responses, seasons, organism lifetimes, generations, succession, evolutionary time and planetary history.
+5. **Place and environment:** terrestrial, freshwater, marine, subterranean, aerial and transitional habitats; local variation and geographic representativeness.
+6. **Outcomes:** survival, development, condition, behaviour, reproduction, recruitment, population persistence, ecosystem processes, recovery and context-dependent flourishing.
+7. **Human influence:** pressures, exposures, affected life stages and processes, distribution of benefits and burdens, genuine human needs, and plausible lower-harm alternatives.
+
+Do not infer a causal link merely because two records share a taxon, place or topic. Preserve direct evidence, inference, uncertainty, counterevidence and missing links.
+
+### Next steps from this crosswalk
+
+1. Use the Coverage Evidence Map and Atlas Register as the canonical starting inventory; link their records into the new programme rather than copy them.
+2. Verify each cited project file and its current evidence state before assigning work. A title or programme entry is not evidence that a question has been answered.
+3. Add explicit cross-links from each L-task brief to the relevant existing LCSP files and open research issues where appropriate.
+4. Select new bounded tasks only after identifying a specific unanswered question, its evidence base, the missing taxa/habitat/life-stage/scale/region, and the expected contribution.
+5. Preserve the adopted Earth-system workstream and other already recorded priorities; do not accidentally supersede them through a new programme sequence.
+6. Invite independent human and specialist review of the map itself when suitable reviewers are available. No such review is claimed at this stage.
+
+This crosswalk is a repository-level desk audit of the files inspected, not an exhaustive review of every LCSP file or of the external scientific literature. It does not establish that omitted subjects are absent from all project materials, and it does not launch, staff, rank or complete any research task.
+
+**Review questions:** Which additional repository records should be linked? Which apparent gaps become adequately represented after closer file inspection? Which gaps warrant a dedicated task, and which should remain cross-cutting dimensions? What taxa, habitats, regions, life stages and timescales should be deliberately included to reduce current imbalance?
 
 ## 7. Proposed initial sequencing
 
