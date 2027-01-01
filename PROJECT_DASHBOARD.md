@@ -1,6 +1,6 @@
 # LCSP Project Dashboard
 
-**Last checked:** 2026-12-30 local  
+**Last checked:** 2026-12-31 local  
 **Purpose:** A clear front door showing what LCSP is, where work stands, how to participate and what has actually been verified.  
 **Status note:** This is a manually maintained snapshot, not a live database. Follow linked source records and re-check issue states before acting.
 
@@ -10,13 +10,13 @@
 
 > **Recurring reality check:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?
 
-## Current strategic emphasis — 2026-12-30
+## Current strategic emphasis — 2026-12-31
 
 A repository-based review found that LCSP's purpose still includes two connected strands, but recent activity has become weighted toward essential-service design, money-free coordination, care systems and project infrastructure. The living-world research portfolio is real but preliminary and incomplete.
 
-**Current next deliverable:** the first-pass [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md) now maps existing topics, materials, evidence maturity, gaps and candidate questions. It is preliminary and needs file-level verification. The recommendation to restore balance remains under consideration, not a formally adopted new strategy. Retain the societal inquiry and foundational commitment to universal necessities and cooperation, but pause expansion of individual mechanisms except for defined evidence checks or corrections. Participation and practical application must be real, not inferred from documents or invitations.
+**Current lead work:** the first-pass [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md) is published; its coverage is preliminary and not a complete file-level or scientific audit. The owner subsequently confirmed life-first research as the current priority. R-09 research on biodiversity, ecosystem functioning and context dependence remains **Draft findings**; current work includes checking underlying dataset provenance and distinguishing organism-level outcomes from ecosystem-function measures. The broader recommendations in the strategic review are not all formally adopted. Human societal inquiry remains connected, and the foundational commitment to universal necessities and cooperation is unchanged.
 
-See the [Strategic Review](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md) and [Issue #61](https://github.com/life-centered-society/a-life-centered-society/issues/61). This review does not establish independent validation, affected-person consultation, or real-world benefit.
+See the [Strategic Review](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md) and [Issue #61](https://github.com/life-centered-society/a-life-centered-society/issues/61). This review does not establish independent validation, affected-person consultation, or real-world benefit. See the [Repository Housekeeping Audit](REPOSITORY_HOUSEKEEPING_AUDIT_2026-12-31.md) for the current cleanup scope and confirmed corrections.
 
 ## 1. Start here
 
