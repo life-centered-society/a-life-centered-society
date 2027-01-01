@@ -373,3 +373,11 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Current project material:** `CROSS_TAXON_GENETIC_PERSISTENCE_DORMANCY_AND_RENEWAL_2027-01-01.md`.
 - **Evidence state:** Targeted selected-source comparison. Plant field experiment, microbial laboratory experiments and lake time series, fungal pathogen spatial genetics; arthropod meta-analysis identified but not quantitatively extracted. Taxonomic and ecological scope remains uneven.
 - **Next bounded action:** Deepen plant and insect field evidence, broaden fungi beyond pathogens, and link microbial genetic change to ecological function and multi-generation renewal.
+
+
+### ARTHROPOD-FUNGAL-GENETIC-01 — Genetic variation, organismal performance and fungal function
+
+- **Scope:** Wild arthropod neutral diversity/performance; butterfly genome-wide variation; arbuscular mycorrhizal fungal genotype-by-host/environment responses; decomposer fungal substrate-use potential.
+- **Current project material:** `ARTHROPOD_GENETIC_PERFORMANCE_AND_MUTUALISTIC_FUNGAL_VARIATION_2027-01-01.md`.
+- **Evidence state:** Arthropod meta-analysis quantitatively inspected (14 studies/14 species/286 populations; overall association weak and nonsignificant; longevity positive, reproduction nonsignificant). Fungal studies are species-/condition-specific and do not establish multi-generation field effects. Decomposer isolate assays indicate potential, not whole-soil process attribution.
+- **Next bounded action:** Pair genomic measures with direct survival, reproduction, recruitment, partner performance and ecosystem-process measurements across taxa and environmental conditions.
