@@ -541,3 +541,12 @@ Added [Pollinator Loss, Replacement Effectiveness and Plant Reproduction](POLLIN
 ## 2027-01-01 — Predator loss, replacement and trophic regulation
 
 Added [Predator Loss, Replacement and Trophic Regulation](PREDATOR_LOSS_REPLACEMENT_AND_TROPHIC_REGULATION_2027-01-01.md) as the second bounded case under ecological partner loss. Evidence includes manipulative predator-exclusion experiments, meta-analyses, behavioural experiments and long-term sea-otter/wolf restoration cases. Predator identity, functional traits, timing and interactions among predators shape prey regulation; diversity can increase or dampen trophic cascades depending on food-web structure. Sea-otter effects differ geographically and through time; Yellowstone evidence shows predator return alone may not restore riparian vegetation where hydrology has changed. Next: examine host/symbiont loss and whether partner switching sustains complete development and reproduction. Selected-source synthesis only.
+
+
+## 2027-01-01 research continuation — host–symbiont dependency and partner switching
+
+Added [Host–Symbiont Loss, Partner Switching and Complete Life-Cycle Support](HOST_SYMBIONT_LOSS_PARTNER_SWITCHING_AND_COMPLETE_LIFE_CYCLE_2027-01-01.md). This selected-source synthesis compares orchid–fungal developmental shifts, experimentally replaced aphid *Buchnera*, coral Symbiodiniaceae shuffling/inheritance and protist prey/symbiont dependencies. It distinguishes presence, association, function, host development, survival, reproduction, offspring viability and multi-generation persistence.
+
+**Current interpretation:** partner changes are context- and compatibility-dependent. A developmental partner shift is not necessarily rescue after partner loss; shuffling is not necessarily acquisition; a measured improvement in one trait is not proof of complete life-cycle recovery. The aphid replacement experiment measured development, adult weight and fecundity, while coral evidence for inherited shuffled symbiont composition does not by itself demonstrate offspring survival or population recovery. No universal replacement rule is supported.
+
+**Next bounded question:** compare partner replacement in field settings with laboratory compatibility results, seeking evidence of natural acquisition, persistence, functional contribution and next-generation outcomes. Keep the broader life-first and Earth-system research programme in view; this case study does not replace it. No new foundational decision, outreach, fieldwork, consultation or independent review is implied.
