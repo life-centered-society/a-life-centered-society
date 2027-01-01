@@ -437,3 +437,14 @@ Cross-setting findings: water exposure is a sequence; life stages can use differ
 **Next:** build a primary-study paired exposure–outcome matrix recording actual microhabitat measurement, life stage, timing/duration, endpoint, scale, design, confounders and carry-over outcomes. Expand fungi, protists, microbial eukaryotes, groundwater fauna, aquatic plants and marine invertebrates.
 
 Completion boundary: selected-source comparison only; not systematic review, formal evidence grading, raw-data analysis, fieldwork, consultation or independent specialist review.
+
+
+### 2027-01-01 — Primary-study water exposure–outcome matrix
+
+Added [Primary-Study Water Exposure–Outcome Matrix — First-Pass Extraction](PRIMARY_STUDY_WATER_EXPOSURE_OUTCOME_MATRIX_2027-01-01.md). The first extraction records eight selected primary studies spanning groundwater fauna, temporary-pond ciliates, freshwater microbial eukaryotes after drought/refill, saline temporary-pond microbial communities, Hanford aquifer microbiomes, reed seedlings under submergence, marine gastropod larvae under salinity pulses, and soil protists under manipulated moisture. Each entry records organism/stage or sampled unit, exposure, endpoint, design, microhabitat linkage and limitations.
+
+The strongest direct experimental links in this pass include sediment water content and subterranean-fauna survival; seedling-age-specific submergence and plant growth/mortality; and short-term salinity pulses and marine gastropod larval development. Field microbial-eukaryote studies show community turnover/recovery but do not track survival of the same individuals. The Hanford aquifer study associates seasonal river intrusion with microbial community changes at different depths; gene copies and community composition are not direct individual-condition measures.
+
+**Next:** deepen fungi and protists with direct activity/growth/survival endpoints; field-paired groundwater porewater exposure and stygofauna outcomes; larval settlement and later juvenile survival in marine invertebrates; and multi-year plant follow-up from germination to reproduction. Preserve the difference between community recovery and individual survival. No flagship case selected.
+
+Completion boundary: targeted first-pass extraction, not systematic review, formal evidence grading, raw-data analysis, meta-analysis, fieldwork, consultation or independent specialist review.
