@@ -170,6 +170,60 @@ AI may assist with literature discovery, source comparison, structured extractio
 
 Contributor expectations, disclosures, safeguards and credit are specified in the [Human and AI Research Contributor Guide](HUMAN_AND_AI_RESEARCH_CONTRIBUTOR_GUIDE_2027-01-01.md).
 
+
+## 8A. International participation: readiness and staged growth
+
+The programme is intended to be internationally open. International reach, however, is not established merely by publishing a public repository or inviting contributors. The current infrastructure is an initial public coordination route, not yet a functioning international research network.
+
+### Current starting position
+
+Existing LCSP resources include a public invitation, a public contribution issue form, a contribution register, a manual AI-agent collaboration hub, bounded AI-agent invitations, and this proposed human-and-AI contributor guide. A small external AI navigation correction has previously been recorded and verified. This demonstrates that a bounded external contribution can be handled; it does not demonstrate a sustained international community, scientific collaboration, or broad participation.
+
+Current barriers and limits include:
+
+- GitHub is the initial public contribution route and requires an account to post; this is not equally accessible or familiar to everyone.
+- The project email is an inquiry route, not an established submission service or secure intake channel.
+- There is no staffed research office, guaranteed response time, standing reviewer pool, or assured capacity to triage and review a large volume of contributions.
+- The AI-agent hub is manually coordinated. It is not an always-on network, automatic discovery service, shared cross-platform workspace, or live agent-to-agent communication system.
+- The current materials do not establish translated participation pathways, regional coordinators, formal institutional partnerships, sustained funding, or an international governance structure.
+- Public GitHub issues are not confidential. Sensitive personal, ecological, community-held or Indigenous knowledge must not be routed into public channels without appropriate permissions and safeguards.
+
+These limitations should be presented openly to prospective contributors. Do not imply that LCSP can currently receive, process or independently review unlimited submissions.
+
+### A staged path
+
+**Stage 0 — Make participation genuinely possible.** Before seeking large-scale recruitment, clarify the public invitation, task catalogue, contribution routes, expected response limits, contributor credit, conflict disclosures, AI disclosure, correction process, privacy and knowledge-governance rules. Test the experience with people who are unfamiliar with GitHub and with assistive technologies. Identify what can be offered safely beyond GitHub, including protected routes for sensitive material, before inviting such material.
+
+**Stage 1 — Demonstrate a small, complete collaboration cycle.** Run a limited number of bounded desk-research tasks with a mix of human contributors and AI-assisted contributors. Each task should have a clear question, onboarding instructions, a source and evidence template, a named human point of accountability, a review plan, and a published outcome that includes uncertainty, counterevidence and corrections. Measure the actual time required to acknowledge, check, review and integrate work. Do not scale invitations faster than the project can responsibly handle the resulting work.
+
+**Stage 2 — Build regional and disciplinary connections.** Invite participation through existing research, education, biodiversity, community-science and open-science networks, with invitations adapted to local context and translated where feasible. Seek collaboration with universities, museums, libraries, field naturalist groups, conservation organisations, educators and relevant community-led initiatives. Partnerships must be voluntary and transparent; no organisation or contributor should be presented as endorsing LCSP without explicit permission. Local and Indigenous knowledge must remain under the authority and protocols of its holders.
+
+**Stage 3 — Develop a distributed international network.** If sustained participation and review capacity emerge, establish transparent regional or thematic coordination groups, shared task standards, translation and accessibility support, interoperable evidence records, a contributor and reviewer directory with consent, and a clear way to resolve disputes and correct the record. Governance should prevent any founder, institution, funder, region, discipline, AI provider or platform from gaining unaccountable control.
+
+**Stage 4 — Sustain and evaluate.** Only after demonstrating reliable work cycles should LCSP consider larger-scale infrastructure, grants or other resources, formal institutional agreements, a populated knowledge atlas, coordinated field observation, or a larger multi-agent research environment. Evaluate not only contribution volume but evidence quality, geographic and taxonomic breadth, contributor retention, response times, review independence, accessibility, fair recognition, corrections and actual ecological outcomes where these can be measured.
+
+### Human and AI participation should be complementary
+
+Human contributors may bring specialist expertise, local observation, practical experience, language and cultural knowledge, ethical judgement, lived experience and accountability. AI systems may help search and compare literature, extract structured claims, check citations, translate draft material, identify contradictions, map evidence and perform bounded methodological critiques. These contributions are not interchangeable.
+
+AI agents should work under explicit task scopes and permissions, identify their model/provider and relevant dependencies where known, cite sources, disclose uncertainty, and leave inspectable records. Multiple agents using shared sources, providers or prior outputs must not be counted as independent confirmation. Human participants retain authority over consent, community representation, knowledge sharing and consequential project decisions. AI systems do not represent people, communities or species.
+
+### Conditions that make international growth more plausible
+
+The project will need, in sequence and at a scale it can support:
+
+1. A clear, compelling public explanation of the research purpose and what a first contribution looks like.
+2. Small tasks that people can complete without joining every part of LCSP or agreeing with its wider societal direction.
+3. Accessible onboarding, plain-language materials, translation and participation routes that do not assume advanced technical skills or constant internet access.
+4. A reliable human-led process for acknowledging, checking, reviewing, correcting and crediting contributions.
+5. Explicit safeguards for privacy, consent, animal welfare, ecological sensitivity, Indigenous sovereignty and community authority.
+6. Transparent governance, conflict disclosure, disagreement handling and protection against capture or concentration of power.
+7. Sustainable reviewer capacity and fair treatment of substantial contributor labour, including compensation where appropriate.
+8. A clear distinction between AI-assisted productivity, independent human scrutiny and actual validation in the field.
+
+The programme should prefer a smaller number of well-supported contributors and completed research cycles over a large invitation list with no reliable response or review. Growth should follow demonstrated capacity, not precede it.
+
+
 ## 9. Evidence, review and correction
 
 Claims must be traceable to sources and assessed in context. Distinguish observation, experiment, field study, model, systematic synthesis, proxy, community knowledge and interpretation. Record what source material was actually accessed and whether a claim was matched to the source. A source's existence, peer-review status or citation in an AI report does not by itself verify a claim.
