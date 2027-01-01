@@ -20,7 +20,7 @@ LCSP's current lead direction is life-first inquiry: understand living organisms
 
 **Parallel work:** R-09 biodiversity/ecosystem-functioning findings remain draft; underlying data and longitudinal identifiers still require the checks specified in the checkpoint. Earlier essential-service, community-energy, care and money-free coordination inquiries remain connected project material, not the current lead research priority. The programme architecture in [PR #64](https://github.com/life-centered-society/a-life-centered-society/pull/64) remains a draft package for review, not adopted operating policy.
 
-No systematic review, complete literature search, independent scientific review, fieldwork, consultation or ecological outcome is claimed by this status update.
+No systematic review, complete literature search, independent scientific review, fieldwork, consultation or ecological outcome is claimed by this status update. The initial [PR #64 Pre-Merge Editorial and Status Audit](PR64_PRE_MERGE_EDITORIAL_AND_STATUS_AUDIT_2027-01-01.md) records the first consistency findings and remaining audit work.
 
 ## 1. Start here
 
