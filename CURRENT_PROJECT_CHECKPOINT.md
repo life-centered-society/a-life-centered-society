@@ -705,3 +705,14 @@ The comparative water-systems map now includes selected evidence on phagotrophic
 **Next step:** Seek full-text studies and repeated field measurements that pair groundwater chemistry/hydrology with microbial activity, protist grazing, viral infection/lysis and transfer to meiofauna or larger consumers. Prioritise seasonal/event-scale observations and direct rates over additional catalogues of sequence diversity alone.
 
 **Boundary:** Targeted abstract/indexed-source desk synthesis only for these additions; no raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review. See [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md).
+
+
+### Groundwater trophic transfer and energy sources — 2027-01-01
+
+The comparative water-systems map now follows carbon beyond microbial detection into subterranean consumers. Selected studies include: methane-derived carbon supporting some remote Upper Floridan aquifer fauna; a Yucatán anchialine ecosystem in which methanotrophic-bacterial carbon was estimated to contribute 21% of cave-shrimp diet; seasonal changes in modelled food sources and trophic interactions among Sturt Meadows stygofauna; a one-year alpine aquifer study measuring very low bacterial carbon production and estimating microbial-loop transfers; and a 2025 Cement Creek floodplain study estimating spatially variable chemoautotrophic contributions to macroinvertebrate biomass.
+
+**Interpretation:** Groundwater-connected food webs can receive both surface-derived organic matter and carbon produced through microbial chemosynthesis. Their relative contributions vary with geology, hydrology, location and season. The alpine study's estimated nanoflagellate grazing and viral-lysis contributions were not direct rate measurements; the Cement Creek and Sturt Meadows dietary proportions are conditional mixing-model estimates. These examples are not directly comparable and do not establish universal percentages or a single dominant energy source.
+
+**Next step:** Seek studies that combine microbial process rates, stable-isotope tracing and consumer sampling in the same microhabitats and seasons; distinguish carbon input, microbial production, trophic transfer, respiration, recycling and export. See [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md).
+
+**Boundary:** Targeted selected-source desk synthesis; no raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review. Full text inspected for the 2019, 2022 and 2025 sources; abstract/article-record evidence for the 2006 and 2017 sources.
