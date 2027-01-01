@@ -447,3 +447,12 @@ Added [Water and Life — Hydrology Research Note](WATER_AND_LIFE_HYDROLOGY_RESE
 **Status:** First-pass source-and-claims synthesis; not a systematic review, comprehensive search, raw-data analysis, fieldwork or independent review.
 
 **Next:** water quality and organism condition; life-stage dependence; groundwater-dependent life; temporary waters; marine/coastal linkages. Do not choose a flagship biological case until the comparisons are stronger.
+
+
+### 2027-01-01 — X-11 water quality and aquatic organism condition
+
+Added [Water Quality and Aquatic Organism Condition](WATER_QUALITY_AND_AQUATIC_ORGANISM_CONDITION_2027-01-01.md) as a companion to the hydrology synthesis. The note maps temperature, dissolved oxygen, salinity/ionic composition, pH, nutrients, contaminants, turbidity and suspended solids to biological mechanisms and organism-level endpoints. It draws on reviews/meta-analyses of aquatic insect energetics, freshwater chemistry and chemical toxicity, multiple-stressor salinity effects, river water quality under hydroclimatic extremes, and freshwater deoxygenation.
+
+**Status:** First-pass selected-source synthesis. No systematic review, formal evidence grading, raw-data analysis, fieldwork or independent review.
+
+**Next:** life-stage-specific exposure windows and paired water-chemistry/organism-outcome evidence; then groundwater-dependent, temporary-water and marine/coastal systems.
