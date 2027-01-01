@@ -798,3 +798,12 @@ Extended [Water Systems — Comparative Evidence Map Across Four Hydrological Se
 **Interpretation:** Host encounter is only one potential bottleneck. Juvenile settlement and years of buried post-settlement development may be decisive and difficult to observe. The New York ammonia association is not a universal threshold or proof of sole causation; the Japanese habitat-rejuvenation proposal is context-specific, not a validated universal intervention.
 
 **Evidence boundary:** Howard & Cuffey abstract only; Strayer & Malcom PubMed abstract; Nagayama et al. full article; Lopez & Vaughn full review. Targeted synthesis only; no raw data reanalysis, systematic review by LCSP, formal quality appraisal, fieldwork, consultation or independent review.
+
+
+## 2027-01-01 — Human land-use contaminant exposure during western pearlshell reproductive timing
+
+**Source added to the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md):** Scully-Engelmeyer et al. (2021), “Exploring Biophysical Linkages between Coastal Forestry Management Practices and Aquatic Bivalve Contaminant Exposure,” *Toxics* 9(3):46, https://www.mdpi.com/2305-6304/9/3/46. Full open-access article inspected.
+
+**Key evidence:** The study sampled bivalves, including western pearlshell (*Margaritifera falcata*), across eight Oregon coastal watersheds. Tissue samples were collected summer 2017 and spring 2018; passive water samplers were deployed at 16 locations from late March to early May 2019. Across the three bivalve species, 12 pesticides were detected in tissue and at least one pesticide occurred in 38% of tissue samples. Four current-use herbicides were detected by passive water samplers; indaziflam was detected in bivalve tissue in five of eight watersheds. Water-sampler compounds did not overlap with the suite detected in tissue, showing different exposure/transport pathways. The authors note that *M. falcata* glochidia are observed in Oregon April–mid-June and that spring herbicide runoff could overlap with this sensitive life stage.
+
+**Critical qualification:** This is exposure evidence, not evidence of reproductive toxicity or recruitment effects. Tissue and water sampling occurred in different years; precise application timing/location and time-weighted water concentrations were unavailable; tissue detections may have multiple sources; authors state overlap with reproduction and resulting toxicity remained speculative. No direct effect on glochidial viability, host attachment or juvenile recruitment was measured.
