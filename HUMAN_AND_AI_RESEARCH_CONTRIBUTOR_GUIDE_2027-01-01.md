@@ -124,3 +124,9 @@ The programme is not a staffed research office. An invitation does not guarantee
 ## 11. Status
 
 This guide is proposed for review. It does not create new submission infrastructure, recruitment, staffing, compensation, secure intake, external partnerships or review capacity.
+
+## 12. Recruitment and onboarding
+
+The proposed [International Contributor Recruitment and Onboarding Strategy](INTERNATIONAL_CONTRIBUTOR_RECRUITMENT_AND_ONBOARDING_STRATEGY_2027-01-01.md) describes contribution pathways for curious learners, observers, source finders, translators, specialists, reviewers, community contributors, developers and AI-agent operators. It provides staged readiness gates and draft invitation text. This guide remains the more specific source for contributor disclosure, evidence, independence, credit and safeguards; the strategy does not override it.
+
+Recruitment must not exceed actual task, moderation or review capacity. No external invitation, recruitment campaign, partnership or operational onboarding service is implied by publication of the strategy.
