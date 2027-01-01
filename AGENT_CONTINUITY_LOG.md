@@ -863,3 +863,8 @@ Added status clarifications to Issues #36, #39 and #60, and later to #52, #53 an
 ### 2026-12-31 — Backup issue duplicate reconciled
 
 Compared Issues #39 and #49 with the current [Backup and Restoration Runbook](BACKUP_AND_RESTORATION_RUNBOOK.md), [Backup Restoration Test Log](BACKUP_RESTORATION_TEST_LOG.md), and [Project Continuity and Recovery Protocol](PROJECT_CONTINUITY_AND_RECOVERY_PROTOCOL.md). The runbook preserves Issue #39's additional requirements for a separately controlled/offline second copy, backup frequency, restoration checks and retention. Issue #49 is the more detailed current execution record for the outstanding off-platform destination and off-platform restore. Added a reconciliation comment to #49 and closed #39 using GitHub's duplicate reason. Verified #39's closed state and checked the open-issue API: 60 issues remain open. No backup destination was configured and no new backup or restore was performed in this housekeeping step.
+
+
+### 2026-12-31 — Further top-level navigation/status cleanup
+
+Removed a second exact duplicate care-research paragraph from README. Rechecked README, dashboard, checkpoint, handover and detailed roadmap for exact repeated paragraphs and duplicate headings; none remained in those five files. Changed README/dashboard wording so testing, verification and participation is described as a connected workstream rather than the current phase; clarified the handover's list as connected workstreams/outstanding invitations; refreshed the checkpoint issue-state date and linked the triage audit; and labelled historical structural-validation notes as 2026-12-30. Fetched back and verified each changed file. No substantive content was removed.
