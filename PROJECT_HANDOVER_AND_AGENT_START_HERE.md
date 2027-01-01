@@ -1,6 +1,6 @@
 # LCSP Project Handover and Agent Start Here
 
-**Last verified handover:** 2026-12-30
+**Last verified handover:** 2026-12-31
 **Purpose:** Give a human or AI agent returning to LCSP a reliable, concise starting point. This is a navigation and continuity document, not a replacement for source documents, decision history, evidence, or specialist research.
 
 ## First stop: the project dashboard
@@ -9,13 +9,13 @@
 
 For the quickest current overview, start with the [LCSP Project Dashboard](PROJECT_DASHBOARD.md). It summarizes the purpose, research areas, participation paths, current work, verified accomplishments, limitations and continuity route. It is a manually maintained snapshot; verify linked source records before acting.
 
-## Current strategic review — 2026-12-30
+## Current project direction — 2026-12-31
 
-The project owner asked whether LCSP had drifted from its original purpose and agreed to a repository-based strategic review. Read [LCSP Strategic Review: Purpose, Balance, and Next Priorities](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md) and [Issue #61](https://github.com/life-centered-society/a-life-centered-society/issues/61).
+The project owner has explicitly confirmed that LCSP's primary subject is life itself across living organisms and systems, their relationships and interdependencies, and the Earth-system and ecological conditions that sustain them. The current lead work is to deepen and verify the living-world research portfolio, keeping survival distinct from context-dependent flourishing. Human societal design remains connected, but must not crowd out the wider inquiry.
 
-Preliminary finding: the two original purposes remain in governing documents, but recent activity has concentrated on essential-service design, money-free coordination, care systems and project infrastructure. The living-world research base is meaningful but preliminary and needs a portfolio audit. Participation remains limited; invitations and procedures are not participation.
+The first-pass [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md) is now published. R-09 research on biodiversity, ecosystem functioning and context dependence remains **Draft findings** and is based on targeted desk research, not a systematic review or independent specialist validation. The next operational checkpoint is [CURRENT_PROJECT_CHECKPOINT.md](CURRENT_PROJECT_CHECKPOINT.md); verify current status and linked source records before acting.
 
-**Recommended immediate task:** create a crosswalk of living-world topics, existing materials, evidence maturity, source-audit state, gaps and next bounded questions. Then reconcile top-level status records. This is a recommendation under review, not a new formally adopted strategy. Preserve the established foundational direction on universal provision of necessities and cooperation.
+The 2026-12-30 strategic review and [Issue #61](https://github.com/life-centered-society/a-life-centered-society/issues/61) remain useful history. Its broader recommendations should not be mistaken for a fully adopted strategy; the owner's specific life-first priority is confirmed. The foundational societal direction on universal provision of necessities and cooperation remains intact.
 
 ## 1. What LCSP is
 
@@ -188,17 +188,12 @@ The institutionalisation note now includes NCI-IDD reported choice/privacy data 
 Read `COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md` and Issue [#58](https://github.com/life-centered-society/a-life-centered-society/issues/58). Key findings: self-reports and staff reports can diverge; community transition studies show benefits for people with extensive support needs but continuing restrictions; formerly institutionalised US adults may retain disadvantages; stable, respectful support matters; workforce turnover/vacancies are substantial; positive behaviour support is not proof of reduced restraint/seclusion. This is targeted desk research, not consultation or independent review. No model or pilot adopted. Next: accessible communication, overnight/emergency capacity, specialist backup, worker conditions, family burden and independent restrictive-practice measurement.
 
 
-## Independent AI collaboration — current next step
+## Optional independent AI collaboration route
 
-The shared AI collaboration hub already exists in [AI_AGENT_COLLABORATION_HUB.md](AI_AGENT_COLLABORATION_HUB.md), with [Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51) as the public coordination room. The next bounded step is the [Independent AI Cross-Review Pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), tracked in [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). It proposes a read-only review by Claude, if the user chooses. No connection, external invitation, review, write access or automation is yet established. Fetch the live protocol and issue before acting.
-
-
-## Independent AI collaboration — current next step
-
-The shared AI collaboration hub already exists in [AI_AGENT_COLLABORATION_HUB.md](AI_AGENT_COLLABORATION_HUB.md), with [Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51) as the public coordination room. The next bounded step is the [Independent AI Cross-Review Pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), tracked in [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). It proposes a read-only review by Claude, if the user chooses. No connection, external invitation, review, write access or automation is yet established. Fetch the live protocol and issue before acting.
+The shared AI collaboration hub is in [AI_AGENT_COLLABORATION_HUB.md](AI_AGENT_COLLABORATION_HUB.md), with [Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51) as the public coordination room. The [Independent AI Cross-Review Pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), tracked in [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59), proposes a read-only review by Claude if the user chooses. No external invitation, review, write access or automation is established. This is an optional route, not the current lead research task. Fetch the live protocol and issue before acting.
 
 
-## Current strategic phase: testing, verification and meaningful participation
+## Connected workstream: testing, verification and meaningful participation
 
 The user has agreed to shift LCSP effort away from primarily expanding research notes and toward substantive evidence verification, practical failure testing and involving affected people. Start with [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md) and [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60). The first concrete tasks are a bounded claim-level audit of consequential research and a desk-based end-to-end overnight home/community care service map and failure-mode register. Prepare accessible, consent-based and appropriately resourced participation arrangements before contacting organisations or inviting participants. Do not use public GitHub to solicit sensitive personal care/health information. No outreach, recruitment, live service, pilot, expenditure or real-world benefit is currently authorised or claimed.
 
