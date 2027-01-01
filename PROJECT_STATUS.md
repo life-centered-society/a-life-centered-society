@@ -6,6 +6,8 @@ The owner expressly asked to continue working in the life-first direction. This 
 
 **Life-first direction for the next resumption:** Re-check and deepen the living-world research portfolio first: organisms and living systems across the diversity of life, interdependence, Earth-system and ecological conditions, survival and flourishing, threats, and protection/restoration. Then consider how human society can support life. The established societal direction, including universal provision of necessities, cooperation and a money-free, non-profit-driven economy, remains intact; money-free coordination must not become the whole or primary subject of LCSP. See the dated entry in [Decisions and Change Log](PROJECT_DECISIONS_AND_CHANGE_LOG.md) and [Agent Continuity Log](AGENT_CONTINUITY_LOG.md).
 
+**Reading rule:** The dated research entries below preserve the sequence and next questions recorded when each item was completed. They are not all current assignments. For present sequencing, this top-level resume point and the [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md) take precedence. Historical “next work” statements should not override the owner-confirmed life-first priority.
+
 ## Resume point
 
 1. Read [LCSP Strategic Review: Purpose, Balance, and Next Priorities](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md).
