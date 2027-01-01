@@ -232,3 +232,8 @@ Added [Cross-Taxon Life-Cycle Dependencies: Insects, Marine Life, Fungi and Prot
 ## 2027-01-01 — Research agenda: partner loss and ecological cascades
 
 Added [Ecological Dependency, Partner Loss, Functional Redundancy and Cascading Effects](ECOLOGICAL_DEPENDENCY_PARTNER_LOSS_REDUNDANCY_AND_CASCADING_EFFECTS_2027-01-01.md). Next compare three bounded cases: pollinator loss and plant reproductive output; predator loss and food-web regulation; host/symbiont loss and dependent organism development. Prioritise field/manipulative evidence and functional/next-generation endpoints over co-occurrence or interaction counts. Then examine whether restoration re-establishes original functions or produces a different viable network.
+
+
+## 2027-01-01 — Research agenda: pollinator replacement and plant reproductive continuity
+
+Added [Pollinator Loss, Replacement Effectiveness and Plant Reproduction](POLLINATOR_LOSS_REPLACEMENT_EFFECTIVENESS_AND_PLANT_REPRODUCTION_2027-01-01.md). First case under partner-loss workstream. Next examine predator loss and trophic regulation, then host/symbiont loss and dependent-organism development. For pollination, priority gaps are multi-year evidence linking replacement partners to seed viability, seedling establishment, adult recruitment and genetic diversity; do not treat visits or seed counts alone as population recovery.
