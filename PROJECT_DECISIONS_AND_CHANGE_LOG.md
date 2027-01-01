@@ -962,3 +962,22 @@ The research reinforces that community placement is not sufficient: personal cho
 **Open questions:** How can organism-level endpoints be compared responsibly across taxa? Which measures are suitable for microbes, fungi and plants? How can long-term demographic outcomes be connected to ecosystem functions without reducing life to one score? What specialist expertise and independent review are needed?
 
 **Accountability:** When an ecosystem function persists or improves, which organisms are actually surviving, reproducing and maintaining viable populations—and which may be declining or paying the cost? Are we actually helping life flourish, or simply elaborating theory?
+
+
+## 2026-12-31 — R-09 expansion: marine, amphibian, fungal and microbial outcomes
+
+**Status:** Research continuation within the user's explicit authorization to continue; draft evidence synthesis, not a new foundational policy decision.
+
+**Work recorded:** Added [R-09 — Marine, Amphibian, Fungal and Microbial Relationships: Direct Outcomes and Limits of Ecosystem Metrics](MARINE_AMPHIBIAN_FUNGAL_MICROBIAL_OUTCOMES_2026-12-31.md).
+
+**Evidence scope:** Selected marine invertebrate and fish studies; coastal nursery meta-analysis; amphibian disease/demographic studies; plant–fungal–microbial field research; soil microbial process experiments; and aquatic fungal/bacterial microcosms.
+
+**Main findings:** Higher neighbour density reduced survival of a sessile marine bryozoan in one field experiment; habitat structure altered marine fish mortality/recruitment; amphibian adult survival and persistence were affected by chytrid disease and by disease–contaminant interactions; species composition altered ranavirus mortality in a mesocosm experiment; fungal community differences related to plant biomass feedback but not survival feedback in the Panama study's models; microbial diversity supported stability of some ecosystem functions without demonstrating that every microbial taxon flourished.
+
+**Methodological qualifications:** Keep primary experiments distinct from meta-analyses. Keep organism-level endpoints distinct from ecosystem process metrics. Treat observed associations and modelled outcomes according to their design; do not imply causal proof where the study is observational. Do not infer individual microbial flourishing from process stability.
+
+**Safeguard:** The user-approved rule remains: an ecosystem’s continued functioning is not, by itself, evidence that the organisms within it are surviving well or flourishing. Examine ecosystem functions alongside organism- and population-level outcomes.
+
+**Open questions:** Can studies be found that jointly measure ecosystem process persistence and the survival, reproduction, condition or population persistence of the organisms sustaining or depending on those processes? What taxon-appropriate measures are needed for fungi and microbes? How can longer time horizons be incorporated?
+
+**Next:** Target integrated long-term studies and seek independent specialist criticism. R-09 remains Draft findings.
