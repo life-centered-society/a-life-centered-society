@@ -865,3 +865,20 @@ The research reinforces that community placement is not sufficient: personal cho
 
 **Accountability test:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might? A useful practical outcome would be a better way to detect when a restoration project is declaring success from one recovered metric while important losses or future vulnerabilities remain.
 
+## 2026-12-31 — Reaffirm life-first scope and the proper relationship of societal design
+
+**Status:** Owner-confirmed strategic direction for continuity. This clarifies the hierarchy and balance of LCSP's two connected purposes; it does not replace the foundational principles or claim that a complete strategy or operating model has been validated.
+
+**Confirmed direction:** LCSP's primary subject is life itself: living organisms and systems across the full diversity of life, their relationships and interdependencies, the Earth systems and ecological conditions that sustain them, and the conditions under which different forms of life survive, develop, adapt and flourish. Human society is part of the living world and must be studied in that context.
+
+**Research order:** First deepen evidence-based understanding of life and living systems; then investigate survival and flourishing (keeping them distinct and context-dependent); interdependence; threats and pressures; and the conditions and practices that protect, sustain and restore life. Only then, and in connection with that understanding, examine how human societies, institutions, technologies, production and resource use can better support life.
+
+**Relationship to societal and economic inquiry:** Societal design remains a connected purpose of LCSP, not a discarded strand. The established foundational direction that basic necessities are provided for everyone, access is not conditional on economic competition, cooperation is the organising principle, and the intended economy is money-free and not profit-driven remains intact. However, money-free coordination is one part of the human-society inquiry; it must not become the lens that defines or crowds out the wider investigation of life. Biological or ecological observations must not be converted into simplistic prescriptions for human society.
+
+**Scope and safeguards:** Include humans and nonhuman life, animals, plants, fungi, microorganisms, habitats, ecosystems, aquatic and terrestrial systems, and relevant Earth-system processes. Do not assume that human needs or usefulness to humans are the measure of other life. Do not imply that all species share one definition or metric of flourishing. Study context, trade-offs, harm, uncertainty and counterevidence. Distinguish established evidence, interpretation, hypotheses and proposals.
+
+**Project-state effect:** This is a strategic clarification, not authorisation to restart all paused project activity. The existing temporary pause remains in force except for the narrow continuity documentation expressly requested by the owner. When LCSP work is resumed, first re-check the living-world portfolio and evidence maturity, then choose a bounded life-centred research question before expanding a societal-design strand.
+
+**Accountability tests:** Keep asking, “Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?” Also ask, “Are we genuinely learning more about life itself, or allowing the design of human society to become the whole subject?”
+
+**Rationale:** The owner explicitly corrected a drift in the conversation in which the moneyless-society question had again become the headline. The project must preserve the larger life-centred ambition and the correct relationship between understanding life and designing human systems.
