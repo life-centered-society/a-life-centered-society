@@ -1018,3 +1018,10 @@ The research reinforces that community placement is not sufficient: personal cho
 **Qualification:** Small mammals, fungi, bacteria, earthworms and other soil organisms are among E120's stated research objectives, but corresponding datasets were not visible in the E120 catalogue listing inspected. Do not infer that measurements are absent from all archives. Catalogue spans do not mean annual sampling. A current catalogue biomass record extends to 2023/28 data years; an older indexed record showed 2021/26, so the live catalogue was used and the discrepancy documented.
 
 **Next:** Inspect dataset metadata and tables, search other Cedar Creek experiment identifiers for the stated taxa, and test whether datasets can be linked by plot and sampling date. No raw-data analysis or comprehensive archive audit has yet occurred. R-09 remains Draft findings.
+
+
+### 2026-12-31 — R-09 cross-experiment evidence audit (research record, not a new policy decision)
+
+Recorded the discovery that Cedar Creek's wider Grassland Biodiversity platform contains organism and microbial evidence beyond the E120 catalogue subsection: E284 rhizosphere microbial assays within E120 plots; E244 insect/fungal food-web manipulations and plant/root responses nested in E120; and E249 warming/diversity treatments on a subset of E120 plots with ant response, individual/population phenology, microbial function and ecosystem-process records. Small-mammal abundance records also appear under other experiment IDs, including E172, but those are separate experiments and are not E120 observations.
+
+Preserve two unresolved metadata discrepancies: E284's experiment page describes 2009 sample collection while the catalogue dates its dataset to 2010; E244's overview says 32 E120 plots while detailed methods say 41. EDI package contents were not inspected; no raw-data analysis or joins occurred. This is an evidence update, not a change to LCSP's foundational principles or R-09 status. R-09 remains Draft findings.
