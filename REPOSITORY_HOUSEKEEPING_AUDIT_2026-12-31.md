@@ -251,3 +251,21 @@ Fetched the full bodies and available comment histories for Issues #9–16. All 
 These records are distinct in purpose: #9 is an owner-dependent coordination/outreach task; #10 is a general open invitation; #11–16 are topic-specific independent-review invitations. The absence of reviewer comments does not establish that invitations were delivered, read, declined, or completed. Do not count issue publication or the guide as participation, and do not initiate external outreach or recruitment without explicit authorisation. Retain the issues as open and passive pending actual contributors, reviewer responses, or owner action. No issue in this batch was closed, relabelled or reassigned.
 
 This is a targeted body/comment-history check, not confirmation of off-platform delivery or a complete audit of all issue activity.
+
+
+## 17. Discovery, participation and specialist-review issues #17–24 — status and scope check — 2026-12-31
+
+Fetched full issue bodies and available comment histories for Issues #17–24. All remain open. The records serve related but distinct functions:
+
+- #17 is an owner-dependent public-discovery and responsible AI-agent outreach worklist (directory submissions, community routes and non-GitHub access); it has no comments. No submission or contact is evidenced here.
+- #18 is a bounded independent AI-agent review invitation. Its two comments document one external agent's first-time-reader navigation correction and the project's incorporation/verification of two corrected links. This is a real, narrow navigation contribution, not scientific/policy review, endorsement or continuing collaboration.
+- #19 tracks directory eligibility and submissions; it has no comments and contains no evidence that any listing was submitted or accepted.
+- #20 is a broad invitation to communities and practitioners to test LCSP against lived experience; it has no comments. No consultation or affected-person participation is evidenced.
+- #21 invites specialist review of four sector continuity plans; it has no comments.
+- #22 invites review of the evidence synthesis, evidence-to-design audit and sector plans; its three comments are project-authored updates about protocols and evidence additions, not independent reviews.
+- #23 invites bounded local evidence contributions; its one comment is a project-authored protocol update, not a local contribution or assessment.
+- #24 invites independent review of the Portland One Water/resilience-hub case study; its four comments are project-authored source updates and a correction to an earlier document-access note. They do not constitute independent review, community consultation, partnership or proof of outcomes.
+
+The issue bodies and comments support keeping these scopes distinct. #17/#19 are related but #17 concerns broader discovery and participation routes while #19 tracks directory submission status. #18 is an AI-agent review invitation, not equivalent to the community/practitioner invitation in #20 or the specialist sector review in #21–22. #22, #23 and #24 track different evidence layers and local-case questions. No duplicate or supersession was established in this batch.
+
+No issue in this batch was closed, relabelled or reassigned. Do not infer that project-authored progress comments are external participation. No outreach, recruitment, listing submission, site assessment or real-world pilot was undertaken in this review. This is a targeted issue-history check; it does not verify off-platform delivery or activity beyond the retrieved public records.
