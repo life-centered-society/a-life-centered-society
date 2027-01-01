@@ -561,3 +561,12 @@ Added [Ecological Recovery, Succession and Long-Term Outcomes for Life](ECOLOGIC
 **Interpretive safeguard:** visible cover, abundance, biomass or a single ecosystem function is not proof that individual condition, life-cycle completion, population fitness, species composition, ecological relationships or long-term resilience have recovered. Natural recovery and human-assisted restoration must be distinguished, and neither assumed universally sufficient.
 
 **Next bounded action:** build a comparative case matrix for a small number of well-documented forest, wetland/freshwater, marine/coral and soil/microbial systems. For each, track disturbance history, biological legacies, barriers, natural/assisted recovery, organism and population endpoints, interactions, functions and time horizon. This is connected case-comparison work, not a replacement of the current lead Earth-system inquiry. No new foundational decision, fieldwork, consultation or independent review is implied.
+
+
+## 2027-01-01 — Comparative ecological recovery case matrix
+
+Added [Comparative Ecological Recovery Case Matrix — Forest, Wetland, Marine and Soil Systems](COMPARATIVE_ECOLOGICAL_RECOVERY_CASE_MATRIX_2027-01-01.md). The matrix compares central Panama secondary forests, northern Michigan post-fire soil invertebrates, restored wetlands, Waiau River mouth wetland refugia, an eight-year intermittent-stream restoration experiment, Moorea coral recovery, Great Barrier Reef fish after coral loss, Florida Keys coral restoration and dryland/grassland soil microbial cases.
+
+**Cross-system interpretation:** physical/hydrological recovery can precede biological recovery; different taxa and life stages recover at different rates; biological legacies and refugia can help but do not guarantee recovery; habitat flexibility can buffer some losses without proving equivalence; interventions do not ensure outcomes when enabling conditions remain unsuitable; cover, abundance, microbial profiles or one function do not prove whole-system recovery.
+
+**Next bounded action:** choose one case with longitudinal organismal/population trajectories measured alongside ecosystem processes and inspect its primary methods/results in depth. Candidates include Waiau wetland refuge/recolonisation paired with the intermittent-stream restoration experiment, or a coral case tracking individual colony survival/recruitment and reef processes. This connected comparative work does not replace the Earth-system lead.
