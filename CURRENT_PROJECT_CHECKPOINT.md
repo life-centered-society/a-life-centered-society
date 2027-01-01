@@ -669,3 +669,14 @@ The water/life-stage note now includes continuous 2002–04 water-quality monito
 ### Source-level check — 2027-01-01
 
 A targeted check of the underlying USGS/Wiley records confirmed the core summaries for the sucker laboratory study, pearl-mussel experiment, estuary review, Upper Klamath monitoring report and two Burdick et al. analyses. The pearl-mussel note now records key design limits: 18 individual flask replicates per treatment, 19 °C, no feeding, darkness except monitoring, no continuous oxygen logging in every flask, and movement-based classification of non-viability rather than certain death. This is source-to-summary checking, not independent review or a complete reanalysis.
+
+### Intermittent-stream evidence extension — 2027-01-01
+
+The comparative water-systems map now includes a targeted source-level extension on drying and wetting in non-perennial streams. New sources include a 2025 New Zealand field study pairing drying-front conditions with macroinvertebrate outcomes; a 2024 Oklahoma field study following fish communities across ten stream segments; a 2024 perspective distinguishing groundwater-driven, local-runoff and upstream-sourced wetting; and a 2026 Japanese experimental-stream study pairing 30-minute temperature/oxygen records with weekly insect population sampling.
+
+The evidence sharpens three cautions:
+- Field chemistry must be temporally and spatially aligned with organism exposure. In one field study, temperature was logged for short windows while dissolved oxygen, pH and conductivity were spot measurements.
+- Perennial reaches and persistent pools may support refugia and recolonisation, but mechanisms should not be assumed where not directly measured.
+- Aggregate abundance/richness recovery can conceal taxon-specific delays, missed seasonal generations or unresolved population recovery.
+
+This is a targeted selected-source extension, not a systematic review, meta-analysis, raw-data reanalysis, LCSP fieldwork or independent review. See [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md). The adopted water research sequence continues; no flagship case is selected.
