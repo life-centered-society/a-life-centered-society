@@ -274,9 +274,11 @@ The eight parts are connected, not independent silos. Every part must be checked
 
 These questions are not defects to hide. They remain cross-part research and design responsibilities even though Parts I–VIII now exist as working syntheses.
 
-## 11. Immediate next development
+## 11. Longer-term blueprint development agenda
 
-With Parts I–VIII drafted as working syntheses, the next phase is not simply to add more pages. It is to test the coherence and usefulness of the integrated architecture.
+With Parts I–VIII drafted as working syntheses, the continuing blueprint-development task is not simply to add more pages. It is to test the coherence and usefulness of the integrated architecture.
+
+**Sequencing note:** This is a longer-term agenda for the societal-design blueprint, not the current operational priority queue for LCSP as a whole. The owner-confirmed life-first research direction governs current project sequencing; see [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md) and [Project Status](PROJECT_STATUS.md). The items below remain relevant connected work, but must not displace the study of life and the living world.
 
 Priority work:
 - Review all eight parts together for contradictions, duplicated material, missing dependencies, and inconsistent terms.
