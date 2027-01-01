@@ -115,8 +115,7 @@ Source: *Emerging concepts in temporary-river ecology* (2009), *Freshwater Biolo
 
 ## 7. Next bounded research steps
 
-1. **Water quality and organism condition:** map temperature, dissolved oxygen, salinity, pH, nutrients, contaminants and turbidity as biological exposures. Select taxa and life stages with documented sensitivities; do not assume general thresholds.
-2. **Life-stage dependence:** examine eggs, larvae, juveniles, adults, dormant stages, migration, reproduction and dispersal across seasonal water regimes.
+1. **Life-stage dependence:** examine eggs, larvae, juveniles, adults, dormant stages, migration, reproduction and dispersal across seasonal water regimes, with exposure windows and primary studies that pair water chemistry with organism outcomes.
 3. **Groundwater-dependent life:** expand from Oregon's groundwater-dependent ecosystems to springs, fens, hyporheic zones, groundwater-fed streams, wetlands and groundwater-dependent terrestrial vegetation. Check existing LCSP fungal/microbial and plant coverage before choosing a case.
 4. **Temporary waters:** examine ephemeral streams, seasonal ponds and floodplain pools as naturally variable systems, including organisms adapted to drying and rewetting.
 5. **Marine and coastal linkages:** deepen salinity, temperature, stratification, freshwater inflows, estuaries, sea ice and ocean circulation, then connect these to specific organisms.
@@ -128,6 +127,7 @@ Completed on 2027-01-01:
 - Checked the repository tree and read existing LCSP water, aquatic biodiversity, organism/population and counterevidence materials before creating this note.
 - Consulted USGS water-cycle information, IPCC AR6 WGI Chapter 8, hydrological connectivity and flow-regime reviews, a 2021 multi-decadal river-invertebrate study, and Oregon groundwater-dependent ecosystem research.
 - Created a first-pass source-and-claims synthesis and provisional claims ledger.
+- Created a companion [Water Quality and Aquatic Organism Condition](WATER_QUALITY_AND_AQUATIC_ORGANISM_CONDITION_2027-01-01.md) note.
 
 Not completed:
 - Systematic search, screening or formal evidence grading.
