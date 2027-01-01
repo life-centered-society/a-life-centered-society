@@ -1229,3 +1229,8 @@ A targeted selected-source synthesis was added: [Cross-Taxon Evidence on Repeate
 ## 2027-01-01 — Ecological capacities across generations (research synthesis; no new foundational decision)
 
 Added [Ecological Capacities That Maintain Life Across Generations](ECOLOGICAL_CAPACITIES_MAINTAINING_LIFE_ACROSS_GENERATIONS_2027-01-01.md). The note integrates selected evidence on long-term biodiversity effects, plant–soil microbial legacies, functional redundancy, metacommunity processes and ecological memory into a provisional seven-capacity research framework. It does not establish a universal resilience formula, change foundational project principles, or authorise fieldwork, consultation or external commitments. The next research gap identified is genetic diversity and evolutionary capacity linked to demographic persistence.
+
+
+## 2027-01-01 — Genetic diversity and adaptive persistence (research synthesis; no new foundational decision)
+
+Added [Genetic Diversity, Effective Population Size and Adaptive Persistence](GENETIC_DIVERSITY_EFFECTIVE_POPULATION_SIZE_AND_ADAPTIVE_PERSISTENCE_2027-01-01.md). This selected-source synthesis distinguishes census size from effective population size, genetic from demographic/evolutionary rescue, gene flow from successful reproduction, and short-term hybrid fitness from multi-generation persistence. Evidence includes a cross-taxon meta-analysis and contrasting wild fish studies. It does not recommend population translocation or genetic intervention, alter foundational principles, or authorise external commitments. Next research gap: comparative genetic/demographic persistence across plants, insects, fungi and microbes.
