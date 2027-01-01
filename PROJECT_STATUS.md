@@ -28,3 +28,10 @@ The strategic review's recommendations remain recommendations for consideration,
 - Structural continuity workflow [#52894053304](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52894053304) passed for the status-update commit. A later continuity-log update was fetched back, but separate structural validation for that final update was not confirmed.
 
 No further project work should be undertaken until the owner asks to resume.
+
+
+## Latest life-centred research update — R-09 counterevidence and aquatic evidence (2026-12-31)
+
+Added [Biodiversity and Ecosystem Functioning — Counterevidence, Scale, and Aquatic Evidence Audit](BIODIVERSITY_ECOSYSTEM_FUNCTIONING_COUNTEREVIDENCE_2026-12-31.md). It qualifies the first synthesis with neutral findings from naturally assembled communities, ecosystem-type differences in a 2026 global synthesis, freshwater multiple-stressor evidence and its short-term experimental limitations, distinctions between ecosystem and population stability, and conditions required for biodiversity-insurance mechanisms.
+
+**Current R-09 status:** Draft findings; not a systematic review or independent scientific review. The first note and companion audit together do not cover all life, all ecosystems or organism-level flourishing. Next work is a bounded comparison of marine/freshwater primary studies, functional/phylogenetic diversity, and population/organism outcomes. The repository workflow #607 passed for the preceding handover commit; this does not validate the scientific claims. The new changes still require fetch-back and a fresh structural workflow run.
