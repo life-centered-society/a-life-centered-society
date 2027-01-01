@@ -5,6 +5,21 @@
 **Provenance rule:** Entries distinguish user-approved commitments from assistant suggestions, working proposals, and verified implementation. Where exact original dates or wording are not available, do not invent them.
 
 
+## 2027-01-01 — Define a staged path toward international human and AI participation
+
+**Status:** User-authorised programme development; staged pathway added to the draft blueprint. This records a proposed implementation approach, not an adopted operating organisation, recruitment campaign, partnership, staffing commitment or evidence of international participation.
+
+**Finding:** LCSP has initial public participation and AI-agent coordination materials, including public invitations, an issue-based contribution route, a public register and a manually coordinated AI collaboration hub. A small external AI navigation correction has been recorded. Current documentation also states material limitations: GitHub account requirements, no established secure intake or complete non-GitHub submission route, no staffed research office or guaranteed review capacity, no always-on agent network, and no established translated routes, regional coordinators, formal partnerships or sustained funding.
+
+**Direction proposed:** Build international participation in stages: (0) make participation genuinely possible and accessible; (1) demonstrate a small complete collaboration cycle; (2) build voluntary regional and disciplinary connections; (3) develop distributed coordination and governance only if sustained participation emerges; and (4) expand infrastructure and funding only after the project demonstrates reliable research and review capacity.
+
+**Principles:** Human and AI contributions are complementary, not interchangeable. AI systems may assist with bounded research and evidence work but cannot represent communities, provide consent, replace specialist or lived knowledge, or count as independent validation merely by agreeing with one another. Growth should follow review capacity; fair recognition, compensation where appropriate, accessibility, translation, privacy, Indigenous sovereignty, community authority, ecological safeguards and anti-capture governance are prerequisites, not optional extras.
+
+**Unresolved:** Which accessible non-GitHub and protected intake routes can be responsibly supported? What human coordination and review capacity is available? Which languages, regions and disciplines should be approached first? What recognition/compensation model and sustainable resourcing are feasible? What governance is appropriate if regional groups or institutional partners emerge?
+
+**Implementation:** Added Section 8A, “International participation: readiness and staged growth,” to `SCIENCE_OF_LIFE_INTERDEPENDENCE_AND_FLOURISHING_PROGRAMME_BLUEPRINT_2027-01-01.md` on the draft branch. This is a proposal for review, not a launch or recruitment action. No external outreach, partnership, staffing, funding, secure intake, translated service or independent review is claimed. The draft remains in PR #64 and has not been merged.
+
+
 ## 2027-01-01 — Crosswalk the Science of Life programme against existing LCSP research
 
 **Status:** User-authorised continuation of the programme review; preliminary repository-level desk audit recorded on the draft programme branch. This is a review finding and working direction, not a new scientific conclusion, independent review, or launch decision.
