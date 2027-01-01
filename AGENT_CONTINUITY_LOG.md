@@ -716,3 +716,13 @@ The dated decision record is in [PROJECT_DECISIONS_AND_CHANGE_LOG.md](PROJECT_DE
 - **Safeguard:** Continue to apply the user-approved rule that ecosystem functioning alone does not establish organismal survival or flourishing.
 - **Limits:** Selected-source targeted desk synthesis; not systematic review, LCSP meta-analysis, comprehensive taxonomic survey, fieldwork or independent specialist validation. Separate primary studies from meta-analyses and observational associations from experiments.
 - **Next:** Search for integrated long-term studies measuring process persistence alongside organism condition, survival, reproduction and population persistence; expand taxon-appropriate microbial/fungal measures; seek independent specialist review.
+
+
+### 2026-12-31 — R-09 integrated ecosystem/population measurement audit
+
+- **New audit:** [R-09 — Audit of Studies Measuring Ecosystem Processes Alongside Population Outcomes](R09_INTEGRATED_ECOSYSTEM_AND_POPULATION_MEASUREMENT_AUDIT_2026-12-31.md).
+- **Selected examples:** Hixon et al. 2012 marine damselfish eight-year demographic field manipulation; 17-year grassland biodiversity experiment (2022) measuring community productivity/stability and population stability; Proulx et al. 2010 multilevel stability/function study; 2025 soil-fungal diversity experiment measuring ten ecosystem functions.
+- **Finding:** There are partial integrated designs. None of these examples alone demonstrates individual flourishing across taxa. Population stability is not individual survival; ecosystem multifunctionality is not the condition of every fungal taxon. The targeted search does not prove comprehensive integrated studies are absent.
+- **Method implication:** Each evidence record must identify measured organizational levels, endpoints, duration and unmeasured outcomes. Prioritize studies measuring process persistence alongside organism/population outcomes in the same system.
+- **Correction:** Hixon et al. DOI verified as 10.1890/11-1525.1.
+- **Status:** Draft audit, targeted search only; no systematic review or independent specialist validation.
