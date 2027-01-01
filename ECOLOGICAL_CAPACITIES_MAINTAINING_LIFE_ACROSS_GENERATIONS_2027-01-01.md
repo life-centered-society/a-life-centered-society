@@ -184,3 +184,8 @@ No new foundational societal principle or project-wide decision is made by this 
 ## Genetic variation and evolutionary capacity — linked research continuation
 
 See [Genetic Diversity, Effective Population Size and Adaptive Persistence](GENETIC_DIVERSITY_EFFECTIVE_POPULATION_SIZE_AND_ADAPTIVE_PERSISTENCE_2027-01-01.md). This follow-on examines genetic variation, effective population size, inbreeding, gene flow, local adaptation, genetic rescue and evolutionary rescue. It adds an important qualification to Capacity 6: genetic diversity is relevant to adaptive potential but cannot be inferred from census abundance or treated as a sufficient measure of population viability. Direct demographic and multi-generation evidence is necessary.
+
+
+## Cross-taxon genetic continuity and dormancy
+
+See [Cross-Taxon Genetic Persistence, Dormancy and Population Renewal](CROSS_TAXON_GENETIC_PERSISTENCE_DORMANCY_AND_RENEWAL_2027-01-01.md). Dormant seed banks and microbial endospores may preserve genetic/phenotypic variation and alter evolutionary trajectories; fungal mating and dispersal further illustrate that connectivity depends on reproductive biology. These mechanisms qualify Capacity 5 (ecological memory) and Capacity 6 (adaptive variation), but cannot be assumed to produce population or ecosystem flourishing without evidence of emergence, reproduction, recruitment and multi-generation function.
