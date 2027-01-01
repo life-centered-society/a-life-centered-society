@@ -409,3 +409,10 @@ Added a targeted case study to the [Water Systems — Comparative Evidence Map](
 ### Western pearlshell evidence refinement — 2027-01-01
 
 Added O’Brien et al. (2013) Middle Fork John Day River reproductive/host observations and Allard et al. (2017) Merrill Creek reproductive timing, growth and movement abstract to the mussel case study. The Oregon field evidence does not yet establish local *M. falcata* host identity: O’Brien et al. found no glochidia on sampled fish and excluded salmonids from host tests; the later coho association is not proof of infection. Allard et al. found glochidia April–mid-June and very slow growth, but only abstract-level evidence was available. Local timing, host compatibility, attachment and juvenile recruitment remain open questions.
+
+
+### Post-host mussel recruitment bottlenecks — 2027-01-01
+
+Extended the mussel case study beyond host attachment to juvenile settlement and buried post-settlement survival. Selected evidence includes California *M. falcata* age structure/discharge relationships, New York *Elliptio* recruitment failure associated with interstitial ammonia (not eel presence or low oxygen in that sample), Japanese floodplain habitat-age/inundation relationships with small mussels, and a review finding that juvenile settlement field evidence remains limited.
+
+**Main refinement:** Host availability is not the only possible bottleneck. Interstitial chemistry, substrate stability, shear/scour, hydrological connectivity and habitat age can shape recruitment. Evidence is species- and site-specific; no universal threshold or restoration prescription follows.
