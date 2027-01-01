@@ -778,3 +778,14 @@ The mussel case study has been refined with O’Brien et al. (2013) and Allard e
 **Important refinement:** Do not present local salmonid host use or successful fish infestation as directly demonstrated by these Oregon studies. The 2023 coho association is observational co-occurrence; local host identity, temporal overlap at the encounter scale, attachment and juvenile recruitment remain unresolved. O’Brien's non-detection on sampled fish is not proof that host attachment never occurs.
 
 **Next:** Examine direct host compatibility and infection evidence from other populations/species without transferring host identity across regions; seek repeat field sampling pairing release timing, fish age/size classes, actual glochidial attachment, juvenile settlement and later recruitment.
+
+
+### Next mussel research refinement — post-host settlement and juvenile survival (2027-01-01)
+
+The comparative water-systems map now adds evidence that recruitment bottlenecks can occur after host-fish attachment. Selected studies cover *Margaritifera falcata* age structure and discharge in two California rivers; a 14-site New York study where *Elliptio complanata* recruitment failure was associated with elevated interstitial un-ionized ammonia but not eel presence or low interstitial oxygen; Japanese floodplain water bodies where young/rejuvenated habitats contained small mussels; and a review showing field evidence on juvenile settlement/hydrodynamic mechanisms remains limited.
+
+**Main refinement:** Do not assume host availability is the limiting factor. Juvenile settlement, interstitial chemistry, substrate stability, shear/scour, inundation frequency and long buried development can be equally important. Different sites and taxa show different limiting pathways.
+
+**Next bounded step:** Seek direct field studies sampling post-parasitic juveniles and age/size structure alongside interstitial ammonia, oxygen, temperature, substrate fines/stability, shear and floodplain connectivity. Record detection limits and avoid equating non-detection with absence. Keep any management proposal site-specific and evidence-qualified.
+
+**Boundary:** Howard & Cuffey abstract only; Strayer & Malcom PubMed abstract; Nagayama et al. full article; Lopez & Vaughn full review. Targeted synthesis only; no systematic review, raw-data reanalysis, fieldwork, consultation or independent review.
