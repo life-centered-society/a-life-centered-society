@@ -183,3 +183,8 @@ See the [Living-World Coverage Evidence Map](LIVING_WORLD_COVERAGE_EVIDENCE_MAP_
 ## 5. Owner-adopted Earth-system workstream — 2027-01-01
 
 EARTH-01 is now an active research priority by owner confirmation. Begin with [Earth-System Conditions Sustaining and Shaping Life — Orientation Map](EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md). The first orientation is selective and establishes a starting framework only; it is not a comprehensive review. Follow the sequence and evidence rules in that map, and preserve the separation between empirical Earth-system mechanisms, Gaia-related hypotheses and planetary-intelligence speculation.
+
+
+### EARTH-01 water-domain research pointer — 2027-01-01
+
+The first-pass water/hydrology synthesis is recorded in [Water and Life — Hydrology Research Note](WATER_AND_LIFE_HYDROLOGY_RESEARCH_NOTE_2027-01-01.md). It should be read alongside the parent [Earth-System Conditions Sustaining and Shaping Life — Orientation Map](EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md). The next pass should deepen water quality and organism condition, life-stage dependence, groundwater-dependent ecosystems, temporary waters and marine/coastal linkages. Evidence remains selective and incomplete; no systematic review or independent review is claimed.
