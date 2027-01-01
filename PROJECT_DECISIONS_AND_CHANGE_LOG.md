@@ -1261,3 +1261,22 @@ Added [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD
 ## 2027-01-01 — Research record: insect and fungal reproductive bottlenecks
 
 Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Dependence and Propagule Function](INSECT_FUNGAL_REPRODUCTIVE_BOTTLENECKS_FIELD_DEMOGRAPHY_AND_PROPAGULE_FUNCTION_2027-01-01.md) as continuation of the life-first reproductive-renewal inquiry and its connection to LCSP's original human–nature question. Selected evidence includes multi-generation butterfly field demography, a specialist butterfly larval starvation experiment with modelled projections, a long-diapause gall midge field study, fungal propagule viability/infectivity and host-dependent germination tests, a reconstructed-prairie field manipulation, and a field-population genetic study of the oomycete *Phytophthora capsici*. The record explicitly distinguishes field observation, controlled experiment, model projection, spore counts, viability, infectivity and genetic markers. It makes no universal cross-taxon claim and adopts no new foundational principle or intervention. Targeted desk synthesis only; no systematic review, fieldwork, consultation or independent review.
+
+
+## 2027-01-01 — User-confirmed foundational research principle: human activity and life-sustaining processes
+
+**Status:** User-confirmed foundational research principle and cross-agent directive; recorded and propagated to agent instructions and core research navigation. This is a research-orientation commitment, not an empirical finding or a new societal operating rule.
+
+**Principle:** Understand how human activities affect the processes that allow life to continue, develop, reproduce and flourish; then investigate how human needs can be met in ways that support, rather than undermine, the living world. Research must trace effects through organisms, life stages, ecological relationships and Earth-system conditions, and examine who controls resources, knowledge and decisions, who benefits, who bears consequences, and what less harmful alternatives may exist.
+
+**Rationale and scope:** This keeps LCSP's two connected responsibilities inseparable: understand life itself, and investigate how humans can live in greater balance with nature while reducing avoidable harm and preventing concentration of power, knowledge and resources. Life-first inquiry is the evidence foundation for the original human–nature question, not a replacement for it. The principle applies across research, interpretation, agent collaboration and future workstreams.
+
+**Qualifications:** It does not assert that all human activity is uniformly harmful, that zero impact is proven achievable, or that biological observations directly determine social rules. Research must include counterevidence, resilience, mixed outcomes, uncertainty, affected perspectives and alternatives. No complete social model or universal solution is implied.
+
+**Implementation:** Created [Foundational Research Principle: Human Activity, Life-Sustaining Processes and Living in Balance with Nature](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md); linked it from AGENTS.md, the project handover, checkpoint, research agenda, evidence register, Atlas programme, agent collaboration hub, invitation and README. The next research layer is a bounded comparison of human pressures against specific life-cycle transitions and ecological relationships.
+
+**Agent involvement:** The principle is sufficiently explicit to open bounded, read-only agent contributions now. Recommended first stage: one or two independent reviews of clarity/safeguards and separate case studies with a common evidence structure, coordinated through Issue #51. Wider recruitment, write access, automation or external outreach are not authorised by this entry.
+
+**Unresolved:** Which pressure/taxon case studies should be prioritised; how to recruit genuinely independent reviewers; how to assess contribution quality and conflicts; how affected human communities and knowledge-holders can participate safely and meaningfully.
+
+**Verification status:** Repository edits and links are being applied in this commit sequence and must be fetch-back verified. No external agent participation, review, consultation, fieldwork or systematic review is claimed.
