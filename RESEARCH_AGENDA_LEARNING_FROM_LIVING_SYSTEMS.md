@@ -282,3 +282,8 @@ See [Ecological Capacities That Maintain Life Across Generations](ECOLOGICAL_CAP
 ## Genetic variation, demographic persistence and evolutionary capacity
 
 See [Genetic Diversity, Effective Population Size and Adaptive Persistence](GENETIC_DIVERSITY_EFFECTIVE_POPULATION_SIZE_AND_ADAPTIVE_PERSISTENCE_2027-01-01.md). Continue by comparing genetic and demographic persistence across long-lived plants with seed banks, insects with high reproductive skew, fungi with complex mating systems and dispersal, microbes with dormancy/rapid generations/horizontal gene transfer, and vertebrates with overlapping generations. Link genetic indicators to actual survival, reproduction, recruitment and multi-generation population trajectories. Preserve distinctions among census size and effective size, plasticity and heritable adaptation, gene flow and rescue, and local adaptation and maladaptive gene flow.
+
+
+## Cross-taxon genetic persistence and dormant reserves
+
+See [Cross-Taxon Genetic Persistence, Dormancy and Population Renewal](CROSS_TAXON_GENETIC_PERSISTENCE_DORMANCY_AND_RENEWAL_2027-01-01.md). Next, deepen plant and insect evidence, extract the full quantitative findings of the 2024 arthropod meta-analysis, broaden fungal evidence beyond plant pathogens to mutualistic/decomposer fungi, and connect microbial strain-level genetic change to ecological function. Keep four outcomes distinct: genetic variation retained/changed; organisms survived/emerged; individuals reproduced/recruited; populations and ecological functions renewed over multiple generations.
