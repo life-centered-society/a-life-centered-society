@@ -1219,3 +1219,8 @@ Added [Comparative Ecological Recovery Case Matrix — Forest, Wetland, Marine a
 **Interpretation:** physical and biological recovery are not synonymous; taxa, life stages and functions follow different trajectories; refugia and alternate habitats can support some organisms without proving equivalence for all; interventions may fail where enabling conditions remain unsuitable.
 
 **Status:** comparative selected-source matrix created; connected records are being updated and fetch-back verified. No systematic review, raw-data reanalysis, fieldwork, monitoring, consultation or independent review is claimed. Next: inspect one longitudinal case in depth. No new foundational decision.
+
+
+## 2027-01-01 — Cross-taxon renewal evidence extension (research record, not a new foundational decision)
+
+A targeted selected-source synthesis was added: [Cross-Taxon Evidence on Repeated Disturbance and Next-Generation Renewal](CROSS_TAXON_REPEATED_DISTURBANCE_AND_NEXT_GENERATION_RENEWAL_2027-01-01.md). This records evidence and gaps across aquatic plants, zooplankton, protists, fungi and soil microbes. It does not create a new project-wide principle, change the established research direction or authorise fieldwork, consultation or external commitments. It reinforces the need to distinguish dormant-stage viability, emergence, establishment, reproduction, propagule replenishment and multi-generation persistence.
