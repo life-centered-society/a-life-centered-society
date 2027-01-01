@@ -1030,3 +1030,10 @@ Preserve two unresolved metadata discrepancies: E284's experiment page describes
 ### E249 ant-community publication cross-check — 2026-12-31
 
 A publication cross-check adds a direct E249 organism-community result: Clark, Eisenhauer & Tilman, “Experimental warming weakens positive plant diversity effects on pitfall trap sampled ant diversity” (Soil Organisms 94(1), DOI 10.25674/so94iss1id177). Sampled ant diversity increased with plant richness, but that positive relationship weakened under experimental warming. This is a community-sampling outcome, not individual ant survival, condition, colony persistence or reproduction; the article page said data download was not yet available, while the catalogue separately lists EDI package knb-lter-cdr.600.newest. No raw-data inspection occurred.
+
+
+### 2026-12-31 — E249/E284 targeted evidence audit (research record; no policy change)
+
+Recorded E249 phenology package metadata and a 2012 LTER proposal result: warming reportedly advanced monitored phenophases, especially flowering, while an early-season diversity × warming NDVI interaction in 2010 had dissipated by August. Individual and population phenology datasets are separately catalogued for 2009–2011, but their actual variables and observation units remain uninspected. Public design summaries conflict (38 plots/three heat levels on current page versus 32 plots and a warming × rainfall-reduction design in the 2012 proposal); preserve this as an unresolved chronology/design issue.
+
+Recorded distinct E284 publication designs: 2013 FEMS paper, 60 samples across five plant-richness treatments; 2014 Molecular Ecology paper, 48 samples across four treatments. Do not assume identical samples or merge without sample-ID evidence. Both provide microbial community and assay evidence, not direct individual microbial survival, growth, reproduction or condition. EDI and Dryad files were not inspected. This is an evidence update only; R-09 remains Draft findings.
