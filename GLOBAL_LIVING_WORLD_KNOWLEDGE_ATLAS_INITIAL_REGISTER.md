@@ -357,3 +357,11 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Current project material:** `ECOLOGICAL_CAPACITIES_MAINTAINING_LIFE_ACROSS_GENERATIONS_2027-01-01.md` and connected recovery, cross-taxon renewal, ecological-relationship and Earth-system notes.
 - **Evidence state:** Targeted selected-source synthesis. Long-term plant biodiversity experiments support delayed effects on soil fertility and plant–soil microbial legacies; meta-analyses provide qualified evidence for biodiversity effects under environmental change and functional redundancy; metacommunity and ecological-memory frameworks identify spatial and historical processes. Taxonomic and ecosystem coverage remains uneven.
 - **Next bounded action:** Examine genetic diversity, effective population size, gene flow, local adaptation and evolutionary capacity alongside demographic persistence, without assuming that genetic metrics alone demonstrate population viability.
+
+
+### GENETIC-PERSISTENCE-01 — Genetic diversity and adaptive persistence
+
+- **Scope:** Genome-wide variation, effective population size, inbreeding, gene flow, local adaptation, genetic rescue, evolutionary rescue and multi-generation population persistence.
+- **Current project material:** `GENETIC_DIVERSITY_EFFECTIVE_POPULATION_SIZE_AND_ADAPTIVE_PERSISTENCE_2027-01-01.md` and `ECOLOGICAL_CAPACITIES_MAINTAINING_LIFE_ACROSS_GENERATIONS_2027-01-01.md`.
+- **Evidence state:** Targeted synthesis. Includes cross-taxon meta-analysis of heritability/selection vs census size, two contrasting wild-fish gene-flow studies, genetic-rescue meta-analysis and methods/reviews of effective population size. Outcomes vary; evidence across taxa and long time spans remains uneven.
+- **Next bounded action:** Compare genetic and demographic persistence across plants, insects, fungi and microbes; seek multi-generation field evidence rather than treating genetic metrics as proxies for complete population viability.
