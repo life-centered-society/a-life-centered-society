@@ -901,3 +901,24 @@ The research reinforces that community placement is not sufficient: personal cho
 **Implementation:** Added the research note; updated the living-world portfolio crosswalk and research/evidence register. Updated status, checkpoint and continuity records to reflect the owner's request to resume. Fetch-back and structural validation remain to be completed.
 
 **Foundational societal direction unchanged:** Universal provision of basic necessities and cooperation remain established commitments. Money-free coordination remains part of the societal inquiry, not the primary subject or organizing focus of the living-world research programme.
+
+
+## 2026-12-31 — R-09 counterevidence, scale and aquatic evidence audit
+
+**Status:** User-approved continuation of life-first research. The assistant selected this bounded follow-on task within the user's instruction to continue; it is not a new foundational policy decision or a comprehensive strategy adoption.
+
+**Purpose:** Test the first biodiversity-function synthesis against neutral/negative findings, naturally assembled communities, aquatic evidence and limits of ecosystem-stability mechanisms.
+
+**Research examined:** van der Plas (2019) systematic review of 258 studies/726 relationships; Moffett et al. (2026) synthesis of 423 studies and 1,959 datasets; Schäfer et al. (2026 issue) freshwater meta-analysis; a 2021 meta-analysis of diversity and temporal stability; Loreau et al. (2021) review of biological insurance mechanisms.
+
+**Provisional findings:** Positive biodiversity-function relationships are important but not universal. Neutral relationships were common for several functions in naturally assembled communities; one 2026 global synthesis found ecosystem-type and function-specific variation, including negative marine and non-significant terrestrial averages in its models; freshwater multiple-stressor evidence was positive but based predominantly on short-term small-scale experiments. Aggregate ecosystem stability does not imply stability or flourishing of every population or organism. Functional composition and abiotic conditions may be stronger predictors than species richness alone.
+
+**Qualifications:** These sources use different measures and scopes and cannot be collapsed into a single effect estimate. The 2026 global synthesis combines ecosystem functions and human-defined ecosystem services and is unevenly sampled across ecosystems, geographies and scales. The freshwater meta-analysis is mainly short-term laboratory/mesocosm evidence. This remains a targeted desk audit, not a systematic search, data reanalysis, or independent specialist review.
+
+**Recorded document:** [Biodiversity and Ecosystem Functioning — Counterevidence, Scale, and Aquatic Evidence Audit](BIODIVERSITY_ECOSYSTEM_FUNCTIONING_COUNTEREVIDENCE_2026-12-31.md), companion to the initial R-09 note.
+
+**Implementation:** Added the companion note and updated the R-09 evidence register, portfolio crosswalk, project status, checkpoint and continuity log. Fetch-back and structural validation remain to be completed.
+
+**Next action:** Examine marine and freshwater primary studies by habitat and function; compare species richness with functional/phylogenetic diversity; and identify studies measuring organism- or population-level survival, reproduction and welfare rather than inferring flourishing from aggregate function.
+
+**Accountability:** Are we learning more about life itself, including cases that contradict the preferred summary? Are we actually helping life flourish, or simply building an increasingly elaborate theory about how it might?
