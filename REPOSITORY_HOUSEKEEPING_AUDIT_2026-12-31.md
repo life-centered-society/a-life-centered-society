@@ -368,3 +368,10 @@ A targeted read of the checkpoint, master blueprint and public-edition guide ide
 3. The public-edition guide described unconditional access to essentials but did not explicitly state the recorded money-free, non-profit-driven societal direction. Added that established direction and preserved the practical questions as open.
 
 Fetched back all three files and verified each correction. These are editorial alignment changes, not new substantive policy decisions, and do not authorize outreach, pilots or other external actions. The public-edition guide's stated audit date remains 2026-12-28; this pass did not perform a full publication-readiness audit, so that date was not silently advanced.
+
+
+## 25. Living-world and research-index navigation check — 2026-12-31
+
+Extended the relative-link path scan to nine additional high-value indexes and research-control documents: MASTER_FRAMEWORK.md, GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md, GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_INITIAL_REGISTER.md, RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md, RESEARCH_EVIDENCE_REGISTER.md, LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md, OPEN_QUESTIONS.md, OPEN_PROBLEM_REGISTER.md, and CONSOLIDATED_WORKING_FRAMEWORK.md. The scan covered 67 relative Markdown links and found zero missing repository-path targets. Combined with the nine primary navigation documents in Section 23, the current scoped scan covers 18 documents and 383 relative links, with zero missing repository-path targets.
+
+This remains a repository-path check only. It does not validate URL reachability, fragment anchors, link text accuracy, document meaning, external evidence citations, rendering or accessibility. The research agenda and register contain many dated work entries; historical next steps must continue to be read in light of the owner-confirmed life-first priority and current checkpoint. No mass rewriting or consolidation was warranted by this scan.
