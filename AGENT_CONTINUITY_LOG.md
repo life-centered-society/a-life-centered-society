@@ -1161,3 +1161,15 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Unresolved questions:** Cross-habitat and life-stage dependencies; fungal/microbial/protist interactions; host and prey constraints; long-term links between network rewiring and reproductive renewal; multi-disturbance decomposition and nutrient cycling; effects of engineering across scales.
 - **Next action:** Investigate cross-habitat and life-cycle dependencies, asking how organisms obtain partners, hosts, prey, pollinators, dispersal vectors and decomposer services at different stages.
 - **Do not assume:** food webs capture all relationships; mutualism is always net beneficial; network topology proves ecosystem health; abundance/productivity/richness are interchangeable; or a relationship observed in one habitat applies universally.
+
+
+## 2027-01-01 — Life-cycle dependencies research
+
+- **Research question:** What physical conditions, habitats, resources and living relationships must organisms obtain at successive life stages to develop, survive, reproduce and contribute to subsequent generations?
+- **Evidence:** Added [Life-Cycle Dependencies and Stage-Specific Ecological Requirements](LIFE_CYCLE_DEPENDENCIES_AND_STAGE_SPECIFIC_ECOLOGICAL_REQUIREMENTS_2027-01-01.md). Selected studies include Lowe et al. (2019) on streamflow variability and salamander metamorphic survival/adult recruitment; 2022 comparative amphibian reproductive-mode analysis; Phillips et al. (2020) on orchid pollinator and fungal dependencies; and Clark et al. (2007) seed-addition meta-analysis.
+- **Interpretation:** Presence at one stage is not proof of transition, reproduction or renewal. Dependencies can change with development; seed/egg/spore production, arrival, germination/hatching, establishment, maturation and reproduction are distinct endpoints.
+- **Changes:** Added the new note and updated checkpoint, evidence register, agenda, Atlas register, Earth-system orientation map, decision log and housekeeping audit.
+- **Decision status:** Research implementation within the established life-first direction; no new foundational decision.
+- **Limits:** Selected-source desk synthesis only; no systematic review, raw-data reanalysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent review.
+- **Next action:** Extend to insects and host plants, marine nursery/spawning habitats, fungi, protists and microbial life histories; prioritise longitudinal cohort evidence across complete transitions.
+- **Do not assume:** one standard life-cycle sequence; a dependency is universal across taxa; seed arrival equals establishment; flowering equals successful reproduction; larval abundance equals adult recruitment; or survival alone establishes flourishing.
