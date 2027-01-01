@@ -564,3 +564,14 @@ Added [Predator Loss, Replacement and Trophic Regulation](PREDATOR_LOSS_REPLACEM
 - **Evidence maturity:** targeted selected-source synthesis, with a mix of review, field-linked observational/seed-baiting, experimental replacement and transgenerational community-composition evidence. The cited work does not establish universal switching rates or general multi-generation population recovery.
 - **Next question:** compare field-observed replacement with laboratory compatibility and identify which studies follow hosts and partners through offspring viability and recruitment.
 - **Limits:** no systematic review, LCSP meta-analysis, raw-data reanalysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent specialist review.
+
+
+## 2027-01-01 — Ecological recovery, succession and long-term life outcomes
+
+- **Research note:** [Ecological Recovery, Succession and Long-Term Outcomes for Life](ECOLOGICAL_RECOVERY_SUCCESSION_AND_LONG_TERM_LIFE_OUTCOMES_2027-01-01.md).
+- **Question:** After disturbance, what enables or prevents recovery of organisms, populations, communities, interactions and ecological processes? When do aggregate indicators conceal incomplete biological recovery?
+- **Selected evidence:** 508-experiment global meta-analysis of pulse-disturbance recovery; global recovery-debt analysis of 3,035 plots; wetland restoration meta-analysis of 621 sites; Neotropical secondary-forest multisite analysis; Atlantic Forest and Costa Rica forest chronosequences; southwest Oregon *Trillium ovatum* 424-year chronosequence; Hawaiian coral recovery after repeated marine heatwaves; Lizard Island coral recruit tracking; soil bacterial microcosm succession; international restoration standards (2019 and 2025 editions).
+- **Interpretation:** abundance, biomass and simple diversity can recover more completely than species composition; wetland structure/function and forest populations may remain altered for decades or centuries; coral species show divergent responses to repeated heat; microbial succession can be staged. Recovery depends on biological legacies, source populations, physical/chemical conditions, interactions, life-cycle completion, disturbance regime and time.
+- **Evidence maturity:** selected meta-analyses, long-term/chronosequence studies, field observations, controlled microcosm experiment and standards guidance. Evidence is heterogeneous and not a single comparable global recovery estimate.
+- **Next question:** comparative case matrix across forest, wetland/freshwater, marine/coral and soil/microbial systems, with individual/population and process endpoints.
+- **Limits:** no systematic review, LCSP meta-analysis, raw-data reanalysis, field study, monitoring, consultation, Indigenous knowledge-holder engagement or independent specialist review.
