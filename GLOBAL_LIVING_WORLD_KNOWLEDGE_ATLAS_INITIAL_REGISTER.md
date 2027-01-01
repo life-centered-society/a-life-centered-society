@@ -341,3 +341,11 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Current project material:** `FRESHWATER_FISH_SURVIVAL_RECOLONISATION_AND_RECRUITMENT_EVIDENCE_2027-01-01.md` and `FRESHWATER_REFUGE_RECOLONISATION_AND_POPULATION_RENEWAL_CASE_STUDY_2027-01-01.md`.
 - **Evidence state:** Selected field evidence includes seven-year mark–recapture of juvenile Coho, post-drought fish/crayfish population structure consistent with both immigration and reproduction, and translocation-based apparent survival plus young-of-year evidence. These are distinct evidence levels; no selected study establishes complete multi-generation renewal. One source is informally refereed; translocation is not natural recolonisation.
 - **Next bounded action:** Search for multi-year natural-population studies combining mark–recapture, parentage or cohort tracking, reproductive output and offspring survival through maturity across repeated drying cycles.
+
+
+### CROSS-TAXON-RENEWAL-01 — Repeated disturbance and next-generation renewal
+
+- **Scope:** Repeated wetting/drying and drought effects on plant seed banks, zooplankton resting eggs, protist dormant stages, fungal symbioses/propagules and soil microbial activity.
+- **Current project material:** `CROSS_TAXON_REPEATED_DISTURBANCE_AND_NEXT_GENERATION_RENEWAL_2027-01-01.md`, alongside dormant-reserve, next-generation reserve, protist, and freshwater population-renewal notes.
+- **Evidence state:** Targeted selected-source synthesis. Includes field time-series and drought studies, experimental seed-bank depletion, zooplankton dispersal enclosures and soil drying–rewetting experiments. Strong evidence for context-specific persistence/recruitment/activity effects; much weaker evidence for full multi-generation renewal in the same natural populations.
+- **Next bounded action:** Identify long-term field datasets with repeated measures of propagule production, viability, recruitment, adult reproduction and next-bank replenishment, especially for underrepresented fungi, protists, archaea and aquatic plants.
