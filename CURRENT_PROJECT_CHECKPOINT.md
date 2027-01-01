@@ -10,7 +10,7 @@ The Life-Centered Society Project (LCSP) is an open, evolving, evidence-responsi
 
 LCSP is not a finished ideology, a proven social system, or an implementation-ready blueprint. Its commitments guide inquiry; mechanisms and proposals remain open to evidence, criticism, affected participation, safe testing, local adaptation and revision.
 
-## Current strategic direction — 2026-12-31
+## Current strategic direction — 2027-01-01
 
 **Owner-confirmed priority:** LCSP's primary subject is life itself across the diversity of living organisms and systems, their relationships and interdependencies, and the Earth-system and ecological conditions that sustain them. Research should deepen understanding of life, survival, development, adaptation, threats, and the conditions for flourishing before turning to the design of human society. Keep survival and flourishing distinct; do not impose one universal measure of flourishing across life.
 
@@ -29,8 +29,8 @@ Human societal design remains a connected purpose, but it must not define or cro
 ## Current resume point
 
 1. Use the [Project Dashboard](PROJECT_DASHBOARD.md) for the public-facing overview and this checkpoint for the operational snapshot.
-2. For current R-09 work, read the [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md), the [Research Evidence Register](RESEARCH_EVIDENCE_REGISTER.md), and the latest FAB2 notes: [data provenance/access audit](R09_FAB2_DATA_PROVENANCE_AND_RAW_TABLE_ACCESS_AUDIT_2026-12-31.md) and [design-history audit](R09_FAB2_DESIGN_HISTORY_AND_LONGITUDINAL_OUTCOME_AUDIT_2026-12-31.md).
-3. Keep R-09 at **Draft findings**. Underlying EDI tables remain uninspected; do not claim cohort reconstruction, raw-data analysis, or ecosystem/organism data integration.
+2. Treat R-09 as parallel, bounded draft work rather than the current lead. If resuming it, read the [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md), the [Research Evidence Register](RESEARCH_EVIDENCE_REGISTER.md), and the latest FAB2 notes: [data provenance/access audit](R09_FAB2_DATA_PROVENANCE_AND_RAW_TABLE_ACCESS_AUDIT_2026-12-31.md) and [design-history audit](R09_FAB2_DESIGN_HISTORY_AND_LONGITUDINAL_OUTCOME_AUDIT_2026-12-31.md).
+3. Keep R-09 at **Draft findings**. Underlying EDI tables remain uninspected; do not claim cohort reconstruction, raw-data analysis, or ecosystem/organism data integration. This parallel-work status does not displace the current Earth-system/water sequence above.
 4. Continue the broader life-first portfolio beyond Cedar Creek. Human societal design remains connected but is not the current lead subject.
 5. For the adopted Earth-system workstream, read the [orientation map](EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md), [coverage evidence map](LIVING_WORLD_COVERAGE_EVIDENCE_MAP_2027-01-01.md), and the Earth-system entry in the Atlas Initial Register.
 6. See the [Repository Housekeeping Audit](REPOSITORY_HOUSEKEEPING_AUDIT_2026-12-31.md) for confirmed cleanup and the next audit boundary.
