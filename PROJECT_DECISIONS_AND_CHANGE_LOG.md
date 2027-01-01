@@ -1126,3 +1126,6 @@ The paper states all trees are measured annually for survival and growth (height
 
 
 **Further implementation update (2027-01-01):** Added [Water Exposure and Direct Life-History Endpoints — Targeted Primary-Study Extension](WATER_DIRECT_LIFE_HISTORY_ENDPOINTS_2027-01-01.md). This implements the already-agreed water research direction; it is not a new foundational decision. It adds selected primary-study evidence on direct fungal development, soil-fauna reproduction, marine larval-to-juvenile carry-over and population-specific salinity responses. It makes explicit that survival, growth, activity, reproduction and recruitment are separate endpoints. No universal threshold or flagship case is established; the synthesis remains targeted and incomplete.
+
+
+**Further implementation update (2027-01-01):** Added [Protist Dormancy, Drying and Rewetting — Direct Life-History Evidence](PROTIST_DORMANCY_AND_REWETTING_LIFE_HISTORY_EVIDENCE_2027-01-01.md). This is implementation of the already-agreed Earth-system/water research direction, not a new foundational decision. It adds selected primary evidence distinguishing encystment, cyst viability, excystment, feeding, growth and population recovery, with explicit taxon and matrix qualifications. No universal threshold, representative protist response or flagship case is established.
