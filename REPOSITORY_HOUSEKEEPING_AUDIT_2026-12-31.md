@@ -156,3 +156,12 @@ The initial default-branch open-issue API snapshot returned **61 open issues**. 
 5. Check inbound links and contribution history before marking any broad invitation issue superseded. No issue should be closed solely because it is old or has no comments.
 
 The status-sensitive threads #36, #39 and #60 received dated clarification comments; #52, #53 and #58 also received comments clarifying their connected-but-not-lead status. #39 was then closed as a duplicate of #49 after its distinct requirements were confirmed in the runbook. No other issue was closed, deleted, relabelled or reassigned.
+
+
+## 11. Further navigation/status cleanup — 2026-12-31
+
+A further targeted scan of the README, dashboard, checkpoint, handover and detailed roadmap found one additional exact repeated care-research paragraph in `README.md`. The second copy was removed. The same exact-paragraph and duplicate-heading scan was rerun across those five files; it returned no remaining exact duplicate paragraphs or duplicate headings.
+
+The README and dashboard previously labelled testing, verification and participation as the **current phase** without sufficiently distinguishing it from the later owner-confirmed life-first priority. Both now label it a **connected workstream** and state that life-first research governs current sequencing. The handover's former “Priority work still to complete” section is now labelled “Connected workstreams and outstanding invitations” and explicitly points to the current checkpoint for immediate sequencing. The checkpoint's issue-state note was refreshed to 2026-12-31 and links to this triage audit. Historical structural-validation statements in README/dashboard are labelled with their 2026-12-30 date rather than appearing as current validation.
+
+All four changed files were fetched back and verified. No substantive research or historical content was deleted; one exact duplicate paragraph was removed and status labels were clarified. This is still a targeted top-level navigation review, not a scan of every root document.
