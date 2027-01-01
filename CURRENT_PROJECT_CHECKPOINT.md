@@ -1,7 +1,7 @@
 # LCSP Current Project Checkpoint
 
-**Checkpoint date:** 2026-12-30  
-**Live issue states checked:** 2026-12-30 UTC  
+**Checkpoint date:** 2026-12-31  
+**Live issue states checked:** 2026-12-31 UTC (repository open-issue listing checked; verify individual issues before action)  
 **Status:** Operational snapshot for humans and AI agents. It is a navigation aid, not the authority for detailed decisions, evidence or contribution outcomes. Re-fetch linked records before acting.
 
 ## 1. The shortest accurate description
@@ -20,10 +20,11 @@ Human societal design remains a connected purpose, but it must not define or cro
 
 ## Current resume point
 
-1. Read [LCSP Strategic Review: Purpose, Balance, and Next Priorities](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md) and [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md).
-2. Review [Biodiversity, Ecosystem Functioning, and Context Dependence — 2026-12-31](BIODIVERSITY_ECOSYSTEM_FUNCTIONING_AND_CONTEXT_DEPENDENCE_2026-12-31.md), including its limits and next research steps.
-3. Continue source and counterevidence checks; extend the portfolio beyond its current plant/soil/forest weighting to animals, freshwater, marine systems and less-observed life.
-4. Keep societal/economic design connected to the life-centred evidence; do not default to money-free coordination as the next topic.
+1. Use the [Project Dashboard](PROJECT_DASHBOARD.md) for the public-facing overview and this checkpoint for the operational snapshot.
+2. For current R-09 work, read the [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md), the [Research Evidence Register](RESEARCH_EVIDENCE_REGISTER.md), and the latest FAB2 notes: [data provenance/access audit](R09_FAB2_DATA_PROVENANCE_AND_RAW_TABLE_ACCESS_AUDIT_2026-12-31.md) and [design-history audit](R09_FAB2_DESIGN_HISTORY_AND_LONGITUDINAL_OUTCOME_AUDIT_2026-12-31.md).
+3. Keep R-09 at **Draft findings**. Underlying EDI tables remain uninspected; do not claim cohort reconstruction, raw-data analysis, or ecosystem/organism data integration.
+4. Continue the broader life-first portfolio beyond Cedar Creek. Human societal design remains connected but is not the current lead subject.
+5. See the [Repository Housekeeping Audit](REPOSITORY_HOUSEKEEPING_AUDIT_2026-12-31.md) for confirmed cleanup and the next audit boundary.
 
 The strategic review's recommendations remain recommendations for consideration except for the owner's subsequently confirmed life-first priority. LCSP's foundational commitment remains unchanged: basic necessities are provided for everyone; access to survival and essentials is not conditional on economic competition; cooperation is the organising principle.
 
