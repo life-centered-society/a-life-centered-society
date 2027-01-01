@@ -1013,3 +1013,15 @@ Completion boundary: selected-source synthesis only; not a systematic review, fo
 ### 2027-01-01 — Final continuity reconciliation for water research session
 
 After the hydrology and water-quality notes were created, the implementation-status paragraph in the 2027-01-01 Earth-system decision entry was updated to include both notes and the verified project-record updates. A progress comment was also added to coordination Issue #61 (comment ID 8287144198), recording the two new notes, the next bounded tasks and the explicit completion limits. This closes the handover loop between the research artifacts, the decision record and the public coordination thread.
+
+
+
+### 2027-01-01 — Water, life stages and exposure windows first pass
+
+Created [WATER_LIFE_STAGE_DEPENDENCE_AND_EXPOSURE_WINDOWS_2027-01-01.md]. Before writing, rechecked the repository tree and read the R-09 long-term/life-stage audit, aquatic organism/population outcomes note, marine/amphibian/fungal/microbial outcomes note, marine/freshwater habitat context note, and both new water-domain notes. This avoided treating the new note as the first LCSP work on life stages: the R-09 material already documents fish age-class trade-offs, habitat-dependent juvenile survival/growth, and long-term organism/population endpoints.
+
+The new cross-taxon note adds selected evidence on amphibian hydroperiod and metamorphosis; river-fish embryo/larval microhabitats and oxygen/temperature; aquatic-insect life-history strategies in temporary waters; aquatic-plant seed dormancy and germination; bacterial/fungal drying–rewetting activity and turnover; and estuarine fish-larval ecology. It emphasizes stage-specific exposure windows, carry-over effects, actual organism microhabitats, and distinct endpoints. It preserves uncertainty and counterweights: temporary drying can be a natural phase; permanent water is not always best; water fluctuation can support recruitment for some plants; microbial aggregate abundance can conceal turnover; and no universal threshold is inferred.
+
+Updated the checkpoint, research agenda, evidence register, Atlas Initial Register and Earth-system orientation map. No flagship case selected. Next: primary studies pairing microhabitat exposure with stage-specific organism outcomes; compare groundwater-dependent, temporary-water, floodplain, river and estuarine settings; broaden fungi/protists/microbial eukaryotes; examine carry-over effects.
+
+Completion boundary: selected-source synthesis only; not systematic review, formal evidence grading, new meta-analysis, raw-data analysis, fieldwork, community/Indigenous knowledge-holder consultation or independent specialist review. No external participation or real-world action is claimed. Re-fetch all changed files and check workflow status.
