@@ -638,3 +638,19 @@ The owner asked that necessary work be documented and active LCSP work then paus
 - **Last completed work:** Strategic review and first-pass living-world research portfolio crosswalk published; Issue #61 opened; top-level records updated. Workflow #52894053304 passed for the status-update commit. The subsequent continuity-log update was fetched back, but a separate workflow run for that final update was not confirmed.
 - **Resume point:** Read the strategic review, portfolio crosswalk, current status and latest continuity log; then verify the listed living-world research files, evidence maturity, methods and sources before choosing a bounded question.
 - **Important:** Recommendations in the strategic review remain proposals for consideration. Foundational LCSP commitments remain unchanged.
+
+## 2026-12-31 — Owner-confirmed life-first direction clarification
+
+The owner reaffirmed that this is the direction LCSP must retain after identifying conversational drift back toward moneyless-society design.
+
+- **Primary subject:** Life itself, across living organisms and systems, their relationships and interdependencies, and the Earth-system and ecological conditions that sustain them.
+- **Research priority:** Understand life, survival, development, adaptation, interdependence, threats, and the conditions for flourishing. Preserve the distinction between survival and flourishing; flourishing is context-dependent and must not be reduced to one universal score.
+- **Correct sequence:** Build and audit understanding of living systems first; investigate what protects, sustains and restores life; then examine how human societies, institutions, technologies, production and resource use can support life.
+- **Societal design:** Remains a connected purpose, but must not dominate or define the whole inquiry. The established direction on unconditional provision of necessities, cooperation and a money-free, non-profit-driven economy remains intact. Money-free coordination is one part of societal inquiry, not the primary subject of LCSP.
+- **All-life scope:** Include humans and nonhuman life, animals, plants, fungi, microorganisms, terrestrial and aquatic habitats, ecosystems and relevant Earth-system processes. Do not assess nonhuman life solely by its usefulness to humans or assume one model of flourishing fits all.
+- **Method:** Separate evidence, interpretation, hypothesis and proposal; include counterevidence, context, trade-offs, uncertainty and failures. Do not derive simplistic human social prescriptions from biological analogies.
+- **Next resumption point:** Re-read the strategic review and living-world portfolio crosswalk; verify the listed research files, sources, methods and evidence maturity; identify omissions; then select one bounded question that materially improves understanding of life itself. Do not default to another money-free coordination topic.
+- **Pause status:** This narrow documentation was expressly requested by the owner. It does not by itself resume general LCSP research, outreach, recruitment, pilots or other project tasks. The temporary pause remains in force unless the owner separately asks to resume.
+- **Accountability:** “Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?” Also ask whether we are genuinely learning more about life itself, rather than merely adding more machinery to the project.
+
+The dated decision record is in [PROJECT_DECISIONS_AND_CHANGE_LOG.md](PROJECT_DECISIONS_AND_CHANGE_LOG.md).
