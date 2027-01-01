@@ -194,3 +194,9 @@ The first-pass hydrology synthesis is recorded in [Water and Life — Hydrology 
 ### EARTH-01 life-stage and exposure-window pointer — 2027-01-01
 
 See [Water, Life Stages and Exposure Windows](WATER_LIFE_STAGE_DEPENDENCE_AND_EXPOSURE_WINDOWS_2027-01-01.md), a first-pass cross-taxon comparison covering amphibians, river fish, aquatic insects, aquatic plants, fungi/bacteria and estuarine fish larvae. This adds a life-stage lens to the two water-domain notes. It is not comprehensive taxonomic coverage; gaps remain for protists, microbial eukaryotes, diverse fungal lineages, marine invertebrates and many groundwater-dependent organisms. Treat its examples as evidence of variation, not universal water requirements. Next, seek primary paired exposure/outcome studies and compare distinct hydrological settings before selecting an integrative case.
+
+
+
+### EARTH-01 comparative water-system pointer — 2027-01-01
+
+See [Water Systems — Comparative Evidence Map Across Four Hydrological Settings](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md). It adds a setting-level comparison across groundwater-dependent ecosystems, temporary waters, river/floodplain/hyporheic systems, and estuarine/coastal transitions. The examples show why hydrological event sequence, life stage and actual microhabitat must be traced together. The evidence is selected and uneven; groundwater, fungi, protists, microbial eukaryotes, groundwater fauna, aquatic plants and marine invertebrates remain priority gaps. No flagship case is selected.
