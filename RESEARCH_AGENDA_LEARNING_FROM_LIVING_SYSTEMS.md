@@ -148,3 +148,11 @@ The first-pass hydrology/water–life source-and-claims synthesis is now recorde
 Added [Water Quality and Aquatic Organism Condition](WATER_QUALITY_AND_AQUATIC_ORGANISM_CONDITION_2027-01-01.md) as a companion to the hydrology note. It examines temperature, dissolved oxygen, salinity, pH, nutrients, contaminants, turbidity and interactions among stressors, with attention to organism-level physiology and performance. It records that combined stressors can be additive, antagonistic or synergistic; water-quality responses to hydroclimatic extremes are often adverse but can be mixed; and reported freshwater deoxygenation trends are not uniform across all rivers.
 
 **Next:** life-stage-specific exposure windows and paired water-chemistry/organism-outcome studies; then groundwater-dependent, temporary-water and marine/coastal systems. Both water notes remain selected-source first passes, not systematic reviews or independent specialist assessments.
+
+
+
+### Water, life stages and exposure windows — first-pass comparison completed (2027-01-01)
+
+Added [Water, Life Stages and Exposure Windows](WATER_LIFE_STAGE_DEPENDENCE_AND_EXPOSURE_WINDOWS_2027-01-01.md). This cross-taxon selected-source synthesis covers amphibian eggs/larvae and pond hydroperiod; river-fish embryos and larvae; aquatic-insect life histories in temporary waters; aquatic-plant seed dormancy/germination; microbial and fungal drying–rewetting responses; and estuarine fish larvae. It records that the biologically consequential unit may be a short, stage-specific exposure window rather than an annual average, and that drying, inundation and hydrological variability can be beneficial, harmful or necessary depending on organism, stage and habitat.
+
+**Next bounded work:** seek primary studies pairing measurements from the actual organism microhabitat with life-stage-specific outcomes; compare groundwater-dependent, temporary-water, floodplain, river and estuarine settings; broaden taxa (especially fungi, protists, microbial eukaryotes and aquatic plants); and investigate carry-over effects into later reproduction and survival. No flagship case is selected. This remains selected-source desk research, not systematic review or independent specialist assessment.
