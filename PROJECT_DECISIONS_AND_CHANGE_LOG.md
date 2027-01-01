@@ -1545,3 +1545,13 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Implementation:** Added the counterevidence and interpretation to WATER_LIFE_STAGE_EXPOSURE_AND_AQUATIC_RECRUITMENT_2027-01-01.md and appended this evidence refinement to the register, checkpoint, dashboard and decision log.
 
 **Limits:** Selected source inspection only; no raw-data analysis, new causal analysis, fieldwork, systematic review or independent review.
+
+## 2027-01-01 — Source-level check of water and life-stage evidence
+
+**Status:** Targeted source-to-summary verification within the current Earth-system/water research workstream; no new foundational decision.
+
+**Sources checked:** USGS publication record for Saiki, Monda & Bellerud (1999); full Wiley article by Hyvärinen et al. (2022); full Wiley review by Arevalo et al. (2023); USGS records for Burdick et al. (2020) on sucker mesocosm mortality and harmful-algal-bloom water quality; and the USGS report on Upper Klamath Lake water-quality conditions (2002–04).
+
+**Result:** Bibliographic metadata and the central summaries in the water/life-stage note were consistent with the source records inspected. The mussel experiment's limitations were made more explicit: 18 individual flask replicates per treatment, 19 °C, no feeding, darkness except monitoring, oxygen not continuously logged in every flask, and movement-based non-viability classification rather than certainty of death. The medium oxygen treatment ranged from 5.0 to 0.4 mg/L, but the duration of exposure to the lowest values was not established.
+
+**Limits:** This was a targeted check of source records and accessible full texts/abstracts, not a systematic search, complete re-extraction of every study, raw-data reanalysis, independent specialist review, fieldwork or consultation. The water/life-stage synthesis remains draft findings.
