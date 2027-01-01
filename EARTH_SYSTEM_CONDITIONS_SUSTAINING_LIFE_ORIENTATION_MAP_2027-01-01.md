@@ -1,0 +1,104 @@
+# Earth-System Conditions Sustaining and Shaping Life — Orientation Map
+
+**Date:** 2027-01-01  
+**Status:** Active research workstream; first-pass orientation map. This is not a systematic review, comprehensive Earth-system assessment, or independent scientific review.  
+**Purpose:** Establish a source-traceable starting framework for understanding the interacting Earth-system processes that make life possible and shape the conditions in which organisms, populations and ecosystems persist, develop, adapt and may flourish.
+
+## 1. Why this workstream was selected
+
+The Global Living-World Knowledge Atlas already names Earth's formation and evolution, atmosphere, oceans, climate, geology, water, soils, nutrient and energy cycles, and biosphere–planet feedbacks as part of LCSP's approved research scope. The 2027-01-01 Living-World Coverage Evidence Map found that these domains are much more developed as programme scope than as a traceable LCSP evidence map. The owner confirmed this as the next active research direction on 2027-01-01.
+
+This workstream therefore fills a project-level evidence and navigation gap. It does not imply that Earth-system science is absent or immature in the wider scientific community.
+
+## 2. Working frame: interacting systems, not isolated topics
+
+For this inquiry, Earth-system processes should be studied as connected physical, chemical, geological and biological processes. A useful working vocabulary includes:
+
+- **Atmosphere:** gases, clouds, circulation, radiation, precipitation and exchanges with land, ocean and life.
+- **Hydrosphere:** liquid water in oceans, rivers, lakes, wetlands, groundwater and soils, plus water vapour.
+- **Cryosphere:** glaciers, ice sheets, sea ice, snow and frozen ground.
+- **Geosphere and pedosphere:** Earth's solid materials, tectonic and volcanic processes, rocks, sediments, weathering and soils.
+- **Biosphere:** organisms, populations, communities and ecosystems, including their effects on biogeochemical cycles and physical environments.
+- **Energy flows and matter cycles:** solar and internal-Earth energy, heat transport, water movement, and cycling of carbon, nitrogen, phosphorus and other elements.
+- **Human activities:** a consequential influence within the biosphere and Earth system, to be examined without making human society the boundary of the inquiry.
+
+The National Academies describes the atmosphere, ocean, cryosphere, biosphere and geosphere as interacting components that cycle energy, water, nutrients and trace substances, and notes that these interactions have maintained conditions for life over geological time. NASA's Earth-system teaching and research material likewise emphasises connected spheres, reservoirs, fluxes and feedbacks. These are useful orientation frameworks, not substitutes for domain-specific evidence.
+
+## 3. Initial source-and-claims orientation
+
+| Domain | Initial well-supported framing | Biological connection to investigate | Main caution / open work |
+|---|---|---|---|
+| Water and hydrology | Water continually moves among ocean, atmosphere, land, ice and subsurface reservoirs. Evaporation, precipitation, runoff, infiltration, groundwater exchange and biological transpiration connect water with energy and matter transport. | Water availability and timing shape organism physiology, habitat availability, reproduction, migration, productivity and population persistence; effects vary by species, life stage and habitat. | Avoid treating water availability as a single global quantity. Map quality, timing, accessibility, storage, flow, extremes and local ecological context. Distinguish observed flows from modelled budgets and projections. |
+| Climate and energy | Solar energy drives much atmospheric and oceanic motion; Earth also releases internal heat. Radiation, clouds, atmospheric circulation, ocean circulation and exchanges with land redistribute energy and influence climate. | Temperature, seasonality, extremes and climate variability affect metabolic processes, phenology, range limits, development, survival and ecological interactions. | Separate weather from climate, natural variability from forced trends, exposure from biological sensitivity, and projections from observations. Avoid assuming uniform effects across taxa or regions. |
+| Geology, soils and nutrients | Geology, weathering, erosion, sediment transport, soil formation and biogeochemical cycling connect solid Earth, water, atmosphere and organisms. Carbon, nitrogen, phosphorus and other elements move through reservoirs and processes. | Substrate, soil structure, water retention, nutrient availability and chemical conditions shape microbial communities, plant growth, food webs and habitat development. | Soil is heterogeneous and dynamic; nutrient supply can be limiting, excessive or toxic depending on context. Do not equate more nutrients, biomass or productivity with better ecological condition. |
+| Biosphere–Earth feedbacks | Organisms both respond to and modify Earth-system processes. Vegetation and microbes influence carbon and nutrient cycling, water movement, soil formation and atmospheric composition; ocean organisms also participate in biogeochemical cycling. | Feedbacks can alter habitat conditions and the future exposure of organisms and ecosystems to stressors. Trace the chain from mechanism to organism/population outcome. | Distinguish a measured mechanism from a hypothesised feedback strength or global consequence. Avoid assuming every feedback is stabilising, beneficial or intentional. |
+| Limits, thresholds and timescales | Earth-system processes operate from short events to geological time and from local to global scales. Slow pressures, abrupt events and interacting stressors can produce nonlinear responses and persistent change. | Biological effects may be immediate, delayed, cumulative, life-stage-specific or expressed across generations; recovery may be incomplete or reorganise communities. | Use “threshold”, “tipping point” and “irreversible” only with defined variables, evidence and scale. Do not generalise planetary-scale thresholds to every local ecosystem or species. |
+
+## 4. Initial source anchors and what they support
+
+1. **National Academies (2022), _Next Generation Earth Systems Science at the National Science Foundation_, Chapter 1.**  
+   https://www.nationalacademies.org/read/26042/chapter/3  
+   Supports the integrated-systems framing: interactions among atmosphere, ocean, cryosphere, biosphere and geosphere; cycling of energy, water, nutrients and trace substances; and the need to understand changing natural systems and human influences. It is a research-agenda framing, not a source for every specific biological mechanism.
+
+2. **NASA Science, _The Water Cycle_.**  
+   https://science.nasa.gov/earth/earth-observatory/the-water-cycle/  
+   Describes the hydrologic cycle as continuous exchange among ocean, atmosphere, land and subsurface, driven by solar energy. It describes evaporation, transpiration, condensation, precipitation, infiltration, runoff and groundwater. It is a general educational synthesis, not a habitat-specific biological outcome study.
+
+3. **IPCC AR6 Working Group I, Chapter 8, _Water Cycle Changes_.**  
+   https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-8/  
+   Provides an authoritative climate-science treatment of the global water cycle and its links among ocean, atmosphere, cryosphere and land, including soil moisture, groundwater recharge, river flow and biological transpiration. This is a climate assessment chapter; biological consequences still need to be traced with suitable ecological and organism-level sources.
+
+4. **NASA Science, _Biosphere_.**  
+   https://science.nasa.gov/earth-science/research/biosphere/  
+   Describes living ecosystems and biodiversity as both driving and responding to environmental change, including biogeochemical cycling of carbon, nitrogen and phosphorus across local-to-global scales. It is a programme overview, not independent evidence for every feedback claim.
+
+5. **National Academies (2018), _Future Water Priorities for the Nation_, Chapter 4.**  
+   https://www.nationalacademies.org/read/25134/chapter/4  
+   Describes water as a carrier of latent heat, sediment, nutrients and carbon, and as a connector among atmosphere, lithosphere and biosphere over timescales from daily to geological. This helps frame hydrology as an integrating process rather than an isolated resource topic.
+
+These sources establish a credible initial orientation, but the set is selective. It is weighted toward integrated Earth-system and water-cycle framing; it is not yet a balanced source base for soils, geology, ocean circulation, nutrient-specific mechanisms, or biological outcomes across taxa.
+
+## 5. Evidence rules for the next research passes
+
+For each material claim, record:
+
+- the exact process and variables being discussed;
+- spatial scale, temporal scale and relevant baseline;
+- reservoir, flux, mechanism and direction of change where applicable;
+- organisms, populations, life stages and habitats directly affected;
+- evidence type: direct observation, experiment, long-term monitoring, proxy, synthesis, model or projection;
+- whether the source supports mechanism, association, attribution or forecast;
+- uncertainty, assumptions, data limitations and counterevidence;
+- distribution of effects across taxa, places and time;
+- what was measured and what was not measured.
+
+Keep organism-level outcomes distinct from ecosystem proxies. Productivity, biomass, carbon storage, nutrient retention or aggregate stability may be important, but none alone establishes the condition or flourishing of every organism or population. Preserve the explicit distinction between survival and context-dependent flourishing.
+
+## 6. Boundaries and safeguards
+
+- Do not present Earth as conscious, sentient or literally an organism as an established scientific fact.
+- Distinguish well-supported Earth-system mechanisms from debated Gaia-related hypotheses and speculative planetary-intelligence proposals. Those ideas may be indexed as separate questions but must not be blended into the empirical core.
+- Do not assume that Earth-system feedbacks are inherently stabilising or that natural systems are always beneficial.
+- Do not infer universal biological needs from one species, habitat or region.
+- Respect Indigenous sovereignty, knowledge authority, consent, attribution preferences and restrictions. No community or Indigenous knowledge-holder participation is claimed in this orientation map.
+- Do not imply fieldwork, raw-data analysis, systematic review or independent specialist review has occurred.
+- Keep human societal implications connected to the research, but do not let them displace the primary study of life and Earth-system conditions.
+
+## 7. Next bounded work sequence
+
+1. **Hydrology and water–life relationships:** expand the source-and-claims matrix across surface water, groundwater, soil moisture, wetlands, rivers, lakes, oceans, ice and atmospheric moisture. Include at least one organism/population case in a less-overrepresented habitat.
+2. **Climate and energy exchanges:** map solar/thermal energy, atmospheric and ocean circulation, seasonality and extremes; connect specific mechanisms to biological outcomes and counterexamples.
+3. **Geology, soils and nutrient cycles:** add domain-specific authoritative assessments and primary research on weathering, soil formation, nutrient limitation and toxicity, and carbon/nitrogen/phosphorus cycling.
+4. **Biosphere feedbacks:** trace specific, measured feedback chains and separate local mechanisms from modelled regional/global consequences.
+5. **Thresholds and timescales:** define each proposed threshold and its evidence base; compare short-term disturbance, cumulative stress, delayed response, recovery and possible reorganisation.
+6. **Integrative biological case:** select a case only after the source map is stronger. Prefer a taxon, life stage, habitat or region underrepresented in LCSP's current portfolio. Trace from Earth-system process to individual and population outcomes, and only then to ecosystem-level consequences.
+
+The next agent should first check for existing project material and update this map rather than create duplicate topic notes. Any later case study should be separately scoped and linked to this orientation map.
+
+## 8. Current completion boundary
+
+Completed on 2027-01-01: owner confirmation of the research direction; repository tree and relevant existing LCSP materials checked; an initial, selective web orientation using NASA, IPCC and National Academies sources; and this first-pass map.
+
+Not completed: systematic search or screening; full-text appraisal of all relevant literature; domain-complete coverage; extraction of primary-study methods and datasets; raw-data analysis; fieldwork; community consultation; Indigenous knowledge-holder participation; independent specialist review; or a validated measure of biological flourishing.
+
+**Current status:** Active workstream, first-pass orientation map. Continue with the bounded work sequence above, recording evidence maturity and limitations as work proceeds.
