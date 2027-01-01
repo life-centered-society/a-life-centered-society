@@ -55,3 +55,14 @@ Selected evidence illustrates divergent outcomes among life stages and taxa: med
 **R-09 remains Draft findings.** This is targeted desk research, not a systematic review, meta-analysis, independent specialist review or comprehensive account of life. Evidence remains weighted toward fish and aquatic invertebrates. Next: broaden to marine systems and less-studied taxa, include disease/physiological condition/behaviour, and seek independent specialist review. Structural repository checks do not validate scientific conclusions.
 
 The earlier pause instruction (“No further project work should be undertaken until the owner asks to resume”) applied before the owner's subsequent explicit request to resume and continue; it is no longer the current status.
+
+
+## R-09 update — marine, amphibian, fungal and microbial outcomes (2026-12-31)
+
+Added [R-09 — Marine, Amphibian, Fungal and Microbial Relationships: Direct Outcomes and Limits of Ecosystem Metrics](MARINE_AMPHIBIAN_FUNGAL_MICROBIAL_OUTCOMES_2026-12-31.md).
+
+Selected evidence now includes marine bryozoan individual survival, marine fish habitat-related mortality and recruitment, coastal nursery and kelp meta-analyses, amphibian survival/disease studies across species and populations, plant–fungal feedbacks measured in a tropical forest, soil microbial ecosystem-function experiments and aquatic fungal/bacterial microcosms.
+
+The evidence reinforces context dependence: neighbour density, habitat structure, host composition, disease, contaminants and microbial partners can shift outcomes. It also reinforces the interpretive safeguard: ecosystem-function stability is not direct evidence of every organism's condition or flourishing. In particular, microbial process studies are not treated as direct evidence of individual microbial wellbeing.
+
+**R-09 remains Draft findings.** This is targeted selected-source desk research, not systematic review, LCSP meta-analysis, comprehensive taxonomic coverage, fieldwork or independent specialist validation. Next: prioritize integrated long-term studies measuring both ecosystem processes and organism/population outcomes, particularly for fungi and microbes, and seek independent specialist review.
