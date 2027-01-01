@@ -1173,3 +1173,8 @@ Added [Life-Cycle Dependencies and Stage-Specific Ecological Requirements](LIFE_
 ## 2027-01-01 — Research record: cross-taxon life-cycle dependencies
 
 Added [Cross-Taxon Life-Cycle Dependencies: Insects, Marine Life, Fungi and Protists](CROSS_TAXON_LIFE_CYCLE_DEPENDENCIES_INSECTS_MARINE_LIFE_FUNGI_PROTISTS_2027-01-01.md) as continuation of the user-confirmed life-cycle inquiry within the established life-first direction. This is not a new foundational decision or policy adoption. The note compares stage-specific host/resource needs, habitat shifts, fungal partner dependencies and protist knowledge gaps. It distinguishes juvenile density from adult recruitment and spore/organism detection from successful development. No systematic review, fieldwork, consultation or independent review occurred.
+
+
+## 2027-01-01 — Research record: ecological partner loss and cascading effects
+
+Added [Ecological Dependency, Partner Loss, Functional Redundancy and Cascading Effects](ECOLOGICAL_DEPENDENCY_PARTNER_LOSS_REDUNDANCY_AND_CASCADING_EFFECTS_2027-01-01.md) as continuation of the established life-first research direction and user-approved inquiry into consequences of lost ecological relationships. This is not a new foundational decision or policy adoption. The note distinguishes species loss, interaction loss, partner switching, functional redundancy, partial compensation and coextinction; it separates empirical findings from simulations. No systematic review, fieldwork, consultation or independent review by LCSP occurred.
