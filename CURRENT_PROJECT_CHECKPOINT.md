@@ -736,3 +736,14 @@ A structured comparison has now been added to the [Water Systems — Comparative
 **Next step:** Prioritise paired, repeated studies that follow identified taxa/cohorts from refuge/source habitat through rewetting, growth, reproduction and recruitment over multiple seasons, while measuring water level, temperature, dissolved oxygen and relevant chemistry in occupied microhabitats. Pair organism endpoints with ecological process rates where available. Compare historically intermittent systems with formerly perennial systems newly affected by drying, pumping or fragmentation.
 
 **Boundary:** Structured selected-study comparison, not systematic review or meta-analysis. Full texts inspected for Fournier et al. (2023), Carey et al. (2024), del Campo et al. (2026) and Truchy et al. (2020); abstract/article records for Sarremejane et al. (2021) and Doretto et al. (2020). No raw data reanalysis, formal quality appraisal, fieldwork, consultation or independent review.
+
+
+## Next research priority — demographic and life-cycle recovery after disturbance (2027-01-01)
+
+A targeted cohort/life-stage extension has been added to the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md). The selected evidence now includes insect seasonal trajectories, delayed macroinvertebrate recruitment after drought, brassy minnow larval cohorts, ten-year Columbia spotted frog metamorph recruitment, and the multi-stage reproductive pathway of freshwater mussels.
+
+**Current interpretation:** Water or aggregate abundance can return before demographic recovery. Some taxa may not regain their seasonal trajectory until a subsequent generation; recruitment may remain depressed despite flow recovery; and habitat mosaics can buffer year-to-year recruitment variability. Life-cycle bottlenecks may occur at stages not visible in adult counts.
+
+**Next bounded step:** Seek repeated field studies that follow identified cohorts or age/size classes through growth, maturation, reproduction and juvenile recruitment over multiple seasons, with hydrology and chemistry measured at occupied microhabitats. Prioritise taxa with complex life cycles (amphibians, fish and freshwater mussels), taxa with aerial adult stages, and groundwater/subterranean organisms with restricted dispersal. Separate direct tracking from abundance inference and modelled population projections.
+
+**Boundary:** Targeted selected-source synthesis only. Full texts inspected for Nakagawa & Mori (2026) and Cushway et al. (2025); article summaries/abstracts for Boulton (2003), Falke et al. (2010) and McCaffery et al. (2014). No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review.
