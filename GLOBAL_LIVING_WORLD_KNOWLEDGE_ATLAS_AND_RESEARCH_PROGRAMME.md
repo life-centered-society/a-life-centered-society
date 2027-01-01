@@ -255,3 +255,16 @@ The detailed research questions, source foundations, safeguards and initial boun
 ## Cross-cutting research principle: human activity and life
 
 Apply [Foundational Research Principle: Human Activity, Life-Sustaining Processes and Living in Balance with Nature](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md) throughout the programme. Study life and Earth systems in their own right while keeping the inquiry connected to how humans can live in greater balance with nature. Human-pressure research should trace specific activities to exposure, organisms and interactions, life stages/processes, measured outcomes and ecological consequences; then examine the human need served, who benefits and bears costs, who controls resources and decisions, and possible less harmful alternatives. This principle guides questions and methods; it does not predetermine findings or imply that all human activity is harmful in the same way.
+
+
+## Programme architecture and operating specifications — 2027-01-01
+
+The detailed programme development package is available as coordinated working drafts:
+
+- [Science of Life, Interdependence and Flourishing — Programme Blueprint](SCIENCE_OF_LIFE_INTERDEPENDENCE_AND_FLOURISHING_PROGRAMME_BLUEPRINT_2027-01-01.md).
+- [Living-World Research Task Directory](LIVING_WORLD_RESEARCH_TASK_DIRECTORY_2027-01-01.md), containing twelve proposed bounded assignments.
+- [Living-World Research Operating and Evidence Framework](LIVING_WORLD_RESEARCH_OPERATING_AND_EVIDENCE_FRAMEWORK_2027-01-01.md).
+- [Global Living-World Knowledge Atlas Specification](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_SPECIFICATION_2027-01-01.md).
+- [Human and AI Research Contributor Guide](HUMAN_AND_AI_RESEARCH_CONTRIBUTOR_GUIDE_2027-01-01.md).
+
+These documents make the programme structure, task lifecycle, evidence checks, contribution expectations and proposed atlas model more explicit. They supplement rather than replace this existing research mandate and the repository's task-specific instructions. Their publication on a review branch does not constitute formal adoption or implementation. The foundational life-first research direction and the human-activity causal principle remain the governing research orientation; empirical findings remain open to evidence and criticism.
