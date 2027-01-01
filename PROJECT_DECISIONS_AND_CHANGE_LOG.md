@@ -5,6 +5,21 @@
 **Provenance rule:** Entries distinguish user-approved commitments from assistant suggestions, working proposals, and verified implementation. Where exact original dates or wording are not available, do not invent them.
 
 
+## 2027-01-01 — Crosswalk the Science of Life programme against existing LCSP research
+
+**Status:** User-authorised continuation of the programme review; preliminary repository-level desk audit recorded on the draft programme branch. This is a review finding and working direction, not a new scientific conclusion, independent review, or launch decision.
+
+**Finding:** LCSP already has a substantial set of relevant living-world materials beyond the twelve proposed L01–L12 task briefs. These include the Living-World Coverage Evidence Map, Living-World Research Portfolio Crosswalk, Global Living-World Knowledge Atlas Initial Register, selected biodiversity/ecosystem-function and aquatic syntheses, fungal and mycorrhizal notes, life-cycle and reproductive-bottleneck research, ecological recovery case work, sensory-ecology research, and an Earth-system orientation workstream.
+
+**Direction:** The Science of Life programme should connect to and organise this existing work rather than duplicate it. The blueprint now includes a task-by-task crosswalk linking L01–L12 to existing materials, identifies partial and under-mapped scientific dimensions, and defines cross-cutting coverage dimensions across taxa, life stages, scales, habitats, time, outcomes and human pressures.
+
+**Qualifications:** Existing files differ greatly in maturity. Programme scope, exploratory notes, targeted desk syntheses, dataset-catalogue audits and source-checked case studies must not be treated as interchangeable or as completed/independently validated research. The inventory is not exhaustive; no claim is made that omitted topics are absent from every LCSP record or from the wider scientific literature. Earth-system conditions are already an adopted active research workstream and should be linked, not recreated.
+
+**Unresolved questions:** Which additional repository records need linking after deeper inspection? Which apparent gaps warrant dedicated bounded tasks rather than cross-cutting treatment? What additional taxa, habitats, regions, life stages and timescales should be deliberately represented? Who can independently review the coverage map and scientific priorities?
+
+**Implementation:** Expanded Section 6A of `SCIENCE_OF_LIFE_INTERDEPENDENCE_AND_FLOURISHING_PROGRAMME_BLUEPRINT_2027-01-01.md` on branch `draft/science-of-life-programme-blueprint-2027-01-01`. The change remains part of draft PR #64 and is not merged into the main branch. No task was launched, staffed, ranked or declared complete; no external participation, consultation or independent review is claimed. Fetch the updated blueprint and this log to verify the committed record before reporting completion.
+
+
 ## 2026-12-30 — Clarify the foundational commitment to universal provision and cooperation
 
 **Status:** User-confirmed foundational societal direction; clarification and alignment of public orientation documents requested and implemented in this session. This is not a newly invented assistant proposal.
