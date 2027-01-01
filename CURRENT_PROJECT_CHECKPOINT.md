@@ -279,3 +279,14 @@ The first biodiversity-function note now has a companion audit: [Biodiversity an
 **Next bounded action:** Audit marine and freshwater primary studies by habitat/function; compare richness with functional and phylogenetic diversity; and identify organism-level outcomes. Keep ecosystem services distinct from ecological functioning and both distinct from organism flourishing. Seek independent aquatic-ecology and biodiversity-functioning review before upgrading claims.
 
 **Validation:** Workflow #607 has now completed successfully on the preceding continuity handover commit. This confirms repository continuity/navigation and contribution-record checks only. The new companion note and these follow-on updates require their own fetch-back and workflow validation.
+
+
+## 2026-12-31 — R-09 marine and freshwater habitat-context checkpoint
+
+Added [Marine and Freshwater Biodiversity — Habitat Context and Organism-Level Evidence](MARINE_FRESHWATER_BIODIVERSITY_HABITAT_CONTEXT_2026-12-31.md), a targeted synthesis of selected coral reef, kelp forest, eelgrass, river zooplankton, wetland macroinvertebrate and floodplain plant studies.
+
+**Key qualifications:** Habitat structure/connectivity and environmental conditions can shape communities and measured processes separately. Functional diversity is not a universal predictor. Responses to heatwaves differed among functional groups. Functional redundancy may maintain one process without restoring the original habitat/community. Local alpha diversity can decline while regional beta diversity rises. Dominance may support one measured function without being universally beneficial.
+
+**Core methodological safeguard:** Do not infer organism-level flourishing from aggregate ecosystem functioning, biomass, resource-use efficiency or community stability. Record who is present, who is lost, which populations persist, and the scale and context of each measurement.
+
+**Next bounded task:** Identify primary studies that directly measure organism- and population-level outcomes (survival, recruitment, reproduction, disease, physiological condition and behaviour), including less-observed taxa. Seek independent marine and freshwater specialist review. R-09 remains draft findings.
