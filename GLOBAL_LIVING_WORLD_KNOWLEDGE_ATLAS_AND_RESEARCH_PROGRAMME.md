@@ -230,7 +230,7 @@ This is a long-term research and collaborative design commitment. It is not an e
 
 LCSP should not claim that its proposals are proven before they are tested. It should not claim to speak for all people, cultures, species or ecosystems. It should make room for knowledge that challenges its assumptions, and it should be willing to replace its own ideas with better ones.
 
-**The immediate practical objective is to build a reliable, connected, public knowledge base that helps people understand the living world, recognise unmet needs and hidden relationships, and collaborate on solutions whose benefits and harms can be examined.**
+**The current lead objective is to deepen reliable, evidence-based understanding of life itself: living organisms and systems, their interdependencies, development, adaptation, survival, context-dependent flourishing, threats, and the Earth-system conditions that sustain them.** Build a reliable, connected, public knowledge base to make that understanding accessible and correctable. Use the knowledge to inform human decisions and collaborative solutions as a connected purpose, without allowing societal design to displace or narrow the study of life.
 
 ---
 
