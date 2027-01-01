@@ -429,5 +429,12 @@ Added [R-09 FAB2 Design-History and Longitudinal Outcome Audit](R09_FAB2_DESIGN_
 
 The paper states all trees are measured annually for survival and growth (height, basal diameter, and DBH once attained), and that mortality percentages include newly or previously planted trees. It also documents half-sib family tracking for five species: Acer rubrum, Betula papyrifera, Quercus ellipsoidalis, Q. macrocarpa and Q. rubra. These are potential individual/family longitudinal dimensions, not proof that persistent tree IDs, cohort flags, replacement histories or maternal-family IDs are present in every public table. The paper describes baseline archived soils, monthly multispectral/LiDAR campaigns from 2022, periodic/opportunistic herbivore and disease monitoring, and future seed-output surveys after reproductive maturity; these are not a single synchronized annual ecosystem series. EDI metadata/raw tables remain uninspected; no cohort reconstruction or data join occurred. R-09 remains Draft findings.
 
+## X-11 — Earth-system conditions sustaining and shaping life
 
-| X-11 | Earth-system conditions sustaining and shaping life | How do interacting Earth-system processes sustain and shape life across organisms, populations, habitats and timescales? | **In progress — first-pass orientation map published; comprehensive evidence review outstanding** | Deepen five connected domains: water/hydrology; climate/energy; geology/soils/nutrient cycles; biosphere–Earth feedbacks; limits/thresholds/timescales. Record claim-level provenance, methods, scale, biological outcomes, uncertainty and counterevidence. Then select an integrative case in an underrepresented taxon/habitat/life stage/region. See [Earth-System Orientation Map](EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md). |
+**Core question:** How do interacting Earth-system processes sustain and shape life across organisms, populations, habitats and timescales?
+
+**Status:** In progress — first-pass orientation map published; comprehensive evidence review outstanding.
+
+**Next action:** Deepen five connected domains: water/hydrology; climate/energy; geology/soils/nutrient cycles; biosphere–Earth feedbacks; and limits/thresholds/timescales. Record claim-level provenance, methods, scale, biological outcomes, uncertainty and counterevidence. Then select an integrative case in an underrepresented taxon, habitat, life stage or region.
+
+**Working document:** [Earth-System Conditions Sustaining and Shaping Life — Orientation Map](EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md).
