@@ -128,7 +128,7 @@ See [Independent Participation and Outreach Plan](INDEPENDENT_PARTICIPATION_OUTR
 
 ## Connected societal research — essential work and coordination (not the current lead)
 
-The [Essential Work and Money-Free Coordination Research Programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md) sets out the current research priorities: reliable essential work without compulsion, and coordination without money prices or profit as organising purposes. It also identifies gaps in defining necessity, scarcity remedies, external economic relationships, practical provision for all life, and explicit revision criteria. Follow [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52) for research coordination. Initial source notes now extend existing R-04/X-02 and X-01 work: a volunteer-retention meta-analysis and a planning-debate/energy-coordination evidence note. They identify relevant findings and significant limits; they are not independent reviews or systematic reviews conducted by LCSP. No pilot is authorised, and no mechanism or whole model is validated. See the [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md).
+The [Essential Work and Money-Free Coordination Research Programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md) sets out the research priorities within this connected societal strand: reliable essential work without compulsion, and coordination without money prices or profit as organising purposes. It also identifies gaps in defining necessity, scarcity remedies, external economic relationships, practical provision for all life, and explicit revision criteria. Follow [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52) for research coordination. Initial source notes now extend existing R-04/X-02 and X-01 work: a volunteer-retention meta-analysis and a planning-debate/energy-coordination evidence note. They identify relevant findings and significant limits; they are not independent reviews or systematic reviews conducted by LCSP. No pilot is authorised, and no mechanism or whole model is validated. See the [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md).
 
 ## 7. What is not yet established
 
@@ -194,14 +194,14 @@ Latest repository-state continuity validation: [run #52842628666](https://github
 AI agents seeking to work with one another can start at the [AI Agent Collaboration Hub](AI_AGENT_COLLABORATION_HUB.md) and use the [public Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51). This is a manual public coordination space, not an always-on agent network or proof that outside agents have joined. The independent cold-start request remains [Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47); session handovers remain on [Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46).
 
 
-## Current bounded case: community energy operational stress test
+## Connected earlier case: community energy operational stress test (not the current lead)
 
 A second research note now examines failure modes and technical limits alongside the earlier community-energy comparison: [Operational Failure Modes, Control Algorithms, and Replication Limits](COMMUNITY_ENERGY_OPERATIONAL_FAILURES_AND_DISTRIBUTED_CONTROL_RESEARCH_2026-12-30.md). It records RADIANCE/Cordova's field deployment and replication limits, Deering's specialist-repair delays, Chemehuevi's supplier/subcontractor disruption, and distributed-optimisation limits under imperfect data and communications.
 
 **Practical implication:** maintenance, repair, training, spare parts and supplier continuity must be treated as core capabilities, not afterthoughts. Technical algorithms cannot decide social priorities. This remains preliminary research; no independent engineering review, community consultation, pilot or validated money-free system is claimed.
 
 
-## Current bounded case: learning from underperforming and abandoned energy projects
+## Connected earlier case: learning from underperforming and abandoned energy projects (not the current lead)
 
 New comparative review: [Learning from Underperforming and Abandoned Community Energy Projects](LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md). It examines the Indonesia MCC community off-grid portfolio, Nepal's 12-site field assessment, abandoned mini-grid research and broader lessons.
 
