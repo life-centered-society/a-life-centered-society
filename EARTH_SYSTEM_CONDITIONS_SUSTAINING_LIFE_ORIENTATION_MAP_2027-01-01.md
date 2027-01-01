@@ -145,3 +145,10 @@ Updated checkpoint, research agenda, evidence register, Atlas register, Earth-sy
 
 
 **Further implementation update (2027-01-01):** Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and Inference Guide](SOURCE_ATTRIBUTION_METHODS_FOR_POST_DISTURBANCE_RECOVERY_2027-01-01.md). This implements the existing water research direction and prior agreed question about distinguishing local persistence, dormant-stage emergence and recolonisation; it is not a new foundational decision. The note defines the limits of eDNA, genetic assignment, parentage, strain tracking, individual tags, emergence assays and dispersal experiments. It distinguishes detection from viability, source, establishment, demographic contribution and flourishing.
+
+
+## 2027-01-01 — Water–life workstream: dormant reserve maintenance
+
+Added the selected-source note [Dormant Biological Reserves: Replenishment, Maintenance and Depletion](DORMANT_BIOLOGICAL_RESERVES_REPLENISHMENT_MAINTENANCE_DEPLETION_2027-01-01.md).
+
+This extends the water sequence from survival and recolonisation to persistence across generations. It distinguishes production, deposition, viable persistence, dormancy release, emergence, establishment, reproduction and replenishment. Selected studies show that reserves can be depleted when germination/hatching occurs without replenishment; responses differ among taxa and environmental histories. Local banks and external dispersal may both contribute. The next Earth-system research question is disturbance frequency relative to maturation and bank renewal, while keeping protist/fungal and groundwater-dependent evidence gaps visible. No universal drought threshold or safe interval is inferred.
