@@ -1408,3 +1408,20 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Unresolved:** How the framework should be reviewed and, if appropriate, formally adopted; how its questions should be translated into proportionate task-specific checks without creating burdensome bureaucracy; and what outcome measures are feasible for future practical work.
 
 **Implementation status:** Created `LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md` and linked it from the proposed charter, contributor guide, README and dashboard. Cross-links to the foundational research principle and operating/evidence framework were also added. All changes remain on the draft branch and have not been merged into `main`. No external consultation, adoption, recruitment, partnership, intervention or ecological benefit is claimed.
+
+
+## 2027-01-01 — Record an open invitation for proactive suggestions and inclusive collaboration
+
+**Status:** User-expressed collaboration preference; recorded as a working instruction for AI-assisted LCSP work. It does not confer additional decision rights or authorise consequential external actions.
+
+**User direction:** The project originator explicitly welcomes suggestions across all aspects of LCSP, including ideas, risks, improvements and possibilities that have not been specifically requested. The user also wishes to contribute despite having no formal qualifications, approaching the project through hopes, questions and a desire to help life flourish.
+
+**Project interpretation:** Treat broad openness to suggestions as an invitation to be constructively proactive, not merely reactive. AI assistants and human collaborators should surface worthwhile ideas, identify overlooked risks and missing perspectives, propose better methods and explain why a suggestion may help. They should state evidence, uncertainty, costs, limitations and alternatives; distinguish suggestions from decisions; welcome rejection or revision; and avoid overwhelming the project with low-value ideas.
+
+**Inclusion and standards:** No academic credential or institutional affiliation is required to ask questions, raise concerns, identify sources or suggest directions. Contributions are assessed by relevance, reasoning, evidence, method and context. Specialist qualifications remain important for work that genuinely requires them. The user's self-description as having no qualifications must not be turned into a claim that their questions or project-originating contribution lack value, nor should it be used to imply scientific authority they do not claim.
+
+**Authority and safeguards:** An invitation to suggest does not authorise an AI assistant or any collaborator to make consequential decisions, spend money, create accounts, contact people or organisations, publish commitments, change permissions, share sensitive data, merge branches or represent LCSP externally without the appropriate explicit approval. Existing evidence, privacy, consent, Indigenous sovereignty, community authority, ecological, animal-welfare, conflict-disclosure and human-approval safeguards remain in force.
+
+**Implementation:** Added the proactive-suggestion instruction to `AGENTS.md` and the proposed `LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md`. Both changes remain on the existing draft programme branch. The framework remains proposed and is not formally adopted. No external outreach, recruitment, partnership, spending or operational service is claimed.
+
+**Unresolved:** How to make proactive suggestions useful without creating noise or undue workload; how to prioritise suggestions; and how to record accepted, deferred or declined suggestions proportionately.
