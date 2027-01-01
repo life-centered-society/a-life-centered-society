@@ -1606,3 +1606,20 @@ Extended the existing [Water Systems — Comparative Evidence Map](WATER_SYSTEMS
 **Limits:** Abstract/indexed records only for these five additions; full texts were not independently inspected in this pass. No raw data were downloaded or reanalysed, no systematic review or formal quality appraisal was conducted, and no LCSP fieldwork, consultation or independent review is claimed.
 
 **Next action:** Prioritise full-text primary studies and repeated field measurements pairing hydrology/chemistry with direct microbial activity, protist grazing, viral infection/lysis and trophic transfer to meiofauna or larger consumers. Focus on seasonal and event-scale dynamics rather than adding sequence catalogues without functional measurements.
+
+
+### 2027-01-01 — Groundwater trophic transfer and energy-source evidence
+
+**Status:** Targeted research extension within the current Earth-system/water workstream; no new foundational or policy decision.
+
+**Question:** How do surface-derived organic matter and microbially produced carbon reach groundwater and connected aquatic consumers, and how do the relative pathways change across place, geology and hydrological conditions?
+
+**Sources:** 2006 Upper Floridan aquifer isotope/radiocarbon study; 2017 Yucatán anchialine microbial-loop study; Saccò et al. (2019) Sturt Meadows stygofaunal isotope study; Karwautz et al. (2022) alpine aquifer microbial-food-web study; DelVecchia et al. (2025) Cement Creek floodplain aquifer–river isotope/mixing-model study.
+
+**Findings:** Methane-derived microbial carbon is consistent with supporting some fauna in remote Upper Floridan aquifer settings. The Yucatán study estimated methanotrophic-bacterial carbon at 21% of cave-shrimp diet on average. Sturt Meadows stygofauna showed seasonal changes in carbon-source signatures and modelled dietary relationships between dry and wet periods. The alpine aquifer study measured low bacterial carbon production and estimated low carbon-use efficiency; grazing and viral-lysis rates were inferred using literature rates, not directly measured. At Cement Creek, chemoautotrophic pathways were estimated to contribute materially to macroinvertebrate biomass near warm springs and in parts of the main channel, while organic matter dominated at the upper floodplain.
+
+**Interpretive safeguards:** Energy sources vary among settings; no universal dominant source or proportion is established. Stable-isotope and radiocarbon mixing models depend on end-member selection, trophic discrimination assumptions, sample size and habitat representation. Dietary model outputs are estimates, not direct observations of feeding. Microbial production, trophic transfer, respiration, recycling and export are distinct processes. Greater microbial activity is not automatically ecological improvement.
+
+**Access/limits:** Full texts inspected for the 2019, 2022 and 2025 studies; abstract/article-record evidence used for 2006 and 2017. No raw data were downloaded or reanalysed; no systematic review, formal quality appraisal, meta-analysis, fieldwork, consultation or independent review is claimed.
+
+**Next action:** Seek studies pairing microbial process rates, stable-isotope tracing and consumer sampling in the same microhabitats and seasons; test how recharge, drought, pumping and surface-water connection alter carbon quality and transfer through trophic levels.
