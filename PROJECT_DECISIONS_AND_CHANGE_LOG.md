@@ -1581,3 +1581,11 @@ The studies illuminate different mechanisms and endpoints. Spring occurrence doe
 
 **Status:** Targeted selected-source desk synthesis only. No raw data were reanalysed, no systematic review or formal quality appraisal was completed, and no LCSP fieldwork, consultation or independent review is claimed. The next research need is paired, microhabitat-specific groundwater exposure and organismal outcome evidence, including groundwater microbes, fungi and protists, with survival, development and reproduction kept distinct.
 
+### 2027-01-01 — Groundwater microbial, fungal and subterranean food-web evidence extension
+
+Extended the existing [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md) with selected evidence on groundwater microbial and fungal assemblages, geochemical energy pathways and subterranean trophic networks. Sources include a Quebec 16S/18S groundwater/surface-water survey; an Austrian two-season fungal metabarcoding comparison; an Alberta multi-aquifer study integrating 138 groundwater samples, geochemistry and metagenomic evidence for microbial energy metabolisms and proposed in-situ oxygen production; a review of subterranean aquatic food webs; and a boreal fen water-table drawdown gradient.
+
+**Interpretive safeguards:** DNA-based detection does not establish viability or activity; metabolic potential and geochemical associations do not quantify all process rates; “dark oxygen” is a proposed mechanism supported by convergent evidence, not a universal process; chemosynthetic and surface-derived energy inputs vary among habitats; and increased microbial biomass/respiration during drying may coincide with greater carbon loss rather than improved ecosystem condition.
+
+**Status:** Targeted selected-source desk synthesis. Full text inspected for the Quebec article and subterranean food-web review; abstract/indexed material inspected for other sources. No raw sequence/metagenomic data or field measurements were reanalysed. No systematic review, formal evidence grading, LCSP fieldwork, consultation or independent review is claimed. Next questions concern active process rates, protist grazing, viruses, fungal life histories, seasonal dynamics and transfer of microbial energy to larger food webs.
+
