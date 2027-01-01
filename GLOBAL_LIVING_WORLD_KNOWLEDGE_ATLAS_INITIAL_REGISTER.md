@@ -390,3 +390,12 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Evidence state:** Selected plant and marine studies/syntheses show that bottlenecks are stage-specific and context-dependent. No complete cross-taxon or multi-generation evidence map exists; insect, fungal, protist and microbial field-demographic evidence needs further extraction.
 - **Next bounded action:** Extend direct field evidence for insects and fungi, then examine which human pressures affect particular life-cycle transitions and ecological relationships.
 - **Strategic connection:** This research supports, but does not replace, the original human–nature question. The societal line must also investigate ecological limits and the prevention of concentrated power, knowledge and resources.
+
+
+### LIFE-RENEWAL-02 — Insect and fungal reproductive bottlenecks
+
+- **Scope:** Insect stage-specific demography, host-resource dependence, diapause and recruitment; fungal propagule abundance, viability, germination, infectivity, host establishment, sporulation and population-genetic change.
+- **Current project material:** [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Dependence and Propagule Function](INSECT_FUNGAL_REPRODUCTIVE_BOTTLENECKS_FIELD_DEMOGRAPHY_AND_PROPAGULE_FUNCTION_2027-01-01.md).
+- **Evidence state:** Selected multi-generation insect field studies, a host-limitation laboratory experiment with model projection, fungal propagule assays, host-dependent germination tests, a prairie field manipulation and a pathogen field-population genetic study. Evidence types and inferential limits differ substantially.
+- **Next bounded action:** Map human pressures to specific life-cycle transitions and ecological dependencies across taxa; include both adverse and resilient/alternative outcomes.
+- **Strategic connection:** Use the evidence to inform the original human–nature question; investigate how human needs and institutions can reduce ecological harm while preventing concentrated power, knowledge and resources.
