@@ -42,3 +42,16 @@ Added [Biodiversity and Ecosystem Functioning — Counterevidence, Scale, and Aq
 Added [Marine and Freshwater Biodiversity — Habitat Context and Organism-Level Evidence](MARINE_FRESHWATER_BIODIVERSITY_HABITAT_CONTEXT_2026-12-31.md). The selected evidence shows why habitat structure, connectivity, environmental filtering, functional-group identity and spatial scale must be considered. Functional diversity is not a universal predictor; a measured process can persist through replacement organisms without restoration of the original community; and local versus regional diversity can move in different directions.
 
 **R-09 remains draft findings.** No inference of organism-level flourishing is made from aggregate ecosystem measurements. Next work: examine primary studies measuring survival, recruitment, reproduction, disease, physiological condition and behaviour, including less-observed taxa; seek independent marine and freshwater specialist review. New changes require fetch-back and workflow validation.
+
+
+## Latest R-09 update — organism and population outcomes (2026-12-31)
+
+Added [R-09 — Organism- and Population-Level Outcomes in Aquatic Systems](ORGANISM_POPULATION_OUTCOMES_AQUATIC_SYSTEMS_2026-12-31.md), a targeted desk synthesis of selected studies measuring individual survival, behaviour, growth, reproduction, recruitment, mortality and population establishment.
+
+**User-approved interpretive safeguard:** An ecosystem’s continued functioning is not, by itself, evidence that the organisms within it are surviving well or flourishing. Ecosystem-level functions must be examined alongside organism- and population-level outcomes; neither is a substitute for the other.
+
+Selected evidence illustrates divergent outcomes among life stages and taxa: medaka recruitment/young survival increased with habitat complexity while older-fish survival estimates and food competition indicated costs; long-term river monitoring found uneven declines among fish taxa; an amphipod translocation produced little meaningful establishment; caddisfly salinity responses differed among source populations; and endangered fish studies showed persistence alongside demographic constraints.
+
+**R-09 remains Draft findings.** This is targeted desk research, not a systematic review, meta-analysis, independent specialist review or comprehensive account of life. Evidence remains weighted toward fish and aquatic invertebrates. Next: broaden to marine systems and less-studied taxa, include disease/physiological condition/behaviour, and seek independent specialist review. Structural repository checks do not validate scientific conclusions.
+
+The earlier pause instruction (“No further project work should be undertaken until the owner asks to resume”) applied before the owner's subsequent explicit request to resume and continue; it is no longer the current status.
