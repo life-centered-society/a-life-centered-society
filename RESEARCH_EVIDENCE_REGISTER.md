@@ -787,3 +787,14 @@ Extended [Water Systems — Comparative Evidence Map Across Four Hydrological Se
 **Correction to prior access description:** Allard et al. (2017) is no longer only a bibliographic record; its abstract and bibliographic record were inspected, but its full text was not available in this pass. O’Brien et al. (2013) article text/PDF was inspected.
 
 **Evidence boundary:** Targeted source extension, not systematic review or formal quality appraisal. No direct host-infection experiment for *M. falcata*, raw-data reanalysis, fieldwork, consultation or independent review.
+
+
+## 2027-01-01 — Post-host juvenile settlement and recruitment bottlenecks
+
+**Additional sources added to the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md):** Howard & Cuffey (2006), *Margaritifera falcata* age structure and discharge relationships in two California rivers; Strayer & Malcom (2012), field test of recruitment-failure hypotheses at 14 New York streams; Nagayama et al. (2023), 53 Japanese floodplain water bodies and age/inundation relationships with mussel size structure; Lopez & Vaughn (2021), review of 71 primary studies/1,008 mussel–hydrodynamic relationships.
+
+**Key findings:** Post-host recruitment can fail for different reasons. The California *M. falcata* comparison linked discharge regime and recruitment, but was observational/model-based and cannot isolate flow or host effects. In New York, five of 14 *Elliptio complanata* populations had little/no recent recruitment; recruitment failure was associated with high interstitial un-ionized ammonia, not with eel presence, crayfish, fine sediment or interstitial oxygen in that sample. In Japanese floodplain ponds, abundance declined with habitat age and reduced inundation; small mussels occurred in newly formed or slightly more frequently inundated water bodies. The hydrodynamics review finds juvenile settlement field evidence scarce and simple velocity/depth/discharge metrics often inadequate at fine scales.
+
+**Interpretation:** Host encounter is only one potential bottleneck. Juvenile settlement and years of buried post-settlement development may be decisive and difficult to observe. The New York ammonia association is not a universal threshold or proof of sole causation; the Japanese habitat-rejuvenation proposal is context-specific, not a validated universal intervention.
+
+**Evidence boundary:** Howard & Cuffey abstract only; Strayer & Malcom PubMed abstract; Nagayama et al. full article; Lopez & Vaughn full review. Targeted synthesis only; no raw data reanalysis, systematic review by LCSP, formal quality appraisal, fieldwork, consultation or independent review.
