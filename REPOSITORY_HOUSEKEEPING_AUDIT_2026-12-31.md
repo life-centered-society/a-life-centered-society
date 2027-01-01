@@ -548,3 +548,8 @@ Added [POLLINATOR_LOSS_REPLACEMENT_EFFECTIVENESS_AND_PLANT_REPRODUCTION_2027-01-
 ## 2027-01-01 — Predator loss and trophic regulation audit entry
 
 Added [PREDATOR_LOSS_REPLACEMENT_AND_TROPHIC_REGULATION_2027-01-01.md](PREDATOR_LOSS_REPLACEMENT_AND_TROPHIC_REGULATION_2027-01-01.md). Selected-source synthesis covers predator identity/diversity, functional complementarity, intraguild predation, behavioural effects, trophic cascades and restoration limits. It distinguishes field experiments, meta-analyses, long-term observations and community models. Desk synthesis only.
+
+
+## 40. Host–symbiont partner switching research record
+
+Added [HOST_SYMBIONT_LOSS_PARTNER_SWITCHING_AND_COMPLETE_LIFE_CYCLE_2027-01-01.md](HOST_SYMBIONT_LOSS_PARTNER_SWITCHING_AND_COMPLETE_LIFE_CYCLE_2027-01-01.md). The note compares orchid–fungal developmental shifts, experimental obligate aphid symbiont replacement, coral symbiont shuffling/inheritance and protist prey/symbiont dependencies. It explicitly separates partner presence, association, function, development, survival, reproduction, offspring viability and multi-generation persistence. It is a selected-source synthesis, not a systematic review or independent validation. The relevant continuity records were fetched before editing; updated records must be fetched after writes before claiming verification. No new foundational decision was made.
