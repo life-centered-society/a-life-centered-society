@@ -1042,3 +1042,17 @@ Completion boundary: selected-source comparative synthesis only; not systematic 
 ### 2027-01-01 — Comparative water-system record reconciliation
 
 The comparative water-system note and all seven linked project records plus the Earth-system orientation map were fetched back after commit; the new note and navigation pointers were present. Coordination Issue #61 received progress comment 8287320990: https://github.com/life-centered-society/a-life-centered-society/issues/61#issuecomment-8287320990. Continuity workflow run 53176787942 was triggered by the final project-record commit and was pending at this checkpoint; do not report it as passed until its conclusion is fetched.
+
+
+
+### 2027-01-01 — Primary-study water exposure–outcome extraction
+
+Created [PRIMARY_STUDY_WATER_EXPOSURE_OUTCOME_MATRIX_2027-01-01.md]. Before writing, checked the recursive repository tree and read the existing R-09 marine/amphibian/fungal/microbial outcomes synthesis, E249/E284 phenology/microbial audit, aquatic organism/population outcomes note and comparative four-setting water map. This prevented duplicating existing work and helped separate this new extraction from earlier broad selected-source summaries.
+
+The matrix extracts selected primary studies on: groundwater Syncarida/Copepoda under water-table drawdown and sediment drying; ciliate populations in two temporary ponds; microbial-eukaryote community response to recurrent drought/refill; microbial communities in saline temporary ponds; bacteria/archaea/microeukaryotes at different depths of the Hanford aquifer under seasonal river intrusion; *Phragmites australis* seedling age and submergence; *Crepipatella fecunda* larvae under short salinity pulses; and soil protist communities under manipulated moisture. It records exposure, organism/stage or sampling unit, endpoints, design, microhabitat linkage and limitations.
+
+Key safeguards: distinguish exact microhabitat exposure from habitat-level measurement; DNA/gene-copy community metrics from individual physiological condition; post-refill community reassembly from survival of the same organisms; and seed germination from later establishment/reproduction. Direct experimental links are stronger for selected fauna, reed seedlings and gastropod larvae than for fungi/protists at individual level. Next: deepen fungal/protist direct endpoints; field-paired porewater and stygofauna studies; marine larval settlement/juvenile survival; and aquatic-plant lifetime follow-up. No flagship case selected.
+
+Updated checkpoint, research agenda, evidence register, Atlas register, Earth-system orientation map, decision implementation status, housekeeping audit and continuity log. Fetch changed files back and check workflow status.
+
+Completion boundary: targeted selected-study extraction only; not systematic review, formal evidence grading, raw-data analysis, meta-analysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent specialist review. No external participation or real-world action is claimed.
