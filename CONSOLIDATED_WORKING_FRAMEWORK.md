@@ -3,6 +3,12 @@
 **Status: public working synthesis, open to review and development.**  
 **Purpose: bring recovered project directions into one coherent document that people, communities, researchers, practitioners, and AI collaborators can examine and build upon.**
 
+## Document authority and relationship
+
+This is a **recovery-oriented working synthesis**, not the current controlling architecture, a substitute for original chapters, or a verbatim archive. Its purpose is to make recoverable project directions understandable while retaining distinctions among user-stated decisions, approved material, recovered outlines, assistant proposals, and newly assembled synthesis.
+
+For the current eight-part integrated design, use the [Master Blueprint](MASTER_BLUEPRINT.md). For the 48-subject inventory, use the [Master Framework](MASTER_FRAMEWORK.md). For the provenance rules and known recovery gaps, use the [Recovery Register](RECOVERY_REGISTER.md). Earlier non-identical blueprint structures remain separately preserved in the [Recovered Blueprint Architecture](RECOVERED_BLUEPRINT_ARCHITECTURE.md). Where summaries differ, do not resolve the difference by silently preferring this synthesis; check provenance and preserve uncertainty.
+
 ## 1. What this document is — and is not
 
 This is a consolidated working synthesis of material currently recoverable from prior project conversations and the existing public repository. It is not a verbatim transcript, a claim that every past conversation has been searched, or a declaration that every mechanism has been settled.
