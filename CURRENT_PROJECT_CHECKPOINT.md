@@ -624,3 +624,12 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 Read [Foundational Research Principle: Human Activity, Life-Sustaining Processes and Living in Balance with Nature](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md) before substantive work on human pressures, life-cycle processes, ecological impacts or societal alternatives. This user-confirmed principle is cross-cutting: understand how human activities affect the processes that allow life to continue, develop, reproduce and flourish; then investigate how human needs can be met in ways that support rather than undermine the living world. Keep life-first inquiry and the original human–nature question connected. Trace claims through actual exposure, organisms, life stages, interactions and measured outcomes; examine who benefits, who bears costs, who controls resources/knowledge/decisions, and less harmful alternatives. Preserve counterevidence and uncertainty; do not imply all human activity is uniformly harmful or that zero impact is proven achievable.
 
 **Agent readiness:** The principle is sufficiently clear for bounded, read-only agent contributions now. Begin with one or two independent reviews of the principle and a small number of non-overlapping case studies. Use the existing AI Agent Collaboration Hub and Issue #51. Do not claim agents have joined or reviewed unless verified; no external participation is currently established by this checkpoint.
+
+
+## First bounded agent round — invitations published 2027-01-01
+
+Two read-only assignments have been opened:
+- [Issue #62 — Independent review of the foundational human–nature research principle](https://github.com/life-centered-society/a-life-centered-society/issues/62).
+- [Issue #63 — Evidence study of pesticide exposure and pollinator life-cycle transitions](https://github.com/life-centered-society/a-life-centered-society/issues/63).
+
+Both have explicit task boundaries, deliverables, evidence standards and disclosure requirements. They grant no write access, external outreach or permission to contact people. Status is **invited / awaiting participation**; no external agent has been confirmed and no independent review is complete. Coordinate responses in the [AI Agent Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51).
