@@ -168,9 +168,9 @@ Use the standing question: **“Are we actually helping life flourish, or are we
 
 Be candid when work has produced research or documents but no demonstrated real-world benefit. Evaluate actual outcomes, distribution of benefits and harms, rights, ecological integrity, resilience, uncertainty, and missing perspectives.
 
-## Recommended sequence and current next step
+## Earlier Phase 1 sequence — historical planning record (2026-12-29)
 
-The proposed priority order is:
+The following priority order was proposed in the original Phase 1 planning discussion:
 1. Design the Independent Review, Feedback and Challenge Process.
 2. Design the evidence and claims register.
 3. Clarify the relationship between living-world inquiry and societal design.
@@ -178,7 +178,9 @@ The proposed priority order is:
 5. Compare potential practical pilots.
 6. Develop meaningful participation routes and recurring public accountability.
 
-**Current next step:** Continue Phase 1 discussion before implementation. The first part—review, feedback, and challenge—has initial agreement on the welcoming of praise and criticism, a combined internal/external human/AI review model, and public accessibility of findings subject to safeguards. The next discussion should resolve practical conflict-of-interest definitions and disclosure procedures, then reviewer selection, review methods, and how findings are assessed and recorded.
+**Next step recorded at the time (2026-12-29):** Continue Phase 1 discussion before implementation. The first part—review, feedback, and challenge—had initial agreement on welcoming praise and criticism, a combined internal/external human/AI review model, and public accessibility of findings subject to safeguards. The proposed next discussion concerned conflict-of-interest definitions and disclosure procedures, reviewer selection, review methods, and how findings would be assessed and recorded.
+
+**Current-sequencing clarification (2026-12-31):** This dated sequence is retained as planning history; it is not today's active priority. The owner-confirmed life-first research direction now governs current sequencing. See [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md). The testing, verification and participation workstream remains connected project work, not the current lead subject. Do not infer that the earlier Phase 1 next step has been completed or remains the immediate next task.
 
 Do not create documents or alter repository structures merely to create the appearance of progress. Formalise decisions only after discussion, preserve dissent and open questions, then implement and verify changes.
 
