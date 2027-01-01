@@ -115,15 +115,19 @@ The following sources are starting points, not a comprehensive review:
 
 These sources differ in purpose and authority. Global assessments, policy frameworks, monitoring infrastructure, and individual studies must not be treated as interchangeable evidence.
 
-## Current limitations and next steps
+## Current limitations, completed setup, and next steps
 
 This document establishes a research agenda only. It does not claim that a systematic review, independent review, field study, community consultation, or ecological assessment has been completed.
 
-Next steps:
-1. Add this area to the Research and Evidence Register.
-2. Build an initial bibliography using primary studies and systematic reviews, including evidence that challenges attractive narratives about cooperation and resilience.
-3. Select one small task for a traceable evidence synthesis.
-4. Invite independent researchers, practitioners, communities, and AI agents to challenge the task framing and findings through the public research process.
-5. Record corrections and update related LCSP proposals only when evidence warrants it.
+**Completed setup:** This research area has been added to the Research and Evidence Register as X-10. The Living-World Research Portfolio Crosswalk has been created and extended with a first bounded R-09 biodiversity/ecosystem-functioning question and subsequent targeted evidence audits. The selected task has therefore moved beyond the initial selection stage; the register and crosswalk link the work.
+
+**Work still outstanding:** The bibliography and evidence base remain selective rather than comprehensive. Independent researcher, practitioner, community and AI-agent challenges have not been demonstrated as completed participation. No systematic review, field study or community consultation is claimed.
+
+**Current next steps:**
+1. Continue the portfolio audit across underrepresented organisms, habitats, life stages, ecological relationships and Earth-system conditions; distinguish research agendas from source-backed findings.
+2. Extend the bibliography selectively with primary studies, systematic reviews and serious counterevidence, recording coverage and search limitations.
+3. Continue bounded evidence work only where it fills a documented gap; do not create another topic before checking existing notes and sources.
+4. Seek independent specialist criticism when a suitable route and reviewer are available; record invitations separately from actual reviews and participation.
+5. Update the Research and Evidence Register and related project documents only when the evidence or verified work status warrants it.
 
 The aim is not to extract simplistic lessons from nature. It is to become better students of the living world, and to make that understanding useful in protecting life.
