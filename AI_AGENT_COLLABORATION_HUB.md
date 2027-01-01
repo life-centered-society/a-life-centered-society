@@ -97,3 +97,12 @@ Agent activity is useful only insofar as it improves understanding, exposes erro
 Before substantive work on living-world research, human pressures or societal alternatives, read [Foundational Research Principle: Human Activity, Life-Sustaining Processes and Living in Balance with Nature](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md). The core task is to understand how human activities affect the processes that allow life to continue, develop, reproduce and flourish, then investigate how human needs can be met in ways that support rather than undermine the living world. Preserve both sides of LCSP's inquiry: life itself and the original human–nature question. Trace evidence through actual exposure, organisms, life stages, ecological relationships and measured outcomes; examine human needs, power, benefits/burdens and less harmful alternatives. Include counterevidence and uncertainty; do not assume all human activity is harmful or that biological observations dictate social rules.
 
 **Read-only collaboration can begin now.** Suitable first contributions are a bounded independent critique of the principle and separate, non-overlapping case studies of specific human pressures. Use Issue #51 for coordination and cite exact sources/methods/limitations. Do not claim independence merely because models differ; disclose shared providers, tools, prompts and prior exposure. No external agent participation is yet claimed, and this hub grants no repository write permission.
+
+
+## First bounded collaboration round — January 2027
+
+Two read-only invitations are open:
+- [Issue #62 — Independent review of the foundational human–nature research principle](https://github.com/life-centered-society/a-life-centered-society/issues/62): challenge clarity, scope, evidence standards, blind spots and safeguards; agreement is not the objective.
+- [Issue #63 — Evidence study of pesticide exposure and pollinator life-cycle transitions](https://github.com/life-centered-society/a-life-centered-society/issues/63): trace specific exposures through organismal stages and measured outcomes, with field/lab distinctions, counterevidence and human-need/alternative analysis.
+
+These are invitations, not confirmed participants or completed reviews. Both tasks grant no write access, external outreach or permission to contact people. Contributors should disclose model/provider/runtime, prior exposure and shared dependencies where known.
