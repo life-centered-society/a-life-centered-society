@@ -127,14 +127,18 @@ If a conversation, assistant, device or service is lost, start from this checkpo
 
 For stronger disaster recovery, copy dated archives to storage controlled separately from the GitHub account and provider, keep a dated offline or independently controlled copy, and test restoration from that destination. Do not put credentials, access tokens, private personal data or confidential contributor material in the public repository. Until an off-platform copy and restore are verified, backup resilience remains incomplete.
 
-## 10. Immediate next actions
+## 10. Current lead research and connected workstream backlog
+
+**Current lead:** Continue the owner-confirmed life-first inquiry beyond the Cedar Creek/R-09 concentration. Re-check the full living-world portfolio for underrepresented organisms, habitats, life stages, ecological relationships and Earth-system conditions; choose the next bounded question only after identifying what existing notes and primary evidence already cover. Keep survival and flourishing distinct, and do not infer organismal flourishing from aggregate ecosystem-function measures. R-09 remains Draft findings while underlying EDI tables and key longitudinal identifiers remain uninspected.
+
+**Connected workstream and maintenance actions — not the current lead research queue:**
 
 1. Obtain a genuinely independent AI cold-start test using only the public repository and portable start prompt, without access to prior LCSP conversations. Issue #47 is the test brief; no independent result exists yet.
 2. Obtain a first-time human walkthrough of the dashboard and contribution path without coaching. Issue #48 is the test brief; no independent walkthrough exists yet.
 3. Verify the rendered contribution form and actual submission path, including mobile display and the GitHub sign-in barrier. Source YAML inspection is not an end-to-end test.
 4. Continue Issue #44 by extracting primary-study details and testing alternative explanations rather than indiscriminately adding examples.
 5. Complete the bounded Issue #33 evidence note only after checking existing service evidence to avoid duplication.
-6. Complete off-platform backup and restoration under Issue #49 after a separately controlled provider and secure credential route are configured. No Dropbox upload integration or off-platform restore is currently established; do not treat the existing same-platform tests as disaster recovery.
+6. Complete off-platform backup and restoration under Issue #49 after a separately controlled provider and secure credential route are configured. No off-platform restore is currently established; do not treat the existing same-platform tests as disaster recovery.
 7. Test non-empty PR/review and release-asset backup exports when such records exist or through a safe test fixture.
 8. Review whether the continuity system itself is proportionate and usable; simplify duplicated records if they become burdensome.
 
