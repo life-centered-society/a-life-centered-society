@@ -189,3 +189,8 @@ See [Genetic Diversity, Effective Population Size and Adaptive Persistence](GENE
 ## Cross-taxon genetic continuity and dormancy
 
 See [Cross-Taxon Genetic Persistence, Dormancy and Population Renewal](CROSS_TAXON_GENETIC_PERSISTENCE_DORMANCY_AND_RENEWAL_2027-01-01.md). Dormant seed banks and microbial endospores may preserve genetic/phenotypic variation and alter evolutionary trajectories; fungal mating and dispersal further illustrate that connectivity depends on reproductive biology. These mechanisms qualify Capacity 5 (ecological memory) and Capacity 6 (adaptive variation), but cannot be assumed to produce population or ecosystem flourishing without evidence of emergence, reproduction, recruitment and multi-generation function.
+
+
+## Link genetic variation to ecological function through measured outcomes
+
+See [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD_GENETIC_PERFORMANCE_AND_MUTUALISTIC_FUNGAL_VARIATION_2027-01-01.md). The arthropod meta-analysis found a weak, nonsignificant overall association between neutral diversity and performance; mycorrhizal fungal genotype-by-host/environment interactions indicate that partner identity and conditions can matter. This refines the adaptive-variation and interaction-diversity capacities: neither genomic diversity nor species richness alone demonstrates organismal fitness, successful reproduction or ecological process. Each link requires direct evidence.
