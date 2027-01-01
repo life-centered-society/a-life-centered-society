@@ -844,3 +844,10 @@ Completed a first-pass structural/editorial audit before further research. The r
 Completed a content-level comparison of `MASTER_BLUEPRINT.md`, `MASTER_FRAMEWORK.md`, `CONSOLIDATED_WORKING_FRAMEWORK.md`, `RECOVERED_BLUEPRINT_ARCHITECTURE.md`, and `RECOVERY_REGISTER.md`. Added explicit document-role and cross-reference statements to all five, fetched each back, and verified the additions.
 
 The roles are now explicit: Master Blueprint = current eight-part integrated working architecture; Master Framework = 48-subject inventory; Consolidated Working Framework = recovery-oriented synthesis, not controlling architecture or verbatim archive; Recovered Blueprint Architecture = archival record of two non-identical ten-part structures with unresolved gaps; Recovery Register = provenance/recovery-status reference. No substantive content was deleted, merged, renumbered or declared superseded. This does not complete a line-by-line comparison of the eight individual blueprint parts or their companion chapters; those remain outstanding.
+
+
+### 2026-12-31 — Targeted duplicate and stale-status cleanup
+
+Removed exact repeated care-research pointers from the Dashboard and Current Project Checkpoint, and repeated self-directed-care and independent-AI entries from the detailed next-phase roadmap. Re-fetched all three files and ran a second exact-paragraph/duplicate-heading check; no duplicate paragraphs or headings remained in those three files.
+
+Clarified that the 2026-12-29 Phase 1 sequence is historical planning rather than today's next step; the owner-confirmed life-first priority governs current sequencing. Clarified that the water collaboration document is a proposed research/collaboration case only, not an authorised operational pilot, and that external activity requires separate explicit approval. Clarified that the testing/verification/participation plan remains a connected workstream rather than the current lead subject. No substantive project principles, research findings or distinct historical records were removed. This remains a targeted cleanup, not a full repository-wide duplicate or stale-language audit.
