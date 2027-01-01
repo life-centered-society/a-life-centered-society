@@ -340,3 +340,7 @@ The [International Contributor Recruitment and Onboarding Strategy](INTERNATIONA
 Added [Climate, Energy Exchanges and Life — Selected-Source Research Note](CLIMATE_ENERGY_EXCHANGES_AND_LIFE_RESEARCH_NOTE_2027-01-01.md), linking Earth's energy budget and ocean heat uptake to observed biological responses in terrestrial and freshwater ecosystems. The note preserves species-specific responses and exceptions, and requires evidence for each link from physical driver to organism exposure, life-stage response and population/ecosystem outcome.
 
 **Status:** Targeted selected-source desk synthesis only. Primary-study extraction, systematic review and independent specialist review remain outstanding. No new climate attribution analysis, fieldwork or consultation is claimed.
+
+## Current Earth-system research addition — 2027-01-01
+
+The climate-and-energy workstream now includes a targeted primary-study extension on [climate exposure and marine early-life outcomes](CLIMATE_EXPOSURE_AND_MARINE_EARLY_LIFE_OUTCOMES_2027-01-01.md). It compares selected fish and crab studies linking thermal exposure, duration or heatwave timing to survival, growth, development and performance. Results vary by species, life stage and ecological context; the note does not treat any single endpoint as proof of population flourishing or decline. This is selected desk research, not a systematic review or independent assessment.
