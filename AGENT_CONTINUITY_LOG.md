@@ -1088,3 +1088,10 @@ The central distinctions are encystment versus active feeding/growth, cyst abund
 Updated checkpoint, research agenda, evidence register, Atlas register, Earth-system orientation map, decision implementation record and housekeeping audit. This is implementation of the already-agreed water research direction, not a new foundational decision. Completion boundary remains selected-study desk research; no systematic review, exhaustive search, formal evidence grading, meta-analysis, raw-data reanalysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent specialist review is claimed.
 
 **Next bounded work:** field-linked cyst viability and post-rewetting feeding/division; distinguish local resting-stage emergence from dispersal/recolonisation; pair microhabitat water potential/chemistry with prey and food-web measures; and assess repeated-cycle effects on reproductive output. No flagship case selected.
+
+
+### 2027-01-01 — Local persistence versus recolonisation extension
+
+Added [Local Persistence, Dormant-Stage Emergence and Recolonisation After Drying — Selected Evidence Map](LOCAL_PERSISTENCE_DORMANT_EMERGENCE_RECOLONISATION_EVIDENCE_MAP_2027-01-01.md). This extends protist dormancy research to bacterioplankton, stream macroinvertebrates and wetland plants. It distinguishes active local refuge persistence, emergence from local dormant banks, external dispersal and mixed assembly; records how post-refill similarity alone cannot identify source or same-individual survival; and specifies stronger source-attribution designs combining time-series sampling, sediment viability tests, source-habitat sampling, dispersal manipulations and genetic/source tracking.
+
+**Next:** compare source-attribution methods by taxon; repeated-cycle seed-bank depletion; post-emergence feeding/growth/reproduction/recruitment. No flagship case selected. Selected-source desk research only.
