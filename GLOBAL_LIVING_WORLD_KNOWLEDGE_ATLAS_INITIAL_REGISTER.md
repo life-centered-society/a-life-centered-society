@@ -212,3 +212,8 @@ See [Primary-Study Water Exposure–Outcome Matrix](PRIMARY_STUDY_WATER_EXPOSURE
 ### EARTH-01 direct life-history endpoint extension — 2027-01-01
 
 See [Water Exposure and Direct Life-History Endpoints — Targeted Primary-Study Extension](WATER_DIRECT_LIFE_HISTORY_ENDPOINTS_2027-01-01.md). It adds direct fungal development/sporulation, soil-fauna reproduction, marine larval carry-over into juvenile performance, oyster source-population differences and wetland mycorrhizal responses. The comparison reinforces that survival, growth, metabolic activity, reproduction and recruitment are distinct; results are taxon- and design-specific. Direct protist viability/feeding/reproduction, field-paired groundwater fauna/porewater, and aquatic-plant reproduction remain gaps. No flagship case is selected.
+
+
+### EARTH-01 protist dormancy and rewetting evidence — 2027-01-01
+
+See [Protist Dormancy, Drying and Rewetting — Direct Life-History Evidence](PROTIST_DORMANCY_AND_REWETTING_LIFE_HISTORY_EVIDENCE_2027-01-01.md). Selected studies distinguish active cells, encystment, cyst viability, excystment, feeding and population recovery. Evidence includes amoebae in wet–dry soil microcosms, two ciliate resting-cyst species with different soil-matrix dependence, and a bromeliad-tank ciliate with food-dependent post-excystment proliferation. Community moisture-response studies remain separate from individual life-history evidence. No universal threshold or flagship case selected.
