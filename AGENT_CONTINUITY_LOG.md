@@ -1025,3 +1025,15 @@ The new cross-taxon note adds selected evidence on amphibian hydroperiod and met
 Updated the checkpoint, research agenda, evidence register, Atlas Initial Register and Earth-system orientation map. No flagship case selected. Next: primary studies pairing microhabitat exposure with stage-specific organism outcomes; compare groundwater-dependent, temporary-water, floodplain, river and estuarine settings; broaden fungi/protists/microbial eukaryotes; examine carry-over effects.
 
 Completion boundary: selected-source synthesis only; not systematic review, formal evidence grading, new meta-analysis, raw-data analysis, fieldwork, community/Indigenous knowledge-holder consultation or independent specialist review. No external participation or real-world action is claimed. Re-fetch all changed files and check workflow status.
+
+
+
+### 2027-01-01 — Comparative hydrological settings evidence map
+
+Created [WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md] after rechecking the repository tree and inspecting the existing life-stage exposure note, R-09 life-stage audit, aquatic organism/population outcomes, and Earth-system orientation material. The new note compares groundwater-dependent ecosystems, temporary waters, river/floodplain/hyporheic systems and estuarine/coastal transitions. Selected evidence spans groundwater-supported vegetation and specialised habitats; amphibian, aquatic-plant and copepod responses to temporary-water cycles; fish/plant responses to flood and low-flow timing; hyporheic refuge under warming; and estuarine larval transport/settlement, including Yaquina Bay English sole.
+
+The comparison preserves counterweights: groundwater studies have geographic/ecological biases; temporary drying may be essential for some life histories and harmful to others; floods can favour introduced species if timing mismatches native reproductive thresholds; river plant germination and establishment can respond differently; estuarine correlations are not automatically causal; and connectivity is conditional. No flagship case selected.
+
+Updated the checkpoint, research agenda, evidence register, Atlas register, Earth-system orientation map, decision implementation status, housekeeping audit and this continuity log. Next: construct a primary-study paired exposure–outcome matrix with actual microhabitat measurements and carry-over endpoints; broaden fungi, protists, microbial eukaryotes, groundwater fauna, aquatic plants and marine invertebrates. Fetch all changed files back and check workflow status.
+
+Completion boundary: selected-source comparative synthesis only; not systematic review, formal evidence grading, raw-data analysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent specialist review. No external participation or real-world action is claimed.
