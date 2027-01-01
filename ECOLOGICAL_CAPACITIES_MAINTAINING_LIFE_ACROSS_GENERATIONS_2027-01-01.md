@@ -179,3 +179,8 @@ No new foundational societal principle or project-wide decision is made by this 
 6. Chase, J. M. et al. (2020). “Biodiversity conservation through the lens of metacommunity ecology.” *Annals of the New York Academy of Sciences* 1469:86–104. https://doi.org/10.1111/nyas.14378.
 7. Johnstone, J. F. et al. (2016). “Changing disturbance regimes, ecological memory, and forest resilience.” *Frontiers in Ecology and the Environment* 14:369–378. https://doi.org/10.1002/fee.1311.
 8. Cedar Creek LTER, Long Term Experiments and Biodiversity II project descriptions. https://cedarcreek.umn.edu/long-term-experiments and https://cedarcreek.umn.edu/research/experiments/e120.
+
+
+## Genetic variation and evolutionary capacity — linked research continuation
+
+See [Genetic Diversity, Effective Population Size and Adaptive Persistence](GENETIC_DIVERSITY_EFFECTIVE_POPULATION_SIZE_AND_ADAPTIVE_PERSISTENCE_2027-01-01.md). This follow-on examines genetic variation, effective population size, inbreeding, gene flow, local adaptation, genetic rescue and evolutionary rescue. It adds an important qualification to Capacity 6: genetic diversity is relevant to adaptive potential but cannot be inferred from census abundance or treated as a sufficient measure of population viability. Direct demographic and multi-generation evidence is necessary.
