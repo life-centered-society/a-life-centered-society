@@ -155,4 +155,4 @@ The initial default-branch open-issue API snapshot returned **61 open issues**. 
 4. Continue #49 as the active backup task; the second-copy and recurring-schedule requirements remain in the backup runbook.
 5. Check inbound links and contribution history before marking any broad invitation issue superseded. No issue should be closed solely because it is old or has no comments.
 
-The status-sensitive threads #36, #39 and #60 received dated clarification comments. #39 was then closed as a duplicate of #49 after its distinct requirements were confirmed in the runbook. No other issue was closed, deleted, relabelled or reassigned.
+The status-sensitive threads #36, #39 and #60 received dated clarification comments; #52, #53 and #58 also received comments clarifying their connected-but-not-lead status. #39 was then closed as a duplicate of #49 after its distinct requirements were confirmed in the runbook. No other issue was closed, deleted, relabelled or reassigned.
