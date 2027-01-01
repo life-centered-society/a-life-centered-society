@@ -1636,3 +1636,16 @@ Extended the existing [Water Systems — Comparative Evidence Map](WATER_SYSTEMS
 **Implementation:** Added a targeted disturbance/refuge/recovery section to `WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md`; updated the Research Evidence Register, Current Project Checkpoint and Project Dashboard on the existing draft branch. Source-specific access and limitations are recorded in the map. No raw data were reanalysed; no systematic review, formal evidence grading, fieldwork, consultation or independent review was conducted. PR #64 remains a draft and unmerged.
 
 **Next:** Build a paired disturbance–exposure–recovery matrix, prioritising repeated measurements of hydrology/chemistry, organism microhabitats, microbial and consumer responses, ecological process rates and later-life outcomes across multiple recovery seasons.
+
+
+## 2027-01-01 — Distinguish refuge persistence, recolonisation and ecological recovery
+
+**Status:** User-authorised continuation of the existing life-first desk research. This records a research interpretation and refinement of the next evidence question, not a new formal policy decision.
+
+**Finding:** Selected studies demonstrate that local resistance, regional recolonisation, community reassembly and ecosystem-function recovery are separate processes. Hyporheic organisms that persist through drying can later disperse downstream. In another case, newly formed refuges supported locally endemic taxa but did not significantly explain wider community recovery; recolonisation from a remaining perennial stream appeared more important. Long-term time-series modelling indicates that contraction of flowing habitat can synchronise drought effects and raise quasi-extinction risk for taxa with weak resistance and recolonisation capacity.
+
+**Implication for research:** Refuge occupancy, local abundance return, assemblage similarity, process-rate recovery and reproduction must not be treated as interchangeable measures. The next research priority is cohort- and life-stage-aware follow-up over multiple recovery seasons, paired with measurements of actual occupied microhabitats and relevant ecological processes.
+
+**Implementation:** Added a paired disturbance–exposure–recovery matrix to the comparative water-systems map and updated the Research Evidence Register, Current Project Checkpoint, Project Dashboard and continuity record on the existing draft branch. Source access and limitations are stated in the map. No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review was conducted.
+
+**Unresolved:** Whether observed community recovery translates into successful reproduction and multi-generation persistence; which taxa are lost when both local refuges and regional source populations disappear; and how groundwater abstraction interacts with climatic drought and network fragmentation.
