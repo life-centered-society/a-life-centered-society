@@ -344,3 +344,7 @@ Added [Climate, Energy Exchanges and Life — Selected-Source Research Note](CLI
 ## Current Earth-system research addition — 2027-01-01
 
 The climate-and-energy workstream now includes a targeted primary-study extension on [climate exposure and marine early-life outcomes](CLIMATE_EXPOSURE_AND_MARINE_EARLY_LIFE_OUTCOMES_2027-01-01.md). It compares selected fish and crab studies linking thermal exposure, duration or heatwave timing to survival, growth, development and performance. Results vary by species, life stage and ecological context; the note does not treat any single endpoint as proof of population flourishing or decline. This is selected desk research, not a systematic review or independent assessment.
+
+### Marine cohort research addition — 2027-01-01
+
+A second climate/energy extension examines field-based marine cohort evidence on temperature, growth, larval dispersal, settlement and nursery function. [Read the research note](FIELD_BASED_MARINE_COHORT_EVIDENCE_TEMPERATURE_GROWTH_DISPERSAL_AND_NURSERY_OUTCOMES_2027-01-01.md). Selected studies show context- and life-stage-dependent relationships; faster growth can shorten dispersal, and growth is not a universal proxy for survival or recruitment. This remains a targeted desk synthesis, not a systematic review or independent assessment.
