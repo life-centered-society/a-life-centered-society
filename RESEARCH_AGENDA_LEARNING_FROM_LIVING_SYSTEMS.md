@@ -163,3 +163,10 @@ Added [Water, Life Stages and Exposure Windows](WATER_LIFE_STAGE_DEPENDENCE_AND_
 Added [Water Systems — Comparative Evidence Map Across Four Hydrological Settings](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md), comparing groundwater-dependent ecosystems, temporary waters, rivers/floodplains/hyporheic zones, and estuarine/coastal transitions. The comparison highlights event sequences and stage-specific habitats; conditional rather than universally beneficial connectivity; contrasting effects of floods/drying/drawdown; groundwater research bias; and the need to distinguish organism/population outcomes from aggregate ecosystem measures.
 
 **Next bounded work:** build a primary-study paired exposure–outcome matrix with actual microhabitat measurements, life stage, timing/duration, biological endpoint, scale, design, confounders and carry-over outcomes. Broaden underrepresented fungi, protists, microbial eukaryotes, groundwater fauna, aquatic plants and marine invertebrates. Do not select a flagship case yet. This remains selected-source desk research, not systematic review or independent assessment.
+
+
+### 2027-01-01 — Primary-study paired exposure–outcome extraction
+
+Added [Primary-Study Water Exposure–Outcome Matrix](PRIMARY_STUDY_WATER_EXPOSURE_OUTCOME_MATRIX_2027-01-01.md), extracting selected studies on subterranean fauna, temporary-pond ciliates and microbial eukaryotes, groundwater microbial communities, aquatic plant seedlings, marine gastropod larvae and soil protists. The matrix distinguishes direct experimental exposure from habitat-level observational association and proxy-based community metrics. It explicitly separates community recovery after rewetting from survival of the same organisms.
+
+**Next bounded work:** deepen fungi/protists using direct activity, growth, survival and reproduction endpoints; pair groundwater porewater conditions with stygofauna outcomes in field settings; follow marine invertebrate larvae through settlement and juvenile survival; and follow aquatic plants from germination through reproduction. No flagship case selected. Evidence remains targeted and incomplete.
