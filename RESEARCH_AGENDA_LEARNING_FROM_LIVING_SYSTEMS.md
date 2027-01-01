@@ -212,3 +212,8 @@ The research agenda now includes [Next-Generation Reserve Replenishment and Dist
 ## 2027-01-01 — Research agenda extension: connected habitats and recovery
 
 Added [Connected Habitats, Refugia and Ecological Support for Recovery](CONNECTED_HABITATS_REFUGIA_AND_ECOLOGICAL_SUPPORT_FOR_RECOVERY_2027-01-01.md). The next inquiry treats ponds, streams, springs, floodplains, subsurface waters and terrestrial phases as a changing habitat network. It asks how refuges, source populations, movement pathways, food/resources and ecological interactions support persistence, feeding, reproduction and reserve replenishment. Keep refuge occupancy distinct from source contribution; connectivity can carry organisms and resources but also stressors and unwanted species. Prioritise multi-year, multi-taxon studies across drying and rewetting phases.
+
+
+## 2027-01-01 — Research agenda: ecological relationships
+
+Added [Ecological Relationships: Food Webs, Mutualisms and Ecosystem Processes](ECOLOGICAL_RELATIONSHIPS_FOOD_WEBS_MUTUALISMS_AND_ECOSYSTEM_PROCESSES_2027-01-01.md). Next inquiry broadens from habitat networks to the relationships that sustain life: food webs, pollination, symbiosis, host relationships, competition, facilitation, decomposition, nutrient transformations and ecosystem engineering. Measure both partners and non-participants, individual life-history outcomes, population renewal and ecosystem processes. Keep field, experimental and model evidence distinct; do not assume more links, greater complexity or mutualism always improves stability.
