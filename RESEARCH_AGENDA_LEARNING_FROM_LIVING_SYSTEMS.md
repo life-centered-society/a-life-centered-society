@@ -202,3 +202,8 @@ See [Source Attribution Methods for Post-Disturbance Recovery — Evidence and I
 The water and life research sequence now includes a bounded inquiry into how dormant biological reserves are replenished, maintained and depleted. See [Dormant Biological Reserves: Replenishment, Maintenance and Depletion](DORMANT_BIOLOGICAL_RESERVES_REPLENISHMENT_MAINTENANCE_DEPLETION_2027-01-01.md).
 
 Keep the full life-history sequence explicit: production, deposition, viable persistence, dormancy release, emergence, establishment, reproduction and next-generation replenishment. Compare local banks with external immigration; distinguish propagule counts from viability and field recruitment. The next priority is to understand disturbance frequency relative to maturation and reserve replenishment, not to infer a universal safe interval. Major gaps remain for protist and fungal banks, groundwater-dependent organisms and long-term field tracking.
+
+
+## 2027-01-01 — Learning from living systems: full-cycle reserve renewal
+
+The research agenda now includes [Next-Generation Reserve Replenishment and Disturbance Intervals](NEXT_GENERATION_RESERVE_REPLENISHMENT_AND_DISTURBANCE_INTERVALS_2027-01-01.md). This asks whether organisms can complete emergence, survival, growth, maturation and reproduction in time to replenish dormant reserves before another disturbance. Keep the distinction between successful germination/hatching and successful next-generation replenishment. The evidence suggests timing matters, but no universal disturbance interval applies across species or habitats. Next work should prioritise multi-year field studies and underrepresented protist, fungal and groundwater-dependent systems.
