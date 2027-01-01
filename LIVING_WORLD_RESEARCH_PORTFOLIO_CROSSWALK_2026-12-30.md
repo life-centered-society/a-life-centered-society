@@ -112,3 +112,14 @@ Added [Marine and Freshwater Biodiversity — Habitat Context and Organism-Level
 The crosswalk must preserve the distinction between aggregate ecosystem measurements and organism-level outcomes. Do not equate biomass, abundance, process rates or resource-use efficiency with the flourishing of all organisms.
 
 **R-09 remains draft findings.** Next: direct organism/population outcome studies and independent marine/freshwater specialist review. This remains targeted desk research, not a systematic review.
+
+
+## 11. R-09 organism- and population-level outcomes — 2026-12-31
+
+Added [R-09 — Organism- and Population-Level Outcomes in Aquatic Systems: Survival, Recruitment, Reproduction, and Trade-offs](ORGANISM_POPULATION_OUTCOMES_AQUATIC_SYSTEMS_2026-12-31.md).
+
+The selected primary studies add direct endpoints that are not captured by ecosystem-function metrics alone: individual survival and behaviour, growth, fecundity, recruitment, mortality, age structure and population establishment. They show why aggregate measures require disaggregation: habitat complexity improved medaka recruitment and young-fish survival while older-fish survival estimates and food competition moved adversely; long-term river totals concealed uneven taxon declines; and a statistically detectable amphipod translocation effect did not amount to meaningful establishment.
+
+**User-approved cross-cutting safeguard:** An ecosystem’s continued functioning is not, by itself, evidence that the organisms within it are surviving well or flourishing. Assess ecosystem function alongside organism- and population-level outcomes; do not substitute one for the other.
+
+**Evidence maturity:** Targeted desk synthesis of selected primary studies; draft findings only. It is not systematic, meta-analytic, independently reviewed or taxonomically comprehensive. Current coverage is weighted toward fish and aquatic invertebrates. Next: broaden marine and underrepresented taxonomic coverage and seek independent specialist criticism.
