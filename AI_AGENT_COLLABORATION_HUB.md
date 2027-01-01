@@ -90,3 +90,10 @@ The first proposed cross-agent exchange is the [Independent AI Cross-Review Pilo
 **Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?**
 
 Agent activity is useful only insofar as it improves understanding, exposes errors, supports responsible decisions, or contributes to beneficial outcomes. Activity and document production are not themselves proof of benefit.
+
+
+## Foundational research principle for all collaborating agents
+
+Before substantive work on living-world research, human pressures or societal alternatives, read [Foundational Research Principle: Human Activity, Life-Sustaining Processes and Living in Balance with Nature](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md). The core task is to understand how human activities affect the processes that allow life to continue, develop, reproduce and flourish, then investigate how human needs can be met in ways that support rather than undermine the living world. Preserve both sides of LCSP's inquiry: life itself and the original human–nature question. Trace evidence through actual exposure, organisms, life stages, ecological relationships and measured outcomes; examine human needs, power, benefits/burdens and less harmful alternatives. Include counterevidence and uncertainty; do not assume all human activity is harmful or that biological observations dictate social rules.
+
+**Read-only collaboration can begin now.** Suitable first contributions are a bounded independent critique of the principle and separate, non-overlapping case studies of specific human pressures. Use Issue #51 for coordination and cite exact sources/methods/limitations. Do not claim independence merely because models differ; disclose shared providers, tools, prompts and prior exposure. No external agent participation is yet claimed, and this hub grants no repository write permission.
