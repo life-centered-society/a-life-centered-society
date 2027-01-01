@@ -24,8 +24,9 @@ Each entry has:
 
 - **Scope:** Earth's formation and evolution; origins and evolution of life; atmosphere, oceans, climate, geology, water, soils, nutrient and energy cycles; biosphere–planet feedbacks; Gaia-related hypotheses; planetary intelligence.
 - **Current project material:** `GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md`; `MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md`; `RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md`.
-- **Evidence state:** programme scope and research questions are documented. No comprehensive Earth-history or planetary-intelligence review is recorded here. Planetary intelligence remains an open, carefully defined research question; do not infer planetary consciousness.
-- **Next bounded action:** build a source map separating established Earth-system science, debated Gaia hypotheses, and theoretical planetary-intelligence proposals.
+- **Evidence state:** The broad programme scope remains, and the owner adopted Earth-system conditions sustaining and shaping life as the active research direction on 2027-01-01. A first-pass orientation map now provides selective authoritative source anchors for integrated Earth-system framing and the water cycle. This is not a comprehensive Earth-history, Earth-system, or planetary-intelligence review; domain coverage and primary-study extraction remain incomplete. Planetary intelligence remains a separate, carefully defined open research question; do not infer planetary consciousness.
+- **Current project material:** `EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md`; `LIVING_WORLD_COVERAGE_EVIDENCE_MAP_2027-01-01.md`; Global Living-World Knowledge Atlas programme.
+- **Next bounded action:** deepen the five connected domains (water/hydrology; climate/energy; geology/soils/nutrient cycles; biosphere–Earth feedbacks; limits/thresholds/timescales) with claim-level sources, counterevidence and biological outcomes. Then select an integrative case in an underrepresented taxon/habitat/life stage/region.
 
 ### LIFE-01 — Organisms, biodiversity, and ecological relationships
 
@@ -177,3 +178,8 @@ This is a first-pass map of LCSP's current materials, not a census of global sci
 ## 4. File-traceable coverage map and next-direction pointer — 2027-01-01
 
 See the [Living-World Coverage Evidence Map](LIVING_WORLD_COVERAGE_EVIDENCE_MAP_2027-01-01.md) for a file-traceable inventory of current LCSP material, evidence maturity, and coverage gaps. The map recommends a bounded orientation map of Earth-system conditions that sustain and shape life as the next possible research direction. This is a recommendation for owner consideration, not an adopted research selection.
+
+
+## 5. Owner-adopted Earth-system workstream — 2027-01-01
+
+EARTH-01 is now an active research priority by owner confirmation. Begin with [Earth-System Conditions Sustaining and Shaping Life — Orientation Map](EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md). The first orientation is selective and establishes a starting framework only; it is not a comprehensive review. Follow the sequence and evidence rules in that map, and preserve the separation between empirical Earth-system mechanisms, Gaia-related hypotheses and planetary-intelligence speculation.
