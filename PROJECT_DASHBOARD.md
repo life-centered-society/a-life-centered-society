@@ -294,3 +294,15 @@ Immediate work: bounded claim-level audit; desk-based overnight care service and
 [Service map and failure test](OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md) is the first practical mechanism stress test under the verification/participation phase. It is desk-based, maps the full support chain and examines ten hypothetical failure scenarios. It distinguishes overnight service patterns and identifies unresolved evidence about actual missed shifts, competent backup, specialist response, workforce fatigue, equipment/supply dependencies and recipient-defined outcomes. No consultation, independent validation, live service, pilot or adopted model is claimed.
 
 **Follow-on evidence:** The overnight service map now examines Berkeley's Easy Does It, a disability-founded local emergency support service with 24/7 dispatch, on-call personal assistance, equipment repair/loaners and emergency transport. Its 2019 case report also documents the weakness of backup plans that leave individuals to arrange emergency cover themselves. Single, dated, money-funded case; not proof of universal scalability or current overnight performance.
+
+## Collaborative Science of Life programme package — 2027-01-01
+
+A coordinated set of working drafts has been prepared on review branch `draft/science-of-life-programme-blueprint-2027-01-01`:
+
+- [Programme Blueprint](SCIENCE_OF_LIFE_INTERDEPENDENCE_AND_FLOURISHING_PROGRAMME_BLUEPRINT_2027-01-01.md)
+- [Twelve-task Research Directory](LIVING_WORLD_RESEARCH_TASK_DIRECTORY_2027-01-01.md)
+- [Operating and Evidence Framework](LIVING_WORLD_RESEARCH_OPERATING_AND_EVIDENCE_FRAMEWORK_2027-01-01.md)
+- [Knowledge Atlas Specification](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_SPECIFICATION_2027-01-01.md)
+- [Human and AI Contributor Guide](HUMAN_AND_AI_RESEARCH_CONTRIBUTOR_GUIDE_2027-01-01.md)
+
+**Status:** Draft package prepared for review; not merged into the default branch and not formally adopted. The twelve tasks are proposed, not claimed as staffed or completed. No new external participation, independent review, fieldwork, consultation or ecological outcome is claimed. Existing public tasks and issue-specific scopes remain authoritative for their own work.
