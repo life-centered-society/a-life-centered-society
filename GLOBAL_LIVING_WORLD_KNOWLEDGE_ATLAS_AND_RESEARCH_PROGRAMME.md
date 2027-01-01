@@ -250,3 +250,8 @@ The following is a cross-cutting question for all six investigations and LCSP wo
 This is a question to investigate, not a settled conclusion or a rejection of science, technology or human ambition. A related sub-investigation compares cooperation and competition in ecological and human systems. Neither is assumed universally better; context, mechanisms, distribution and consequences must be examined. Biological observations may generate hypotheses for social research but must not be translated directly into social rules or moral justifications.
 
 The detailed research questions, source foundations, safeguards and initial bounded work programme are in [Inquiry 06 — The Science of Flourishing and Living Within Nature](INQUIRY_06_SCIENCE_OF_FLOURISHING_AND_LIVING_WITHIN_NATURE.md).
+
+
+## Cross-cutting research principle: human activity and life
+
+Apply [Foundational Research Principle: Human Activity, Life-Sustaining Processes and Living in Balance with Nature](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md) throughout the programme. Study life and Earth systems in their own right while keeping the inquiry connected to how humans can live in greater balance with nature. Human-pressure research should trace specific activities to exposure, organisms and interactions, life stages/processes, measured outcomes and ecological consequences; then examine the human need served, who benefits and bears costs, who controls resources and decisions, and possible less harmful alternatives. This principle guides questions and methods; it does not predetermine findings or imply that all human activity is harmful in the same way.
