@@ -758,3 +758,14 @@ A targeted extension has been added to the [Water Systems — Comparative Eviden
 **Next bounded step:** Identify studies pairing environmental cues/hydrology with both interacting partners' phenology, actual interaction/host/prey availability, condition/performance, reproductive output and later recruitment. Prioritise host-dependent mussels, pollination networks, aquatic insect emergence and terrestrial consumers, and aquatic–terrestrial resource transfers. Separate field observation, experiment, model and proxy evidence.
 
 **Boundary:** Targeted selected-source synthesis only. Full texts inspected for Montes-Perez et al. (2025), Kripp et al. (2026) and Winemiller et al. (2024); abstracts/records for Kudo & Ida (2013), Wang et al. (2024) and Siders et al. (2025). No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review.
+
+
+## Next research priority — host-dependent mussel reproduction and recruitment (2027-01-01)
+
+A targeted case study has been added to the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md), following western pearlshell (*Margaritifera falcata*) and comparative freshwater mussel evidence through adult reproduction, larval release, host-fish encounter, parasitic development, juvenile settlement and growth.
+
+**Main refinement:** The host fish is part of the mussel's life cycle and dispersal pathway. Regional co-occurrence does not demonstrate host compatibility, temporal overlap, larval attachment or juvenile recruitment. Long-lived adult mussels may persist while recruitment is declining. Species with different life-history strategies show different hydrological associations, so no universal flow prescription follows.
+
+**Next bounded step:** Retrieve and examine Allard et al. (2017) in full; seek direct field evidence pairing seasonal glochidial release, host-fish species/age structure and movement, actual infestation, juvenile settlement and later age/size recruitment at the same reaches. Prioritise microhabitat discharge, temperature, dissolved oxygen, substrate/interstitial conditions and connectivity. Distinguish co-occurrence, host compatibility, successful infestation and recruited juveniles.
+
+**Boundary:** Targeted selected-source synthesis only. Full articles inspected for Scully-Engelmeyer et al. (2023), Lane et al. (2021), Mitchell & Schwalb (2026), Gates et al. (2015) and Cushway et al. (2025); Allard et al. (2017) bibliographic record only. No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review.
