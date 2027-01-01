@@ -1153,3 +1153,8 @@ A selected-source desk synthesis was added: [Dormant Biological Reserves: Replen
 ## 2027-01-01 — Research record: next-generation reserve replenishment
 
 Added [Next-Generation Reserve Replenishment and Disturbance Intervals](NEXT_GENERATION_RESERVE_REPLENISHMENT_AND_DISTURBANCE_INTERVALS_2027-01-01.md) as a continuation of the already agreed life-first Earth-system/water workstream. This is research implementation, not a new foundational decision or policy adoption. The selected evidence separates germination/hatching from survival, establishment, reproduction and next-bank replenishment. It includes a three-year field study of *Bythotrephes* resting-egg turnover, aquatic plant studies of seedling success and hydroperiod timing, and fungal propagule-specific wetting/drying responses. No universal safe disturbance interval is claimed. No fieldwork, consultation or independent review occurred.
+
+
+## 2027-01-01 — Research record: connected habitats and ecological support
+
+Added [Connected Habitats, Refugia and Ecological Support for Recovery](CONNECTED_HABITATS_REFUGIA_AND_ECOLOGICAL_SUPPORT_FOR_RECOVERY_2027-01-01.md) as research implementation of the existing owner-confirmed life-first Earth-system/water direction. This is not a new foundational decision or policy adoption. The note distinguishes hydrological from biological connectivity, refuges from source populations, and local persistence from contribution to wider recovery. It records evidence on fish refuge access, wetland deep channels, temporary pond hydroperiod/source-distance effects, perennial source streams and drought-altered food/interactions. No universal “more connectivity is better” rule is asserted. No fieldwork, consultation or independent review occurred.
