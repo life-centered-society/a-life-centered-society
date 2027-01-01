@@ -789,3 +789,12 @@ The comparative water-systems map now adds evidence that recruitment bottlenecks
 **Next bounded step:** Seek direct field studies sampling post-parasitic juveniles and age/size structure alongside interstitial ammonia, oxygen, temperature, substrate fines/stability, shear and floodplain connectivity. Record detection limits and avoid equating non-detection with absence. Keep any management proposal site-specific and evidence-qualified.
 
 **Boundary:** Howard & Cuffey abstract only; Strayer & Malcom PubMed abstract; Nagayama et al. full article; Lopez & Vaughn full review. Targeted synthesis only; no systematic review, raw-data reanalysis, fieldwork, consultation or independent review.
+
+
+### Human land-use exposure during the western pearlshell reproductive window (2027-01-01)
+
+Added Scully-Engelmeyer et al. (2021) to the mussel case study. In eight Oregon coastal watersheds, tissue samples from three bivalve species (including *Margaritifera falcata*) contained 12 detected pesticides overall, with at least one pesticide in 38% of samples; passive water samplers at 16 locations detected four current-use herbicides during the spring sampling window. Water and tissue detections did not overlap, reflecting different transport/uptake pathways. The authors note that spring herbicide runoff may overlap with Oregon western pearlshell glochidial release (April–mid-June), but say exact timing and resulting toxicity remain speculative.
+
+**Interpretation:** This links upstream land use to downstream exposure during a potentially sensitive life stage, but does not establish reproductive harm, larval mortality or recruitment effects. Sampling years differed, exact spray timing and time-weighted water concentrations were unavailable, and contaminant sources are not exclusively forestry.
+
+**Next bounded step:** Seek paired studies that measure application/runoff timing, water and tissue chemistry, actual glochidial release/viability, host-fish exposure/attachment and later juvenile recruitment in the same catchments and seasons. Keep exposure, toxic effect and population consequence distinct.
