@@ -180,3 +180,21 @@ Clarifications added and fetched back:
 - The current checkpoint and dashboard already point to Issue #49 as the outstanding off-platform backup task; no stale #39 pointer was found in those top-level navigation documents.
 
 All three changed files were fetched back and the additions verified. A repeated-paragraph scan found no exact duplicate paragraphs in the reviewed top-level documents or the detailed roadmap at the time of this pass. The review is still selective: it does not establish that every dated “next step” in every research note or all 210 Markdown files is current or non-duplicative. No distinct history or research content was removed.
+
+
+## 12. Seven-part blueprint content-overlap scan — 2026-12-31
+
+Fetched all seven detailed blueprint parts (Parts II–VIII) and compared their paragraph content and heading structures. The scan found **no exact repeated paragraphs longer than 120 characters across the seven parts**. Each part has a distinct primary subject:
+- Part II: lived experience and universal everyday essentials.
+- Part III: needs-led economic coordination and provision.
+- Part IV: governance and shared decisions.
+- Part V: education, knowledge, science, research and technology.
+- Part VI: living-world stewardship and ecological foundations.
+- Part VII: essential infrastructure and resilience.
+- Part VIII: transition and implementation.
+
+There is intentional thematic overlap at interfaces—care, food, water, work, information, governance, infrastructure, ecological limits and transition recur where their different system roles meet. This is not, by itself, duplication. Companion documents and cross-references are retained. No part was deleted, merged or substantively rewritten in this scan.
+
+A further scope clarification was added to `MASTER_BLUEPRINT.md`: the eight-part blueprint is a societal-design architecture, not the complete architecture or scope map for LCSP's life-first scientific/ecological inquiry. Part VI's stewardship focus must not imply that all living-world research is subordinate to human systems. The wider life-first research programme and portfolio crosswalk govern that research breadth and current priority.
+
+This is a paragraph/heading-level overlap scan, not a full line-by-line conceptual audit of every claim, companion chapter, link target or duplicated argument across the full repository. It does not certify the blueprint as complete, internally consistent in every detail, or validated.
