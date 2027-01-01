@@ -769,3 +769,12 @@ A targeted case study has been added to the [Water Systems — Comparative Evide
 **Next bounded step:** Retrieve and examine Allard et al. (2017) in full; seek direct field evidence pairing seasonal glochidial release, host-fish species/age structure and movement, actual infestation, juvenile settlement and later age/size recruitment at the same reaches. Prioritise microhabitat discharge, temperature, dissolved oxygen, substrate/interstitial conditions and connectivity. Distinguish co-occurrence, host compatibility, successful infestation and recruited juveniles.
 
 **Boundary:** Targeted selected-source synthesis only. Full articles inspected for Scully-Engelmeyer et al. (2023), Lane et al. (2021), Mitchell & Schwalb (2026), Gates et al. (2015) and Cushway et al. (2025); Allard et al. (2017) bibliographic record only. No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review.
+
+
+### Source-level refinement — western pearlshell timing and host identity (2027-01-01)
+
+The mussel case study has been refined with O’Brien et al. (2013) and Allard et al. (2017). In the Middle Fork John Day River, *M. falcata* were gravid in early May, but no glochidia were found on wild-caught fish. Salmonids were deliberately excluded from field and laboratory host tests to avoid potential impacts on listed native fish; therefore the study did not resolve local host identity. In Merrill Creek, Allard et al. examined 1,389 mussels, tagged 415, detected glochidia from April to mid-June in relation to daily temperature conditions, and reported very slow growth and low recapture numbers. Its abstract was inspected, not full text.
+
+**Important refinement:** Do not present local salmonid host use or successful fish infestation as directly demonstrated by these Oregon studies. The 2023 coho association is observational co-occurrence; local host identity, temporal overlap at the encounter scale, attachment and juvenile recruitment remain unresolved. O’Brien's non-detection on sampled fish is not proof that host attachment never occurs.
+
+**Next:** Examine direct host compatibility and infection evidence from other populations/species without transferring host identity across regions; seek repeat field sampling pairing release timing, fish age/size classes, actual glochidial attachment, juvenile settlement and later recruitment.
