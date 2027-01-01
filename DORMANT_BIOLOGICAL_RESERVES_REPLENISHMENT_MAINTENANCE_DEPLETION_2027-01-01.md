@@ -171,3 +171,8 @@ This is a targeted selected-source desk synthesis based on identified primary st
 - Lennon, J. T. & Jones, S. E. (2011). Microbial seed banks: the ecological and evolutionary implications of dormancy. *Nature Reviews Microbiology*, 9, 119–130. https://doi.org/10.1038/nrmicro2504
 - Philippot, L., Griffiths, B. S. & Langenheder, S. (2021). Microbial Community Resilience across Ecosystems and Multiple Disturbances. *Microbiology and Molecular Biology Reviews*. https://doi.org/10.1128/mmbr.00026-20
 - Brock, M. A. et al. (2003). Drought and aquatic community resilience: the role of eggs and seeds in sediments of temporary wetlands. *Freshwater Biology*, 48, 1207–1218. https://doi.org/10.1046/j.1365-2427.2003.01083.x
+
+
+## Cross-taxon repeated-cycle extension
+
+See [Cross-Taxon Evidence on Repeated Disturbance and Next-Generation Renewal](CROSS_TAXON_REPEATED_DISTURBANCE_AND_NEXT_GENERATION_RENEWAL_2027-01-01.md). The added evidence reinforces that reserve persistence and reserve renewal are distinct: repeated germination can deplete seed banks without replenishment; resting-egg recruitment and airborne dispersal can both contribute to zooplankton assembly; protist community return after drying does not identify the returning individuals; and fungal/microbial composition, biomass and activity can respond differently. Future reserve studies should measure viable propagule stock and its production, loss, emergence, replenishment and contribution to subsequent reproductive cohorts.
