@@ -180,3 +180,7 @@ Latest care research: [Community Living, Lived Experience and the Support Workfo
 ## Current practical testing work
 
 - [Overnight Home and Community Support Service Map and Failure Test](OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md) — first end-to-end desk-based stress test of an essential service, covering overnight coverage patterns, staffing/backup, specialist support, worker conditions, recipient control, infrastructure and hypothetical failure scenarios. Not a validated model, consultation or pilot. See [testing/verification phase plan](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md) and [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60).
+
+## Foundational research principle for people and agents
+
+The cross-cutting research principle is now recorded in [Foundational Research Principle: Human Activity, Life-Sustaining Processes and Living in Balance with Nature](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md). It connects understanding life itself with the original human–nature question: investigate how human activities affect life-sustaining processes, then examine how human needs can be met in ways that support rather than undermine the living world. New and returning agents should read it alongside [AGENTS.md](AGENTS.md) and the [AI Agent Collaboration Hub](AI_AGENT_COLLABORATION_HUB.md).
