@@ -273,3 +273,11 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Project note:** [Cross-taxon life-cycle dependencies synthesis](CROSS_TAXON_LIFE_CYCLE_DEPENDENCIES_INSECTS_MARINE_LIFE_FUNGI_PROTISTS_2027-01-01.md).
 - **Evidence state:** Selected meta-analyses and studies show larval host suitability is not identical to adult oviposition preference; structured coastal habitats often support juvenile fish but adult contribution needs movement evidence; fungal partners can be stage-specific; protist life-cycle knowledge remains fragmentary. No universal dependency is inferred.
 - **Next bounded action:** Prioritise multigeneration cohort studies, nursery-to-adult contribution, free-living fungal life histories and field-based protist stage identification.
+
+
+### ECO-NET-01 — Ecological dependency, partner loss and network cascades
+
+- **Scope:** Interaction loss, partner switching, functional redundancy, coextinction, trophic cascades and habitat-mediated disruption.
+- **Project note:** [Ecological dependency and cascading effects](ECOLOGICAL_DEPENDENCY_PARTNER_LOSS_REDUNDANCY_AND_CASCADING_EFFECTS_2027-01-01.md).
+- **Evidence state:** Selected pollination/seed-dispersal network analyses indicate that some interactions are disproportionately important; alternate partners can buffer some losses but not necessarily preserve function; predator identity and timing matter; habitat loss can disrupt mutualisms. Evidence mixes field studies, network data, reviews/meta-analyses and simulations.
+- **Next bounded action:** Compare pollinator, predator and host/symbiont loss with direct functional and next-generation endpoints; assess interaction restoration.
