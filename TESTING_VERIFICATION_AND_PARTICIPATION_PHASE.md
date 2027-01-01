@@ -4,6 +4,8 @@
 **Status:** User-approved direction; implementation phase opened. This document is a work plan, not evidence of completed validation, community participation or a live pilot.  
 **Tracking:** [Issue #60 — Shift LCSP toward testing, verification and meaningful participation](https://github.com/life-centered-society/a-life-centered-society/issues/60)
 
+**Current-sequencing clarification (2026-12-31):** This remains a connected, user-approved workstream and work plan, but it is not the current lead subject. The owner-confirmed life-first research direction governs current sequencing; see [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md). The plan does not authorise outreach, recruitment, consultation, pilots or other external activity.
+
 ## 1. Why the emphasis is changing
 
 LCSP has accumulated a substantial body of research notes, frameworks and continuity documentation. These have helped clarify questions and preserve work, but document production and structural checks are not substitutes for verifying claims, involving affected people or demonstrating benefit.
