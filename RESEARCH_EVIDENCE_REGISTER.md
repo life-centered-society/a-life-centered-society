@@ -438,3 +438,12 @@ The paper states all trees are measured annually for survival and growth (height
 **Next action:** Deepen five connected domains: water/hydrology; climate/energy; geology/soils/nutrient cycles; biosphere–Earth feedbacks; and limits/thresholds/timescales. Record claim-level provenance, methods, scale, biological outcomes, uncertainty and counterevidence. Then select an integrative case in an underrepresented taxon, habitat, life stage or region.
 
 **Working document:** [Earth-System Conditions Sustaining and Shaping Life — Orientation Map](EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md).
+
+
+### 2027-01-01 — X-11 water and life / hydrology first-pass synthesis
+
+Added [Water and Life — Hydrology Research Note](WATER_AND_LIFE_HYDROLOGY_RESEARCH_NOTE_2027-01-01.md). This selected-source synthesis draws on existing LCSP water and aquatic-life material and adds USGS water-cycle framing, IPCC AR6 water-cycle context, flow-regime and hydrological-connectivity reviews, Oregon groundwater-dependent ecosystem research, temporary-river ecology, and a multi-decadal river-invertebrate study. It distinguishes water quantity, timing, connectivity, quality, physical conditions and biological accessibility, and records scale-dependent and non-uniform ecological responses.
+
+**Status:** First-pass source-and-claims synthesis; not a systematic review, comprehensive search, raw-data analysis, fieldwork or independent review.
+
+**Next:** water quality and organism condition; life-stage dependence; groundwater-dependent life; temporary waters; marine/coastal linkages. Do not choose a flagship biological case until the comparisons are stronger.
