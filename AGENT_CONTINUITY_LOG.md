@@ -703,3 +703,16 @@ The dated decision record is in [PROJECT_DECISIONS_AND_CHANGE_LOG.md](PROJECT_DE
 - **Records:** Decision log, evidence register, crosswalk, checkpoint, project status and marine/freshwater habitat-context note updated. Fetch-back and latest structural workflow verification required.
 - **Limits:** Targeted desk synthesis, not systematic review, meta-analysis, independent specialist review, fieldwork or comprehensive taxonomic coverage. Current studies weighted toward fish and aquatic invertebrates.
 - **Next:** Extend to marine populations and less-studied taxa, especially amphibians, aquatic insects, molluscs, microbes and fungi; include disease, physiological condition and behaviour; seek independent specialist review.
+
+
+### 2026-12-31 — R-09 expanded across marine, amphibian, fungal and microbial evidence
+
+- **Authorization:** User agreed to continue the previously defined next research stage.
+- **New note:** [R-09 — Marine, Amphibian, Fungal and Microbial Relationships: Direct Outcomes and Limits of Ecosystem Metrics](MARINE_AMPHIBIAN_FUNGAL_MICROBIAL_OUTCOMES_2026-12-31.md).
+- **Marine evidence:** Barnes & Burgess 2025 bryozoan field experiments; blue rockfish habitat-complexity study (2007); Lee et al. 2026 coastal nursery meta-analysis; Pérez-Matus et al. 2025 kelp/fish meta-analysis.
+- **Amphibian evidence:** Heard et al. 2024 chytrid/age-structure and metapopulation analysis; Kain et al. 2025 capture-mark-recapture study across 20 populations and 10 species; 2023 ranavirus host-composition experiments.
+- **Fungal/microbial evidence:** Delavaux et al. 2024 Panama field reciprocal transplant; van der Heijden et al. 2019 and Wagg et al. 2021 microbial process studies; 2021 aquatic decomposer fungal/bacterial microcosm.
+- **Key distinction:** microbial diversity/process stability can support ecosystem functions, but that does not demonstrate that every microbial taxon is thriving. In the Panama field study, microbial dissimilarity predicted some biomass feedback but not survival feedback in the fitted models.
+- **Safeguard:** Continue to apply the user-approved rule that ecosystem functioning alone does not establish organismal survival or flourishing.
+- **Limits:** Selected-source targeted desk synthesis; not systematic review, LCSP meta-analysis, comprehensive taxonomic survey, fieldwork or independent specialist validation. Separate primary studies from meta-analyses and observational associations from experiments.
+- **Next:** Search for integrated long-term studies measuring process persistence alongside organism condition, survival, reproduction and population persistence; expand taxon-appropriate microbial/fungal measures; seek independent specialist review.
