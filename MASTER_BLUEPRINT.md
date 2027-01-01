@@ -7,7 +7,7 @@
 
 ## Document authority and relationship
 
-This is LCSP's **current eight-part integrated working blueprint**. It is a synthesis and design architecture, not a verbatim recovery of every earlier blueprint and not a replacement for detailed subject chapters or the 48-subject Master Framework. Use it to understand how the current eight domains connect and to test proposals across those domains.
+This is LCSP's **current eight-part integrated working blueprint**. It is a synthesis and design architecture, not a verbatim recovery of every earlier blueprint and not a replacement for detailed subject chapters or the 48-subject Master Framework. Use it to understand how the current eight domains connect and to test proposals across those domains. It is specifically a **societal-design blueprint**, not the complete architecture or scope map for LCSP's life-first scientific and ecological inquiry. Part VI addresses living-world stewardship within the societal design; it does not make the rest of the living world subordinate to human systems. The wider life-first research programme and portfolio crosswalk govern the research breadth and current research priority.
 
 The separately recovered ten-part architectures are historical records of earlier, non-identical structures. They are not superseded source texts and must not be merged into this eight-part structure without original-source evidence and an explicit, documented reconciliation. The Recovery Register governs provenance labels and recovered-material limitations; the Master Framework remains the subject inventory.
 
