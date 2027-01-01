@@ -228,6 +228,13 @@ This extension asks a more specific question than which organisms or genes occur
 - How do fungal and protist life histories, dormancy and dispersal affect recovery after disturbance?
 - Can repeated field sampling combine geochemistry, transcript/activity measures, direct grazing assays and organismal endpoints at the same microhabitats?
 
+**Sources**
+- Risse-Buhl et al. (2013), “Phagotrophic protist diversity in the groundwater of a karstified aquifer” — https://doi.org/10.1111/jeu.12054
+- “Field Evidence for a Protistan Role in an Organically-Contaminated Aquifer” (2002) — https://doi.org/10.1021/es020611m
+- Gios et al. (2024), “High niche specificity and host genetic diversity of groundwater viruses” — https://doi.org/10.1093/ismejo/wrae035
+- Pratama et al. (2026), “Diversity and ecological roles of hidden viral players in groundwater microbiomes” — https://www.nature.com/articles/s41467-026-68914-2
+- “Species-resolved, single-cell respiration rates reveal dominance of sulfate reduction in a deep continental subsurface ecosystem” (2024) — https://pmc.ncbi.nlm.nih.gov/articles/PMC11009646/
+
 **Evidence boundary:** This is a targeted selected-source desk extension. Full article text was not inspected for the protist diversity paper, the contaminated-aquifer protist study, the two groundwater-virus studies or the single-cell respiration study in this pass; accessible abstracts/indexed records were used. No raw sequence, transcriptomic or single-cell data were downloaded or reanalysed. No systematic search, formal quality appraisal, meta-analysis, LCSP fieldwork, consultation or independent specialist review was conducted.
 
 ## 7. Cross-setting findings and counterweights
