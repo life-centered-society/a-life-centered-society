@@ -177,3 +177,8 @@ Added [Life-Cycle Dependencies and Stage-Specific Ecological Requirements](LIFE_
 ## 2027-01-01 — Earth-system/water and cross-taxon life-cycle dependencies
 
 Added [Cross-Taxon Life-Cycle Dependencies: Insects, Marine Life, Fungi and Protists](CROSS_TAXON_LIFE_CYCLE_DEPENDENCIES_INSECTS_MARINE_LIFE_FUNGI_PROTISTS_2027-01-01.md). This broadens beyond aquatic vertebrates and plants. Insects may require distinct larval host plants and adult food; marine fishes can depend on linked juvenile and adult habitats; fungi depend on suitable substrates and sometimes stage-specific partners; protist life histories are incompletely known. Environmental timing, habitat mosaics, resource quantity and partner identity can all matter. Juvenile density, arrival and detection are not equivalent to adult recruitment or life-cycle completion.
+
+
+## 2027-01-01 — Connected research: ecological recovery and succession
+
+Added [Ecological Recovery, Succession and Long-Term Outcomes for Life](ECOLOGICAL_RECOVERY_SUCCESSION_AND_LONG_TERM_LIFE_OUTCOMES_2027-01-01.md). This connects Earth-system conditions and hydrological disturbance to the broader question of whether organisms, populations, interactions and ecological processes recover. Selected evidence shows that abundance, biomass, richness, species composition, population fitness and ecosystem functions can follow different trajectories. Recovery depends on biological legacies, source populations, suitable physical/chemical conditions, ecological partners, life-cycle completion, disturbance regime and time. This is a connected synthesis, not a replacement of the adopted Earth-system sequence or proof of a universal recovery model.
