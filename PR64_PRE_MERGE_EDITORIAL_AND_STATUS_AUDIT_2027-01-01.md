@@ -60,6 +60,16 @@ The draft package generally states that PR #64 is not an adoption decision. Plat
 - The latest head commit's LCSP continuity and navigation checks workflow completed successfully. This is a mechanical repository check, not a scientific or governance review.
 - The latest PR metadata reports PR #64 open, draft, unmerged and mergeable/clean, with 29 changed files. No submitted reviews or inline review threads were recorded.
 
+### 7. Atlas, contributor and collaboration safeguards are appropriately bounded
+
+The Atlas specification preserves provenance, claim-level uncertainty, source access conditions, correction history and explicit relationships without implying causation. Its access section recognises community-controlled and Indigenous knowledge, sensitive ecological locations and information that should not be collected or included. Technical implementation, stewardship, access controls and withdrawal/correction arrangements remain unresolved; the document clearly says no deployed atlas or access-control system exists.
+
+The contributor and recruitment documents distinguish invitation from actual participation, require proportionate disclosure, avoid promising secure intake or guaranteed responses, and state that outreach and recruitment are not authorised. The recruitment strategy makes moderation and response capacity a precondition for outreach. That capacity has not been established by this audit, so no outreach should be inferred or initiated.
+
+The collaboration-environment plan and platform matrix retain a planning-only boundary. Zulip is a provisional candidate for evaluation, not a selected production platform. Hands-on comparison, human testing, bot testing, hosting, account creation, spending and external provider integration remain unperformed and separately gated. GitHub remains the current interim public route.
+
+No material safeguard conflict was identified in this first-pass review of these documents. This is an editorial assessment, not legal, security, privacy, Indigenous-governance or community review.
+
 ## Remaining audit work
 
 1. Inspect the Atlas and operating frameworks for deeper implementability, record provenance, permissions, privacy and community/Indigenous knowledge safeguards.
