@@ -1173,3 +1173,15 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Limits:** Selected-source desk synthesis only; no systematic review, raw-data reanalysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent review.
 - **Next action:** Extend to insects and host plants, marine nursery/spawning habitats, fungi, protists and microbial life histories; prioritise longitudinal cohort evidence across complete transitions.
 - **Do not assume:** one standard life-cycle sequence; a dependency is universal across taxa; seed arrival equals establishment; flowering equals successful reproduction; larval abundance equals adult recruitment; or survival alone establishes flourishing.
+
+
+## 2027-01-01 — Cross-taxon life-cycle dependencies
+
+- **Research question:** How do stage-specific dependencies differ across insects, marine organisms, fungi and protists?
+- **Evidence:** Added [Cross-Taxon Life-Cycle Dependencies: Insects, Marine Life, Fungi and Protists](CROSS_TAXON_LIFE_CYCLE_DEPENDENCIES_INSECTS_MARINE_LIFE_FUNGI_PROTISTS_2027-01-01.md). Sources include monarch host-plant meta-analysis, painted lady larval host study, checkerspot nectar/phenology research, coastal nursery meta-analysis, otolith-based nursery-to-reef evidence, fungal spore ecology and mycorrhizal partner studies, and protist life-cycle/culturing reviews.
+- **Interpretation:** Adult oviposition does not prove host-plant suitability; juvenile density is not necessarily adult nursery contribution; fungal partners can change between plant life stages; protist life cycles remain poorly characterised. Resource use, movement, establishment, development and reproduction are separate.
+- **Changes:** Added cross-taxon note and updated checkpoint, evidence register, agenda, Atlas register, Earth-system orientation map, decision log and housekeeping audit.
+- **Decision status:** Research implementation within established life-first direction; no new foundational decision.
+- **Limits:** Selected-source synthesis only; no systematic review, raw-data reanalysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent review.
+- **Next action:** Prioritise multigeneration cohort studies, marine nursery-to-adult contribution, free-living fungal decomposer life histories and field-observed protist life cycles.
+- **Do not assume:** host-plant records prove successful larval development; juvenile abundance proves adult contribution; all fungi are plant symbionts; culture behaviour represents natural protist ecology; or any selected taxon represents all life.
