@@ -86,7 +86,7 @@ Keep organism-level outcomes distinct from ecosystem proxies. Productivity, biom
 
 ## 7. Next bounded work sequence
 
-1. **Hydrology and water–life relationships:** first-pass orientation completed in [Water and Life — Hydrology Research Note](WATER_AND_LIFE_HYDROLOGY_RESEARCH_NOTE_2027-01-01.md). Continue with water quality and organism condition; life-stage dependence; groundwater-dependent ecosystems; temporary waters; and marine/coastal linkages. Do not select an integrative biological case until these comparisons are sufficiently mapped.
+1. **Hydrology and water–life relationships:** first-pass orientation completed in [Water and Life — Hydrology Research Note](WATER_AND_LIFE_HYDROLOGY_RESEARCH_NOTE_2027-01-01.md), with a companion [Water Quality and Aquatic Organism Condition](WATER_QUALITY_AND_AQUATIC_ORGANISM_CONDITION_2027-01-01.md). Continue with life-stage dependence and exposure windows; paired water-chemistry/organism-outcome studies; groundwater-dependent ecosystems; temporary waters; and marine/coastal linkages. Do not select an integrative biological case until these comparisons are sufficiently mapped.
 2. **Climate and energy exchanges:** map solar/thermal energy, atmospheric and ocean circulation, seasonality and extremes; connect specific mechanisms to biological outcomes and counterexamples.
 3. **Geology, soils and nutrient cycles:** add domain-specific authoritative assessments and primary research on weathering, soil formation, nutrient limitation and toxicity, and carbon/nitrogen/phosphorus cycling.
 4. **Biosphere feedbacks:** trace specific, measured feedback chains and separate local mechanisms from modelled regional/global consequences.
