@@ -563,3 +563,8 @@ Added [ECOLOGICAL_RECOVERY_SUCCESSION_AND_LONG_TERM_LIFE_OUTCOMES_2027-01-01.md]
 ## 42. Comparative ecological recovery case matrix record
 
 Added [COMPARATIVE_ECOLOGICAL_RECOVERY_CASE_MATRIX_2027-01-01.md](COMPARATIVE_ECOLOGICAL_RECOVERY_CASE_MATRIX_2027-01-01.md). Selected comparisons span central Panama secondary forest, northern Michigan post-fire soil invertebrates, wetland restoration synthesis, Waiau wetland refugia after drought, eight-year intermittent-stream restoration, Moorea reef recovery, Great Barrier Reef fish after coral loss, Florida Keys coral restoration, Moab dryland soil bacteria and temperate grassland plant–soil legacies. The matrix distinguishes physical recovery from biological recovery and records taxon, life-stage, community and process limitations. Selected-source comparison only; not systematic or independently validated.
+
+
+## 2027-01-01 — Freshwater population-renewal case study added
+
+Added [Freshwater Refuge, Recolonisation and Population Renewal — Comparative Case Study](FRESHWATER_REFUGE_RECOLONISATION_AND_POPULATION_RENEWAL_CASE_STUDY_2027-01-01.md), based on primary field studies from the Waiau River mouth ponds and three intermittent streams in southeastern Australia. The note explicitly distinguishes refuge-associated persistence and recolonisation from demonstrated demographic renewal. It records that neither case measures a complete population sequence through reproduction and next-generation recruitment. Connected checkpoint, evidence register, research agenda, Atlas Initial Register, refuge synthesis and continuity records were updated. This is a targeted desk synthesis only; no fieldwork, consultation, independent review or workflow validation is claimed.
