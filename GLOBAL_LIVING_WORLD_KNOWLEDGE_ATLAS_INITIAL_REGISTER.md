@@ -316,3 +316,12 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Evidence state:** Selected global meta-analyses, restoration/wetland syntheses, forest chronosequences, long-term/field coral studies and soil microcosm evidence. Abundance, biomass and univariate diversity can recover more than community composition; some biological and functional deficits persist for decades or longer.
 - **Key caution:** visible cover or aggregate indicators do not establish organismal condition, population fitness, full life-cycle completion or restoration of ecological relationships. Chronosequences, microcosms and pooled meta-analyses have distinct inference limits.
 - **Next bounded action:** compare well-documented forest, wetland/freshwater, marine/coral and soil/microbial cases using common life-centred dimensions and explicit timescales.
+
+
+## ECO-REC-02 — Comparative recovery across forest, wetland, marine and soil systems
+
+- **Scope:** Cross-system comparison of disturbance, biological legacies/refugia, recolonisation, life-cycle and population outcomes, community composition, ecological processes and restoration response.
+- **Project note:** [Comparative Ecological Recovery Case Matrix — Forest, Wetland, Marine and Soil Systems](COMPARATIVE_ECOLOGICAL_RECOVERY_CASE_MATRIX_2027-01-01.md).
+- **Evidence state:** Selected forest chronosequences, wetland synthesis and field studies, reef recovery/fish recruitment studies, coral restoration comparison, dryland bacterial and grassland plant–soil experiments.
+- **Key caution:** hydrology/cover/abundance can improve before communities and processes; taxa differ in mobility, habitat flexibility and life-cycle requirements; interventions do not ensure biological response.
+- **Next bounded action:** inspect one case in depth with longitudinal individual/population and process endpoints.
