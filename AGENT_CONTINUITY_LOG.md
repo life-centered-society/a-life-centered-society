@@ -1197,3 +1197,15 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Limits:** Selected-source synthesis only; no LCSP systematic review, raw-data reanalysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent review.
 - **Next action:** Compare pollinator loss, predator loss and host/symbiont loss with direct functional and next-generation endpoints; then assess restoration of functional interactions.
 - **Do not assume:** interaction counts prove function; alternate partners are equally effective; redundancy is universal; every interaction loss causes coextinction; or network simulations predict certain futures.
+
+
+## 2027-01-01 — Pollinator loss and replacement effectiveness
+
+- **Research question:** Can remaining pollinators maintain plant reproduction after pollinator diversity or a particular pollinator species declines?
+- **Evidence:** Added [Pollinator Loss, Replacement Effectiveness and Plant Reproduction](POLLINATOR_LOSS_REPLACEMENT_EFFECTIVENESS_AND_PLANT_REPRODUCTION_2027-01-01.md). Selected evidence includes a global dataset (1,174 plant species), single-pollinator removal field experiment, controlled bee-community experiment, single-visit effectiveness meta-analysis (168 studies; 1,564 measures; 240 plant species), 2024 global meta-analysis, native-wildflower insect-exclusion study and *Echinacea* field study.
+- **Interpretation:** Visitation is not equivalent to pollen transfer; partner loss can alter remaining pollinators' behaviour; complementarity can matter more than species count; honeybees are not universal substitutes; plant mating systems and pollen quality matter. Seed/fruit measures do not alone establish recruitment or population renewal.
+- **Changes:** Added pollinator note and updated checkpoint, evidence register, agenda, Atlas register, decision log, housekeeping audit and continuity log.
+- **Decision status:** First bounded research case within the existing partner-loss workstream; no new foundational decision.
+- **Limits:** Selected-source synthesis only; no LCSP systematic review, raw-data reanalysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent review.
+- **Next action:** Study predator loss and food-web regulation, then host/symbiont loss and dependent-organism development.
+- **Do not assume:** flower visits prove effective pollination; honeybees replace all wild pollinators; higher species counts always produce greater complementarity; seed number proves seed quality; or seed output proves population recovery.
