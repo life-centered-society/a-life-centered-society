@@ -318,3 +318,10 @@ A proposed development priority is being planned and tracked in [Issue #65](http
 ## Charter and platform evaluation
 
 The [proposed public LCSP charter](LCSP_PUBLIC_CHARTER_2027-01-01.md) and [collaboration platform requirements and evaluation matrix](COLLABORATION_PLATFORM_REQUIREMENTS_AND_EVALUATION_MATRIX_2027-01-01.md) have been prepared for review. Neither is formally adopted. The matrix keeps Zulip, Matrix/Element and GitHub-only deferral under consideration; no production platform has been selected.
+
+
+## Life-centred responsibility and collaboration framework — 2027-01-01
+
+The proposed [Life-Centred Responsibility and Collaboration Framework](LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md) has been added to connect LCSP's life-first research, human–nature inquiry, cooperative provision of necessities, anti-exploitation safeguards, prevention and repair of harm, inclusive participation, evidence integrity and accountable human–AI collaboration. It is intended to work alongside existing principles rather than override them.
+
+**Status:** Proposed for review on the existing programme draft branch; not formally adopted. No new policy, operational service, external partnership, recruitment or real-world outcome is claimed.
