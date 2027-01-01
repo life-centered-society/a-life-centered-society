@@ -114,7 +114,7 @@ This is a targeted selected-source synthesis, not a systematic review, exhaustiv
 
 ## 9. Sources
 
-1. Bell et al. (2020), “Refuges and ecological traps: Extreme drought threatens persistence of an endangered fish in intermittent streams,” *Global Change Biology*. https://pmc.ncbi.nlm.nih.gov/articles/PMC7384119/ and https://pubmed.ncbi.nlm.nih.gov/32293095/.
+1. Vander Vorste, R., Obedzinski, M., Nossaman Pierce, S., Carlson, S. M. & Grantham, T. E. (2020), “Refuges and ecological traps: Extreme drought threatens persistence of an endangered fish in intermittent streams,” *Global Change Biology*. https://pmc.ncbi.nlm.nih.gov/articles/PMC7384119/ and https://pubmed.ncbi.nlm.nih.gov/32293095/.
 2. Adams, S. B. & Warren, M. L. Jr. (2005), “Recolonization by warmwater fishes and crayfishes after severe drought in upper coastal plain hill streams,” *Transactions of the American Fisheries Society* 134:1173–1192. https://research.fs.usda.gov/treesearch/20833.
 3. Bonjour, S. M. et al. (2025), “Staying alive: Posttranslocation apparent survival of fishes in headwater springs following drought,” *North American Journal of Fisheries Management* 45:659–668. https://doi.org/10.1093/najfmt/vqaf047.
 4. Kelly, B. T. & Bruckerhoff, L. A. (2024), “The life cycle of intermittent streams: How do fish communities respond to annual cycles of wetting and drying?” *Freshwater Biology* 69:1914–1926. https://doi.org/10.1111/fwb.14351.
