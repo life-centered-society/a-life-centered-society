@@ -470,3 +470,12 @@ Added [Protist Dormancy, Drying and Rewetting — Direct Life-History Evidence](
 **Next:** seek field-linked protist cyst viability and post-rewetting feeding/division; distinguish local resting-stage emergence from dispersal/recolonisation; pair water potential and microhabitat chemistry with food-web responses; and assess repeated-cycle costs and reproductive outcomes. No flagship case selected.
 
 Completion boundary: selected primary-study synthesis, not systematic review, exhaustive search, formal evidence grading, meta-analysis, raw-data reanalysis, fieldwork, consultation or independent specialist review.
+
+
+### 2027-01-01 — Local persistence, dormant emergence and recolonisation
+
+Added [Local Persistence, Dormant-Stage Emergence and Recolonisation After Drying — Selected Evidence Map](LOCAL_PERSISTENCE_DORMANT_EMERGENCE_RECOLONISATION_EVIDENCE_MAP_2027-01-01.md). The note distinguishes active persistence in moist refuges, emergence from locally retained dormant stages, external recolonisation and mixed community assembly. Selected evidence includes an experimental bacterioplankton dispersal-timing study; a field temporary-stream macroinvertebrate seedbank/refuge study; Australian temporary-wetland plant seed-bank longevity experiments; and the earlier protist community time series.
+
+**Interpretive result:** similar post-refill composition does not identify the source or prove same-individual survival. Local seed banks/refuges can contribute, but can be depleted; external dispersal can restore taxa and functions, with timing effects. Survival, lineage continuity, composition and ecosystem function remain distinct. No flagship case selected.
+
+**Next:** examine source-attribution methods and field designs; assess repeated-cycle seed-bank depletion; follow post-emergence feeding, growth, reproduction and recruitment across more taxa and habitats. Selected-source desk synthesis only; no systematic review, field source attribution, fieldwork or independent review.
