@@ -8,6 +8,10 @@ This register tracks material recovered from earlier project conversations so th
 
 The project is an open, developing framework. This register is not a claim that every prior conversation or draft has been recovered. Conversation retrieval is incomplete, and some records identify a draft or decision without exposing its full original wording.
 
+## Document authority and relationship
+
+This register is the project's **provenance and recovery-status reference**. It distinguishes user-stated decisions, approved material, recovered structures, assistant proposals, unresolved questions, and reconstruction. It does not replace the current eight-part [Master Blueprint](MASTER_BLUEPRINT.md), the 48-subject [Master Framework](MASTER_FRAMEWORK.md), or the archival [Recovered Blueprint Architecture](RECOVERED_BLUEPRINT_ARCHITECTURE.md). When those documents summarize the same subject differently, this register's provenance distinctions and the underlying source record should guide interpretation; uncertainty must remain visible.
+
 ## Recovery labels
 
 - **User-stated decision or constraint:** a position recorded as explicitly expressed by the project originator.
