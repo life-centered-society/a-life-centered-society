@@ -198,3 +198,25 @@ There is intentional thematic overlap at interfaces—care, food, water, work, i
 A further scope clarification was added to `MASTER_BLUEPRINT.md`: the eight-part blueprint is a societal-design architecture, not the complete architecture or scope map for LCSP's life-first scientific/ecological inquiry. Part VI's stewardship focus must not imply that all living-world research is subordinate to human systems. The wider life-first research programme and portfolio crosswalk govern that research breadth and current priority.
 
 This is a paragraph/heading-level overlap scan, not a full line-by-line conceptual audit of every claim, companion chapter, link target or duplicated argument across the full repository. It does not certify the blueprint as complete, internally consistent in every detail, or validated.
+
+
+## 13. Companion-document authority and exact-duplication pass — 2026-12-31
+
+A targeted comparison checked the current blueprint family and the principal life-first research-navigation documents. The following roles were confirmed and are intentionally distinct:
+
+- MASTER_BLUEPRINT.md: current eight-part integrated societal-design working architecture; not the full scope map for life-first scientific/ecological inquiry.
+- MASTER_FRAMEWORK.md: 48-subject inventory/navigation map; not a second narrative blueprint or a priority order.
+- CONSOLIDATED_WORKING_FRAMEWORK.md: recovery-oriented synthesis; not controlling architecture, verbatim archive, or replacement for original chapters.
+- RECOVERY_REGISTER.md: provenance and recovery-status reference; preserves distinctions among user decisions, approved material, recovered outlines, proposals and reconstruction.
+- RECOVERED_BLUEPRINT_ARCHITECTURE.md: archival record of two non-identical earlier ten-part structures; not a current architecture and not to be merged by inference.
+- GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md: life-first research mandate and programme framework, not completed evidence.
+- GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_INITIAL_REGISTER.md: topic and existing-material navigation register, not independent scientific evidence.
+- LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md: preliminary coverage/maturity/gap map and research-selection aid; not a comprehensive repository audit or systematic review.
+- RESEARCH_EVIDENCE_REGISTER.md: evidence and research work-control register; not a source of findings by itself.
+- RESEARCH_AGENDA_LEARNING_FROM_LIVING_SYSTEMS.md: exploratory research-area agenda; not a validated framework or completed evidence review.
+
+The documents overlap in subject matter by design, but the authority statements distinguish their functions. No broad merge or deletion is justified by this comparison. One exact duplicate entry was found in RESEARCH_EVIDENCE_REGISTER.md: the 2026-12-30 “Self-directed home and community care” entry appeared twice verbatim. The second copy was removed; fetch-back confirmed one remaining heading and entry. One malformed duplicate heading, “## 1. Purpose---”, was also removed from MASTER_BLUEPRINT.md; the correct “## 1. Purpose” heading remains. A targeted scan of the eight master-blueprint files found no other headings with the same malformed trailing-dash pattern.
+
+Workflow verification: continuity/navigation workflow run #53076204060 completed successfully on commit 4a259e28ef318ce964d9a9ce3f8a4ac5c42ea3f3. Its required-record/Markdown-link job and contribution-handling check succeeded. The two editorial commits described above occurred after that workflow run and are not covered by it; a new run must be checked before claiming validation of those latest edits.
+
+Limits: This was a targeted authority and exact-duplication pass, not a line-by-line conceptual audit of all 210 Markdown files. It does not establish that all duplicated arguments, stale claims, broken external links, or unresolved inconsistencies have been found. No research finding, foundational principle, or historical source was changed or deleted.
