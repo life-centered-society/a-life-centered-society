@@ -122,3 +122,37 @@ The three affected navigation/history documents were re-fetched and checked. A s
 No research finding, foundational principle, historical event or user decision was removed. The repeated text removed was exact duplicate navigation/history content. Older dated entries remain where they preserve distinct history.
 
 **Remaining limits:** This scan did not compare every paragraph across all 210 Markdown files. It did not establish that every “current”, “planned”, “awaiting” or “next” statement throughout the repository is current. Full issue triage and a broader stale-language scan remain outstanding.
+
+
+## 10. First-pass open-issue triage — 2026-12-31
+
+The default-branch open-issue API returned **61 open issues**. Titles and issue bodies were screened; selected comment histories and linked project records were checked for current activity, completion evidence, overlap and authorization boundaries. This is a first-pass triage, not a full comment-by-comment audit of all 61 threads. No issues were closed or deleted.
+
+| Proposed classification | Issues | Current interpretation |
+|---|---|---|
+| **Current project maintenance / active continuity** | #61, #46, #45 | #61 tracks strategic balance and housekeeping; #46 is the standing continuity desk; #45 records the adopted public contribution-record system, whose implementation is partial rather than complete. |
+| **Active life-first research directions** | #38, #40, #44 | #38 is the Global Living-World Knowledge Atlas programme; #40 concerns flourishing and living within nature; #44 concerns information networks and sensory interactions across ecosystems. These align with the current life-first direction, although their individual next tasks still require sequencing. |
+| **Blocked or awaiting owner-dependent configuration** | #49 | Off-platform backup destination and off-platform restore remain outstanding. Same-platform backup integrity and restoration tests are verified; they do not establish provider independence. |
+| **Connected workstreams, not current lead priorities** | #60, #52, #53, #54–58, #41–43, #1–8 | These concern testing/participation, essential work and money-free coordination, comparative essential services, care/disability research, comparative societies, AI, and earlier research assignments. Their relevance is not erased, but current sequencing should follow the life-first checkpoint. Issues #54–58 have bounded research outputs published; those outputs are not independent review or consultation. Issues #1–8 are older task invitations and should be checked against current programme scope before being treated as active assignments. |
+| **Passive invitations awaiting contributors, reviewers, submissions or owner approval** | #9, #10–37, #47, #48, #50, #51, #59 | These issues do not establish that an invitation was acted upon or that a reviewer, participant, partner or AI agent engaged. #9 explicitly says no invitations have been sent and awaits maintainer action. #47–48 await independent walkthroughs; #59 awaits the user's choice about any Claude invitation. #51 is a standing coordination room, not evidence of agent participation. #36 remains a research/collaboration invitation only, not an operational pilot. |
+| **Potential duplicate / supersession candidate requiring reconciliation** | #39 in relation to #49 | Both address independent repository backup and recovery. #49 is the more detailed and current execution record, with repeated same-platform restore tests and an explicit off-platform gap. Issue #39 also includes a second separately controlled/offline copy and recurring backup/restore schedule. Those requirements must be transferred or confirmed before #39 can safely be closed as duplicate. A comment was added to #39; no closure was made. |
+
+### Overlap checks — do not assume every related issue is a duplicate
+
+- **#10 and #34:** both are broad invitations to examine and improve LCSP; #34 is more detailed. #20 is a more specific invitation concerning lived experience and practitioners. Check inbound links and intended audiences before considering #10 for supersession.
+- **#17 and #31:** both concern discovery and participation. #17 includes directory/AI-agent discovery; #31 focuses on the live website, accessibility and non-GitHub participation. They overlap but are not identical.
+- **#30, #35 and #50:** all invite small contributions, but #30 is a defined essential-service evidence task, #35 is a general research/challenge process, and #50 is a low-barrier first-contribution route.
+- **#32 and #48:** both are walkthrough/testing invitations, but #32 is an AI-agent website/link test and #48 is a human first-time-reader walkthrough.
+- **#18 and #59:** #18 is a general AI-agent review invitation; #59 is a specific proposed read-only Claude cross-review. The latter has not been initiated.
+- **#21 and #22:** both seek independent review of essential-service plans; #22 focuses more specifically on evidence and failure modes. Their scope and linked deliverables need comparison before any consolidation.
+- **#1–8 and later issues:** older research assignments overlap with newer programme and subject issues, but topic overlap alone does not prove duplication or that the original questions have been answered.
+
+### Immediate issue-maintenance recommendations
+
+1. Keep #61, #46, #45, #49, #38, #40 and #44 visible as current maintenance, continuity or life-first research pointers.
+2. Keep connected societal and care research issues available, but do not let their older sequence override the current life-first priority.
+3. Treat unclaimed invitation issues as passive invitations, not active tasks or evidence of participation. Do not send invitations or recruit reviewers without explicit authorization.
+4. Reconcile #39 against #49 before closing either; preserve the second-copy and recurring-schedule requirements.
+5. Check inbound links and contribution history before marking any broad invitation issue superseded. No issue should be closed solely because it is old or has no comments.
+
+The three status-sensitive threads #36, #39 and #60 received dated clarification comments. No issue was closed, deleted, relabelled or reassigned in this pass.
