@@ -36,6 +36,8 @@ For each task, produce a proportionate report with: question and scope; living s
 
 **Deliverable:** A relationship map supported by sources, including benefits and costs to participants, conditions, counterexamples and uncertainties.
 
+## Cluster B — Plants and pollinators
+
 ### L03 — Plant development
 
 **Question:** What conditions affect plant germination, development, reproduction and population persistence in a specified context?
@@ -60,7 +62,7 @@ For each task, produce a proportionate report with: question and scope; living s
 
 **Deliverable:** A causal evidence map connecting plant and pollinator life stages, relationships, pressures and measured outcomes. Coordinate with existing LCSP Issue #63; its specific scope and constraints take precedence for contributions to that invitation.
 
-## Cluster B — Ecological relationships and recovery
+## Cluster C — Ecological relationships and recovery
 
 ### L05 — Predation and competition
 
@@ -98,7 +100,7 @@ For each task, produce a proportionate report with: question and scope; living s
 
 **Deliverable:** A time-aware assessment of recovery pathways, indicators, limiting conditions, evidence strength and unresolved questions.
 
-## Cluster C — Aquatic ecosystems
+## Cluster D — Aquatic ecosystems
 
 ### L07 — Freshwater ecosystems
 
@@ -124,7 +126,7 @@ For each task, produce a proportionate report with: question and scope; living s
 
 **Deliverable:** An evidence-based account of the selected system and its connections to wider marine and Earth-system processes.
 
-## Cluster D — Human pressures and alternatives
+## Cluster E — Human pressures and alternatives
 
 ### L11 — Human pressures on life
 
