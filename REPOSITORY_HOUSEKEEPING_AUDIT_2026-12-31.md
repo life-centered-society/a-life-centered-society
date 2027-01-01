@@ -583,3 +583,8 @@ Added [Cross-Taxon Evidence on Repeated Disturbance and Next-Generation Renewal]
 ## 2027-01-01 — Ecological capacities across generations synthesis added
 
 Added [Ecological Capacities That Maintain Life Across Generations](ECOLOGICAL_CAPACITIES_MAINTAINING_LIFE_ACROSS_GENERATIONS_2027-01-01.md). It synthesises selected long-term biodiversity experiments, plant–soil microbial legacy research, biodiversity/global-change meta-analysis, functional-redundancy evidence, metacommunity ecology and ecological-memory literature. The seven-capacity framework is explicitly provisional; the note records empirical limits and identifies genetic/evolutionary capacity as the next evidence gap. Checkpoint, evidence register, agenda, Atlas, Earth-system map, decision log, continuity log and connected recovery/ecological-relationship notes updated. Desk research only; no fieldwork, consultation, independent review or workflow pass claimed.
+
+
+## 2027-01-01 — Genetic diversity and adaptive persistence synthesis added
+
+Added [Genetic Diversity, Effective Population Size and Adaptive Persistence](GENETIC_DIVERSITY_EFFECTIVE_POPULATION_SIZE_AND_ADAPTIVE_PERSISTENCE_2027-01-01.md). It records selected evidence and limitations on effective population size, genome-wide variation, inbreeding, gene flow, local adaptation, genetic rescue and multi-generation outcomes. Updated checkpoint, evidence register, agenda, Atlas, decision log, continuity log, ecological-capacities synthesis and Earth-system orientation map. Desk research only; no intervention, fieldwork, consultation, independent review or workflow pass claimed.
