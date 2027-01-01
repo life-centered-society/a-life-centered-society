@@ -182,3 +182,8 @@ Added [Cross-Taxon Life-Cycle Dependencies: Insects, Marine Life, Fungi and Prot
 ## 2027-01-01 — Connected research: ecological recovery and succession
 
 Added [Ecological Recovery, Succession and Long-Term Outcomes for Life](ECOLOGICAL_RECOVERY_SUCCESSION_AND_LONG_TERM_LIFE_OUTCOMES_2027-01-01.md). This connects Earth-system conditions and hydrological disturbance to the broader question of whether organisms, populations, interactions and ecological processes recover. Selected evidence shows that abundance, biomass, richness, species composition, population fitness and ecosystem functions can follow different trajectories. Recovery depends on biological legacies, source populations, suitable physical/chemical conditions, ecological partners, life-cycle completion, disturbance regime and time. This is a connected synthesis, not a replacement of the adopted Earth-system sequence or proof of a universal recovery model.
+
+
+## 2027-01-01 — Comparative recovery across ecosystem settings
+
+Added [Comparative Ecological Recovery Case Matrix — Forest, Wetland, Marine and Soil Systems](COMPARATIVE_ECOLOGICAL_RECOVERY_CASE_MATRIX_2027-01-01.md). The selected comparisons show that water regime, habitat structure, biological legacies, source populations, disturbance sequence and ecological interactions jointly shape recovery. Wetland hydrology can improve before biological assemblages; forest structure can recover before rare species/composition; reef fish may use alternative habitats after coral loss; soil community/function responses depend on habitat legacies and time. This remains connected work and does not change the agreed Earth-system research sequence.
