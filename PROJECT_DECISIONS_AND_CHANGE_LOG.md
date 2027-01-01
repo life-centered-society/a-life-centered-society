@@ -943,3 +943,22 @@ The research reinforces that community placement is not sufficient: personal cho
 **Next:** Find primary studies directly measuring organism/population outcomes and examine underrepresented taxa, especially fungi, microbes, amphibians and less-studied invertebrates. Seek independent marine and freshwater ecology review.
 
 **Accountability:** When a function persists, which organisms maintain it, which organisms are lost, and who benefits or is harmed? Are we actually helping life flourish, or only elaborating theory?
+
+
+## 2026-12-31 — User-approved safeguard: ecosystem functioning is not organismal flourishing
+
+**Status:** User explicitly agreed to add this safeguard while continuing R-09. It is a methodological and interpretive safeguard for life-centred research, not a new foundational societal principle and not a scientific finding claimed to have been proven by LCSP.
+
+**Safeguard:** An ecosystem’s continued functioning is not, by itself, evidence that the organisms within it are surviving well or flourishing. A community may maintain a measured process while particular species or populations decline, relationships are lost, or individual organisms experience worsening conditions. LCSP must examine ecosystem-level functions alongside organism- and population-level outcomes, without treating one as a substitute for the other.
+
+**Rationale:** Aggregate biomass, abundance, production, resource-use efficiency, ecosystem stability or service delivery can conceal unequal outcomes among species, populations, individuals and life stages. A process may persist through replacement organisms even as original populations or relationships are lost. Conversely, organism-level benefits or costs may not be visible in a community aggregate.
+
+**Application:** Where relevant, assess survival, growth, body condition, physiological stress, disease/injury, behaviour, reproduction, recruitment, age structure, mortality, genetic variation and population persistence alongside community composition and ecosystem processes. Identify who benefits, who bears costs, what is displaced or lost, the time horizon, and whether endpoints are direct measures or proxies. Do not assume one common flourishing metric applies across microbes, fungi, plants, invertebrates and vertebrates.
+
+**Recorded research:** [R-09 — Organism- and Population-Level Outcomes in Aquatic Systems](ORGANISM_POPULATION_OUTCOMES_AQUATIC_SYSTEMS_2026-12-31.md).
+
+**Implementation:** Added the research note and updated the R-09 evidence register, portfolio crosswalk, current checkpoint, project status, agent continuity log and marine/freshwater habitat-context note. Each changed file must be fetched back; structural workflow checks do not constitute scientific validation.
+
+**Open questions:** How can organism-level endpoints be compared responsibly across taxa? Which measures are suitable for microbes, fungi and plants? How can long-term demographic outcomes be connected to ecosystem functions without reducing life to one score? What specialist expertise and independent review are needed?
+
+**Accountability:** When an ecosystem function persists or improves, which organisms are actually surviving, reproducing and maintaining viable populations—and which may be declining or paying the cost? Are we actually helping life flourish, or simply elaborating theory?
