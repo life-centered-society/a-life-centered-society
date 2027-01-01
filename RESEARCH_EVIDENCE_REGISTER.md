@@ -3,6 +3,8 @@
 **Status:** Initial tracking register; research tasks are open unless a dated entry below says otherwise.  
 **Purpose:** Make the evidence behind project claims, proposals, and implementation decisions traceable. This register is a work-control document, not a source of findings by itself.
 
+**Interpretation and provenance note:** Dated entries below are navigation and status summaries pointing to the underlying research notes and sources. An entry being added, cited or described in this register does not mean that every source was accessed in full, every claim-to-source match was checked, or a finding was independently reviewed. For the exact evidence, access level, methods, endpoints, limitations and counterevidence, consult the linked research note and its source record. Apply the claim-level checks in the proposed [Living-World Research Operating and Evidence Framework](LIVING_WORLD_RESEARCH_OPERATING_AND_EVIDENCE_FRAMEWORK_2027-01-01.md); that framework itself remains proposed, not adopted. If a register summary and its underlying note differ, flag the discrepancy and verify the source rather than treating the summary as authoritative.
+
 ## Research integrity rules
 
 - Begin with a clear question and identify who and what may be affected.
