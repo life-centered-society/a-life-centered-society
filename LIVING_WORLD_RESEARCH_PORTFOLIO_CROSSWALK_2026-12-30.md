@@ -136,3 +136,12 @@ Key observations: increased neighbour density reduced survival of individual bry
 **User-approved safeguard:** Ecosystem functioning alone does not establish that organisms within the system are surviving well or flourishing. Examine ecosystem processes alongside organism- and population-level outcomes.
 
 **Evidence maturity:** Targeted selected-source desk synthesis; not systematic, not an LCSP meta-analysis, not comprehensive and not independently reviewed. Next: prioritize long-term integrated studies measuring process persistence and organism-level outcomes together, particularly for fungi and microbes.
+
+
+## 13. R-09 integrated ecosystem/population measurement audit — 2026-12-31
+
+Added [R-09 — Audit of Studies Measuring Ecosystem Processes Alongside Population Outcomes](R09_INTEGRATED_ECOSYSTEM_AND_POPULATION_MEASUREMENT_AUDIT_2026-12-31.md).
+
+The selected literature includes partial multi-level designs: long-term marine fish demography and habitat context; grassland studies measuring community productivity/stability alongside population stability; and fungal-diversity experiments measuring ecosystem multifunctionality. These are not interchangeable endpoints. Population stability does not equal individual survival or condition, and process stability does not prove that each microbial taxon flourishes.
+
+The targeted audit does not establish that comprehensive integrated studies are absent. It adds a method requirement to record measured and unmeasured organizational levels/endpoints explicitly and prioritize paired process/demographic studies.
