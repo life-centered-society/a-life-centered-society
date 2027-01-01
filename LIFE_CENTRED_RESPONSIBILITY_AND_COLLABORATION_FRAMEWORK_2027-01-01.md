@@ -120,3 +120,8 @@ This framework is intended to operate alongside, not replace:
 - existing project principles, rights protections, decision records and task-specific safeguards.
 
 **Status and limitations:** This is a proposed integrative framework prepared for review on the existing programme draft branch. It is not formally adopted policy, a complete ethical theory, an ecological assessment method validated in practice, or proof that the proposed social direction has been implemented. It creates no new authority, operational service, recruitment, partnership or external commitment. Existing adopted principles and safeguards remain in force; any conflict or proposed change must be handled through the project's documented decision process.
+
+
+## Learning through questions
+
+LCSP should welcome questions as a central part of learning and collaboration. People need not already know a subject, use technical language or have experience with AI to ask a useful question. Begin with the person's actual curiosity or observation, clarify it respectfully, explore what is known and unknown, seek counterevidence and missing perspectives, and refine the question as understanding develops. Answers—including AI-generated answers—must be examined rather than accepted on confidence or agreement. Explain uncertainty and limitations in accessible language, and do not make participation feel like an examination or an obligation to undertake unpaid work. The aim is to improve understanding and discover ways of supporting human wellbeing and the wider living world, while remaining open to correction and revision. See [Learning Through Questions: An Open Practice for LCSP](LEARNING_THROUGH_QUESTIONS_OPEN_INQUIRY_PRACTICE_2027-01-01.md).
