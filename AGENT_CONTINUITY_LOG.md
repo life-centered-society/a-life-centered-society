@@ -746,3 +746,14 @@ The dated decision record is in [PROJECT_DECISIONS_AND_CHANGE_LOG.md](PROJECT_DE
 - **Version discrepancy:** Current live catalogue lists biomass through 2023/28 data years; older indexed result listed through 2021/26. Use current live page, retain discrepancy.
 - **Next:** Inspect EDI metadata/data tables, search related experiment IDs, check plot/date joinability and direct organism-demographic endpoints.
 - **Limits/status:** No raw-data download/reanalysis, comprehensive archive audit, systematic review or independent specialist review. R-09 remains Draft findings.
+
+
+### 2026-12-31 — Cedar Creek cross-experiment audit continuation
+
+- Added `R09_CEDAR_CREEK_CROSS_EXPERIMENT_ORGANISM_DATA_AUDIT_2026-12-31.md`.
+- E284: microbial rhizosphere sequencing and streptomycete pathogen-suppression assays in E120 plots; page says sampled 2009, catalogue record says 2010.
+- E244: insect/fungal food-web manipulations nested in E120; plant/root and NDVI records; public page inconsistent on plot count (overview 32; detailed methods 41).
+- E249: 38-plot E120 subset with warming; catalogue includes ant response, individual and population phenology, soil microbial enzyme/function, plant biomass, root biomass and soil process records.
+- Small-mammal records exist under other experiments (e.g. E172); do not relabel as E120.
+- EDI links were not accessible in this pass. No raw data, metadata tables, harmonization or joins. R-09 remains Draft findings.
+- Next: inspect package metadata/tables; resolve both discrepancies; assess plot/subplot/date/taxon keys and direct demographic endpoints.
