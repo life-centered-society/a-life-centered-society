@@ -381,3 +381,12 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Current project material:** `ARTHROPOD_GENETIC_PERFORMANCE_AND_MUTUALISTIC_FUNGAL_VARIATION_2027-01-01.md`.
 - **Evidence state:** Arthropod meta-analysis quantitatively inspected (14 studies/14 species/286 populations; overall association weak and nonsignificant; longevity positive, reproduction nonsignificant). Fungal studies are species-/condition-specific and do not establish multi-generation field effects. Decomposer isolate assays indicate potential, not whole-soil process attribution.
 - **Next bounded action:** Pair genomic measures with direct survival, reproduction, recruitment, partner performance and ecosystem-process measurements across taxa and environmental conditions.
+
+
+### LIFE-RENEWAL-01 — Reproductive bottlenecks and next-generation population renewal
+
+- **Scope:** Reproductive interactions, offspring/propagule production and viability, dispersal, germination/hatching/settlement, establishment, maturation, next-generation reproduction and population replacement.
+- **Current project material:** [Reproductive Bottlenecks, Population Renewal and the Human–Nature Question](REPRODUCTIVE_BOTTLENECKS_POPULATION_RENEWAL_AND_HUMAN_NATURE_QUESTION_2027-01-01.md), plus existing pollinator-loss, life-cycle, dormancy/reserve, fish recruitment, host–symbiont and ecological recovery notes.
+- **Evidence state:** Selected plant and marine studies/syntheses show that bottlenecks are stage-specific and context-dependent. No complete cross-taxon or multi-generation evidence map exists; insect, fungal, protist and microbial field-demographic evidence needs further extraction.
+- **Next bounded action:** Extend direct field evidence for insects and fungi, then examine which human pressures affect particular life-cycle transitions and ecological relationships.
+- **Strategic connection:** This research supports, but does not replace, the original human–nature question. The societal line must also investigate ecological limits and the prevention of concentrated power, knowledge and resources.
