@@ -102,9 +102,9 @@ The following is a dated orientation summary updated on 2026-12-30. It is not li
 - A small first-contribution guide and public invitation exist at [Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50). An internal desk simulation found and corrected two discoverability gaps in the register/form route; this is not independent usability testing. No broad public participation, independent validation of the societal framework, or demonstrated real-world benefit has been established by these tests.
 - Specialist research exists, including a preliminary comparative evidence audit of ecosystem information networks. Its limitations and claim-specific findings are recorded in the relevant research documents and issue #44; do not generalize beyond the audited sample.
 
-## 7. Priority work still to complete
+## 7. Connected workstreams and outstanding invitations
 
-Do not start another broad rewrite by default. Continue with bounded tests and evidence-led review:
+The items below remain useful connected workstreams or outstanding invitations, but they are not today's lead priorities. The owner-confirmed life-first research direction governs current sequencing; use the [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md) for the immediate resume point. Do not treat an open issue as an authorised outreach task or evidence of participation. Do not start another broad rewrite by default:
 
 1. **Independent live-site and first-time visitor test (Issue #32):** the existing issue asks a human or independent AI agent to test the live landing page, navigation links, first-time contribution path, and limited accessibility observations. It is open. It is not yet evidence that the test has been completed. A separate novice-human walkthrough may still be needed to test plain-language understanding and actual contribution friction.
 2. **Bounded source-backed AI/human research contribution (Issue #33):** the existing issue asks a researcher or independent AI agent to produce one evidence note on an essential service, using up to five public sources and clearly stating scope, findings, uncertainty, and a next question. It is open. It is not a general onboarding-completion test.
