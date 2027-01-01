@@ -201,3 +201,7 @@ This plan authorises planning and evaluation only. It does not authorise account
 - [Collaboration Platform Requirements and Evaluation Matrix](COLLABORATION_PLATFORM_REQUIREMENTS_AND_EVALUATION_MATRIX_2027-01-01.md) — criteria and decision gates for comparing candidate platforms.
 
 These documents are part of the draft programme package. They do not change the planning-only authorisations in this plan.
+
+## 16. Contributor recruitment and onboarding dependency
+
+The proposed [International Contributor Recruitment and Onboarding Strategy](INTERNATIONAL_CONTRIBUTOR_RECRUITMENT_AND_ONBOARDING_STRATEGY_2027-01-01.md) defines the human and AI participation pathways that any future communication environment must support. Platform evaluation should be informed by its accessibility, identity disclosure, task linkage, moderation, consent, contribution handling and exit requirements. A platform must not be launched as a substitute for clear tasks or actual review capacity.
