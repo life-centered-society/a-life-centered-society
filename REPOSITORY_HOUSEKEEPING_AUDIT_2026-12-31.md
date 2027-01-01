@@ -65,13 +65,13 @@ These are editorial recommendations for this cleanup, not new substantive LCSP p
 
 ## 6. Remaining work before declaring the repository clean
 
-- Compare the two roadmap documents and the phase plan in full.
-- Compare the blueprint family and identify authoritative current versions.
-- Review the full public navigation path from README to dashboard, participation and research materials.
-- Triage the 61 open issues against current project direction and actual state; retain unresolved decisions and dissent.
-- Search for duplicated paragraphs and stale “next step”, “current phase”, “not yet resumed”, “planned”, or “awaiting” statements in top-level documents.
-- Inspect links and workflows before any directory reorganisation.
-- After each substantive edit, fetch the changed files back and run structural checks; report workflow state accurately. Structural checks do not validate scientific claims.
+- **Roadmaps:** role statements and current-sequencing authority have been clarified, but a full content/provenance comparison of both roadmaps and the connected phase plan remains incomplete.
+- **Blueprint family:** document roles and authority statements have been compared and clarified. The seven detailed parts have had an exact-paragraph overlap scan, but a line-by-line conceptual comparison of every companion chapter, claim, cross-reference and implementation dependency remains incomplete.
+- **Public navigation:** continue a full path check from README through dashboard, participation, research and contribution-handling materials, including live-site behaviour and independent first-time-reader testing. Existing source-level checks do not replace those tests.
+- **Open issues:** the first-pass issue triage and selected overlap-group comment-history reviews are recorded in Sections 10 and 14. Issue #39 was closed as a duplicate of #49; the latest earlier snapshot showed 60 open issues. A full comment-by-comment review of every remaining issue and all inbound references has not been completed.
+- **Repository-wide duplication/status scan:** exact duplicate and stale-status checks have covered selected top-level documents, the seven blueprint parts and selected research-register entries. No global line-by-line duplicate scan of all 210 Markdown files has completed.
+- **Links and organisation:** inspect all relevant internal/external links and workflow assumptions before any directory reorganisation. No files have been moved.
+- **Validation:** after each substantive edit, fetch changed files back and check the latest workflow. Structural checks do not validate scientific claims, practical feasibility or independent review.
 
 ## 7. Current project orientation to preserve
 
