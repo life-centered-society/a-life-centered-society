@@ -1314,3 +1314,18 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Unresolved questions:** Task prioritisation and capacity; reviewer suitability and independence; field-observation and accessible contribution routes; contributor recognition and compensation where relevant; technical atlas implementation; sensitive-data stewardship; review and moderation capacity; and programme evaluation.
 
 **Implementation status:** Five coordinated draft documents were created on branch `draft/science-of-life-programme-blueprint-2027-01-01` and links were added to the README, existing research programme, evidence register and dashboard. The changes are proposed for review and have not been merged into `main`. No external participation, staffing, independent review, fieldwork, consultation, pilot or ecological benefit is claimed. Formal adoption remains pending.
+
+## 2027-01-01 — Preliminary scientific coverage audit of the proposed life-first programme
+
+**Status:** Review finding recorded on the programme draft branch. This is a preliminary scope assessment, not a formal adoption of new research assignments or a claim of exhaustive scientific review.
+
+**Finding:** The twelve proposed initial tasks offer useful bounded starting points but do not yet provide balanced coverage of the programme's full stated scope. Areas requiring explicit mapping include origins and evolution; animal life beyond pollinators and predator–prey examples; parasites, pathogens and disease ecology; integrated terrestrial ecosystems; Earth-system dynamics; long-term ecological and evolutionary change; and organism-level physiology and functioning.
+
+**Rationale:** A programme that names life and Earth systems broadly must avoid allowing a small starter portfolio to become an accidental definition of what counts as important. Missing task entries do not necessarily mean missing project research: existing LCSP inquiries, research notes and evidence records may already cover some areas. They should be mapped before creating duplicate assignments.
+
+**Direction for further review:** Complete a crosswalk between the programme's scientific scope, the twelve proposed tasks and existing LCSP research. Identify genuine gaps, overlaps, scale and taxonomic imbalances, then propose additions or revisions only where justified. Consider how organism, population, community, ecosystem and Earth-system scales and different time horizons connect.
+
+**Qualifications:** This audit is preliminary and not an exhaustive literature review, external expert assessment or independent scientific review. It does not establish a definitive taxonomy of life sciences or prioritise particular taxa or disciplines. No new assignment is launched or staffed.
+
+**Implementation status:** Added a coverage-audit section to the programme blueprint on the existing draft branch. The programme package remains a draft for review and has not been merged or formally adopted.
+
