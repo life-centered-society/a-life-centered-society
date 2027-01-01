@@ -1368,3 +1368,13 @@ Added [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD
 - **Limits:** Selected primary-study desk extraction only. No systematic search/screening, formal evidence grading, raw-data reanalysis, meta-analysis, fieldwork, consultation or independent specialist review. Abstracts and accessible article descriptions informed parts of the extraction; full methods/supplementary materials remain outstanding. No population-wide conclusion is inferred.
 - **Next action:** Find field studies pairing fine-scale temperature/oxygen/prey exposure with identified cohorts and later settlement/recruitment; broaden to additional marine taxa beyond fish and decapods. Integrate with existing water-life-stage work without duplicating salinity studies.
 - **No consequential external action:** No outreach, recruitment, account creation, platform setup, spending, permissions change or merge to `main`.
+
+### 2027-01-01 — Field-based marine cohort evidence
+
+- **Purpose:** Extend climate-exposure research from experimental responses to field-based cohort, dispersal, settlement and nursery evidence.
+- **Sources inspected:** Raventós et al. (2021) Mediterranean nine-species fish assemblage; Fennie et al. (2023) black rockfish; 2024 Gulf of Alaska Pacific cod nursery/heatwave study; 2021 North Sea lesser sandeel study; 2023 Peruvian anchovy temperature × prey experiment. Full citations and links are in the new note.
+- **Work performed:** Compared otolith-based field reconstruction, field nursery observations, population/individual associations and controlled temperature × prey manipulation. Recorded shorter pelagic larval duration under warmer conditions, nonlinear growth-settlement relationships, prey/predator mediation, multidimensional nursery function and life-stage-specific responses.
+- **Changes made:** Added `FIELD_BASED_MARINE_COHORT_EVIDENCE_TEMPERATURE_GROWTH_DISPERSAL_AND_NURSERY_OUTCOMES_2027-01-01.md`; updated the evidence register, checkpoint, dashboard, Earth-system orientation map, decisions log and continuity log.
+- **Limits:** Selected-study desk synthesis only; no systematic search/screening, complete full-text extraction, formal evidence grading, raw-data analysis, meta-analysis, fieldwork, consultation or independent review. No universal response or population-wide causal claim.
+- **Next action:** Examine coral/invertebrate recruitment and plankton-food-web timing, then assess evidence for links from early exposure through later reproduction and population renewal. Avoid duplicating existing salinity and hydrology work.
+- **No external or consequential action:** No outreach, recruitment, spending, account/platform setup, permission changes or merge to `main`.
