@@ -479,3 +479,12 @@ Added [Local Persistence, Dormant-Stage Emergence and Recolonisation After Dryin
 **Interpretive result:** similar post-refill composition does not identify the source or prove same-individual survival. Local seed banks/refuges can contribute, but can be depleted; external dispersal can restore taxa and functions, with timing effects. Survival, lineage continuity, composition and ecosystem function remain distinct. No flagship case selected.
 
 **Next:** examine source-attribution methods and field designs; assess repeated-cycle seed-bank depletion; follow post-emergence feeding, growth, reproduction and recruitment across more taxa and habitats. Selected-source desk synthesis only; no systematic review, field source attribution, fieldwork or independent review.
+
+
+### 2027-01-01 — Source-attribution methods for post-disturbance recovery
+
+Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and Inference Guide](SOURCE_ATTRIBUTION_METHODS_FOR_POST_DISTURBANCE_RECOVERY_2027-01-01.md). It compares eDNA/sedimentary DNA, individual population-genetic assignment, parentage/close-kin analysis, strain-resolved metagenomics, mark–recapture/PIT/telemetry, dormant seed/cyst/egg emergence assays, exclusion/addition experiments and hydrological source mapping. It distinguishes DNA detection, organismal presence, viability, local origin, external origin, establishment, demographic contribution and flourishing.
+
+**Key result:** eDNA alone does not prove a living local organism or its source; genetic assignment requires distinguishable and adequately sampled sources; individual tags can separate survival from emigration when detection is modelled; emergence assays establish local propagule potential, not necessarily its contribution to natural recovery. Integrated, taxon-specific, repeated sampling is strongest. No flagship case selected.
+
+**Next:** compare field-tested attribution designs in temporary ponds/intermittent streams; examine dormant-bank replenishment/depletion; assess microbial strain tracking and under-studied fungi, protists and groundwater organisms. Selected-source methods synthesis only; no field attribution, systematic review or independent review.
