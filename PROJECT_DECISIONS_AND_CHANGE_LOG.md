@@ -1239,3 +1239,8 @@ Added [Genetic Diversity, Effective Population Size and Adaptive Persistence](GE
 ## 2027-01-01 — Cross-taxon genetic persistence and dormancy (research comparison; no new foundational decision)
 
 Added [Cross-Taxon Genetic Persistence, Dormancy and Population Renewal](CROSS_TAXON_GENETIC_PERSISTENCE_DORMANCY_AND_RENEWAL_2027-01-01.md). It compares plant seed-bank resurrection, microbial experimental evolution and lake field time series, bacteria–phage interactions, fungal pathogen mating/gene flow, and the current insect evidence gap. The 2024 arthropod meta-analysis was identified but quantitative findings were not extracted. This is a bounded selected-source comparison, not a systematic review or universal taxonomic conclusion. No new foundational principle or intervention follows.
+
+
+## 2027-01-01 — Arthropod performance and mutualistic fungal variation (research synthesis; no new foundational decision)
+
+Added [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD_GENETIC_PERFORMANCE_AND_MUTUALISTIC_FUNGAL_VARIATION_2027-01-01.md). Quantitative inspection of the 2024 arthropod meta-analysis found weak/nonsignificant overall association of neutral genetic diversity with performance, with a positive longevity association and inconclusive reproduction association. Selected AMF studies show genotype-by-host/environment interactions; decomposer fungal assays examine substrate-use potential. No generalisation across taxa, new foundational principle or intervention follows.
