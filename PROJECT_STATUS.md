@@ -75,3 +75,9 @@ Added [R-09 — Audit of Studies Measuring Ecosystem Processes Alongside Populat
 Selected studies show partial integration of ecosystem processes with population-level stability or demographic rates. Examples include an eight-year marine damselfish study of survival, fecundity, recruitment and persistence; a 17-year grassland experiment linking community productivity/stability with population stability; and multilevel grassland and fungal-function experiments. These designs remain incomplete for organismal flourishing: population stability is not individual survival, and ecosystem multifunctionality is not the condition of every microbial taxon.
 
 The audit does not claim that comprehensive integrated studies are absent. It recommends recording exactly which organizational levels and endpoints each study measures and prioritizing paired long-term process and organism/population measurements. R-09 remains Draft findings.
+
+## R-09 long-term and life-stage integrated evidence audit — 2026-12-31
+
+Added [R-09 — Long-term and Life-Stage-Aware Evidence Audit](R09_LONG_TERM_LIFE_STAGE_INTEGRATED_EVIDENCE_AUDIT_2026-12-31.md). New evidence illustrates life-stage-specific habitat trade-offs (French grunt juvenile survival versus growth), spatial variation in the relationship between juvenile microhabitat and later reef-fish abundance, the multi-level design of Cedar Creek E120, and the distinction between community and population stability in a 17-year grassland experiment.
+
+The method implication is to record life stage, spatial context, duration, organizational level, measured endpoint, proxy and unmeasured outcome. Cedar Creek's stated measurement aims are a research-platform description, not proof that every organism group has complete datasets or that all measures have been jointly analysed. R-09 remains Draft findings; this is targeted desk research, not systematic or independently validated.
