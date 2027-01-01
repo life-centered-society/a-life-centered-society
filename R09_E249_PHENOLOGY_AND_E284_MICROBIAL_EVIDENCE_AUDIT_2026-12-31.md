@@ -22,9 +22,11 @@ This is useful evidence that E249 collected phenology observations in a climate-
 
 The current experiment page says E249 used **38** E120 plots: 14 monocultures, nine 4-species plots, nine 16-species plots and six 32-species plots. It describes a split-plot diversity × warming design with control, low and high heat subplots.
 
-The 2012 LTER proposal instead describes BAC as using **32** plots, with a different description of treatment structure: warming crossed with a 40% precipitation reduction via rainout shelters, and it reports early experimental years. These documents may describe different phases or revisions of the BAC design, or may contain inconsistent summaries. They must not be merged into one assumed fixed design. The precise chronology of plot selection and treatment changes needs the original treatment tables and dataset metadata.
+The 2012 LTER proposal instead describes an earlier/planned BAC configuration of **32** plots and warming crossed with a 40% precipitation reduction via rainout shelters. The peer-reviewed 2015 phenology paper's methods confirm that the implemented 2008–2011 warming study selected **38** plots (14 monocultures, nine 4-species, nine 16-species and six 32-species plots), each divided into three subplots: ambient control, low warming and high warming. Thus, for the published 2009–2011 phenology study, the 38-plot heat-treatment design is supported by the primary paper; the earlier proposal should be retained as a historical design/proposal description, not treated as the final implemented phenology design. The reason for the change from the 32-plot/rainfall-treatment proposal is not established here.
 
-This matters for interpretation: the 2009–2011 phenology records may have been collected under a treatment configuration that differs from the current summary page. Before linking phenology to temperature, rainfall, NDVI, biomass or soil variables, reconstruct the treatment history by plot, subplot and year.
+Crucially, the phenology observations did **not** cover all 38 plots. The paper says observations were restricted to nine 16-species plots and two 32-species plots, where target species were more represented. Up to three tagged individuals per target species were followed in each subplot of eleven plots planted with 16 or 32 species. The population-level observations were also made in the marked strips in each subplot. This narrower sampling frame must be used when considering any join to other E249 measurements. The paper also says the diversity term was not included in its phenology analyses because the study was not designed to examine diversity effects on flowering and most measurements came from 16-species plots.
+
+Before linking phenology to other E249 temperature, rainfall, NDVI, biomass or soil variables, verify plot/subplot keys and treatment-year coverage. Do not infer that the phenology dataset represents all 38 plots or provides a balanced factorial test of plant diversity.
 
 ## 2. E284: distinguish two related microbial studies
 
@@ -76,17 +78,17 @@ Publicly established:
 - E284 sequence accessions SRA019985 and SRR786944; Dryad DOI 10.5061/dryad.2fc8m3; E284 culture-based antagonism record in Cedar Creek catalogue.
 
 Not established in this audit:
-- the actual variable names, observation units, sampling dates, species lists and individual IDs in E249 phenology files;
-- whether individual phenology observations can be matched to population phenology records or E249 treatment/plot/subplot keys;
-- whether the E249 phenology records include reproductive output, seed set, survival, or only timing of phenophases;
+- the actual variable names, raw individual IDs, sample-level dates and missingness in E249 phenology files, despite the published paper clarifying the observation protocol and derived measures;
+- whether the E249 phenology records can be matched by plot/subplot/week to population phenology, treatment, NDVI, biomass and soil packages;
+- whether any unreported reproductive outcomes such as seed set, seed viability, recruitment or subsequent survival were measured elsewhere; the 2015 phenology paper itself reports timing/status, not those outcomes;
 - whether E249 microbial-function, soil chemistry, plant biomass, NDVI and phenology data share plot/subplot/date keys;
 - whether the E284 48-sample and 60-sample studies share any individual sample identifiers or can be legitimately integrated;
 - whether E284 sequence/OTU tables and antagonism data share sample IDs and treatment metadata in the archived files.
 
 ## 5. Next research steps
 
-1. Obtain the E249 package metadata and data tables for knb-lter-cdr.575.newest and .576.newest; document variable definitions, units, observation unit, taxonomic scope, dates, sample size, plot/subplot identifiers and missingness.
-2. Obtain E249 treatment tables and reconstruct treatment changes from 2009 to 2015, resolving the 32-versus-38 plot discrepancy and precipitation-treatment description.
+1. Obtain E249 package metadata and data tables for knb-lter-cdr.575.newest and .576.newest; reconcile raw columns and IDs with the published weekly tagged-individual and population-strip phenology protocol; document sample size, missingness, species, plot/subplot and dates.
+2. Obtain E249 treatment tables and reconstruct the transition from the 2012 proposal's 32-plot/rainfall-treatment description to the 38-plot heat-only design confirmed in the 2015 paper; distinguish treatment chronology from actual phenology sampling.
 3. Inspect E249 package .591 (microbial functions), .600 (ants), .386 (plant biomass), .623 (soil moisture), .624 (nitrate/ammonium) and associated metadata for compatible keys.
 4. Obtain Dryad files for DOI 10.5061/dryad.2fc8m3 and inspect whether they share sample identifiers with E284 sequencing/antagonism records; keep the 2013 and 2014 study samples separate unless evidence demonstrates overlap.
 5. If data access succeeds, build a documented variable/identifier crosswalk before statistical analysis. Do not claim integrated evidence until a reproducible join is demonstrated.
