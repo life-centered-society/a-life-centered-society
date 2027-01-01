@@ -1675,3 +1675,16 @@ Extended the existing [Water Systems — Comparative Evidence Map](WATER_SYSTEMS
 **Implementation:** Added a targeted section to the comparative water-systems map and updated the evidence register, checkpoint, dashboard and continuity record on the existing draft branch. Source access and limitations are documented in the map. No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review was conducted.
 
 **Unresolved:** Which timing shifts translate into reduced fitness or recruitment; when partner redundancy buffers versus fails; whether aquatic–terrestrial subsidies remain available at the right time and quality; how flow timing affects host-fish/mussel recruitment; and whether repeated disturbances create cumulative or delayed mismatch.
+
+
+## 2027-01-01 — Treat host-dependent mussel reproduction as a multi-stage ecological relationship
+
+**Status:** User-authorised continuation of existing life-first desk research; this records a research interpretation, not a new formal policy decision.
+
+**Finding:** Freshwater mussel reproduction can depend on compatible fish hosts during the larval stage. For western pearlshell in Oregon, an eleven-year watershed survey found coho salmon abundance positively associated with mussel observations, while authors identified unresolved host identity/adaptation and possible timing asynchrony between glochidial release and juvenile salmon presence. This is association, not evidence of successful infestation or recruitment. Comparative demographic studies show that population growth and hydrological relationships differ among mussel species and life-history strategies.
+
+**Implication:** Research must distinguish adult persistence, reproductive condition, larval release, host compatibility, temporal/spatial encounter, attachment, metamorphosis, juvenile settlement and later recruitment. Fish are not simply co-occurring species: they are part of the mussel life cycle and dispersal pathway. Do not infer successful reproduction from adult counts or host co-occurrence.
+
+**Implementation:** Added a host-dependent mussel life-cycle section to the comparative water-systems map and updated the evidence register, checkpoint, dashboard and continuity record on the existing draft branch. Allard et al. (2017) is flagged for full-text retrieval; its full text was not obtained in this pass.
+
+**Unresolved:** Effective host identity and local adaptation; annual synchrony between glochidial release and fish age/size classes; infestation and metamorphosis rates in the wild; juvenile settlement/survival; delayed recruitment signals in long-lived adults; and species-specific flow needs.
