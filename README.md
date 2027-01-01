@@ -153,10 +153,6 @@ The essential-services research now includes an initial long-term-care compariso
 
 The next care research layer examines [self-directed home and community care](SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md): participant autonomy, support brokers, administrative assistance, backup, randomised evidence and the gap between choice and actual service capacity. See Issue #55. Existing Medicaid models are money-based and do not validate money-free provision.
 
-
-The next care research layer examines [self-directed home and community care](SELF_DIRECTED_HOME_AND_COMMUNITY_CARE_RESEARCH_2026-12-30.md): participant autonomy, support brokers, administrative assistance, backup, randomised evidence and the gap between choice and actual service capacity. See Issue #55. Existing Medicaid models are money-based and do not validate money-free provision.
-
-
 The care research now includes [disability-led perspectives on self-directed support](DISABILITY_LED_PERSPECTIVES_ON_SELF_DIRECTED_SUPPORT_2026-12-30.md), including Independent Living principles, supported decision-making, administrative burden and worker availability. See Issue #56. The central question is how to ensure a right to choose does not become a duty to administer.
 
 
@@ -168,7 +164,7 @@ The latest research examines [institutionalisation, coercive care and genuine co
 The institutionalisation research has also been expanded with NCI-IDD measures of lived choice and privacy, and the US Protection and Advocacy system as an example of investigation and rights-remedy infrastructure. See Sections 6A–6B of the [research note](INSTITUTIONALISATION_COERCIVE_CARE_AND_COMMUNITY_LIVING_RESEARCH_2026-12-30.md).
 
 
-**Structural validation:** Continuity workflow [#52879332885](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52879332885) passed on commit `ac6ebb951844217808edf420611fbdf339081411`: 183 Markdown files scanned, 684 relative links checked, required continuity files/targets present, and the contribution-record check passed across 57 issue/PR records (one public handling record, Issue #18). This validates repository structure and required record fields only; it does not validate research claims, legal analysis, independent review, usability or real-world outcomes.
+**Historical structural validation (2026-12-30):** Continuity workflow [#52879332885](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52879332885) passed on commit `ac6ebb951844217808edf420611fbdf339081411`: 183 Markdown files scanned, 684 relative links checked, required continuity files/targets present, and the contribution-record check passed across 57 issue/PR records (one public handling record, Issue #18). This validates repository structure and required record fields only; it does not validate research claims, legal analysis, independent review, usability or real-world outcomes.
 
 
 ## Community living and support workforce research
@@ -176,7 +172,7 @@ The institutionalisation research has also been expanded with NCI-IDD measures o
 Latest care research: [Community Living, Lived Experience and the Support Workforce](COMMUNITY_LIVING_LIVED_EXPERIENCE_AND_SUPPORT_WORKFORCE_RESEARCH_2026-12-30.md), tracked in [Issue #58](https://github.com/life-centered-society/a-life-centered-society/issues/58). It examines first-person and staff accounts, transition outcomes for people with extensive support needs, continuity of support, workforce capacity and restrictive-practice measurement. Research only; no model or pilot adopted.
 
 
-**Current phase — testing, verification and meaningful participation:** The user-approved direction and work sequence are in [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md), tracked in [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60). This phase prioritises claim-level source audits, practical failure testing and accessible participation before any live trial. No affected-person consultation, pilot or real-world benefit is yet claimed.
+**Connected workstream — testing, verification and meaningful participation:** The user-approved work plan is in [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md), tracked in [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60). It remains connected project work, not the current lead subject; the owner-confirmed life-first research direction governs current sequencing. No affected-person consultation, pilot or real-world benefit is claimed.
 
 
 **First evidence-checking pilot:** [Claim-checking report](INITIAL_CLAIM_CHECKING_PILOT_COMMUNITY_LIVING_AND_CARE_2026-12-30.md). Five claim groups were checked; one factual wording error was corrected and one important participant-selection limitation added. This is a small exploratory check, not a representative audit or independent human review.
