@@ -1168,3 +1168,8 @@ Added [Ecological Relationships: Food Webs, Mutualisms and Ecosystem Processes](
 ## 2027-01-01 — Research record: life-cycle dependencies
 
 Added [Life-Cycle Dependencies and Stage-Specific Ecological Requirements](LIFE_CYCLE_DEPENDENCIES_AND_STAGE_SPECIFIC_ECOLOGICAL_REQUIREMENTS_2027-01-01.md) as implementation of the established life-first research direction and the user's agreement to examine complete life-cycle dependencies. This is not a new foundational decision or policy adoption. The note distinguishes developmental transitions, habitat changes, biotic partners, reproduction and next-generation establishment, using selected amphibian, orchid and plant recruitment evidence. It makes no universal life-cycle or dependency claim. No systematic review, fieldwork, consultation or independent review occurred.
+
+
+## 2027-01-01 — Research record: cross-taxon life-cycle dependencies
+
+Added [Cross-Taxon Life-Cycle Dependencies: Insects, Marine Life, Fungi and Protists](CROSS_TAXON_LIFE_CYCLE_DEPENDENCIES_INSECTS_MARINE_LIFE_FUNGI_PROTISTS_2027-01-01.md) as continuation of the user-confirmed life-cycle inquiry within the established life-first direction. This is not a new foundational decision or policy adoption. The note compares stage-specific host/resource needs, habitat shifts, fungal partner dependencies and protist knowledge gaps. It distinguishes juvenile density from adult recruitment and spore/organism detection from successful development. No systematic review, fieldwork, consultation or independent review occurred.
