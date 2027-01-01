@@ -736,3 +736,13 @@ The dated decision record is in [PROJECT_DECISIONS_AND_CHANGE_LOG.md](PROJECT_DE
 - **Long-term outcome:** A 17-year grassland study distinguished community productivity/stability from population stability; neither establishes individual survival or flourishing.
 - **Method rule:** Record life stages, spatial scale, time horizon, endpoints, proxies, and unmeasured outcomes. Distinguish research objectives from completed datasets and analyses.
 - **Limits/status:** Targeted desk audit only; R-09 remains Draft findings, not systematic review or independent specialist validation.
+
+### 2026-12-31 — R-09 Cedar Creek E120 public dataset coverage audit
+
+- **New audit:** [R-09 — Cedar Creek E120 Public Dataset Coverage Audit](R09_CEDAR_CREEK_E120_PUBLIC_DATASET_COVERAGE_AUDIT_2026-12-31.md).
+- **Current catalogue coverage:** Plant aboveground biomass 1996–2023 (28 data years); arthropod sweep-net sampling 1996–2006 (10); root biomass 1997–2017 (11); soil carbon and soil nitrogen 1994–2017 (8 data years each); other plant/soil measures have shorter or sparse coverage.
+- **Partial integration:** Clark et al. 2015 supplementary E120 data pair plant biomass and soil nitrate with sweep-net insect count and richness. This does not measure individual insect survival, condition or reproduction.
+- **Coverage caution:** E120's stated aims include small mammals and soil fungi, bacteria, earthworms and other soil organisms, but matching datasets were not visible in the E120 catalogue listing inspected. This does not prove absence from other identifiers or archives. Distinguish date spans from actual number of sampling years.
+- **Version discrepancy:** Current live catalogue lists biomass through 2023/28 data years; older indexed result listed through 2021/26. Use current live page, retain discrepancy.
+- **Next:** Inspect EDI metadata/data tables, search related experiment IDs, check plot/date joinability and direct organism-demographic endpoints.
+- **Limits/status:** No raw-data download/reanalysis, comprehensive archive audit, systematic review or independent specialist review. R-09 remains Draft findings.
