@@ -116,3 +116,11 @@ The water domain now has three linked first-pass notes: [hydrology and water–l
 The water domain now includes a comparative evidence map across [groundwater-dependent ecosystems, temporary waters, rivers/floodplains/hyporheic zones and estuarine/coastal transitions](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md). Selected findings reinforce the need to trace hydrological event sequences, organism microhabitats and life stages together. Connectivity and water-level change are not universally beneficial or harmful; effects vary with taxa, timing, duration, temperature, habitat and reproductive strategy. Groundwater research is geographically/ecologically biased, and aggregate ecosystem measures remain distinct from organism/population outcomes.
 
 Next bounded task: construct a paired primary-study exposure–outcome matrix, including measured microhabitat exposure, stage-specific endpoint and later-life carry-over. Expand underrepresented fungi, protists, microbial eukaryotes, groundwater fauna, aquatic plants and marine invertebrates. No flagship case selected. This remains selected-source desk research, not systematic review or independent assessment.
+
+
+
+### 2027-01-01 — Primary-study exposure–outcome matrix added
+
+The water-domain research now includes a [primary-study exposure–outcome matrix](PRIMARY_STUDY_WATER_EXPOSURE_OUTCOME_MATRIX_2027-01-01.md) with selected studies on groundwater fauna, temporary-pond ciliates and microbial eukaryotes, aquifer microbial communities, aquatic plant seedlings, marine gastropod larvae and soil protists. The matrix distinguishes direct experimental exposure, habitat-level field measurements and molecular community proxies. It reinforces that community reassembly after refill is not proof of individual survival, and that DNA/gene-copy metrics are not direct organism-condition measures.
+
+Next: strengthen direct fungal/protist endpoints, field-paired groundwater porewater and fauna studies, marine larval settlement/juvenile survival, and aquatic-plant follow-up through reproduction. No flagship case selected. This remains targeted selected-study extraction, not systematic review or independent assessment.
