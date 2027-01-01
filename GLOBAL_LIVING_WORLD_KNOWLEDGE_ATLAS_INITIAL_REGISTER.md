@@ -165,3 +165,10 @@ This register is an initial navigation layer and work plan. It does not mean eve
 - **Working distinction:** Functional compensation means a component maintains or partly replaces a specified function after loss elsewhere. Restoration of a specified function is not the same as restoration of composition or relationships. Broader system recovery requires evidence across relevant functions, costs, timescales and future vulnerability. Reorganisation may create a viable alternative state; difference from a historical state alone does not prove poor health.
 - **Next bounded action:** Inspect methods, uncertainty and supplementary data; compare multiple functional endpoints with composition and subsequent-disturbance response; include cases where reorganisation supports viable or improved outcomes; and seek specialist review. Do not infer whole-system flourishing from one aggregate measure.
 
+
+
+## 3. First-pass coverage audit pointer — 2027-01-01
+
+The [Living-World Research Portfolio Crosswalk, Section 16](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md#16-living-world-coverage-and-balance-audit--2027-01-01) now records an index-led coverage matrix across major organism groups, habitats, scales, life stages, evolutionary processes, Earth-system conditions and geography. It distinguishes named programme scope from registered topics, selected-source syntheses, primary-study/data audits, systematic synthesis and actual independent review or participation.
+
+This is a first-pass map of LCSP's current materials, not a census of global scientific knowledge or a complete repository audit. Its gaps describe thin or untraceable project coverage, not proof that research does not exist. The matrix deliberately does not impose equal paper quotas or select a new flagship question. Agents should use it to guide careful source tracing and portfolio balancing while preserving evidence maturity and the distinction between ecosystem functioning and organism/population outcomes.
