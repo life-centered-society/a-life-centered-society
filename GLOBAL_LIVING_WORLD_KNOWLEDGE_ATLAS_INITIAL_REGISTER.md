@@ -297,3 +297,13 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Project note:** [Predator loss and trophic regulation](PREDATOR_LOSS_REPLACEMENT_AND_TROPHIC_REGULATION_2027-01-01.md).
 - **Evidence state:** Selected field experiments and meta-analyses show predator identity, functional traits and timing matter; predator diversity can strengthen or dampen cascades depending on food-web structure. Long-term sea-otter evidence shows geographically and temporally variable effects; Yellowstone evidence shows predator return alone may not restore riparian systems where hydrology has changed.
 - **Next bounded action:** Examine host/symbiont loss and partner switching with complete life-cycle endpoints.
+
+
+## Partner loss and host–symbiont dependencies
+
+**Atlas topic:** partner switching, host–symbiont dependencies and life-cycle completion.  
+**Project source:** [Host–Symbiont Loss, Partner Switching and Complete Life-Cycle Support](HOST_SYMBIONT_LOSS_PARTNER_SWITCHING_AND_COMPLETE_LIFE_CYCLE_2027-01-01.md).  
+**Scope:** selected comparisons across orchid–fungal associations, aphid–*Buchnera*, coral–Symbiodiniaceae and protist prey/symbiont dependencies.  
+**Evidence maturity:** targeted selected-source synthesis; includes experimental symbiont replacement, field-linked orchid seed-baiting/partner identification, review evidence and coral transgenerational symbiont-composition observations.  
+**Key caution:** ontogenetic partner shifts, shuffling, acquisition and replacement after partner loss are not interchangeable. Partner presence or a single improved trait does not establish full life-cycle support or population recovery.  
+**Gaps:** field rates and causes of replacement; partner persistence and functional equivalence; offspring viability, recruitment and multi-generation host outcomes.
