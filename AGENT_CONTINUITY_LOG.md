@@ -1037,3 +1037,8 @@ The comparison preserves counterweights: groundwater studies have geographic/eco
 Updated the checkpoint, research agenda, evidence register, Atlas register, Earth-system orientation map, decision implementation status, housekeeping audit and this continuity log. Next: construct a primary-study paired exposure–outcome matrix with actual microhabitat measurements and carry-over endpoints; broaden fungi, protists, microbial eukaryotes, groundwater fauna, aquatic plants and marine invertebrates. Fetch all changed files back and check workflow status.
 
 Completion boundary: selected-source comparative synthesis only; not systematic review, formal evidence grading, raw-data analysis, fieldwork, consultation, Indigenous knowledge-holder engagement or independent specialist review. No external participation or real-world action is claimed.
+
+
+### 2027-01-01 — Comparative water-system record reconciliation
+
+The comparative water-system note and all seven linked project records plus the Earth-system orientation map were fetched back after commit; the new note and navigation pointers were present. Coordination Issue #61 received progress comment 8287320990: https://github.com/life-centered-society/a-life-centered-society/issues/61#issuecomment-8287320990. Continuity workflow run 53176787942 was triggered by the final project-record commit and was pending at this checkpoint; do not report it as passed until its conclusion is fetched.
