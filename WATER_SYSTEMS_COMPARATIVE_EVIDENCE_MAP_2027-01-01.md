@@ -198,6 +198,38 @@ Sources:
 - Castillo et al. (2023), “Community Patterns and Environmental Associations for the Early Life Stages of Fishes in a Highly Transformed Estuary.” https://doi.org/10.1007/s12237-022-01139-w
 - Boehlert & Mundy (1987), “Recruitment Dynamics of Metamorphosing English sole to Yaquina Bay, Oregon.” https://storage.googleapis.com/nmfs_odp_swfsc/Publications/Files/CR/1987/8710.pdf
 
+### Groundwater protists, viruses and measured microbial activity — targeted extension (2027-01-01)
+
+This extension asks a more specific question than which organisms or genes occur in groundwater: **which organisms are demonstrably active, what interactions occur, and which ecosystem processes can be measured?** It adds selected studies with different levels of evidence. They are not pooled because their habitats, methods and endpoints differ.
+
+**Protist diversity and grazing**
+- Risse-Buhl et al. (2013), “Phagotrophic protist diversity in the groundwater of a karstified aquifer,” sampled a karst aquifer in the Thuringian Basin, Germany. Cultivation/enrichment yielded estimated cultivable protist abundance up to 8,000 cells/L, including flagellates, naked amoebae and a ciliate morphospecies. Morphology and sequence evidence supported the hypothesis that small protists occupy fracture/fissure surfaces and feed on biofilm-associated or suspended bacteria. This is direct evidence that cultivable phagotrophic protists occur in that aquifer, but the proposed feeding relationships were not quantified as in-situ grazing rates or food-web energy transfer. The available PubMed record/abstract was inspected, not the full article.
+- A 2002 field study of an organically contaminated Cape Cod sandy aquifer plume found substantial protist abundance, with patterns related to dissolved organic carbon quality and estimated age. Bottle incubations found that protist presence increased bacterial growth rate under some labile-carbon amendments. The authors interpreted field abundance ratios as consistent with grazing on attached and unattached bacteria. This is valuable field-plus-incubation evidence, but the plume is contaminated and unusually carbon-enriched; it cannot be treated as a baseline for pristine or oligotrophic aquifers. The accessible abstract was inspected, not the full article.
+
+**Viruses and host interactions**
+- Gios et al. (2024), “High niche specificity and host genetic diversity of groundwater viruses,” analysed 16 groundwater metagenomes across differing physicochemical conditions and recovered 1,571 viral genomes grouped into 468 high-quality viral operational taxonomic units. At least 15% showed evidence of transcriptional activity. Host links were computational predictions for a subset, not direct infection experiments; the authors infer that resource limitation may constrain lysis. The study supports viral activity and strong niche specificity in sampled aquifers, not a universal groundwater viral ecology. The indexed abstract/article record was inspected.
+- Pratama et al. (2026), “Diversity and ecological roles of hidden viral players in groundwater microbiomes,” combined metagenomic and metatranscriptomic data from seven wells in the Hainich Critical Zone Exploratory. The abstract reports 257,252 viral operational taxonomic units and extensive novelty relative to comparison databases; host associations and potential effects on carbon, nitrogen and sulfur cycling were inferred using sequence-based host predictions and auxiliary metabolic genes. This is a substantial molecular baseline, but sequence-based predictions do not by themselves measure infection rates, lysis, metabolite flux or ecosystem-level nutrient cycling. The accessible abstract was inspected; full text was not available in this pass.
+
+**Measured microbial process rates**
+- A 2024 study, “Species-resolved, single-cell respiration rates reveal dominance of sulfate reduction in a deep continental subsurface ecosystem,” investigated hot, anoxic, low-biomass groundwater in California's Death Valley Regional Flow System. It combined a redox-sensitive single-cell probe, genomic identification, electron-donor amendment experiments and metatranscriptomics. The authors measured sulfate-reduction rates of 0.14–26.9 femtomoles per cell per hour and linked active sulfate reduction to abundant spore-forming lineages, including *Candidatus Desulforudis audaxviator*. This is stronger process evidence than gene presence alone because it estimates activity at single-cell resolution and links it to taxa. It remains a site- and condition-specific deep, hot, anoxic system; it does not establish comparable rates in shallow aquifers, springs or wetlands. The indexed open-access article record/abstract was inspected; the full article could not be independently re-opened in this pass.
+
+**Cross-study interpretation**
+1. Groundwater can contain active microbial consumers, viruses and organisms with measurable metabolic rates; it is not merely a passive reservoir of dissolved chemistry.
+2. Protist grazing is plausible and supported by selected field and incubation evidence, but the magnitude and seasonal importance of grazing across aquifer types remain unresolved.
+3. Viral sequence diversity, host prediction and transcriptional activity are distinct evidence levels. None alone establishes the rate or ecological consequence of viral lysis.
+4. Single-cell process-rate methods can connect activity to organisms, but results from one deep, hot, anoxic aquifer must not be generalised to all groundwater.
+5. Microbial activity is not automatically a measure of ecosystem health or flourishing. It may sustain nutrient cycling and food webs, or contribute to contaminant transformation, carbon loss or other processes whose consequences depend on context.
+
+**Priority questions**
+- How do groundwater recharge, pumping/drawdown, temperature, oxygen/redox transitions and contaminant pulses alter microbial activity over hours, seasons and years?
+- Which protists consume which bacteria or fungi in different aquifer habitats, and are grazing rates measured directly?
+- When do viral infections cause host lysis, persistent infection or metabolic change, and what nutrient flux follows?
+- How much microbial production is transferred to protists, meiofauna and larger subterranean consumers, versus remaining in microbial biomass or dissolved pools?
+- How do fungal and protist life histories, dormancy and dispersal affect recovery after disturbance?
+- Can repeated field sampling combine geochemistry, transcript/activity measures, direct grazing assays and organismal endpoints at the same microhabitats?
+
+**Evidence boundary:** This is a targeted selected-source desk extension. Full article text was not inspected for the protist diversity paper, the contaminated-aquifer protist study, the two groundwater-virus studies or the single-cell respiration study in this pass; accessible abstracts/indexed records were used. No raw sequence, transcriptomic or single-cell data were downloaded or reanalysed. No systematic search, formal quality appraisal, meta-analysis, LCSP fieldwork, consultation or independent specialist review was conducted.
+
 ## 7. Cross-setting findings and counterweights
 
 1. **Hydrology is a sequence, not a static state.** Onset, duration, recurrence, rate of change and event order can matter as much as average water level or annual discharge.
