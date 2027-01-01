@@ -1378,3 +1378,17 @@ Added [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD
 - **Limits:** Selected-study desk synthesis only; no systematic search/screening, complete full-text extraction, formal evidence grading, raw-data analysis, meta-analysis, fieldwork, consultation or independent review. No universal response or population-wide causal claim.
 - **Next action:** Examine coral/invertebrate recruitment and plankton-food-web timing, then assess evidence for links from early exposure through later reproduction and population renewal. Avoid duplicating existing salinity and hydrology work.
 - **No external or consequential action:** No outreach, recruitment, spending, account/platform setup, permission changes or merge to `main`.
+
+
+### 2027-01-01 — Document learning through questions as a shared practice
+
+- **Agent/session:** ChatGPT session using the connected GitHub integration.
+- **Purpose:** Record the user's agreement that curiosity, learning how to ask better questions, and developing better ways of supporting life should be central to LCSP's approach.
+- **Starting point:** Existing `AGENTS.md`, `README.md`, `HUMAN_AND_AI_RESEARCH_CONTRIBUTOR_GUIDE_2027-01-01.md`, `LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md`, `PROJECT_DASHBOARD.md` and `PROJECT_DECISIONS_AND_CHANGE_LOG.md` were fetched from the draft branch.
+- **Work performed:** Created a project-wide practice describing how to begin with ordinary questions, clarify meaning, explore evidence and uncertainty, refine questions, investigate proportionately and examine answers, including AI answers. Added accessibility, anti-jargon, anti-gatekeeping and non-burden safeguards.
+- **Changes made:** Created `LEARNING_THROUGH_QUESTIONS_OPEN_INQUIRY_PRACTICE_2027-01-01.md`; updated `README.md`, `HUMAN_AND_AI_RESEARCH_CONTRIBUTOR_GUIDE_2027-01-01.md`, `LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md`, `AGENTS.md`, `PROJECT_DASHBOARD.md` and this log; updated `PROJECT_DECISIONS_AND_CHANGE_LOG.md` with the status and qualifications.
+- **Verification:** Fetch-back verification of all changed files and a matching comment on Issue #46 are pending at the time of this entry. No merge or external action was taken.
+- **Decision status:** User-confirmed direction; documentation is a working principle on the existing draft branch, not formally adopted into the default branch.
+- **Unresolved questions/blockers:** Novice-human usability has not been tested. Practical application should remain proportionate and should not create an obligation to turn every question into a research task.
+- **Next action:** Fetch all changed files to verify the committed text, post the matching handover to [Continuity Desk — Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46), then continue the established life-first marine research priority.
+- **Do not assume:** This documentation creates a staffed learning service, guaranteed responses, formal training, external partnerships or evidence of improved real-world outcomes.
