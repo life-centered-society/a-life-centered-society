@@ -1516,3 +1516,20 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Implementation:** Created `LEARNING_THROUGH_QUESTIONS_OPEN_INQUIRY_PRACTICE_2027-01-01.md` and linked or incorporated the principle in `README.md`, `HUMAN_AND_AI_RESEARCH_CONTRIBUTOR_GUIDE_2027-01-01.md`, `LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md` and `AGENTS.md`. Updated the dashboard and continuity records. All changes remain on `draft/science-of-life-programme-blueprint-2027-01-01`; no merge or external action was taken.
 
 **Unresolved:** How best to make this practice easy to use in real contributor interactions; whether novice contributors find the language welcoming; and how to evaluate whether question development improves understanding without adding unnecessary process. These require actual usability evidence, not assumption.
+
+
+## 2027-01-01 — Extend life-first marine research to reproduction, recruitment and pelagic–benthic links
+
+**Status:** Continuation of the user-authorised life-first research direction and previously recorded next research step. This is a bounded desk-research extension, not a new foundational decision or replacement of the owner-adopted Earth-system workstream.
+
+**Question:** How do environmental conditions and planktonic food-web timing affect marine invertebrate reproduction, larval development, settlement, early survival and population renewal?
+
+**Finding from selected evidence:** Coral studies show different temperature responses across species and endpoints: heat-treated parental Leptastrea purpurea colonies released more, smaller larvae in laboratory experiments; temperature altered chemical settlement-cue preference in Acropora tenuis and Heliopora coerulea; another H. coerulea study's indexed abstract reports declining larval survival/settlement with increasing temperature. A Great Barrier Reef field analysis links adult broodstock mortality after consecutive bleaching to a marked decline in larval recruitment. An Arctic fjord in-situ colonisation study connects seasonal meroplankton and subsequent benthic recruitment, with abiotic and biotic conditions jointly associated with assemblage variation. A Moorea study documents spatially variable coral-cover and community reassembly after disturbance.
+
+**Critical qualifications:** These sources differ in method, taxon, geography and endpoint. The Leptastrea parental-treatment study had short, interrupted offspring follow-up; survival advantage was significant only in its first batch, offspring were not challenged under elevated temperatures, genotype/surface area were not controlled, and the second experiment had one parental-treatment water table per treatment. The Arctic study is a one-fjord field colonisation study and does not prove causal food-web pathways. Some coral source records were checked from abstracts only. Coral cover and larval settlement are not equivalent to long-term population or whole-reef recovery.
+
+**Implementation:** Created MARINE_REPRODUCTION_RECRUITMENT_PELAGIC_BENTHIC_CONNECTIONS_2027-01-01.md; updated the research evidence register, current checkpoint, dashboard and living-world research portfolio crosswalk on the draft branch.
+
+**Evidence maturity:** Targeted selected-source desk synthesis; not systematic/scoping review, meta-analysis, raw-data reanalysis, fieldwork, consultation or independent specialist review.
+
+**Next:** seek paired cohort evidence linking measured exposure and planktonic supply to settlement, juvenile survival and later adult recruitment; check existing atlas records before extending taxa or habitats. Keep this work connected to, but not a substitute for, the adopted five-domain Earth-system research sequence.
