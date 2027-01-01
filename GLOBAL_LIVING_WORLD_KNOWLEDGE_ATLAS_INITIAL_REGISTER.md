@@ -325,3 +325,11 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Evidence state:** Selected forest chronosequences, wetland synthesis and field studies, reef recovery/fish recruitment studies, coral restoration comparison, dryland bacterial and grassland plant–soil experiments.
 - **Key caution:** hydrology/cover/abundance can improve before communities and processes; taxa differ in mobility, habitat flexibility and life-cycle requirements; interventions do not ensure biological response.
 - **Next bounded action:** inspect one case in depth with longitudinal individual/population and process endpoints.
+
+
+### FRESHWATER-RECOVERY-01 — Refuge, recolonisation and population renewal
+
+- **Scope:** Freshwater organism persistence and recovery through drying/refill, including refuges, dormant banks, external recolonisation, life-cycle completion and demographic renewal.
+- **Current project material:** `FRESHWATER_REFUGE_RECOLONISATION_AND_POPULATION_RENEWAL_CASE_STUDY_2027-01-01.md`; connected refuge, source-attribution, dormant-reserve and comparative recovery notes.
+- **Evidence state:** Targeted primary-study synthesis of two field cases. Refuge-associated persistence and taxon-specific recolonisation are supported in the Waiau constructed wetland; an eight-year intermittent-stream experiment shows hydrological extremes and catchment context can constrain restoration responses. Neither case demonstrates full life-cycle completion or next-generation population renewal.
+- **Next bounded action:** Identify field studies that directly connect refuge/dormant-stage survival and source attribution to reproduction, offspring survival and next-generation recruitment across repeated drought cycles, including underrepresented microbes, fungi, protists and aquatic plants.
