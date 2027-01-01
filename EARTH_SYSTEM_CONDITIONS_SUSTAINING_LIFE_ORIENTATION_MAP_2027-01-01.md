@@ -135,3 +135,10 @@ Added [Water Exposure and Direct Life-History Endpoints](WATER_DIRECT_LIFE_HISTO
 ### 2027-01-01 — Protist dormancy and rewetting life-history evidence
 
 Added [Protist Dormancy, Drying and Rewetting — Direct Life-History Evidence](PROTIST_DORMANCY_AND_REWETTING_LIFE_HISTORY_EVIDENCE_2027-01-01.md). The selected evidence shows that cyst formation can preserve protist viability during drying, but active feeding/growth is suspended; cyst survival, excystment and sustained population recovery are separate transitions. Outcomes differ by species, soil matrix, food and environmental context. A food-driven ciliate encystment study and a semi-field soil-moisture community study are explicitly distinguished from direct individual drought-survival evidence. Next: field-linked cyst viability, post-rewetting feeding/division, local emergence versus recolonisation, and repeated-cycle reproductive consequences. No universal threshold or flagship case selected; no systematic review or independent assessment.
+
+
+### 2027-01-01 — Persistence, emergence and recolonisation evidence extension
+
+Added [Local Persistence, Dormant-Stage Emergence and Recolonisation After Drying — Selected Evidence Map](LOCAL_PERSISTENCE_DORMANT_EMERGENCE_RECOLONISATION_EVIDENCE_MAP_2027-01-01.md). The note adds selected-source comparisons across bacterioplankton, stream macroinvertebrates and wetland plants, extending prior protist work. It differentiates active refuge persistence, local dormant propagule emergence, external recolonisation and mixed assembly. It records the central inference limit that community similarity does not identify source or prove individual survival; local seed banks may be depleted, and dispersal timing can affect reassembly.
+
+Updated checkpoint, research agenda, evidence register, Atlas register, Earth-system orientation map, decision implementation record and continuity log. No new foundational decision was made. Desk synthesis only; no systematic review, fieldwork, source attribution in nature, consultation or independent review.
