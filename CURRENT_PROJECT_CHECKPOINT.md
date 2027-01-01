@@ -499,3 +499,10 @@ This extends the water–life sequence through local persistence, dormant emerge
 **Current lead question:** under what disturbance frequency and environmental conditions can populations replace the viable reserve they use while retaining diversity and future recovery capacity?
 
 **Do not infer:** a universal reserve lifetime, drought threshold, safe disturbance interval, or automatic benefit from larger dormant banks. This note is a targeted selected-source synthesis, not a systematic review, field study, consultation or independent review.
+
+
+## 2027-01-01 — Next-generation reserve replenishment
+
+New selected-source note: [Next-Generation Reserve Replenishment and Disturbance Intervals](NEXT_GENERATION_RESERVE_REPLENISHMENT_AND_DISTURBANCE_INTERVALS_2027-01-01.md). This extends the dormant-reserves inquiry from bank persistence to whether populations complete the full renewal cycle before the next disturbance. Evidence includes a three-year field study of *Bythotrephes* resting-egg inputs, hatching and mortality; *Ruppia maritima* evidence separating germination from seedling production and seed-bank viability; aquatic plant experiments showing dry-phase terrestrial morphotypes can reproduce; hydroperiod timing experiments indicating late/short wet phases can limit seed production; and taxon-/propagule-specific fungal infectivity responses to wetting/drying.
+
+**Current lead question:** under what life-cycle and hydroperiod conditions can populations replace viable dormant reserves before subsequent disturbance? No universal safe interval or reserve threshold is inferred. This remains targeted selected-source desk research, not a systematic review or independent review.
