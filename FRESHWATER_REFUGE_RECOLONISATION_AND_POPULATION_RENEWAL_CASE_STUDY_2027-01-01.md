@@ -194,3 +194,8 @@ The Waiau paper's evidence supports refuge-associated persistence and recolonisa
 5. Székely, A. J. & Langenheder, S. (2017). “Dispersal timing and drought history influence the response of bacterioplankton to drying–rewetting stress.” *The ISME Journal* 11:1764–1776. https://doi.org/10.1038/ismej.2017.55.
 6. Brown, M. E. & Branstrator, D. K. (2011). “Patterns in the abundance, phenology, and hatching of the resting egg stage of the invasive zooplankter *Bythotrephes longimanus*: implications for establishment.” *Biological Invasions* 13:2547–2559. https://doi.org/10.1007/s10530-011-0080-1.
 7. Stubbington et al. (2016), Székely & Langenheder (2017), and Brown & Branstrator (2011) are included as connected source records for dormant-bank, dispersal and renewal methods; this note does not repeat or replace their full analyses.
+
+
+## Additional demographic evidence
+
+A follow-on selected-source note, [Freshwater Fish Survival, Recolonisation and Recruitment — Additional Field Evidence](FRESHWATER_FISH_SURVIVAL_RECOLONISATION_AND_RECRUITMENT_EVIDENCE_2027-01-01.md), adds field evidence on juvenile survival, refuge quality, immigration, reproduction and young-of-year observations. It confirms that stronger demographic endpoints are available in the literature, but they remain incomplete: apparent survival may include emigration; size structure can suggest reproduction without assigning parentage; young-of-year captures do not prove survival to maturity; and translocation is not natural recolonisation. Multi-generation renewal remains unestablished in the selected cases.
