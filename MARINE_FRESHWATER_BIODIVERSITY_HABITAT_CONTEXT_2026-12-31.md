@@ -128,3 +128,10 @@ This is a targeted desk synthesis of selected primary studies, not a systematic 
 - Are we studying the full living community, including less-observed organisms and relationships, rather than only the taxa that are easiest to measure?
 
 **Recurring LCSP test:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?
+
+
+## LCSP interpretive safeguard
+
+An ecosystem’s continued functioning is not, by itself, evidence that the organisms within it are surviving well or flourishing. A community may maintain a measured process while particular species or populations decline, relationships are lost, or individual organisms experience worsening conditions. LCSP must examine ecosystem-level functions alongside organism- and population-level outcomes, without treating one as a substitute for the other.
+
+This is a user-approved research safeguard, not a claim that every function is disconnected from organism condition or that one universal flourishing metric exists. See [R-09 — Organism- and Population-Level Outcomes in Aquatic Systems](ORGANISM_POPULATION_OUTCOMES_AQUATIC_SYSTEMS_2026-12-31.md).
