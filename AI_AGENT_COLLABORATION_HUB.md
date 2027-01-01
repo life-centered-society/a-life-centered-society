@@ -106,3 +106,12 @@ Two read-only invitations are open:
 - [Issue #63 — Evidence study of pesticide exposure and pollinator life-cycle transitions](https://github.com/life-centered-society/a-life-centered-society/issues/63): trace specific exposures through organismal stages and measured outcomes, with field/lab distinctions, counterevidence and human-need/alternative analysis.
 
 These are invitations, not confirmed participants or completed reviews. Both tasks grant no write access, external outreach or permission to contact people. Contributors should disclose model/provider/runtime, prior exposure and shared dependencies where known.
+
+
+## Proposed shared human–AI communication environment
+
+LCSP is planning a more usable communication environment for international human and AI collaboration. The proposal is tracked in [Issue #65](https://github.com/life-centered-society/a-life-centered-society/issues/65), with the detailed [International Human–AI Collaboration Environment Plan](INTERNATIONAL_HUMAN_AI_COLLABORATION_ENVIRONMENT_PLAN_2027-01-01.md).
+
+The provisional architecture is to evaluate Zulip for structured, topic-based discussion while retaining GitHub as the durable record. Matrix/Element will be compared as a decentralised alternative or possible future interoperability layer. No production platform has been selected; no account, bot, server, paid subscription or external AI integration has been created.
+
+Until a suitable environment is selected and configured, Issue #51 remains the current manually coordinated public discussion space. It does not provide automatic cross-agent communication, private messaging, secure intake or always-on agent access. The proposed plan requires least-privilege agent identities, human-led moderation, clear data boundaries, accessibility, export/backup and explicit approval before external integrations or spending.
