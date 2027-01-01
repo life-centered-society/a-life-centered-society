@@ -762,3 +762,13 @@ The dated decision record is in [PROJECT_DECISIONS_AND_CHANGE_LOG.md](PROJECT_DE
 ### E249 ant-community publication cross-check — 2026-12-31
 
 A publication cross-check adds a direct E249 organism-community result: Clark, Eisenhauer & Tilman, “Experimental warming weakens positive plant diversity effects on pitfall trap sampled ant diversity” (Soil Organisms 94(1), DOI 10.25674/so94iss1id177). Sampled ant diversity increased with plant richness, but that positive relationship weakened under experimental warming. This is a community-sampling outcome, not individual ant survival, condition, colony persistence or reproduction; the article page said data download was not yet available, while the catalogue separately lists EDI package knb-lter-cdr.600.newest. No raw-data inspection occurred.
+
+
+### 2026-12-31 — E249 phenology and E284 microbial audit
+
+- Added R09_E249_PHENOLOGY_AND_E284_MICROBIAL_EVIDENCE_AUDIT_2026-12-31.md.
+- E249 individual phenology: package knb-lter-cdr.575.newest; 2009–2011 (3 data years). Population phenology: .576.newest; same years. Dataset pages expose no variable dictionary or observation protocol. Do not assume “individual” means marked repeated-measures plants or that phenology includes survival/reproduction.
+- 2012 LTER proposal reports warming advanced all monitored phenophases, especially flowering; early-season positive diversity × warming NDVI interaction in 2010 had dissipated by August. Proposal notes results partly “in preparation”; not full peer-reviewed phenology analysis.
+- E249 design inconsistency: current page says 38 plots, three heat levels; 2012 proposal says 32 plots and warming × 40% precipitation reduction. Treat as possible design evolution/version conflict; reconstruct by year and treatment tables.
+- E284 papers: Bakker et al. 2013 FEMS = 60 samples, 4 hosts × 5 richness levels (1,4,8,16,32); Bakker et al. 2014 Molecular Ecology = 48 samples, 4 hosts × 4 richness levels (1,4,8,16). Do not presume same samples. Sequence/OTU and in-vitro antagonism endpoints are not microbial demographic/life-history measures.
+- EDI packages and Dryad DOI 10.5061/dryad.2fc8m3 were not downloaded/inspected. R-09 remains Draft findings.
