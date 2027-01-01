@@ -1,6 +1,6 @@
 # LCSP Current Project Checkpoint
 
-**Checkpoint date:** 2026-12-31  
+**Checkpoint date:** 2027-01-01  
 **Live issue states checked:** 2026-12-31 UTC (repository open-issue listing checked; verify individual issues before action)  
 **Status:** Operational snapshot for humans and AI agents. It is a navigation aid, not the authority for detailed decisions, evidence or contribution outcomes. Re-fetch linked records before acting.
 
@@ -16,7 +16,13 @@ LCSP is not a finished ideology, a proven social system, or an implementation-re
 
 Human societal design remains a connected purpose, but it must not define or crowd out the wider life-centred inquiry. The established direction on universal provision of necessities, cooperation and a money-free, non-profit-driven economy remains intact. Money-free coordination is one part of the societal inquiry, not LCSP's primary subject.
 
-**Project state:** The owner explicitly requested resumption of work in the life-first direction on 2026-12-31. Living-world research is active again. The first bounded desk synthesis concerns biodiversity, ecosystem functioning and context dependence. No external outreach, recruitment, fieldwork, pilots or consequential external actions are authorized by this resumption.
+**Project state:** The owner explicitly resumed life-first work on 2026-12-31 and confirmed on 2027-01-01 that Earth-system conditions sustaining and shaping life are the next active research direction. The first-pass orientation map is published. The active sequence is water/hydrology; climate/energy; geology/soils/nutrients; biosphere–Earth feedbacks; and limits/thresholds/timescales, followed by a carefully selected biological case. No outreach, recruitment, fieldwork, pilots or consequential external actions are authorised by this research decision.
+
+## Current active research workstream — Earth-system conditions sustaining and shaping life
+
+**Adopted by the project owner:** 2027-01-01. Read [Earth-System Conditions Sustaining and Shaping Life — Orientation Map](EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md) first. It is a first-pass source-and-claims orientation, not a systematic review or comprehensive assessment. Continue by checking existing material and extending the five connected domains, preserving claim-level provenance, counterevidence, scale, uncertainty and biological consequences. Select an integrative organism/population case only after the source map is stronger, preferably in an underrepresented taxon/habitat/life stage/region.
+
+**Do not mistake this for completed science:** the initial web orientation is selective; domain-specific primary-study extraction, comprehensive search, systematic synthesis, raw-data analysis, fieldwork, consultation and independent review remain outstanding. Keep Earth-system mechanisms separate from Gaia-related hypotheses and speculative planetary-intelligence ideas; do not infer planetary consciousness. Keep survival distinct from context-dependent flourishing.
 
 ## Current resume point
 
@@ -24,7 +30,8 @@ Human societal design remains a connected purpose, but it must not define or cro
 2. For current R-09 work, read the [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md), the [Research Evidence Register](RESEARCH_EVIDENCE_REGISTER.md), and the latest FAB2 notes: [data provenance/access audit](R09_FAB2_DATA_PROVENANCE_AND_RAW_TABLE_ACCESS_AUDIT_2026-12-31.md) and [design-history audit](R09_FAB2_DESIGN_HISTORY_AND_LONGITUDINAL_OUTCOME_AUDIT_2026-12-31.md).
 3. Keep R-09 at **Draft findings**. Underlying EDI tables remain uninspected; do not claim cohort reconstruction, raw-data analysis, or ecosystem/organism data integration.
 4. Continue the broader life-first portfolio beyond Cedar Creek. Human societal design remains connected but is not the current lead subject.
-5. See the [Repository Housekeeping Audit](REPOSITORY_HOUSEKEEPING_AUDIT_2026-12-31.md) for confirmed cleanup and the next audit boundary.
+5. For the adopted Earth-system workstream, read the [orientation map](EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md), [coverage evidence map](LIVING_WORLD_COVERAGE_EVIDENCE_MAP_2027-01-01.md), and the Earth-system entry in the Atlas Initial Register.
+6. See the [Repository Housekeeping Audit](REPOSITORY_HOUSEKEEPING_AUDIT_2026-12-31.md) for confirmed cleanup and the next audit boundary.
 
 The strategic review's recommendations remain recommendations for consideration except for the owner's subsequently confirmed life-first priority. LCSP's foundational commitment remains unchanged: basic necessities are provided for everyone; access to survival and essentials is not conditional on economic competition; cooperation is the organising principle.
 
