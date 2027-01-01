@@ -1649,3 +1649,16 @@ Extended the existing [Water Systems — Comparative Evidence Map](WATER_SYSTEMS
 **Implementation:** Added a paired disturbance–exposure–recovery matrix to the comparative water-systems map and updated the Research Evidence Register, Current Project Checkpoint, Project Dashboard and continuity record on the existing draft branch. Source access and limitations are stated in the map. No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review was conducted.
 
 **Unresolved:** Whether observed community recovery translates into successful reproduction and multi-generation persistence; which taxa are lost when both local refuges and regional source populations disappear; and how groundwater abstraction interacts with climatic drought and network fragmentation.
+
+
+## 2027-01-01 — Distinguish aggregate recovery from demographic and life-cycle recovery
+
+**Status:** User-authorised continuation of existing life-first desk research; this records a research interpretation, not a new formal policy decision.
+
+**Finding:** Selected evidence shows that aggregate insect abundance and richness can return before taxon-specific seasonal trajectories recover; some macroinvertebrate taxa have failed to recruit in the year after drought despite restored flow; fish larval growth and survival vary with spawning timing and drying of nursery backwaters; amphibian recruitment varies among pond hydroperiods and years; and freshwater mussels depend on a sequence of adult reproductive, host-fish, larval and juvenile stages.
+
+**Implication:** Do not equate restored flow, adult presence, total abundance, assemblage similarity or short-term counts with successful reproduction and multi-generation persistence. Research should separate survival, growth, maturation, reproduction, offspring viability, recruitment, age structure and population growth, and measure exposure at actual occupied microhabitats.
+
+**Implementation:** Added a cohort/life-stage evidence section to the comparative water-systems map and updated the evidence register, checkpoint, dashboard and continuity record on the existing draft branch. Source access levels and limitations are recorded in the map. No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review was conducted.
+
+**Unresolved:** How often demographic recovery lags behind hydrological or aggregate community recovery; which taxa experience multi-year reproductive deficits; how local refuges and source populations contribute to later recruitment; and how groundwater abstraction interacts with drought during critical life stages.
