@@ -267,3 +267,8 @@ A bounded primary-study comparison is recorded in [Freshwater Refuge, Recolonisa
 ## Direct freshwater fish-demography evidence — survival is not yet multi-generation renewal
 
 See [Freshwater Fish Survival, Recolonisation and Recruitment — Additional Field Evidence](FRESHWATER_FISH_SURVIVAL_RECOLONISATION_AND_RECRUITMENT_EVIDENCE_2027-01-01.md). Selected field studies now include individual-marked juvenile survival, spatially variable drought refuges, post-drought repopulation involving both immigration and reproduction, and young-of-year evidence after a translocation intervention. Continue to distinguish survival, apparent survival, emigration, reproduction, early recruitment, maturation and multi-generation persistence. Future work should connect parentage/source attribution to survival of offspring through maturity and subsequent reproduction.
+
+
+## Cross-taxon renewal after repeated disturbance
+
+See [Cross-Taxon Evidence on Repeated Disturbance and Next-Generation Renewal](CROSS_TAXON_REPEATED_DISTURBANCE_AND_NEXT_GENERATION_RENEWAL_2027-01-01.md). Continue beyond fish to plants, zooplankton, protists, fungi and soil microbes. Prioritise field studies that connect viable dormant reserves, emergence, establishment, growth, reproduction, offspring/propagule viability and replenishment through repeated natural disturbances. Keep molecular community profiles, biomass, activity, individual viability and demographic renewal as distinct endpoints. Existing selected evidence does not support a universal safe interval between droughts or wetting events.
