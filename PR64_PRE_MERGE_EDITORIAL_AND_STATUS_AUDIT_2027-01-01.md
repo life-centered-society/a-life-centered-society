@@ -105,6 +105,8 @@ A bounded source check examined the USGS record for Saiki et al. (1999), the ful
 
 Re-fetched the corrected dashboard, checkpoint, evidence register, decision log, continuity log, agent instructions, collaboration hub and audit record. Checked relative Markdown links in all eight files against the current branch tree (274 tracked paths); no missing relative targets were found. Confirmed the checkpoint labels R-09 as parallel draft work, the dashboard no longer labels the earlier energy cases as current bounded cases, the evidence register provenance note is present, and the two duplicated decision-log entries have each been reduced to one occurrence. The latest head commit's LCSP continuity and navigation workflow completed successfully. External URLs, anchors, source claims and scientific content are not certified by these checks.
 
+A further fetch-back pass after the source-level refinement rechecked the six affected research/status records and their relative Markdown links against the current branch tree (274 tracked paths); no missing relative targets were found. PR #64 remains open, draft, unmerged and technically mergeable. The continuity/navigation workflow for the latest head commit was queued at the time of this check, so no result is claimed for that run.
+
 ## Limits and next decision
 
 This is an internal AI-assisted editorial and status audit. It is not independent scrutiny and cannot substitute for appropriate specialist, community or affected-person review. No external reviewer has been contacted. No recruitment, platform pilot, spending, new account, external data transfer, merge or public adoption has occurred.
