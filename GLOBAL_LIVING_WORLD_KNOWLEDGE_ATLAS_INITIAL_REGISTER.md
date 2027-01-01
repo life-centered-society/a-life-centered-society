@@ -289,3 +289,11 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Project note:** [Pollinator loss and replacement effectiveness](POLLINATOR_LOSS_REPLACEMENT_EFFECTIVENESS_AND_PLANT_REPRODUCTION_2027-01-01.md).
 - **Evidence state:** Selected global datasets, meta-analyses, controlled experiments and field studies show pollinator identity/behaviour and functional complementarity can matter beyond visit counts or species richness. Seed/fruit outcomes are better studied than full multi-generation recruitment.
 - **Next bounded action:** Compare predator and host/symbiont loss; seek longitudinal pollinator studies following seed viability through adult recruitment.
+
+
+### ECO-NET-03 — Predator loss, replacement and trophic regulation
+
+- **Scope:** Predator identity/diversity, prey suppression, intraguild predation, behavioural risk effects, trophic cascades and predator restoration.
+- **Project note:** [Predator loss and trophic regulation](PREDATOR_LOSS_REPLACEMENT_AND_TROPHIC_REGULATION_2027-01-01.md).
+- **Evidence state:** Selected field experiments and meta-analyses show predator identity, functional traits and timing matter; predator diversity can strengthen or dampen cascades depending on food-web structure. Long-term sea-otter evidence shows geographically and temporally variable effects; Yellowstone evidence shows predator return alone may not restore riparian systems where hydrology has changed.
+- **Next bounded action:** Examine host/symbiont loss and partner switching with complete life-cycle endpoints.
