@@ -192,3 +192,8 @@ Added [Comparative Ecological Recovery Case Matrix — Forest, Wetland, Marine a
 ## Cross-taxon water disturbance and biological renewal evidence
 
 See [Cross-Taxon Evidence on Repeated Disturbance and Next-Generation Renewal](CROSS_TAXON_REPEATED_DISTURBANCE_AND_NEXT_GENERATION_RENEWAL_2027-01-01.md). It extends hydrology–life research beyond fish to aquatic plants, zooplankton, protists, fungi and soil microbes. The evidence shows that hydroperiod, timing, depth, substrate, dispersal routes and drought history can affect germination, hatching, community reassembly, fungal colonisation and microbial activity differently. Rewetting does not erase disturbance history, and no universal disturbance interval can be inferred. The full sequence from survival through reproduction and next-generation replenishment remains a major evidence gap.
+
+
+## Long-term ecological renewal and feedbacks
+
+See [Ecological Capacities That Maintain Life Across Generations](ECOLOGICAL_CAPACITIES_MAINTAINING_LIFE_ACROSS_GENERATIONS_2027-01-01.md). Long-term Cedar Creek and Jena studies show that plant diversity and plant–soil legacies can shape soil carbon, nutrient stocks, microbial communities and selected processes over years to decades. These examples connect biosphere composition to soil development and biogeochemical cycling, but do not establish universal effects across ecosystems. Spatial dispersal, ecological memory and disturbance timing also shape persistence. Genetic/evolutionary capacity remains an important next evidence gap.
