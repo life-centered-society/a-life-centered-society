@@ -1134,3 +1134,10 @@ The paper states all trees are measured annually for survival and growth (height
 ### 2027-01-01 — Local persistence/recolonisation extension recorded
 
 Added [Local Persistence, Dormant-Stage Emergence and Recolonisation After Drying — Selected Evidence Map](LOCAL_PERSISTENCE_DORMANT_EMERGENCE_RECOLONISATION_EVIDENCE_MAP_2027-01-01.md). Selected evidence covers bacterioplankton dispersal timing, temporary-stream macroinvertebrate seedbanks/refuges and wetland plant seed-bank longevity/depletion, alongside prior protist work. The record separates active refuge persistence, dormant-stage emergence, external recolonisation and mixed assembly; similar community composition is not treated as proof of source or same-individual survival. This is implementation of the established water research direction, not a new foundational decision. Selected-source desk research only; no field source attribution, systematic review, consultation or independent review.
+
+
+### 2027-01-01 — Source-attribution methods evidence extension
+
+Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and Inference Guide](SOURCE_ATTRIBUTION_METHODS_FOR_POST_DISTURBANCE_RECOVERY_2027-01-01.md). The guide compares eDNA/sedDNA, genetic assignment, parentage/close kin, strain-resolved sequencing, mark–recapture/PIT/telemetry, dormant-stage emergence assays, experimental exclusion/addition and hydrological source mapping. It records the evidence each can support and major inference limits, including transported or legacy DNA, source-population differentiation, imperfect detection/emigration, assay versus field contribution and the need to measure establishment and reproduction.
+
+Updated checkpoint, research agenda, evidence register, Atlas register, Earth-system orientation map, decision implementation record and continuity log. This implements the established research direction; no new foundational decision. Selected-source methods synthesis only; no field attribution, systematic review, consultation or independent review.
