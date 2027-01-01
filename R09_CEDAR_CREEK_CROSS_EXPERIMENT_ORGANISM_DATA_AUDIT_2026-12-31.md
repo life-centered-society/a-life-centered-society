@@ -90,3 +90,8 @@ Cedar Creek's information-management page says the majority of LTER data are rel
 6. Only after data access, assess joinability and direct demographic endpoints. Do not claim an integrated analysis until a reproducible join and variable audit have been completed.
 
 **R-09 remains Draft findings.** This audit is a targeted public-source desk review, not a systematic review, raw-data analysis, comprehensive archive audit, independent specialist review or field study.
+
+
+### E249 ant-community publication cross-check
+
+A related primary study, Clark, Eisenhauer and Tilman, “Experimental warming weakens positive plant diversity effects on pitfall trap sampled ant diversity” (*Soil Organisms* 94(1), DOI https://doi.org/10.25674/so94iss1id177), directly reports pitfall-trap-sampled ant diversity and activity in the Cedar Creek factorial plant-richness × warming experiment. Sampled ant diversity increased with sown plant richness, but the positive relationship weakened significantly under experimental warming, especially at more aggregated spatial scales. This supports the catalogue identification of an E249 ant-response dataset and provides a concrete example of an organism-community response whose relationship with plant diversity changes under warming. It measures sampled diversity/activity, not ant individual survival, body condition, colony persistence or reproduction. The article page stated that data download was not yet available at the time inspected; an EDI catalogue package is separately listed (knb-lter-cdr.600.newest) and still requires direct metadata/table inspection.
