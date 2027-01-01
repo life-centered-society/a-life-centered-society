@@ -1533,3 +1533,23 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Evidence maturity:** Targeted selected-source desk synthesis; not systematic/scoping review, meta-analysis, raw-data reanalysis, fieldwork, consultation or independent specialist review.
 
 **Next:** seek paired cohort evidence linking measured exposure and planktonic supply to settlement, juvenile survival and later adult recruitment; check existing atlas records before extending taxa or habitats. Keep this work connected to, but not a substitute for, the adopted five-domain Earth-system research sequence.
+
+## 2027-01-01 — Water conditions and life-stage-specific aquatic exposure
+
+**Status:** Bounded continuation of the owner-adopted Earth-system research workstream; no new foundational decision.
+
+**Question:** How do water conditions affect different aquatic life stages, and what must be measured to understand consequences for recruitment and population continuity?
+
+**Selected evidence:** A USGS-indexed laboratory study of Lost River and shortnose suckers reports greater larval sensitivity than juvenile sensitivity to high pH and low dissolved oxygen. A 2022 ex-situ study of 9–11-month-old freshwater pearl mussels found loss of viability under near-anoxic treatment, highlighting oxygen conditions within sediment microhabitats. A 2023 review of temperate estuarine fish larvae identifies spawning timing, transport/retention, salinity, temperature, freshwater inputs, turbidity, dissolved oxygen, prey availability and predation as interacting influences.
+
+**Interpretation:** Exposure must be measured where organisms actually live at each stage. Open-water conditions may not represent sediment interstitial conditions; a single life-stage test cannot represent the whole life cycle. Acute viability, growth, larval abundance, settlement, juvenile survival, recruitment and reproduction are distinct endpoints.
+
+**Qualifications:** The sources differ in taxon, design, geography and endpoint. One study is represented through the USGS record; the mussel experiment is ex situ and acute; the estuary source is a review. No universal threshold or population-wide causal claim is established.
+
+**Implementation:** Created WATER_LIFE_STAGE_EXPOSURE_AND_AQUATIC_RECRUITMENT_2027-01-01.md; updated the evidence register, checkpoint, dashboard, portfolio crosswalk and continuity log on the existing draft branch.
+
+**Evidence maturity:** Targeted selected-source desk synthesis only; no systematic review, raw-data analysis, fieldwork, consultation or independent specialist review.
+
+**Priority reconciliation:** A prior continuity note proposed further marine cohort studies. That remains a useful future case, but the current operational checkpoint places the adopted water-and-life-stage sequence first. Continue with paired water-chemistry/organism studies, then groundwater-dependent ecosystems and temporary waters, followed by marine/coastal linkages. No change to the five-domain Earth-system workstream.
+
+**Next:** Identify paired field studies that measure exposure at organism-relevant locations and developmental windows, then connect those measurements to later life-stage outcomes. Preserve the distinction between acute thresholds and ecological recruitment.
