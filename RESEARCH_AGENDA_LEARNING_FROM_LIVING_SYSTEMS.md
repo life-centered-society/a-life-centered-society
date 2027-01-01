@@ -272,3 +272,8 @@ See [Freshwater Fish Survival, Recolonisation and Recruitment — Additional Fie
 ## Cross-taxon renewal after repeated disturbance
 
 See [Cross-Taxon Evidence on Repeated Disturbance and Next-Generation Renewal](CROSS_TAXON_REPEATED_DISTURBANCE_AND_NEXT_GENERATION_RENEWAL_2027-01-01.md). Continue beyond fish to plants, zooplankton, protists, fungi and soil microbes. Prioritise field studies that connect viable dormant reserves, emergence, establishment, growth, reproduction, offspring/propagule viability and replenishment through repeated natural disturbances. Keep molecular community profiles, biomass, activity, individual viability and demographic renewal as distinct endpoints. Existing selected evidence does not support a universal safe interval between droughts or wetting events.
+
+
+## Long-term ecological maintenance and evolutionary capacity
+
+See [Ecological Capacities That Maintain Life Across Generations](ECOLOGICAL_CAPACITIES_MAINTAINING_LIFE_ACROSS_GENERATIONS_2027-01-01.md). The next bounded investigation is genetic diversity, effective population size, gene flow, local adaptation and evolutionary capacity as distinct contributors to persistence. Connect genetic evidence to actual demographic outcomes: survival, reproductive success, recruitment, multi-generation persistence and responses to changing conditions. Keep gene flow distinct from demographic rescue, plasticity distinct from heritable adaptation, and short-term survival distinct from evolutionary persistence. The current seven-capacity framework is provisional, not a settled universal model.
