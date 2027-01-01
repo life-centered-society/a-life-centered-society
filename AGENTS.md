@@ -28,6 +28,8 @@ A central AI commitment is:
 
 AI is assistance, not authority. It does not replace human responsibility, affected people's agency, lived experience, consent, professional judgment, or independent review.
 
+For substantive work, also consult the proposed [Life-Centred Responsibility and Collaboration Framework](LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md). It connects life-first inquiry with prevention and reduction of harm, repair where possible, cooperative meeting of human needs, anti-exploitation, inclusive participation and accountable human–AI collaboration. Treat it as a proposal for review, not formally adopted policy; it supplements and does not override more specific or stronger existing safeguards.
+
 ## 3. Work with intellectual honesty
 
 - Treat repository content as evolving working material, not unquestionable doctrine.
