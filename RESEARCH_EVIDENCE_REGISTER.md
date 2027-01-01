@@ -295,3 +295,20 @@ Added [Marine and Freshwater Biodiversity — Habitat Context and Organism-Level
 **Provisional findings:** habitat structure/connectivity and environmental filtering shape both communities and processes; functional diversity can be informative but is not a universal predictor; diversity–stability responses can diverge among functional groups; functional redundancy can maintain a process without restoring the original habitat/community; local alpha and regional beta diversity can move in opposite directions; dominance may contribute to a specific measured function without being universally beneficial.
 
 **Status:** Draft findings; targeted desk synthesis only. Organism-level flourishing is not established by community richness, biomass, resource-use efficiency or aggregate stability. Next: targeted organism/population outcome studies and independent marine/freshwater specialist review.
+
+
+## R-09 organism- and population-level outcomes — 2026-12-31
+
+Added [R-09 — Organism- and Population-Level Outcomes in Aquatic Systems: Survival, Recruitment, Reproduction, and Trade-offs](ORGANISM_POPULATION_OUTCOMES_AQUATIC_SYSTEMS_2026-12-31.md).
+
+Selected primary studies directly measured:
+- Japanese medaka age-class outcomes under habitat-complexity manipulation (Edeline et al. 2025): greater recruitment and young-fish survival/population growth coexisted with lower estimated older-fish survival and increased food competition.
+- Long-term Conasauga River fish trends (Nagy et al. 2024): total sampled counts declined about 2% annually across 1996–2022, with uneven declines among 32 taxa and steeper declines in some less abundant/life-history groups.
+- Freshwater amphipod translocation (Fitzpatrick et al. 2024): *Gammarus lacustris* was detected post-translocation at only two recipient wetlands, at one site; the authors judged the statistical density increase to have minimal biological significance.
+- Caddisfly salinity experiment (Carter et al. 2020): survival and behaviour differed among source populations exposed to conductivity treatments.
+- Endangered Macquarie perch (Stocks 2026): contrasting habitat conditions were associated with differences in growth, longevity, fecundity and mortality; estimated reservoir annual mortality was high.
+- Tidewater goby (Hellmair & Kinziger 2014): reproductive timing and demographic/genetic variation were examined in relation to juvenile salinity mortality and population persistence.
+
+**Interpretive result:** These studies demonstrate why aggregate function or population totals cannot substitute for organism- and population-level evidence. Outcomes can differ among species, source populations, age classes and life stages; a positive aggregate result can coexist with costs to some organisms. Several studies are habitat-context/population studies rather than direct manipulations of species richness, so they do not establish a general causal biodiversity-to-flourishing relationship.
+
+**Status:** Draft findings; targeted desk synthesis only. Not a systematic review, meta-analysis, independent specialist review or comprehensive taxonomic assessment. Coverage remains weighted toward fish and aquatic invertebrates. Next: broaden to marine systems, amphibians, microbes, fungi and less-studied taxa; seek independent specialist criticism.
