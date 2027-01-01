@@ -117,3 +117,10 @@ The first bounded case is documented in [Pollinator Loss, Replacement Effectiven
 ## 11. Follow-up case: predator loss and trophic regulation
 
 The second bounded case is documented in [Predator Loss, Replacement and Trophic Regulation](PREDATOR_LOSS_REPLACEMENT_AND_TROPHIC_REGULATION_2027-01-01.md). It shows that predator identity, hunting traits, timing and interactions among predators shape prey regulation. Functional diversity can improve prey suppression, while intraguild predation and interference can dampen some cascades. Behavioural risk effects can change herbivory without direct prey killing. Long-term sea-otter evidence shows geographically and temporally variable cascades; Yellowstone evidence shows predator return alone may not restore riparian vegetation where hydrological conditions have changed. This selected-source case does not support a universal trophic-cascade rule.
+
+
+## 10. Host–symbiont loss and life-cycle completion
+
+The follow-on note [Host–Symbiont Loss, Partner Switching and Complete Life-Cycle Support](HOST_SYMBIONT_LOSS_PARTNER_SWITCHING_AND_COMPLETE_LIFE_CYCLE_2027-01-01.md) extends the partner-loss question to orchid–fungal, insect–bacterial, coral–algal and protist dependencies. It demonstrates why partner presence and functional replacement must be separated. Some orchids use different fungal partners at different developmental stages; an aphid experiment achieved stable replacement of an obligate *Buchnera* strain and measured development, adult size and fecundity under heat stress; coral evidence supports inherited symbiont shuffling in one species but does not alone establish offspring survival or population recovery. Protist cultures can lose prey/symbionts or life stages under laboratory conditions.
+
+**Interpretive boundary:** natural developmental partner shifts are not automatically responses to partner loss; shuffling is not necessarily acquisition; a partner that improves one trait may impose other costs. The evidence does not establish universal replacement rates, equivalent function, or multi-generation recovery across taxa.
