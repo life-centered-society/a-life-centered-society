@@ -16,15 +16,14 @@ LCSP is not a finished ideology, a proven social system, or an implementation-re
 
 Human societal design remains a connected purpose, but it must not define or crowd out the wider life-centred inquiry. The established direction on universal provision of necessities, cooperation and a money-free, non-profit-driven economy remains intact. Money-free coordination is one part of the societal inquiry, not LCSP's primary subject.
 
-**Project state:** General LCSP work remains temporarily paused at the owner's request. The owner expressly requested this narrow continuity clarification; it is not a general restart or authorisation for research, outreach, recruitment or pilots.
+**Project state:** The owner explicitly requested resumption of work in the life-first direction on 2026-12-31. Living-world research is active again. The first bounded desk synthesis concerns biodiversity, ecosystem functioning and context dependence. No external outreach, recruitment, fieldwork, pilots or consequential external actions are authorized by this resumption.
 
-## Resume point when the owner asks to resume
+## Current resume point
 
-1. Read [LCSP Strategic Review: Purpose, Balance, and Next Priorities](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md).
-2. Read [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md).
-3. Review the latest continuity log and current repository state.
-4. Verify the living-world research files, sources, methods and evidence maturity; identify omissions before selecting one bounded question that improves understanding of life itself.
-5. Keep societal/economic design connected to that evidence-led inquiry; do not default to money-free coordination as the next topic.
+1. Read [LCSP Strategic Review: Purpose, Balance, and Next Priorities](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md) and [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md).
+2. Review [Biodiversity, Ecosystem Functioning, and Context Dependence — 2026-12-31](BIODIVERSITY_ECOSYSTEM_FUNCTIONING_AND_CONTEXT_DEPENDENCE_2026-12-31.md), including its limits and next research steps.
+3. Continue source and counterevidence checks; extend the portfolio beyond its current plant/soil/forest weighting to animals, freshwater, marine systems and less-observed life.
+4. Keep societal/economic design connected to the life-centred evidence; do not default to money-free coordination as the next topic.
 
 The strategic review's recommendations remain recommendations for consideration except for the owner's subsequently confirmed life-first priority. LCSP's foundational commitment remains unchanged: basic necessities are provided for everyone; access to survival and essentials is not conditional on economic competition; cooperation is the organising principle.
 
@@ -263,3 +262,7 @@ This is a plan, not completed work. No audit results, affected-person consultati
 Read [OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md](OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md) alongside the [testing, verification and participation phase plan](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md) and Issue #60. This is a desk-based end-to-end service map and hypothetical failure test, not a clinical/legal protocol, independent specialist review, consultation, pilot or validated operating model. CMS guidance requires individual contingency planning for worker absence; it does not prove backup capacity is available in practice. Next work: verify primary CMS requirements and seek evidence on actual overnight delivery/backup outcomes, then prepare accessible participation before any outreach. No numeric thresholds or new model adopted.
 
 **Follow-on case evidence:** Section 13 of the overnight service map examines Berkeley's Easy Does It (EDI), a disability-founded local service described in a 2019 case report. It combined 24/7 emergency personal-assistance dispatch with on-call workers, equipment repair/loaners, emergency transport and case management. The report also found that 11 of 14 Medicaid managed-LTSS contracts reviewed required backup plans but generally left people responsible for arranging backup. This reinforces that a written plan or registry is not operational backup. The case is dated, descriptive, local and money-funded; it does not establish current or universal performance.
+
+## 2026-12-31 — Research resumption
+
+The owner explicitly asked to continue work in the life-first direction. Research has resumed with a preliminary targeted desk synthesis on biodiversity, ecosystem functioning and context dependence. See the dated research note and the latest Agent Continuity Log entry. This work does not establish a comprehensive understanding of life, independent scientific review, or real-world benefit.
