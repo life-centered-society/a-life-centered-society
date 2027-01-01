@@ -82,3 +82,22 @@ R-09 remains **Draft findings**. Recent Cedar Creek/FAB2 work is targeted desk r
 The user-approved safeguard remains in force: an ecosystem's continued functioning is not, by itself, evidence that the organisms within it are surviving well or flourishing. Examine ecosystem-level functions alongside organism- and population-level outcomes.
 
 No outreach, recruitment, fieldwork, pilot, expenditure or consequential external action is authorized by this housekeeping audit.
+
+
+## 8. Second-pass blueprint-family clarification — 2026-12-31
+
+A content-level comparison was completed for the four principal architecture/recovery documents and the existing cross-blueprint integration audit. The files are overlapping in subject matter but have distinct roles; they are not safe candidates for deletion or wholesale consolidation.
+
+- `MASTER_BLUEPRINT.md` is explicitly identified as the current eight-part integrated working blueprint. It is a synthesis, not a verbatim recovery or a replacement for detailed chapters.
+- `MASTER_FRAMEWORK.md` is the 48-subject inventory and navigation map. Its numbering is organizational, not a priority order or completion claim.
+- `CONSOLIDATED_WORKING_FRAMEWORK.md` is a recovery-oriented working synthesis. It preserves distinctions among recorded decisions, approved material, recovered outlines, proposals and reconstruction; it is not the controlling current architecture or a verbatim archive.
+- `RECOVERED_BLUEPRINT_ARCHITECTURE.md` is an archival record of two non-identical ten-part architecture states. Incomplete titles, chapter mappings and original wording remain unresolved and must not be filled by inference.
+- `RECOVERY_REGISTER.md` is the provenance and recovery-status reference.
+
+Role and cross-reference clarifications were added to all five documents above and each changed file was fetched back to verify the exact addition. The existing `CROSS_BLUEPRINT_INTEGRATION_AUDIT_2026-12-28.md` remains a first-pass interface audit, not a replacement architecture or a complete chapter-by-chapter audit.
+
+**No blueprint content was deleted, merged, renumbered or substantively rewritten.** No historical architecture was declared superseded. The role clarification reduces navigation ambiguity while preserving genuine version differences and recovery gaps.
+
+### Remaining blueprint-family work
+
+The role distinction is now explicit, but the full family is not yet audited. The eight individual Part II–VIII files, detailed companion chapters, inbound links, and all apparent repeated passages have not been compared line by line. Any future consolidation must be based on content and provenance comparison, not title similarity.
