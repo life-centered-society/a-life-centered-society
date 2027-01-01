@@ -107,3 +107,8 @@ Compare three distinct cases: (a) pollinator loss and plant reproductive output;
 
 ## 9. Scope and completion boundary
 Targeted selected-source synthesis drawing on empirical network datasets, field experiments, systematic review/meta-analysis and simulations. Not an exhaustive review, new systematic review, formal evidence grading, meta-analysis by LCSP, raw-data reanalysis, field study, consultation, Indigenous knowledge-holder engagement or independent specialist review. No universal claim of irreplacability or redundancy is made.
+
+
+## 10. Follow-up case: pollinator loss and plant reproduction
+
+The first bounded case is documented in [Pollinator Loss, Replacement Effectiveness and Plant Reproduction](POLLINATOR_LOSS_REPLACEMENT_EFFECTIVENESS_AND_PLANT_REPRODUCTION_2027-01-01.md). It adds evidence that a single pollinator's removal can alter remaining pollinators' floral fidelity and reduce plant reproduction; functional complementarity can matter more than species count; and honeybees are not universal substitutes for wild pollinators. It follows outcomes from visitation and pollen transfer through seed/fruit production, while identifying seed viability, seedling establishment and later-generation recruitment as under-studied endpoints. This is a selected-source case study, not proof of a universal response.
