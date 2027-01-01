@@ -1129,3 +1129,8 @@ The paper states all trees are measured annually for survival and growth (height
 
 
 **Further implementation update (2027-01-01):** Added [Protist Dormancy, Drying and Rewetting — Direct Life-History Evidence](PROTIST_DORMANCY_AND_REWETTING_LIFE_HISTORY_EVIDENCE_2027-01-01.md). This is implementation of the already-agreed Earth-system/water research direction, not a new foundational decision. It adds selected primary evidence distinguishing encystment, cyst viability, excystment, feeding, growth and population recovery, with explicit taxon and matrix qualifications. No universal threshold, representative protist response or flagship case is established.
+
+
+### 2027-01-01 — Local persistence/recolonisation extension recorded
+
+Added [Local Persistence, Dormant-Stage Emergence and Recolonisation After Drying — Selected Evidence Map](LOCAL_PERSISTENCE_DORMANT_EMERGENCE_RECOLONISATION_EVIDENCE_MAP_2027-01-01.md). Selected evidence covers bacterioplankton dispersal timing, temporary-stream macroinvertebrate seedbanks/refuges and wetland plant seed-bank longevity/depletion, alongside prior protist work. The record separates active refuge persistence, dormant-stage emergence, external recolonisation and mixed assembly; similar community composition is not treated as proof of source or same-individual survival. This is implementation of the established water research direction, not a new foundational decision. Selected-source desk research only; no field source attribution, systematic review, consultation or independent review.
