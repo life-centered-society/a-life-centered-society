@@ -1497,3 +1497,22 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Limitations:** Selected-study desk synthesis from abstracts/article descriptions and accessible article material. No systematic search/screening, complete full-text extraction, raw-data reanalysis, formal evidence grading, meta-analysis, fieldwork, consultation or independent review.
 
 **Next:** Extend to coral/invertebrate recruitment and plankton-food-web timing; seek evidence connecting early exposure to later reproduction and population renewal.
+
+
+## 2027-01-01 — Learning through questions as a shared LCSP practice
+
+**Status:** User-confirmed project direction, documented on the existing Science of Life programme draft branch. This is a working principle for research and collaboration, not a claim of formal adoption into the default branch or a new operational service.
+
+**Direction:** LCSP should treat curiosity and question development as central to learning. People do not need specialist training, credentials, technical vocabulary or prior experience with AI to begin contributing. Ordinary-language questions, unfinished thoughts, observations, uncertainties and challenges are welcome starting points.
+
+**Working approach:** Preserve the questioner's intended meaning; clarify the subject and context; explore existing evidence and experience; identify assumptions, unknowns, counterevidence and missing perspectives; refine the question where useful; investigate with methods proportionate to the stakes; and report what has and has not been learned. Answers, including AI answers, must be questioned and checked. Make explanations accessible and welcome correction without treating questions as examinations or obligations to perform unpaid work.
+
+**Rationale:** Better inquiry depends not only on possessing information but on recognising what is not understood, asking clearer questions, examining assumptions and revising conclusions. Inclusive question development can allow people with different experiences and levels of expertise to contribute while retaining appropriate specialist methods and evidence standards.
+
+**Connection to LCSP purpose:** Learning should deepen understanding of life itself and help investigate ways of supporting human wellbeing and the wider living world. Do not assume that efficiency, profit, convenience or technological sophistication alone makes an option better; examine who and what benefits, consequences over time, ecological effects, rights, distribution, uncertainty and alternatives.
+
+**Qualifications and safeguards:** AI is an aid, not an authority; it can be wrong or incomplete. Agreement is not proof. Questions do not automatically become research tasks, and contributors are not obliged to pursue every question. Specialist expertise, community authority, consent and independent review remain necessary where appropriate. This principle does not establish staffing, training services, guaranteed responses or external partnerships.
+
+**Implementation:** Created `LEARNING_THROUGH_QUESTIONS_OPEN_INQUIRY_PRACTICE_2027-01-01.md` and linked or incorporated the principle in `README.md`, `HUMAN_AND_AI_RESEARCH_CONTRIBUTOR_GUIDE_2027-01-01.md`, `LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md` and `AGENTS.md`. Updated the dashboard and continuity records. All changes remain on `draft/science-of-life-programme-blueprint-2027-01-01`; no merge or external action was taken.
+
+**Unresolved:** How best to make this practice easy to use in real contributor interactions; whether novice contributors find the language welcoming; and how to evaluate whether question development improves understanding without adding unnecessary process. These require actual usability evidence, not assumption.
