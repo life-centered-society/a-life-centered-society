@@ -447,3 +447,11 @@ Created [Water Quality and Aquatic Organism Condition](WATER_QUALITY_AND_AQUATIC
 The note does not claim universal thresholds or uniform responses. It distinguishes additive, antagonistic and synergistic stressor interactions, and records that river water-quality responses to extremes can be mixed and that dissolved oxygen has increased in a subset of rivers in the 2026 synthesis. The parent hydrology note and checkpoint now point to the new note. The next research step is life-stage-specific exposure windows and paired water-chemistry/organism-outcome studies, followed by groundwater-dependent, temporary-water and marine/coastal systems.
 
 This is not a systematic review, formal evidence grading, raw-data analysis, fieldwork, monitoring, consultation, Indigenous knowledge-holder participation or independent specialist review. No flagship case was selected. Files were to be fetched back and checked after commit.
+
+
+
+## 34. Water, life stages and exposure windows — 2027-01-01
+
+Created [Water, Life Stages and Exposure Windows](WATER_LIFE_STAGE_DEPENDENCE_AND_EXPOSURE_WINDOWS_2027-01-01.md) after checking the repository tree and inspecting existing R-09 life-stage, aquatic organism/population, amphibian/fungal/microbial and marine/freshwater context material. The new note complements rather than replaces existing work. It compares selected evidence for amphibian hydroperiod and metamorphosis; river-fish embryo/larval microhabitats; aquatic-insect temporary-water strategies; aquatic-plant seed dormancy and germination; microbial/fungal drying–rewetting responses; and estuarine fish larvae.
+
+The note records the importance of stage-specific exposure windows, timing/duration and actual microhabitat conditions; it does not infer universal water thresholds. It explicitly preserves context-dependent effects of drying and fluctuation, the possibility of hidden turnover beneath stable aggregate counts, and the distinction among hatching, germination, activity, survival, recruitment and later reproduction. The checkpoint, agenda, evidence register, Atlas register, Earth-system orientation map and continuity log were updated. This is selected-source desk research only, not systematic review, raw-data analysis, fieldwork, consultation or independent specialist review. No flagship case selected.
