@@ -162,3 +162,8 @@ Added [Next-Generation Reserve Replenishment and Disturbance Intervals](NEXT_GEN
 ## 2027-01-01 — Earth-system/water work: connected habitats and recovery
 
 Added [Connected Habitats, Refugia and Ecological Support for Recovery](CONNECTED_HABITATS_REFUGIA_AND_ECOLOGICAL_SUPPORT_FOR_RECOVERY_2027-01-01.md). This expands the water workstream from reserve renewal to habitat networks and ecological support. Surface and subsurface connections, refuge location, colonist sources, hydroperiod, water chemistry, food resources and interspecific interactions can all influence persistence and recovery. A key counterexample: newly formed refuges may preserve some endemic residents yet not supply significant recolonists to other reaches, while a remaining perennial stream may be the main source. Connectivity is conditional and can move stressors as well as organisms. No universal connectivity prescription follows.
+
+
+## 2027-01-01 — Earth-system/water research: ecological relationships
+
+Added [Ecological Relationships: Food Webs, Mutualisms and Ecosystem Processes](ECOLOGICAL_RELATIONSHIPS_FOOD_WEBS_MUTUALISMS_AND_ECOSYSTEM_PROCESSES_2027-01-01.md). This connects water/habitat network research to living processes: feeding links, pollination, mutualisms, decomposers, nutrient transformations and ecosystem engineering. Drought can reduce resource/consumer biomass flow and plant-to-soil carbon transfer; changes in pollinator communities can affect plant reproduction; physical habitat engineering can create niches while producing context-dependent local and landscape effects. This is not a universal stability prescription. Ecosystem processes and organism-level flourishing must be assessed separately.
