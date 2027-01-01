@@ -1553,3 +1553,17 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Priority reconciliation:** A prior continuity note proposed further marine cohort studies. That remains a useful future case, but the current operational checkpoint places the adopted water-and-life-stage sequence first. Continue with paired water-chemistry/organism studies, then groundwater-dependent ecosystems and temporary waters, followed by marine/coastal linkages. No change to the five-domain Earth-system workstream.
 
 **Next:** Identify paired field studies that measure exposure at organism-relevant locations and developmental windows, then connect those measurements to later life-stage outcomes. Preserve the distinction between acute thresholds and ecological recruitment.
+
+### 2027-01-01 — Counterevidence on Upper Klamath sucker mortality mechanisms
+
+**Status:** Evidence refinement within the existing water/life-stage research task; no change to project direction.
+
+**Additional sources:** USGS continuous monitoring of Upper Klamath Lake water quality (2002–04); Burdick et al. (2020) age-1 hatchery sucker mesocosm study (DOI 10.1002/tafs.10227); Burdick et al. (2020) harmful-algal-bloom/water-quality synthesis (DOI 10.1016/j.hal.2020.101847).
+
+**Finding:** The mesocosm models did not show a plausible association between measured water-quality variables and juvenile mortality; hypoxia preceded higher mortality periods at two of three sites but did not coincide with mortality. The broader synthesis indicates that direct lethal water-quality exposure may be insufficient to explain large-scale mortality, while chronic stress and interactions with other factors remain plausible. Hatchery fish confined in mesocosms may not represent wild fish or age-0 cohorts.
+
+**Interpretation:** Retain the controlled sensitivity findings, but do not infer a simple or exclusive bloom/hypoxia mortality mechanism. Distinguish measured exposure, acute lethal thresholds, chronic sublethal stress, interacting causes and study-population representativeness.
+
+**Implementation:** Added the counterevidence and interpretation to WATER_LIFE_STAGE_EXPOSURE_AND_AQUATIC_RECRUITMENT_2027-01-01.md and appended this evidence refinement to the register, checkpoint, dashboard and decision log.
+
+**Limits:** Selected source inspection only; no raw-data analysis, new causal analysis, fieldwork, systematic review or independent review.
