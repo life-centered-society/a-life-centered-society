@@ -1188,3 +1188,12 @@ Added [Pollinator Loss, Replacement Effectiveness and Plant Reproduction](POLLIN
 ## 2027-01-01 — Research record: predator loss and trophic regulation
 
 Added [Predator Loss, Replacement and Trophic Regulation](PREDATOR_LOSS_REPLACEMENT_AND_TROPHIC_REGULATION_2027-01-01.md) as the second case in the user-approved ecological partner-loss sequence. This continues the established life-first research direction and is not a new foundational decision or policy adoption. The note distinguishes predator richness, identity, functional traits, timing, behavioural effects, trophic cascades and restoration. It records field experiments, meta-analyses, long-term observations and model limitations. No LCSP systematic review, fieldwork, consultation or independent review occurred.
+
+
+## 2027-01-01 — Research implementation record: host–symbiont dependencies
+
+**Record type:** research progress, not a new project decision. No foundational principle, societal-design commitment or new policy was adopted in this work.
+
+Added [Host–Symbiont Loss, Partner Switching and Complete Life-Cycle Support](HOST_SYMBIONT_LOSS_PARTNER_SWITCHING_AND_COMPLETE_LIFE_CYCLE_2027-01-01.md), a targeted selected-source synthesis of orchid–fungal developmental partner shifts, experimental aphid *Buchnera* replacement, coral Symbiodiniaceae shuffling/inheritance and protist prey/symbiont dependencies. The note distinguishes natural ontogenetic shifts, shuffling, acquisition and replacement after partner loss, and evaluates evidence for function, development, survival, reproduction, offspring viability and multi-generation persistence.
+
+**Status:** research note created; repository updates and fetch-back verification are recorded in the session handover. No systematic review, fieldwork, consultation or independent review is claimed. The next research question is whether field-observed partner replacement yields durable functional and next-generation outcomes compared with laboratory compatibility results.
