@@ -201,6 +201,8 @@ A published report is not an ecological improvement. An invitation is not partic
 
 ## 15. Relationship to existing LCSP standards
 
+Apply this operating framework alongside the proposed [Life-Centred Responsibility and Collaboration Framework](LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md), which connects evidence work to prevention, harm reduction, repair, human needs, anti-exploitation and accountable collaboration. The responsibility framework does not relax evidence requirements or task-specific safeguards.
+
 This framework supplements the [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md), [Public Research, Independent Challenge, and Correction Cycle](PUBLIC_RESEARCH_AND_CORRECTION_CYCLE.md), [Independent Review, Feedback, and Challenge Framework](INDEPENDENT_REVIEW_FEEDBACK_AND_CHALLENGE_FRAMEWORK.md), [How to Participate](HOW_TO_PARTICIPATE.md), and [AGENTS.md](AGENTS.md). Where the proposed Draft 4 protocol is relevant, its status must remain accurately described as proposed until formally adopted. Existing task-specific instructions take precedence.
 
 **Status:** Proposed for review. No new task review, human source verification, independent review, fieldwork or consultation is claimed by publication of this framework.
