@@ -312,3 +312,6 @@ Selected primary studies directly measured:
 **Interpretive result:** These studies demonstrate why aggregate function or population totals cannot substitute for organism- and population-level evidence. Outcomes can differ among species, source populations, age classes and life stages; a positive aggregate result can coexist with costs to some organisms. Several studies are habitat-context/population studies rather than direct manipulations of species richness, so they do not establish a general causal biodiversity-to-flourishing relationship.
 
 **Status:** Draft findings; targeted desk synthesis only. Not a systematic review, meta-analysis, independent specialist review or comprehensive taxonomic assessment. Coverage remains weighted toward fish and aquatic invertebrates. Next: broaden to marine systems, amphibians, microbes, fungi and less-studied taxa; seek independent specialist criticism.
+
+
+**User-approved R-09 interpretive safeguard:** An ecosystem’s continued functioning is not, by itself, evidence that the organisms within it are surviving well or flourishing. Assess ecosystem functions alongside organism- and population-level outcomes; do not use one as a substitute for the other. This safeguard is recorded in the decision log and the organism/population outcome note.
