@@ -538,3 +538,8 @@ Added [Life-Cycle Dependencies and Stage-Specific Ecological Requirements](LIFE_
 ## 2027-01-01 — Cross-taxon life-cycle dependencies
 
 Added [Cross-Taxon Life-Cycle Dependencies: Insects, Marine Life, Fungi and Protists](CROSS_TAXON_LIFE_CYCLE_DEPENDENCIES_INSECTS_MARINE_LIFE_FUNGI_PROTISTS_2027-01-01.md). Evidence includes monarch host-plant meta-analysis distinguishing oviposition, palatability and larval survival; painted lady host-plant suitability; checkerspot adult nectar and phenology; coastal nursery meta-analysis (>11,000 comparisons, 160 studies) plus otolith-based nursery-to-reef movement; fungal spore/substrate requirements and stage-specific mycorrhizal partners; and reviews documenting incomplete protist life-cycle knowledge and culture-associated partner loss. Density, resource use, arrival, development, maturation and adult recruitment remain separate endpoints.
+
+
+## 2027-01-01 — Ecological dependency, partner loss and cascading effects
+
+Added [Ecological Dependency, Partner Loss, Functional Redundancy and Cascading Effects](ECOLOGICAL_DEPENDENCY_PARTNER_LOSS_REDUNDANCY_AND_CASCADING_EFFECTS_2027-01-01.md). Sources include analysis of 4,330 interactions in 41 pollination/seed-dispersal networks; pollination-network rewiring simulations; systematic review of mutualism disruption; plant–disperser dependence/partner-diversity study; field predator-exclusion experiment; forest interaction meta-analysis (104 studies, 168 effect sizes); and Swiss multi-habitat food-web extinction simulations. Distinguish species loss from interaction loss, rewiring from effective substitution, functional redundancy from partial compensation, and model predictions from field observations.
