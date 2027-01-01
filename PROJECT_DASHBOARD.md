@@ -333,3 +333,10 @@ The [International Contributor Recruitment and Onboarding Strategy](INTERNATIONA
 **Status:** Planning document on the draft programme branch only. No external invitations, recruitment campaign, partnerships, staffed response service or operational onboarding system are claimed. Any outreach or pilot requires separate approval.
 
 **Contributor-readiness tracking:** [Issue #66](https://github.com/life-centered-society/a-life-centered-society/issues/66) records the checks required before broader outreach. Existing public entry points are [small first contributions, Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50) and [the bounded pollinator evidence task, Issue #63](https://github.com/life-centered-society/a-life-centered-society/issues/63). At the 2027-01-01 check, both were open with zero comments; no outside participation or completed contribution is established by those threads. This is not a reason to claim failure, but a reason to test clarity and readiness before scaling.
+
+
+## Earth-system research — climate and energy extension (2027-01-01)
+
+Added [Climate, Energy Exchanges and Life — Selected-Source Research Note](CLIMATE_ENERGY_EXCHANGES_AND_LIFE_RESEARCH_NOTE_2027-01-01.md), linking Earth's energy budget and ocean heat uptake to observed biological responses in terrestrial and freshwater ecosystems. The note preserves species-specific responses and exceptions, and requires evidence for each link from physical driver to organism exposure, life-stage response and population/ecosystem outcome.
+
+**Status:** Targeted selected-source desk synthesis only. Primary-study extraction, systematic review and independent specialist review remain outstanding. No new climate attribution analysis, fieldwork or consultation is claimed.
