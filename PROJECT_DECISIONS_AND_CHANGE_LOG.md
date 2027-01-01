@@ -1158,3 +1158,8 @@ Added [Next-Generation Reserve Replenishment and Disturbance Intervals](NEXT_GEN
 ## 2027-01-01 — Research record: connected habitats and ecological support
 
 Added [Connected Habitats, Refugia and Ecological Support for Recovery](CONNECTED_HABITATS_REFUGIA_AND_ECOLOGICAL_SUPPORT_FOR_RECOVERY_2027-01-01.md) as research implementation of the existing owner-confirmed life-first Earth-system/water direction. This is not a new foundational decision or policy adoption. The note distinguishes hydrological from biological connectivity, refuges from source populations, and local persistence from contribution to wider recovery. It records evidence on fish refuge access, wetland deep channels, temporary pond hydroperiod/source-distance effects, perennial source streams and drought-altered food/interactions. No universal “more connectivity is better” rule is asserted. No fieldwork, consultation or independent review occurred.
+
+
+## 2027-01-01 — Research record: ecological relationships and ecosystem processes
+
+Added [Ecological Relationships: Food Webs, Mutualisms and Ecosystem Processes](ECOLOGICAL_RELATIONSHIPS_FOOD_WEBS_MUTUALISMS_AND_ECOSYSTEM_PROCESSES_2027-01-01.md) as implementation of the existing life-first research direction. This is not a new foundational decision or policy adoption. The note extends the water/habitat work to trophic and non-trophic interactions, pollination, soil carbon transfer, decomposers, nutrient cycling and ecosystem engineering. It distinguishes experimental, field, review and model evidence and avoids assuming more complexity or connectivity is always beneficial. No systematic review, fieldwork, consultation or independent review occurred.
