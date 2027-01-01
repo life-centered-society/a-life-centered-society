@@ -102,3 +102,9 @@ Completed on 2027-01-01: owner confirmation of the research direction; repositor
 Not completed: systematic search or screening; full-text appraisal of all relevant literature; domain-complete coverage; extraction of primary-study methods and datasets; raw-data analysis; fieldwork; community consultation; Indigenous knowledge-holder participation; independent specialist review; or a validated measure of biological flourishing.
 
 **Current status:** Active workstream. The overall Earth-system map remains first-pass; the water/hydrology domain now has a separate first-pass selected-source synthesis. Continue with the bounded work sequence above, recording evidence maturity and limitations as work proceeds.
+
+
+
+### 2027-01-01 — Water-domain life-stage comparison added
+
+The water domain now has three linked first-pass notes: [hydrology and water–life relationships](WATER_AND_LIFE_HYDROLOGY_RESEARCH_NOTE_2027-01-01.md), [water quality and aquatic organism condition](WATER_QUALITY_AND_AQUATIC_ORGANISM_CONDITION_2027-01-01.md), and [water, life stages and exposure windows](WATER_LIFE_STAGE_DEPENDENCE_AND_EXPOSURE_WINDOWS_2027-01-01.md). The third compares amphibians, fish, aquatic insects, aquatic plants, fungi/bacteria and estuarine fish larvae. It supports a working emphasis on timing, duration and life-stage-specific exposure rather than annual averages alone, while documenting that drying and water-level fluctuation have context-dependent effects. The next step is stronger primary-study pairing of microhabitat exposure with organism outcomes and comparison among groundwater-dependent, temporary-water, floodplain, river and estuarine settings. This remains selective desk research, not a systematic review or independent assessment.
