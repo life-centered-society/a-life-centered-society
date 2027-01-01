@@ -197,3 +197,8 @@ See [Cross-Taxon Evidence on Repeated Disturbance and Next-Generation Renewal](C
 ## Long-term ecological renewal and feedbacks
 
 See [Ecological Capacities That Maintain Life Across Generations](ECOLOGICAL_CAPACITIES_MAINTAINING_LIFE_ACROSS_GENERATIONS_2027-01-01.md). Long-term Cedar Creek and Jena studies show that plant diversity and plant–soil legacies can shape soil carbon, nutrient stocks, microbial communities and selected processes over years to decades. These examples connect biosphere composition to soil development and biogeochemical cycling, but do not establish universal effects across ecosystems. Spatial dispersal, ecological memory and disturbance timing also shape persistence. Genetic/evolutionary capacity remains an important next evidence gap.
+
+
+## Population genetic and evolutionary dimensions
+
+See [Genetic Diversity, Effective Population Size and Adaptive Persistence](GENETIC_DIVERSITY_EFFECTIVE_POPULATION_SIZE_AND_ADAPTIVE_PERSISTENCE_2027-01-01.md). Environmental change alters selection pressures, while habitat fragmentation and altered movement can change gene flow and effective population size. Genetic effects must be interpreted alongside physical habitat, ecological interactions, demographic rates and disturbance history; genomic metrics alone do not establish ecological persistence.
