@@ -352,3 +352,8 @@ E120's objectives include small mammals and soil fungi, bacteria, earthworms and
 ### 2026-12-31 — Cedar Creek cross-experiment audit
 
 New note: [R09_CEDAR_CREEK_CROSS_EXPERIMENT_ORGANISM_DATA_AUDIT_2026-12-31.md](R09_CEDAR_CREEK_CROSS_EXPERIMENT_ORGANISM_DATA_AUDIT_2026-12-31.md). Important additions: E284 microbial sequencing/culture assays in E120 plots; E244 food-web manipulations nested in E120 with plant/root response data; E249 on a subset of E120 plots with ant responses, individual/population phenology and microbial-function data; and small-mammal records under separate experiment IDs such as E172. Do not merge these as if they share one experiment or dataset. Flag E284 2009-vs-2010 and E244 32-vs-41 plot-count discrepancies. EDI packages were not opened and no raw data were downloaded or joined. Next: inspect package metadata/tables and resolve discrepancies before any analysis. R-09 remains Draft findings.
+
+
+### E249 ant-community publication cross-check — 2026-12-31
+
+A publication cross-check adds a direct E249 organism-community result: Clark, Eisenhauer & Tilman, “Experimental warming weakens positive plant diversity effects on pitfall trap sampled ant diversity” (Soil Organisms 94(1), DOI 10.25674/so94iss1id177). Sampled ant diversity increased with plant richness, but that positive relationship weakened under experimental warming. This is a community-sampling outcome, not individual ant survival, condition, colony persistence or reproduction; the article page said data download was not yet available, while the catalogue separately lists EDI package knb-lter-cdr.600.newest. No raw-data inspection occurred.
