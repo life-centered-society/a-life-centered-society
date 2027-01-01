@@ -358,3 +358,9 @@ LCSP welcomes curiosity, ordinary-language questions, unfinished thoughts and ob
 ## Marine life-cycle research extension — 2027-01-01
 
 A new targeted desk synthesis examines coral reproduction and settlement, adult broodstock and larval supply, seasonal planktonic–benthic recruitment in an Arctic fjord, and spatial variation in coral recovery. It keeps larval production, settlement, early survival, recruitment and longer-term recovery distinct. The evidence is selected and preliminary, not a systematic review or independent assessment. See [Marine Reproduction, Recruitment and Pelagic–Benthic Connections](MARINE_REPRODUCTION_RECRUITMENT_PELAGIC_BENTHIC_CONNECTIONS_2027-01-01.md). This extends the marine/coastal connection within the adopted Earth-system research direction; it does not replace that workstream.
+
+## Water, life-stage exposure and aquatic recruitment — 2027-01-01
+
+Added a bounded [Water, Life-Stage Exposure and Aquatic Recruitment research note](WATER_LIFE_STAGE_EXPOSURE_AND_AQUATIC_RECRUITMENT_2027-01-01.md). It compares sucker larvae and juveniles, buried juvenile freshwater pearl mussels, and temperate estuarine fish larvae. The central methodological finding is that organism exposure depends on life stage and microhabitat: open-water measurements may not represent sediment porewater conditions, and adult or juvenile responses cannot automatically represent larval sensitivity.
+
+**Status:** Targeted selected-source desk synthesis only. The next active step remains the adopted water-and-life-stage research sequence, followed by groundwater-dependent ecosystems, temporary waters and marine/coastal linkages. The earlier proposed marine cohort extension remains a future connected case, not the current lead priority. No systematic review, raw-data analysis, fieldwork, consultation or independent review is claimed.
