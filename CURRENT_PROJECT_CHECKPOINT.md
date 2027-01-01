@@ -459,3 +459,14 @@ A central finding is that survival, growth, activity and reproduction can diverg
 **Next:** direct protist viability/feeding/reproduction across drying and rewetting; field pairing of porewater conditions with groundwater fauna outcomes; aquatic-plant follow-up through seed production and recruitment; and broader fungal taxa/soil settings. Continue separating individual life-history endpoints from community proxies and ecosystem functions.
 
 Completion boundary: targeted primary-study extension; not systematic review, exhaustive search, formal evidence grading, meta-analysis, raw-data reanalysis, fieldwork, consultation or independent specialist review.
+
+
+### 2027-01-01 — Protist dormancy and rewetting evidence
+
+Added [Protist Dormancy, Drying and Rewetting — Direct Life-History Evidence](PROTIST_DORMANCY_AND_REWETTING_LIFE_HISTORY_EVIDENCE_2027-01-01.md). The note adds selected primary evidence on *Acanthamoeba polyphaga* encystment through repeated soil wet–dry cycles; species- and soil-matrix-dependent survival of *Colpoda inflata* and *Meseres corlissi* resting cysts; and the life-stage sequence of motile-cell collapse, encystment, cyst viability, excystment and food-dependent proliferation in the bromeliad-tank ciliate *Bromeliothrix metopoides*. A soil-ciliate population study separates active and cystic cells but is explicitly not a drought manipulation; the Geisen et al. semi-field moisture study remains community-level contextual evidence.
+
+**Interpretive result:** cyst formation can preserve viability while active feeding/growth is suspended; cyst counts do not equal viable cysts; excystment does not equal sustained population recovery; and rewetting outcomes depend on taxon, matrix, food and other conditions. No universal protist drought threshold or recovery pattern is established.
+
+**Next:** seek field-linked protist cyst viability and post-rewetting feeding/division; distinguish local resting-stage emergence from dispersal/recolonisation; pair water potential and microhabitat chemistry with food-web responses; and assess repeated-cycle costs and reproductive outcomes. No flagship case selected.
+
+Completion boundary: selected primary-study synthesis, not systematic review, exhaustive search, formal evidence grading, meta-analysis, raw-data reanalysis, fieldwork, consultation or independent specialist review.
