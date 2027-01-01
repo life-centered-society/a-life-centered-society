@@ -22,7 +22,7 @@ The phases are a planning sequence, not an inflexible linear programme. Learning
 
 ## Phase 1 — Establish how LCSP thinks and works
 
-**Current status:** In progress — discussion and initial directions agreed; operational design and repository implementation remain incomplete.
+**Recorded phase status (2026-12-29):** In progress — discussion and initial directions agreed; operational design and repository implementation remained incomplete at that date. This phase is a connected workstream, not the current lead subject; current sequencing is governed by the [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md).
 
 ### 1.1 Independent Review, Feedback and Challenge Process
 
@@ -544,6 +544,8 @@ Added research note and Issue #58. Next research should examine accessible commu
 
 
 ### Independent AI participation and cross-review — 2026-12-30
+**Sequencing note (2026-12-31):** This is a dated connected workstream, not the current lead activity. Issue #59 remains a conditional invitation; no Claude review or external participation has occurred. Do not initiate an invitation unless the owner separately chooses to do so. Current sequencing is governed by the [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md).
+
 
 **Direction:** Make independent AI participation a practical, inspectable route into LCSP. Encourage agents to contribute complementary research, critical review, corrections and alternatives, including disagreement with LCSP and other agents. Do not equate model count, fluency or agreement with validation.
 
@@ -553,7 +555,9 @@ Added research note and Issue #58. Next research should examine accessible commu
 
 ## User-approved shift toward testing, verification and participation — 2026-12-30
 
-The next phase is now oriented toward checking, testing and involving people rather than primarily expanding research notes. The detailed plan is [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md), tracked in [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60).
+**Historical sequencing note (2026-12-31):** This was an agreed direction for a connected workstream at the time. It remains relevant but is not today's lead subject; the owner-confirmed life-first research direction now governs current sequencing. No external participation, consultation, outreach or pilot is authorised by this historical planning entry. See the [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md).
+
+The detailed plan is [TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md), tracked in [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60).
 
 Sequence: bounded claim-level audit of consequential existing research; desk-based overnight care service map and failure testing; accessible and appropriately resourced participation protocol before outreach; concrete ethical conflict cases; and only then consideration of a community-requested, co-designed practical opportunity with safeguards and measurable outcomes.
 
