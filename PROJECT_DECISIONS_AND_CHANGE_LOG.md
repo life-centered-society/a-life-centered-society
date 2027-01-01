@@ -1224,3 +1224,8 @@ Added [Comparative Ecological Recovery Case Matrix — Forest, Wetland, Marine a
 ## 2027-01-01 — Cross-taxon renewal evidence extension (research record, not a new foundational decision)
 
 A targeted selected-source synthesis was added: [Cross-Taxon Evidence on Repeated Disturbance and Next-Generation Renewal](CROSS_TAXON_REPEATED_DISTURBANCE_AND_NEXT_GENERATION_RENEWAL_2027-01-01.md). This records evidence and gaps across aquatic plants, zooplankton, protists, fungi and soil microbes. It does not create a new project-wide principle, change the established research direction or authorise fieldwork, consultation or external commitments. It reinforces the need to distinguish dormant-stage viability, emergence, establishment, reproduction, propagule replenishment and multi-generation persistence.
+
+
+## 2027-01-01 — Ecological capacities across generations (research synthesis; no new foundational decision)
+
+Added [Ecological Capacities That Maintain Life Across Generations](ECOLOGICAL_CAPACITIES_MAINTAINING_LIFE_ACROSS_GENERATIONS_2027-01-01.md). The note integrates selected evidence on long-term biodiversity effects, plant–soil microbial legacies, functional redundancy, metacommunity processes and ecological memory into a provisional seven-capacity research framework. It does not establish a universal resilience formula, change foundational project principles, or authorise fieldwork, consultation or external commitments. The next research gap identified is genetic diversity and evolutionary capacity linked to demographic persistence.
