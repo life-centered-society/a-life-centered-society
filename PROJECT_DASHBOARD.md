@@ -348,3 +348,8 @@ The climate-and-energy workstream now includes a targeted primary-study extensio
 ### Marine cohort research addition — 2027-01-01
 
 A second climate/energy extension examines field-based marine cohort evidence on temperature, growth, larval dispersal, settlement and nursery function. [Read the research note](FIELD_BASED_MARINE_COHORT_EVIDENCE_TEMPERATURE_GROWTH_DISPERSAL_AND_NURSERY_OUTCOMES_2027-01-01.md). Selected studies show context- and life-stage-dependent relationships; faster growth can shorten dispersal, and growth is not a universal proxy for survival or recruitment. This remains a targeted desk synthesis, not a systematic review or independent assessment.
+
+
+## Learning through questions
+
+LCSP welcomes curiosity, ordinary-language questions, unfinished thoughts and observations as valid starting points. Contributors do not need to be trained in AI or already know the right terminology. The shared practice is to clarify what is being asked, explore evidence and uncertainty, identify what is missing, refine questions where useful, and check answers—including AI answers. This should be welcoming rather than intimidating, and proportionate rather than burdensome. See [Learning Through Questions: An Open Practice for LCSP](LEARNING_THROUGH_QUESTIONS_OPEN_INQUIRY_PRACTICE_2027-01-01.md). This is documented on the programme draft branch and has not been merged into the default branch.
