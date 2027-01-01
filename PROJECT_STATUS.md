@@ -35,3 +35,10 @@ No further project work should be undertaken until the owner asks to resume.
 Added [Biodiversity and Ecosystem Functioning — Counterevidence, Scale, and Aquatic Evidence Audit](BIODIVERSITY_ECOSYSTEM_FUNCTIONING_COUNTEREVIDENCE_2026-12-31.md). It qualifies the first synthesis with neutral findings from naturally assembled communities, ecosystem-type differences in a 2026 global synthesis, freshwater multiple-stressor evidence and its short-term experimental limitations, distinctions between ecosystem and population stability, and conditions required for biodiversity-insurance mechanisms.
 
 **Current R-09 status:** Draft findings; not a systematic review or independent scientific review. The first note and companion audit together do not cover all life, all ecosystems or organism-level flourishing. Next work is a bounded comparison of marine/freshwater primary studies, functional/phylogenetic diversity, and population/organism outcomes. The repository workflow #607 passed for the preceding handover commit; this does not validate the scientific claims. The new changes still require fetch-back and a fresh structural workflow run.
+
+
+## Latest R-09 update — marine/freshwater habitat context (2026-12-31)
+
+Added [Marine and Freshwater Biodiversity — Habitat Context and Organism-Level Evidence](MARINE_FRESHWATER_BIODIVERSITY_HABITAT_CONTEXT_2026-12-31.md). The selected evidence shows why habitat structure, connectivity, environmental filtering, functional-group identity and spatial scale must be considered. Functional diversity is not a universal predictor; a measured process can persist through replacement organisms without restoration of the original community; and local versus regional diversity can move in different directions.
+
+**R-09 remains draft findings.** No inference of organism-level flourishing is made from aggregate ecosystem measurements. Next work: examine primary studies measuring survival, recruitment, reproduction, disease, physiological condition and behaviour, including less-observed taxa; seek independent marine and freshwater specialist review. New changes require fetch-back and workflow validation.
