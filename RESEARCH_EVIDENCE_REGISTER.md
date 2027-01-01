@@ -456,3 +456,11 @@ Added [Water Quality and Aquatic Organism Condition](WATER_QUALITY_AND_AQUATIC_O
 **Status:** First-pass selected-source synthesis. No systematic review, formal evidence grading, raw-data analysis, fieldwork or independent review.
 
 **Next:** life-stage-specific exposure windows and paired water-chemistry/organism-outcome evidence; then groundwater-dependent, temporary-water and marine/coastal systems.
+
+
+
+### 2027-01-01 — X-11 water, life stages and exposure windows
+
+Added [Water, Life Stages and Exposure Windows — First-Pass Research Note](WATER_LIFE_STAGE_DEPENDENCE_AND_EXPOSURE_WINDOWS_2027-01-01.md). Selected evidence spans amphibian hydroperiod/development, fish embryo and larval microhabitats, temporary-water insect strategies, aquatic-plant seed dormancy and germination, microbial/fungal drying–rewetting turnover, and estuarine fish-larval ecology. The note distinguishes exposure variables, timing/duration, life stage, biological endpoint, evidence type and scale. It cautions that dry phases and water-level fluctuation can be harmful, neutral, or part of an organism's life history; aggregate counts may conceal turnover; and no universal water threshold follows from the examples.
+
+**Status:** First-pass selected-source synthesis; not systematic review, formal evidence grading, new meta-analysis, raw-data analysis, fieldwork or independent review. **Next:** pair microhabitat exposure measurements with stage-specific outcomes; compare groundwater-dependent, temporary-water, floodplain, river and estuarine settings; extend taxonomic coverage and examine carry-over effects.
