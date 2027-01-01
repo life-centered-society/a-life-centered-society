@@ -691,3 +691,15 @@ The dated decision record is in [PROJECT_DECISIONS_AND_CHANGE_LOG.md](PROJECT_DE
 - **Records:** Evidence register, decision log, project status, crosswalk and checkpoint updated. New note and all modified files must be fetched back and latest workflow checked.
 - **Limits:** Selected-source desk synthesis only; no systematic review, data reanalysis, independent review, fieldwork or consultation.
 - **Next:** Direct organism/population outcomes and less-observed taxa; independent marine/freshwater specialist review.
+
+
+### 2026-12-31 — R-09 organism/population outcomes and user-approved safeguard
+
+- **Authorization:** The user explicitly agreed to add the proposed safeguard and continue.
+- **User-approved safeguard:** An ecosystem’s continued functioning is not, by itself, evidence that the organisms within it are surviving well or flourishing. Examine ecosystem-level functions alongside organism- and population-level outcomes; neither is a substitute for the other.
+- **New note:** [R-09 — Organism- and Population-Level Outcomes in Aquatic Systems: Survival, Recruitment, Reproduction, and Trade-offs](ORGANISM_POPULATION_OUTCOMES_AQUATIC_SYSTEMS_2026-12-31.md).
+- **Evidence checked:** Edeline et al. 2025 medaka habitat-complexity study; Nagy et al. 2024 long-term Conasauga River fish trends; Fitzpatrick et al. 2024 *Gammarus lacustris* translocation; Carter et al. 2020 caddisfly salinity/survival study; Stocks 2026 Macquarie perch life-history study; Hellmair & Kinziger 2014 tidewater goby demographic/genetic variation.
+- **Synthesis:** Outcomes can diverge across species, populations, source populations and life stages. Medaka recruitment and young-fish survival increased under complex habitat while older-fish survival estimates and food competition indicated costs. Aggregate river counts concealed uneven species declines. A statistical translocation effect did not amount to biologically meaningful establishment.
+- **Records:** Decision log, evidence register, crosswalk, checkpoint, project status and marine/freshwater habitat-context note updated. Fetch-back and latest structural workflow verification required.
+- **Limits:** Targeted desk synthesis, not systematic review, meta-analysis, independent specialist review, fieldwork or comprehensive taxonomic coverage. Current studies weighted toward fish and aquatic invertebrates.
+- **Next:** Extend to marine populations and less-studied taxa, especially amphibians, aquatic insects, molluscs, microbes and fungi; include disease, physiological condition and behaviour; seek independent specialist review.
