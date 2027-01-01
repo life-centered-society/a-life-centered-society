@@ -1725,3 +1725,14 @@ Extended the existing [Water Systems — Comparative Evidence Map](WATER_SYSTEMS
 **Implication:** LCSP should trace human pressures through actual exposure windows and biological endpoints, while distinguishing presence, uptake, toxic effect, reproductive consequence and population-level outcome. Avoid attributing every detected pesticide to forestry or inferring damage from detection alone.
 
 **Implementation:** Added this source and its limits to the comparative water-systems map, evidence register, checkpoint and dashboard on the existing draft branch.
+
+
+## 2027-01-01 — Refine pesticide evidence: distinguish measured exposure from species-specific biological effects
+
+**Status:** Source-level research refinement and correction, not a new policy decision.
+
+**Finding:** Controlled freshwater unionid studies show responses differ by active ingredient, formulation, species, life stage and duration. Some tested technical-grade herbicides/insecticides had little acute toxicity; some fungicides and a glyphosate-formulation surfactant were highly toxic to tested *Lampsilis siliquoidea* early stages; an atrazine formulation was more toxic than technical-grade atrazine in chronic juvenile tests. A 90-day study found effects in estuarine soft-shell clams at concentrations described as environmentally relevant, but it is not a freshwater unionid study.
+
+**Correction:** In the Oregon bivalve field study, indaziflam detections in five of eight watersheds refer to pooled results across three species. *Margaritifera falcata* tissue samples were positive in 1/14 summer-2017 samples and 0/9 spring-2018 samples. Passive water-sampler results are ng per POCIS device, not direct water concentrations; the water and tissue compound suites did not overlap. No western pearlshell toxicity threshold or time-weighted exposure concentration was established.
+
+**Implication:** Keep detection, uptake, toxicity, reproductive effects and population consequence separate. Do not transfer soft-shell clam results directly to western pearlshell or compare incompatible units. The field-to-effect bridge remains unresolved.
