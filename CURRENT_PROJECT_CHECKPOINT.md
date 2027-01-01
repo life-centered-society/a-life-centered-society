@@ -448,3 +448,14 @@ The strongest direct experimental links in this pass include sediment water cont
 **Next:** deepen fungi and protists with direct activity/growth/survival endpoints; field-paired groundwater porewater exposure and stygofauna outcomes; larval settlement and later juvenile survival in marine invertebrates; and multi-year plant follow-up from germination to reproduction. Preserve the difference between community recovery and individual survival. No flagship case selected.
 
 Completion boundary: targeted first-pass extraction, not systematic review, formal evidence grading, raw-data analysis, meta-analysis, fieldwork, consultation or independent specialist review.
+
+
+### 2027-01-01 — Direct water-exposure life-history endpoints
+
+Added [Water Exposure and Direct Life-History Endpoints — Targeted Primary-Study Extension](WATER_DIRECT_LIFE_HISTORY_ENDPOINTS_2027-01-01.md). The extension adds direct evidence on arbuscular mycorrhizal fungal hyphal growth, spore production/germination and phosphorus transport under reduced water availability; soil springtail reproduction versus growth/survival under declining soil water potential; and marine larval salinity exposures with post-settlement or juvenile carry-over outcomes. A wetland mycorrhizal study and population-specific oyster larval salinity evidence provide important counterweights to simple generalisations.
+
+A central finding is that survival, growth, activity and reproduction can diverge: in one laboratory springtail study, reproduction was more sensitive than body water content or growth; in one fungal in-vitro study, hyphal development and spore production were impaired while most measured hyphae remained metabolically active and total phosphorus uptake at 24 hours was unchanged. These are species/system-specific results, not universal thresholds. No flagship case selected.
+
+**Next:** direct protist viability/feeding/reproduction across drying and rewetting; field pairing of porewater conditions with groundwater fauna outcomes; aquatic-plant follow-up through seed production and recruitment; and broader fungal taxa/soil settings. Continue separating individual life-history endpoints from community proxies and ecosystem functions.
+
+Completion boundary: targeted primary-study extension; not systematic review, exhaustive search, formal evidence grading, meta-analysis, raw-data reanalysis, fieldwork, consultation or independent specialist review.
