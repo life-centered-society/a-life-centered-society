@@ -1623,3 +1623,16 @@ Extended the existing [Water Systems — Comparative Evidence Map](WATER_SYSTEMS
 **Access/limits:** Full texts inspected for the 2019, 2022 and 2025 studies; abstract/article-record evidence used for 2006 and 2017. No raw data were downloaded or reanalysed; no systematic review, formal quality appraisal, meta-analysis, fieldwork, consultation or independent review is claimed.
 
 **Next action:** Seek studies pairing microbial process rates, stable-isotope tracing and consumer sampling in the same microhabitats and seasons; test how recharge, drought, pumping and surface-water connection alter carbon quality and transfer through trophic levels.
+
+
+## 2027-01-01 — Extend water research to hydrological disturbance, refuges and recovery
+
+**Status:** User-authorised continuation of the existing life-first desk-research sequence. This is a selected-source synthesis and a refinement of the next research question, not a new formal project policy or a completed systematic review.
+
+**Finding:** Selected studies show that drying and declining groundwater levels can affect organisms and ecosystem processes at different rates. Hyporheic sediments and perennial habitats may act as refuges for some organisms or microbial activity, but refuges do not necessarily preserve whole communities. Surface discharge may recover before groundwater levels; decomposer communities and functions such as leaf-litter decomposition can remain altered for weeks to months after flow resumes. A 2026 study across 120 reaches in six European river networks associated drying events of six days or fewer with decomposition-rate reductions of up to 50%, mediated mainly by changes in decomposer-community composition/diversity; recovery benefits associated with hydrological connectivity varied among networks.
+
+**Interpretation and qualifications:** Distinguish refuge occupancy from survival and reproduction; community composition from active process rates; total abundance/richness from taxon- and cohort-specific recovery; and surface-flow resumption from groundwater and ecosystem-function recovery. Increased microbial activity in remaining wet sediment is not automatically evidence of improved ecosystem condition. Connectivity is context-dependent and may support recolonisation without guaranteeing complete recovery. The cited studies differ in setting, design, follow-up and endpoints and have not been pooled.
+
+**Implementation:** Added a targeted disturbance/refuge/recovery section to `WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md`; updated the Research Evidence Register, Current Project Checkpoint and Project Dashboard on the existing draft branch. Source-specific access and limitations are recorded in the map. No raw data were reanalysed; no systematic review, formal evidence grading, fieldwork, consultation or independent review was conducted. PR #64 remains a draft and unmerged.
+
+**Next:** Build a paired disturbance–exposure–recovery matrix, prioritising repeated measurements of hydrology/chemistry, organism microhabitats, microbial and consumer responses, ecological process rates and later-life outcomes across multiple recovery seasons.
