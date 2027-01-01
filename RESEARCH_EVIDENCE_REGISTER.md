@@ -367,3 +367,10 @@ The current public catalogue lists E120 aboveground plant biomass for 1996–202
 The experiment description's intended scope includes small mammals and soil fungi, bacteria, earthworms and other organisms, but corresponding datasets were not visible in the E120 catalogue listing inspected. This is not evidence that no such data exist elsewhere. Catalogue year spans and number of data years differ; do not treat inclusive date spans as annual sampling. Current catalogue biomass coverage (to 2023/28 years) differs from an older indexed result (to 2021/26 years); current live page used and discrepancy retained.
 
 **Status/limits:** Targeted public-catalogue audit only; no raw data download, metadata harmonization, statistical reanalysis, comprehensive archive search or independent specialist review. R-09 remains Draft findings. Next: inspect EDI metadata/data tables, cross-reference other Cedar Creek experiment IDs for additional taxa, and determine whether plot/date joins support paired process and organism analyses.
+
+
+### 2026-12-31 — Cedar Creek cross-experiment organism and process-data audit
+
+Added [R-09 Cedar Creek Cross-Experiment Organism and Process-Data Audit](R09_CEDAR_CREEK_CROSS_EXPERIMENT_ORGANISM_DATA_AUDIT_2026-12-31.md). The audit identifies E284 rhizosphere microbial sequencing/culture assays conducted in E120 plots; E244 food-web manipulations nested within E120 with plant/root responses; and E249's subset-of-E120 warming experiment with ant responses, individual and population phenology, microbial enzyme/function assays, and plant/soil measurements. It also identifies small-mammal abundance records in other experiment IDs (including E172), which must not be conflated with E120.
+
+Important source inconsistencies/limits: E284 page describes 2009 sampling while its catalogue record is dated 2010; E244 overview says 32 E120 plots while detailed methods say 41; EDI package links were not accessible in this pass, so no raw data or EDI metadata were inspected. Catalogue metadata alone does not establish variable-level joinability or demographic endpoints. R-09 remains Draft findings.
