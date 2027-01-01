@@ -1008,3 +1008,8 @@ Created [WATER_QUALITY_AND_AQUATIC_ORGANISM_CONDITION_2027-01-01.md] as a compan
 Updated the hydrology note, current checkpoint, research agenda, evidence register and continuity record. Next: life-stage-specific exposure windows and paired water-chemistry/organism-outcome studies, followed by groundwater-dependent, temporary-water and marine/coastal systems. No flagship case selected.
 
 Completion boundary: selected-source synthesis only; not a systematic review, formal evidence grading, raw-data analysis, fieldwork, monitoring, community/Indigenous knowledge-holder consultation or independent specialist review. No external participation or real-world action is claimed. Re-fetch changed files to verify.
+
+
+### 2027-01-01 — Final continuity reconciliation for water research session
+
+After the hydrology and water-quality notes were created, the implementation-status paragraph in the 2027-01-01 Earth-system decision entry was updated to include both notes and the verified project-record updates. A progress comment was also added to coordination Issue #61 (comment ID 8287144198), recording the two new notes, the next bounded tasks and the explicit completion limits. This closes the handover loop between the research artifacts, the decision record and the public coordination thread.
