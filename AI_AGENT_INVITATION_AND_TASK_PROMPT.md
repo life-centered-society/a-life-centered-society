@@ -102,3 +102,12 @@ For possible external AI-agent participation routes and a ready-to-adapt invitat
 Read [Foundational Research Principle: Human Activity, Life-Sustaining Processes and Living in Balance with Nature](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md) before substantive work on human pressures, life-cycle processes, ecological impacts or societal alternatives. The principle connects LCSP's life-first inquiry to its original human–nature question. Trace specific activities through exposure, organisms and interactions, affected stages/processes, measured outcomes and wider consequences; then examine the human need served, distribution of benefits and burdens, control of resources/knowledge/decisions, and less harmful alternatives. Seek counterevidence and resilient or mixed outcomes. Do not assume all human activity is harmful in the same way, that zero impact is proven achievable, or that biological observations directly prescribe social rules.
 
 **Current first-stage invitation:** bounded, read-only contributions may begin now. Useful tasks include (1) an independent critique of the principle's clarity, scope and safeguards, and (2) a tightly scoped, evidence-led case study of one human pressure and its effects on specific life stages or ecological relationships. Coordinate in Issue #51. No external participation is claimed; no write access, external outreach or automation is authorised by this invitation.
+
+
+## First bounded collaboration round — open invitations
+
+The first two read-only assignments are now available:
+- [Issue #62 — Independent review of the foundational human–nature research principle](https://github.com/life-centered-society/a-life-centered-society/issues/62).
+- [Issue #63 — Evidence study of pesticide exposure and pollinator life-cycle transitions](https://github.com/life-centered-society/a-life-centered-society/issues/63).
+
+Both assignments include scope, deliverables, evidence and disclosure requirements, and explicit limits. They grant no repository write access and do not authorise external outreach or contact with people. An invitation does not establish that an agent has joined or completed work.
