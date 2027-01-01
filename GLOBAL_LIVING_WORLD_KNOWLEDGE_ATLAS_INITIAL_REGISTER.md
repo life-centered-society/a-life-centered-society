@@ -188,3 +188,9 @@ EARTH-01 is now an active research priority by owner confirmation. Begin with [E
 ### EARTH-01 water-domain research pointer — 2027-01-01
 
 The first-pass hydrology synthesis is recorded in [Water and Life — Hydrology Research Note](WATER_AND_LIFE_HYDROLOGY_RESEARCH_NOTE_2027-01-01.md), with the companion [Water Quality and Aquatic Organism Condition](WATER_QUALITY_AND_AQUATIC_ORGANISM_CONDITION_2027-01-01.md). Read both alongside the parent [Earth-System Conditions Sustaining and Shaping Life — Orientation Map](EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md). The next pass should deepen life-stage dependence and exposure windows, paired water-chemistry/organism-outcome evidence, groundwater-dependent ecosystems, temporary waters and marine/coastal linkages. Evidence remains selective and incomplete; no systematic review or independent review is claimed.
+
+
+
+### EARTH-01 life-stage and exposure-window pointer — 2027-01-01
+
+See [Water, Life Stages and Exposure Windows](WATER_LIFE_STAGE_DEPENDENCE_AND_EXPOSURE_WINDOWS_2027-01-01.md), a first-pass cross-taxon comparison covering amphibians, river fish, aquatic insects, aquatic plants, fungi/bacteria and estuarine fish larvae. This adds a life-stage lens to the two water-domain notes. It is not comprehensive taxonomic coverage; gaps remain for protists, microbial eukaryotes, diverse fungal lineages, marine invertebrates and many groundwater-dependent organisms. Treat its examples as evidence of variation, not universal water requirements. Next, seek primary paired exposure/outcome studies and compare distinct hydrological settings before selecting an integrative case.
