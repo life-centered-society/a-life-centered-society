@@ -10,15 +10,23 @@ The Life-Centered Society Project (LCSP) is an open, evolving, evidence-responsi
 
 LCSP is not a finished ideology, a proven social system, or an implementation-ready blueprint. Its commitments guide inquiry; mechanisms and proposals remain open to evidence, criticism, affected participation, safe testing, local adaptation and revision.
 
-## Current research priority — 2026-12-30
+## Current strategic direction — 2026-12-31
 
-The active research programme is [Essential Work and Money-Free Coordination](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md), coordinated through [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52). Begin with evidence on reliable essential work without compulsion and coordination without money prices/profit as organising purposes. The programme also records gaps in defining necessity, scarcity remedies, external economic relationships, provision for all life and explicit revision criteria. No systematic review is complete, no pilot is authorised, and no mechanism or whole model is validated.
+**Owner-confirmed priority:** LCSP's primary subject is life itself across the diversity of living organisms and systems, their relationships and interdependencies, and the Earth-system and ecological conditions that sustain them. Research should deepen understanding of life, survival, development, adaptation, threats, and the conditions for flourishing before turning to the design of human society. Keep survival and flourishing distinct; do not impose one universal measure of flourishing across life.
 
-## Strategic review — 2026-12-30
+Human societal design remains a connected purpose, but it must not define or crowd out the wider life-centred inquiry. The established direction on universal provision of necessities, cooperation and a money-free, non-profit-driven economy remains intact. Money-free coordination is one part of the societal inquiry, not LCSP's primary subject.
 
-See [LCSP Strategic Review: Purpose, Balance, and Next Priorities](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md) and [Issue #61](https://github.com/life-centered-society/a-life-centered-society/issues/61). The review found that governing documents preserve LCSP's original two connected purposes, but recent activity is imbalanced toward essential-service/care/coordination research and project infrastructure. The living-world research base is meaningful but preliminary and incomplete.
+**Project state:** General LCSP work remains temporarily paused at the owner's request. The owner expressly requested this narrow continuity clarification; it is not a general restart or authorisation for research, outreach, recruitment or pilots.
 
-**Recommended next deliverable:** map the living-world research portfolio before selecting another new topic. Record topic, existing materials, evidence maturity, source-audit state, gaps and next bounded questions. This is a recommendation, not a formally adopted strategic reset. Keep the foundational commitment to universal necessities and cooperation unchanged. Do not mistake invitations or documentation for participation.
+## Resume point when the owner asks to resume
+
+1. Read [LCSP Strategic Review: Purpose, Balance, and Next Priorities](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md).
+2. Read [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md).
+3. Review the latest continuity log and current repository state.
+4. Verify the living-world research files, sources, methods and evidence maturity; identify omissions before selecting one bounded question that improves understanding of life itself.
+5. Keep societal/economic design connected to that evidence-led inquiry; do not default to money-free coordination as the next topic.
+
+The strategic review's recommendations remain recommendations for consideration except for the owner's subsequently confirmed life-first priority. LCSP's foundational commitment remains unchanged: basic necessities are provided for everyone; access to survival and essentials is not conditional on economic competition; cooperation is the organising principle.
 
 ## 2. Read these first
 
