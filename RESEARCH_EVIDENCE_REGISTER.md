@@ -349,3 +349,11 @@ The targeted audit identifies partial multi-level studies:
 - 2025 soil-fungal diversity experiment: manipulated fungal diversity in 190 experimental plant communities and measured ten ecosystem functions; did not thereby measure survival or condition of each fungal taxon.
 
 **Audit conclusion:** Selected examples show partial integration across levels, but no one example above provides a complete account of individual condition, population viability and ecosystem-process persistence across taxa. This targeted audit does not establish that such studies are absent from the literature. Future evidence records should identify which levels and endpoints are measured and explicitly name those left unknown.
+
+## R-09 long-term and life-stage integrated evidence audit — 2026-12-31
+
+Added [R-09 — Long-term and Life-Stage-Aware Evidence Audit](R09_LONG_TERM_LIFE_STAGE_INTEGRATED_EVIDENCE_AUDIT_2026-12-31.md).
+
+Selected evidence adds: (1) French grunt habitat trade-offs, where nursery habitats supported higher survival of small juveniles while coral reefs supported faster growth, with survival differences narrowing as fish grew; (2) a six-year, 16-site reef-fish analysis where juvenile microhabitat predicted later abundance but relationships varied spatially; (3) Cedar Creek LTER E120, a long-term biodiversity experiment designed to track plant productivity and species abundance alongside insects, small mammals, soil organisms and nutrient dynamics; and (4) a 17-year grassland study distinguishing community productivity/stability from population stability.
+
+**Method conclusion:** Habitat suitability can be life-stage-specific; spatial context and time horizon matter. Research-platform objectives must not be mistaken for complete datasets or integrated analyses. Abundance and population stability do not establish individual condition or flourishing. Record taxa, life stages, duration, measured endpoints, proxies and unmeasured outcomes. R-09 remains Draft findings; this is targeted desk research, not systematic review or independent specialist validation.
