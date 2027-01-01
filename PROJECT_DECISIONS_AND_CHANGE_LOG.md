@@ -1571,3 +1571,13 @@ Added [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Depend
 **Limits:** Harcombe et al.'s intensive biological sampling followed one stream over four campaigns; chemistry measurements were not all continuous. Kelly & Bruckerhoff did not directly establish refuge mechanisms and excluded age-0 fish from primary analyses. Price et al. is a perspective, not a new experiment. Nakagawa & Mori used one impacted and one control experimental stream, limiting independent stream-level replication and transfer to natural systems. These sources were not pooled; no raw data were reanalysed. This is not a systematic review, formal evidence grading, LCSP fieldwork, consultation or independent specialist review.
 
 **Implementation:** Updated the comparative water-systems evidence map, research register, checkpoint and continuity record. No new flagship case or project policy was selected.
+
+
+### 2027-01-01 — Groundwater-dependent ecosystems and subterranean life evidence extension
+
+Extended the existing [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md), rather than creating a duplicate research note. Selected evidence now includes a three-year survey of 59 Italian springs; a four-wetland field evaluation in Mexico pairing vegetation with groundwater levels, flow direction and depth-resolved chemistry; a California landscape analysis pairing field groundwater elevation with riparian canopy greenness; an aquifer-column experiment on drawdown and subterranean fauna; and a Swiss groundwater-amphipod monitoring study comparing repeated organism sampling and one-time eDNA metabarcoding.
+
+The studies illuminate different mechanisms and endpoints. Spring occurrence does not prove reproduction; canopy greenness is a proxy rather than direct individual recruitment; eDNA detection does not prove organism viability or local reproduction; and experimental column responses do not quantify field population impacts. The source access level and limits are recorded in the comparative map and evidence register.
+
+**Status:** Targeted selected-source desk synthesis only. No raw data were reanalysed, no systematic review or formal quality appraisal was completed, and no LCSP fieldwork, consultation or independent review is claimed. The next research need is paired, microhabitat-specific groundwater exposure and organismal outcome evidence, including groundwater microbes, fungi and protists, with survival, development and reproduction kept distinct.
+
