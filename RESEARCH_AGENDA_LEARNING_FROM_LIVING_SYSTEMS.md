@@ -123,11 +123,14 @@ This document establishes a research agenda only. It does not claim that a syste
 
 **Work still outstanding:** The bibliography and evidence base remain selective rather than comprehensive. Independent researcher, practitioner, community and AI-agent challenges have not been demonstrated as completed participation. No systematic review, field study or community consultation is claimed.
 
-**Current next steps:**
-1. Continue the portfolio audit across underrepresented organisms, habitats, life stages, ecological relationships and Earth-system conditions; distinguish research agendas from source-backed findings.
-2. Extend the bibliography selectively with primary studies, systematic reviews and serious counterevidence, recording coverage and search limitations.
-3. Continue bounded evidence work only where it fills a documented gap; do not create another topic before checking existing notes and sources.
-4. Seek independent specialist criticism when a suitable route and reviewer are available; record invitations separately from actual reviews and participation.
-5. Update the Research and Evidence Register and related project documents only when the evidence or verified work status warrants it.
+**Current next steps (owner-confirmed active priority, 2027-01-01):**
+1. Continue the adopted Earth-system conditions workstream using [Earth-System Conditions Sustaining and Shaping Life — Orientation Map](EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md).
+2. Deepen water/hydrology; climate/energy; geology/soils/nutrient cycles; biosphere–Earth feedbacks; and limits/thresholds/timescales with authoritative assessments and primary studies.
+3. For every material claim, record process, scale, affected organisms/habitats/life stages, evidence type, uncertainty, counterevidence, and whether the evidence establishes mechanism, association, attribution or projection.
+4. Trace Earth-system processes to biological outcomes without treating ecosystem proxies as proof of organism/population condition or flourishing. Preserve the distinction between survival and context-dependent flourishing.
+5. After the source map is stronger, select one integrative biological case in a currently underrepresented taxon, habitat, life stage or region. Do not choose it prematurely.
+6. Check existing repository material before adding notes; maintain provenance, evidence maturity and project decision/continuity records. Seek independent specialist criticism when a suitable route exists, recording invitations separately from actual review.
+
+No systematic review, comprehensive screening, fieldwork, raw-data analysis, community consultation or independent review is claimed as completed.
 
 The aim is not to extract simplistic lessons from nature. It is to become better students of the living world, and to make that understanding useful in protecting life.
