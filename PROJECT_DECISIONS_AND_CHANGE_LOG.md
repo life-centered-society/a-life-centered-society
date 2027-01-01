@@ -1662,3 +1662,16 @@ Extended the existing [Water Systems — Comparative Evidence Map](WATER_SYSTEMS
 **Implementation:** Added a cohort/life-stage evidence section to the comparative water-systems map and updated the evidence register, checkpoint, dashboard and continuity record on the existing draft branch. Source access levels and limitations are recorded in the map. No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review was conducted.
 
 **Unresolved:** How often demographic recovery lags behind hydrological or aggregate community recovery; which taxa experience multi-year reproductive deficits; how local refuges and source populations contribute to later recruitment; and how groundwater abstraction interacts with drought during critical life stages.
+
+
+## 2027-01-01 — Distinguish timing/overlap changes from demonstrated interaction consequences
+
+**Status:** User-authorised continuation of existing life-first desk research; this records a research interpretation, not a new formal policy decision.
+
+**Finding:** Selected evidence links early-spring flowering/pollinator timing to lower seed production in one long-term plant–pollinator system; an eight-year Mediterranean network study found slightly declining total potential partner overlap despite similar average advances, without directly measuring seed set for all species; other evidence shows direction-specific seed-setting effects, altered aquatic insect emergence during drought, a mesocosm with no detectable terrestrial food-web cascade, and flow–recruitment associations that differ by taxon.
+
+**Implication:** A timing shift, network overlap metric or resource change does not by itself prove a failed interaction or population harm. Research must distinguish phenology, actual interaction rates, organism condition, reproduction, offspring viability and later recruitment. Include null results and possible compensation through alternative partners/prey or habitat heterogeneity.
+
+**Implementation:** Added a targeted section to the comparative water-systems map and updated the evidence register, checkpoint, dashboard and continuity record on the existing draft branch. Source access and limitations are documented in the map. No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review was conducted.
+
+**Unresolved:** Which timing shifts translate into reduced fitness or recruitment; when partner redundancy buffers versus fails; whether aquatic–terrestrial subsidies remain available at the right time and quality; how flow timing affects host-fish/mussel recruitment; and whether repeated disturbances create cumulative or delayed mismatch.
