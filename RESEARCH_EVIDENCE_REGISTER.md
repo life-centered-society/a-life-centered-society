@@ -472,3 +472,11 @@ Added [Water, Life Stages and Exposure Windows — First-Pass Research Note](WAT
 Added [Water Systems — Comparative Evidence Map Across Four Hydrological Settings](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md). It compares groundwater-dependent ecosystems, temporary waters, rivers/floodplains/hyporheic zones, and estuarine/coastal transitions, using selected systematic-review, review, observational, field and mesocosm evidence. Key qualifications include geographical/ecological bias in groundwater vegetation research; species- and stage-dependent effects of drying and inundation; flow/temperature timing effects on fish recruitment; hyporheic refuge mechanisms; and estuarine stage-specific transport and settlement.
 
 **Status:** First-pass selected-source comparative synthesis; no formal evidence grading, systematic screening, raw-data analysis, fieldwork or independent review. **Next:** paired primary-study exposure–outcome matrix and broader taxonomic coverage; no flagship case selected.
+
+
+
+### 2027-01-01 — X-11 primary-study water exposure–outcome matrix
+
+Added [Primary-Study Water Exposure–Outcome Matrix — First-Pass Extraction](PRIMARY_STUDY_WATER_EXPOSURE_OUTCOME_MATRIX_2027-01-01.md). Selected studies cover subterranean Syncarida/Copepoda under water-table drawdown and sediment drying; temporary-pond ciliates; microbial-eukaryote communities through drying/refill; saline temporary-pond pro-/microeukaryotes; Hanford aquifer microbial communities under seasonal river intrusion; *Phragmites australis* seedling age × submergence; *Crepipatella fecunda* larval salinity exposure; and soil protist responses to manipulated pore-water availability.
+
+**Evidence distinction:** direct experimental exposure/outcome links are available for selected fauna, plant seedlings and gastropod larvae; field microbial studies mostly report community composition/gene-copy patterns, not individual survival. Reassembly after rewetting is not proof that the same individuals survived. **Status:** targeted first-pass extraction, not systematic review, formal evidence grading, raw-data analysis or independent review.
