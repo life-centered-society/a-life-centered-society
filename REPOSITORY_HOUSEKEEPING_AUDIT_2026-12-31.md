@@ -471,3 +471,12 @@ Updated project navigation and status records. No flagship case selected. This i
 Created [Primary-Study Water Exposure–Outcome Matrix — First-Pass Extraction](PRIMARY_STUDY_WATER_EXPOSURE_OUTCOME_MATRIX_2027-01-01.md) after reviewing existing R-09 aquatic organism, microbial/fungal and E249/E284 material and the new four-setting comparative water map. The extraction spans groundwater fauna, temporary-pond ciliates and microbial eukaryotes, groundwater microbial communities, aquatic plant seedlings, marine gastropod larvae and soil protists. It explicitly records exposure measurement scale, life stage or sampling unit, biological endpoint, study design and limitations.
 
 Important interpretive safeguards: community composition and gene copies are not individual survival/condition; community recovery after refill does not prove survival of the same organisms; plant germination and seedling growth do not establish lifetime reproductive success; and exact microhabitat exposure is stronger evidence than a broad habitat-level proxy. Updated checkpoint, agenda, evidence register, Atlas, Earth-system orientation map, decision implementation status and continuity log. Selected extraction only, not systematic review, raw-data analysis, fieldwork, consultation or independent specialist review.
+
+
+
+
+## 37. Direct water-exposure life-history endpoint extension — 2027-01-01
+
+Added [Water Exposure and Direct Life-History Endpoints — Targeted Primary-Study Extension](WATER_DIRECT_LIFE_HISTORY_ENDPOINTS_2027-01-01.md) after extending the paired exposure–outcome work beyond immediate survival and community proxies. The note records primary studies on mycorrhizal fungal hyphal development/sporulation and phosphorus transport, springtail reproduction versus growth/survival under measured soil water potential, marine larval salinity exposure and post-settlement/juvenile carry-over, oyster source-population differences, and wetland flooding effects on mycorrhizal colonisation/host plants. It preserves contrasting results and study-specific limitations.
+
+Updated checkpoint, evidence register, Atlas register, Earth-system orientation map, decision implementation record and research agenda. This is selected primary-study research only, not systematic review, exhaustive search, formal evidence grading, meta-analysis, raw-data reanalysis, fieldwork, consultation or independent review. No flagship case selected.
