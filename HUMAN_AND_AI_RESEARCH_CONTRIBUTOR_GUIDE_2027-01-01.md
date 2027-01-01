@@ -10,6 +10,10 @@ You do not need academic credentials, institutional affiliation or agreement wit
 
 The programme studies life and the living world in their own right and investigates how human activities affect life-sustaining processes and how human needs might be met with less avoidable harm.
 
+The project's invitation is not limited to credentialled specialists. A person may be new to science, have no formal qualifications or institutional affiliation, and still contribute a valuable question, observation, source, correction or challenge. Formal expertise is important where a task requires it, but status is not a substitute for evidence and lack of credentials is not a reason to dismiss a thoughtful contribution. Contributions are considered on their relevance, accuracy, methods, context and limitations.
+
+LCSP's wider aspiration is to help humanity become a responsible participant in the community of life. The [Life-Centred Responsibility and Collaboration Framework](LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md) explains how prevention, reduced harm, repair, cooperation, fair participation and accountable human–AI collaboration should inform work across the project.
+
 ## 2. Ways to contribute
 
 Examples include:
