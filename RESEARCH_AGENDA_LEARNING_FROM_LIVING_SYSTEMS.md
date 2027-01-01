@@ -222,3 +222,8 @@ Added [Ecological Relationships: Food Webs, Mutualisms and Ecosystem Processes](
 ## 2027-01-01 — Research agenda: life-cycle dependencies
 
 Added [Life-Cycle Dependencies and Stage-Specific Ecological Requirements](LIFE_CYCLE_DEPENDENCIES_AND_STAGE_SPECIFIC_ECOLOGICAL_REQUIREMENTS_2027-01-01.md). Next work broadens beyond amphibians and orchids to insects/host plants, marine nursery and spawning habitats, fungi, protists and microbes. Seek longitudinal field evidence following cohorts across transitions into reproduction; compare specialist/generalist dependencies and alternative life histories. Measure successful next-generation establishment, not propagule production alone.
+
+
+## 2027-01-01 — Research agenda: cross-taxon life-cycle dependencies
+
+Added [Cross-Taxon Life-Cycle Dependencies: Insects, Marine Life, Fungi and Protists](CROSS_TAXON_LIFE_CYCLE_DEPENDENCIES_INSECTS_MARINE_LIFE_FUNGI_PROTISTS_2027-01-01.md). Priorities: cohort-following insect research from egg through reproductive adult; marine nursery evidence tracing juveniles into adult populations; free-living saprotrophic/decomposer fungal life histories; and field-observed protist stages, clearly distinguished from culture-derived or inferred stages. Seek multigeneration evidence and underrepresented taxa.
