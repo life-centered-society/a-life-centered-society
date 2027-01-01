@@ -5,7 +5,7 @@
 
 ## 1. Repository size and structure observed
 
-At the time of this audit, the default-branch Git tree contained **218 files**, including **209 Markdown files**. The Markdown documents are all at repository root rather than arranged in subject directories. The open-issue listing returned **61 open issues**. These counts describe the retrieved repository snapshot and can change.
+At the start of this pass, the default-branch Git tree contained **218 files**, including **209 Markdown files**. After adding this audit, the tree contained **219 files**, including **210 Markdown files**. The Markdown documents are all at repository root rather than arranged in subject directories. The open-issue listing returned **61 open issues**. These counts describe the retrieved repository snapshot and can change.
 
 The size itself is not proof of waste: many files are distinct evidence notes, foundational chapters, templates, recovery records or operational protocols. The more immediate maintainability problems are overlapping navigation/status documents, a large number of root-level files, and some stale or duplicated passages.
 
@@ -23,6 +23,14 @@ No substantive research note, decision record, historical recovery document, iss
 ## 3. Candidate overlap clusters — review before any consolidation
 
 These are **candidates for role clarification or navigation consolidation**, not findings that the files are duplicates. Their contents and authority must be compared before merging, archiving or deleting anything.
+
+A closer inspection already clarifies several relationships and argues against treating every similarly named file as a duplicate:
+
+- `MASTER_FRAMEWORK.md` is a 48-subject map. `MASTER_BLUEPRINT.md` is an integrated eight-part working architecture. `CONSOLIDATED_WORKING_FRAMEWORK.md` is a recovery-oriented synthesis with explicit provenance distinctions. They overlap in subject matter but serve different stated purposes; preserve them unless a later content/provenance comparison identifies genuinely superseded material.
+- `LCSP_IMPLEMENTATION_ROADMAP.md` is organised around broad workstreams. `LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md` is a much more detailed phased sequence and dated implementation record. They are not exact duplicates, but their relationship and which document controls current sequencing should be made explicit.
+- `OPEN_QUESTIONS.md` is a broad question bank; `OPEN_PROBLEM_REGISTER.md` frames seven provisional problems; `OPEN_PROBLEM_RESEARCH_TASKS.md` turns those into bounded desk-research invitations. These are different levels of abstraction, although cross-links and status authority need checking.
+- `GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md` sets the research mandate; `GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_INITIAL_REGISTER.md` indexes topics and existing project material; the portfolio crosswalk is a strategic coverage/gap map. Their functions are complementary, but future updates should avoid maintaining duplicate evidence summaries in all three.
+
 
 | Cluster | Files with overlapping roles | Recommended canonical distinction |
 |---|---|---|
