@@ -75,7 +75,7 @@ The draft package generally states that PR #64 is not an adoption decision. Plat
 - Removed two exact duplicate decision-log entries after comparing the full blocks and confirming they were identical.
 - Rechecked the decision and continuity heading structure. The decision-log duplicates were exact; repeated continuity headings represent distinct dated status snapshots and were preserved.
 - The latest head commit's LCSP continuity and navigation checks workflow completed successfully. This is a mechanical repository check, not a scientific or governance review.
-- The latest PR metadata reports PR #64 open, draft, unmerged and mergeable/clean, with 29 changed files. No submitted reviews or inline review threads were recorded.
+- After the latest edits, PR #64 remains open, draft and unmerged, with 29 changed files. GitHub reports it technically mergeable; the latest LCSP continuity and navigation workflow completed successfully. No submitted reviews or inline review threads were recorded.
 
 ### 7. Atlas, contributor and collaboration safeguards are appropriately bounded
 
@@ -96,6 +96,10 @@ No material safeguard conflict was identified in this first-pass review of these
 ## Link-check result
 
 Checked relative Markdown links in all 28 original changed files and the new audit record against the current draft-branch tree (274 tracked paths at the time of the check). No missing relative targets were found. This verifies target existence only; it does not validate external URLs, anchors, page rendering, or the factual accuracy of linked content.
+
+## Final repository verification for this pass
+
+Re-fetched the corrected dashboard, checkpoint, evidence register, decision log, continuity log, agent instructions, collaboration hub and audit record. Checked relative Markdown links in all eight files against the current branch tree (274 tracked paths); no missing relative targets were found. Confirmed the checkpoint labels R-09 as parallel draft work, the dashboard no longer labels the earlier energy cases as current bounded cases, the evidence register provenance note is present, and the two duplicated decision-log entries have each been reduced to one occurrence. The latest head commit's LCSP continuity and navigation workflow completed successfully. External URLs, anchors, source claims and scientific content are not certified by these checks.
 
 ## Limits and next decision
 
