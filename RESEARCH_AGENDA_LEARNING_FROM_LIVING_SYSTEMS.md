@@ -227,3 +227,8 @@ Added [Life-Cycle Dependencies and Stage-Specific Ecological Requirements](LIFE_
 ## 2027-01-01 — Research agenda: cross-taxon life-cycle dependencies
 
 Added [Cross-Taxon Life-Cycle Dependencies: Insects, Marine Life, Fungi and Protists](CROSS_TAXON_LIFE_CYCLE_DEPENDENCIES_INSECTS_MARINE_LIFE_FUNGI_PROTISTS_2027-01-01.md). Priorities: cohort-following insect research from egg through reproductive adult; marine nursery evidence tracing juveniles into adult populations; free-living saprotrophic/decomposer fungal life histories; and field-observed protist stages, clearly distinguished from culture-derived or inferred stages. Seek multigeneration evidence and underrepresented taxa.
+
+
+## 2027-01-01 — Research agenda: partner loss and ecological cascades
+
+Added [Ecological Dependency, Partner Loss, Functional Redundancy and Cascading Effects](ECOLOGICAL_DEPENDENCY_PARTNER_LOSS_REDUNDANCY_AND_CASCADING_EFFECTS_2027-01-01.md). Next compare three bounded cases: pollinator loss and plant reproductive output; predator loss and food-web regulation; host/symbiont loss and dependent organism development. Prioritise field/manipulative evidence and functional/next-generation endpoints over co-occurrence or interaction counts. Then examine whether restoration re-establishes original functions or produces a different viable network.
