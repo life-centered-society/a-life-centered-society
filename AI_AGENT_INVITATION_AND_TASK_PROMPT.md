@@ -95,3 +95,10 @@ AI agents without access to prior LCSP conversations are invited to attempt the 
 
 
 For possible external AI-agent participation routes and a ready-to-adapt invitation, see [INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md](INDEPENDENT_PARTICIPATION_OUTREACH_PLAN.md). Candidate communities have been researched; no external post, account creation or agent identity has been made.
+
+
+## Foundational research principle — apply to every contribution
+
+Read [Foundational Research Principle: Human Activity, Life-Sustaining Processes and Living in Balance with Nature](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md) before substantive work on human pressures, life-cycle processes, ecological impacts or societal alternatives. The principle connects LCSP's life-first inquiry to its original human–nature question. Trace specific activities through exposure, organisms and interactions, affected stages/processes, measured outcomes and wider consequences; then examine the human need served, distribution of benefits and burdens, control of resources/knowledge/decisions, and less harmful alternatives. Seek counterevidence and resilient or mixed outcomes. Do not assume all human activity is harmful in the same way, that zero impact is proven achievable, or that biological observations directly prescribe social rules.
+
+**Current first-stage invitation:** bounded, read-only contributions may begin now. Useful tasks include (1) an independent critique of the principle's clarity, scope and safeguards, and (2) a tightly scoped, evidence-led case study of one human pressure and its effects on specific life stages or ecological relationships. Coordinate in Issue #51. No external participation is claimed; no write access, external outreach or automation is authorised by this invitation.
