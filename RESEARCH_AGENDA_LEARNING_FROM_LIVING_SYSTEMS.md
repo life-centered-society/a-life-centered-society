@@ -207,3 +207,8 @@ Keep the full life-history sequence explicit: production, deposition, viable per
 ## 2027-01-01 — Learning from living systems: full-cycle reserve renewal
 
 The research agenda now includes [Next-Generation Reserve Replenishment and Disturbance Intervals](NEXT_GENERATION_RESERVE_REPLENISHMENT_AND_DISTURBANCE_INTERVALS_2027-01-01.md). This asks whether organisms can complete emergence, survival, growth, maturation and reproduction in time to replenish dormant reserves before another disturbance. Keep the distinction between successful germination/hatching and successful next-generation replenishment. The evidence suggests timing matters, but no universal disturbance interval applies across species or habitats. Next work should prioritise multi-year field studies and underrepresented protist, fungal and groundwater-dependent systems.
+
+
+## 2027-01-01 — Research agenda extension: connected habitats and recovery
+
+Added [Connected Habitats, Refugia and Ecological Support for Recovery](CONNECTED_HABITATS_REFUGIA_AND_ECOLOGICAL_SUPPORT_FOR_RECOVERY_2027-01-01.md). The next inquiry treats ponds, streams, springs, floodplains, subsurface waters and terrestrial phases as a changing habitat network. It asks how refuges, source populations, movement pathways, food/resources and ecological interactions support persistence, feeding, reproduction and reserve replenishment. Keep refuge occupancy distinct from source contribution; connectivity can carry organisms and resources but also stressors and unwanted species. Prioritise multi-year, multi-taxon studies across drying and rewetting phases.
