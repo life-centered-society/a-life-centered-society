@@ -1699,3 +1699,16 @@ Extended the existing [Water Systems — Comparative Evidence Map](WATER_SYSTEMS
 **Correction:** Allard et al. (2017) was previously described as bibliographic-record-only. Correct its access status to abstract and bibliographic record inspected; full text not retrieved. Do not infer successful local host attachment from coho–mussel co-occurrence in the 2023 watershed study.
 
 **Implication:** Host identity, local adaptation, release/host synchrony, actual attachment, metamorphosis, juvenile settlement and recruitment remain separate unresolved steps. Non-detection of glochidia on sampled fish is not proof that host interactions do not occur.
+
+
+## 2027-01-01 — Distinguish host-stage success from juvenile recruitment success in freshwater mussels
+
+**Status:** Research interpretation added during user-authorised desk research; not a new policy decision.
+
+**Finding:** Mussel recruitment can be constrained after host attachment. Selected evidence includes discharge-associated age structure in *Margaritifera falcata* across two California rivers; a New York study where *Elliptio complanata* recruitment failure was associated with elevated interstitial un-ionized ammonia but not with eel presence, crayfish, fine sediment or interstitial oxygen in the sampled sites; Japanese floodplain ponds where small mussels occurred in newly formed or more frequently inundated habitats; and a review showing that direct field evidence for juvenile settlement/hydrodynamic processes is limited.
+
+**Implication:** Host compatibility and infestation are only intermediate steps. Research must separately examine metamorphosis, juvenile drop-off, settlement, interstitial oxygen/chemistry, substrate stability, shear/scour, inundation and later age/size recruitment. A recruitment failure should not automatically be attributed to missing host fish or low dissolved oxygen.
+
+**Implementation:** Added post-host bottleneck evidence to the comparative water-systems map and updated the evidence register, checkpoint and dashboard. Source access levels and limitations are recorded. No raw data reanalysis, fieldwork, consultation or independent review.
+
+**Unresolved:** How often ammonia or other interstitial contaminants explain recruitment failure across taxa; which hydraulic variables predict settlement in field conditions; how long juvenile mussels remain undetected; and how habitat rejuvenation affects complete life-cycle success over multiple generations.
