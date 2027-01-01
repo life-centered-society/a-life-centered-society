@@ -38,7 +38,19 @@ The checkpoint, dashboard, continuity log and decision log contain extensive acc
 
 The same first-stage independent AI cross-review instruction appeared twice in AGENTS.md, and the same pilot description appeared twice in AI_AGENT_COLLABORATION_HUB.md. The duplicated text did not create a new permission, but it added noise and risked inconsistent future edits. Removed one exact duplicate from each file while preserving the remaining instruction and pilot description.
 
-### 6. Adoption and operational safeguards are appropriately explicit
+### 6. Evidence-register summaries needed a clearer provenance boundary
+
+The register already says it is a work-control document rather than a source of findings, and it contains a claim-level evidence template. However, the later dated entries are compact summaries and do not consistently repeat the access level or claim-to-source verification state. A reader could mistake an indexed summary for a verified claim record. Added an explicit note that register entries are navigation/status summaries, that the underlying research note and source passage control exact claims, and that inclusion does not imply full-text access or independent review. This does not retroactively validate existing entries or replace claim-level verification.
+
+### 7. A stale R-09 resume pointer remained in the checkpoint
+
+Although the checkpoint's strategic direction and active workstream already identified the Earth-system/water sequence, its numbered current-resume list still introduced R-09 as “current” work. Updated that pointer to describe R-09 as parallel bounded draft work and explicitly preserve the Earth-system sequence as the current lead. The strategic-direction heading date was refreshed to 2027-01-01.
+
+### 8. Two exact duplicate entries were present in the decision log
+
+The 2026-12-30 self-directed home/community-care research update and the 2026-12-30 independent AI collaboration/cross-review direction appeared twice with identical text. Removed one exact copy of each. Repeated headings in the continuity log contain different historical snapshots and verification details, so those were preserved rather than deduplicated. Historical entries that say verification was pending remain part of the record; later entries and current live checks supersede them where applicable.
+
+### 9. Adoption and operational safeguards are appropriately explicit
 
 The draft package generally states that PR #64 is not an adoption decision. Platform selection, hosting, account creation, spending, AI integration, recruitment, external invitations, data transfer, publication and merge remain subject to separate approval. These gates must not be collapsed into a general approval of the programme documents.
 
@@ -47,16 +59,21 @@ The draft package generally states that PR #64 is not an adoption decision. Plat
 - Updated PROJECT_DASHBOARD.md to align its current lead research description with the latest checkpoint and owner-confirmed Earth-system sequence.
 - Reclassified the earlier community-energy case and essential-work coordination section as connected work, not the current lead.
 - Removed exact duplicate cross-review pilot sections from AGENTS.md and AI_AGENT_COLLABORATION_HUB.md.
+- Clarified the evidence register's role and claim-level provenance boundary.
+- Updated the checkpoint's R-09 pointer from current lead to parallel draft work.
+- Removed two exact duplicate entries from the decision log while preserving distinct historical continuity snapshots.
 - Clarified that the older issue shortlist is a dated snapshot and not the current lead queue.
 - Added this audit record so the reason and scope of the correction remain traceable.
 
 ## Checks completed in this pass
 
-- Compared the current-priority statements in the checkpoint, dashboard, Earth-system orientation map and evidence register. The checkpoint and orientation map identify the water/life-stage Earth-system sequence; the dashboard was corrected to match. R-09 remains parallel draft work rather than the lead.
+- Compared the current-priority statements in the checkpoint, dashboard, Earth-system orientation map and evidence register. The checkpoint and orientation map identify the water/life-stage Earth-system sequence; both dashboard and checkpoint now match. R-09 remains parallel draft work rather than the lead.
 - Reviewed the programme blueprint and task directory at a first-pass level. The twelve tasks are clearly labelled a proposed pool, and the directory instructs contributors to check existing work and task-specific scopes before starting. L07/L08 connect to existing freshwater/marine work; L11 explicitly warns about overlap with Issue #63. These overlaps are legitimate subject connections but require a pre-start duplication check; they are not evidence that twelve separate studies should launch.
 - Checked relative Markdown links in all 28 original changed files and the new audit record against the current branch tree. No missing relative targets were found. This verifies target existence only; it does not validate external URLs, anchors, page rendering, or factual accuracy.
 - Removed duplicate first-stage AI cross-review instructions from AGENTS.md and AI_AGENT_COLLABORATION_HUB.md and verified one remaining heading in each.
 - Re-fetched the corrected dashboard, agent instructions and collaboration hub.
+- Removed two exact duplicate decision-log entries after comparing the full blocks and confirming they were identical.
+- Rechecked the decision and continuity heading structure. The decision-log duplicates were exact; repeated continuity headings represent distinct dated status snapshots and were preserved.
 - The latest head commit's LCSP continuity and navigation checks workflow completed successfully. This is a mechanical repository check, not a scientific or governance review.
 - The latest PR metadata reports PR #64 open, draft, unmerged and mergeable/clean, with 29 changed files. No submitted reviews or inline review threads were recorded.
 
@@ -72,10 +89,9 @@ No material safeguard conflict was identified in this first-pass review of these
 
 ## Remaining audit work
 
-1. Inspect the Atlas and operating frameworks for deeper implementability, record provenance, permissions, privacy and community/Indigenous knowledge safeguards.
-2. Check contributor and recruitment language against actual participation capacity and the current GitHub-only limitations.
-3. Check decision-log and continuity entries for chronology, duplicated summaries and statements that might imply verification beyond what occurred.
-4. Re-fetch all corrected files and run available repository checks again after any further edits.
+1. Re-fetch all corrected files and re-run available repository checks after these final edits.
+2. Complete a more detailed source-level audit of the selected research notes if the project is to use them as a basis for scientific or policy conclusions; this pass did not independently re-open every paper, table, dataset or supplementary method.
+3. Consider suitable independent scientific, ethical, community and affected-person scrutiny before PR #64 is marked ready for adoption. No such review is claimed or arranged.
 
 ## Link-check result
 
