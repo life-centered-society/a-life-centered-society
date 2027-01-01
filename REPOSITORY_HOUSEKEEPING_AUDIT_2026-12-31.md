@@ -101,3 +101,24 @@ Role and cross-reference clarifications were added to all five documents above a
 ### Remaining blueprint-family work
 
 The role distinction is now explicit, but the full family is not yet audited. The eight individual Part II–VIII files, detailed companion chapters, inbound links, and all apparent repeated passages have not been compared line by line. Any future consolidation must be based on content and provenance comparison, not title similarity.
+
+
+## 9. Second-pass stale-status and exact-duplication cleanup — 2026-12-31
+
+A targeted exact-duplication and status-language review covered the two roadmaps, the testing/verification phase plan, dashboard, checkpoint, and the seven individual Master Blueprint parts.
+
+**Confirmed exact duplicates removed:**
+- One repeated self-directed home/community care research entry from `CURRENT_PROJECT_CHECKPOINT.md`.
+- One repeated self-directed care pointer from `PROJECT_DASHBOARD.md`.
+- One repeated self-directed care entry and one repeated independent-AI cross-review entry from `LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md`.
+
+The three affected navigation/history documents were re-fetched and checked. A second exact-paragraph and duplicate-heading scan of those three files returned no remaining duplicate paragraphs or duplicate headings. This is a targeted check, not a repository-wide deduplication claim.
+
+**Current-versus-historical status clarified:**
+- The 2026-12-29 Phase 1 priority sequence in the detailed next-phase roadmap is now labelled as historical planning. Its former “current next step” is explicitly dated to that planning context. The 2026-12-31 owner-confirmed life-first direction is stated as governing current sequencing, with a link to the Current Project Checkpoint.
+- The water collaboration case in the broad implementation roadmap is now labelled a proposed collaboration case, not an authorised operational pilot. The roadmap states that it is not the current lead activity and that external outreach, recruitment or operational pilot activity requires separate explicit user approval.
+- The testing, verification and participation phase is explicitly described as a connected workstream, not the current lead subject, and as not authorising external activity.
+
+No research finding, foundational principle, historical event or user decision was removed. The repeated text removed was exact duplicate navigation/history content. Older dated entries remain where they preserve distinct history.
+
+**Remaining limits:** This scan did not compare every paragraph across all 210 Markdown files. It did not establish that every “current”, “planned”, “awaiting” or “next” statement throughout the repository is current. Full issue triage and a broader stale-language scan remain outstanding.
