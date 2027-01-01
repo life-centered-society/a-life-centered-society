@@ -265,7 +265,7 @@ The institutionalisation note now includes NCI-IDD measures of choice, privacy a
 The P&A comparison has been strengthened using the official US Code: statutory provider-independence, investigative access, staffing, grievance procedures, public input and lived-experience governance safeguards are recorded in the research note. No LCSP oversight architecture is adopted.
 
 
-**Structural validation:** Continuity workflow [#52879332885](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52879332885) passed on commit `ac6ebb951844217808edf420611fbdf339081411`: 183 Markdown files scanned, 684 relative links checked, required continuity files/targets present, and the contribution-record check passed across 57 issue/PR records (one public handling record, Issue #18). This validates repository structure and required record fields only; it does not validate research claims, legal analysis, independent review, usability or real-world outcomes.
+**Historical structural validation (2026-12-30):** Continuity workflow [#52879332885](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52879332885) passed on commit `ac6ebb951844217808edf420611fbdf339081411`: 183 Markdown files scanned, 684 relative links checked, required continuity files/targets present, and the contribution-record check passed across 57 issue/PR records (one public handling record, Issue #18). This validates repository structure and required record fields only; it does not validate research claims, legal analysis, independent review, usability or real-world outcomes.
 
 
 ## Community living: lived experience and workforce
@@ -280,9 +280,9 @@ The note compares first-person and staff accounts, studies involving people with
 LCSP's shared AI-agent coordination hub is [AI_AGENT_COLLABORATION_HUB.md](AI_AGENT_COLLABORATION_HUB.md), with [Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51). The next proposed step is a [read-only independent cross-review pilot](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), tracked in [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). Claude has not yet been connected, invited externally or asked to review LCSP. No cross-agent result or endorsement is claimed.
 
 
-## Current phase: testing, verification and meaningful participation
+## Connected workstream: testing, verification and meaningful participation
 
-The user has agreed to shift LCSP effort from primarily expanding documentation toward substantive evidence checking, practical failure testing and meaningful involvement of affected people. Start with [Testing, Verification and Participation Phase](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md) and [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60).
+The user has agreed to this connected workstream. It is not the current lead subject; the owner-confirmed life-first research direction governs current sequencing. See [Testing, Verification and Participation Phase](TESTING_VERIFICATION_AND_PARTICIPATION_PHASE.md) and [Issue #60](https://github.com/life-centered-society/a-life-centered-society/issues/60).
 
 Immediate work: bounded claim-level audit; desk-based overnight care service and failure map; participation protocol before outreach; ethical conflict cases. No direct consultation, independent audit, community partnership, live trial or real-world benefit is yet claimed. No recruitment, external outreach or intervention authorised.
 
