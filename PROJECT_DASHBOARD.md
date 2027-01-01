@@ -1,6 +1,6 @@
 # LCSP Project Dashboard
 
-**Last checked:** 2026-12-31 local  
+**Last checked:** 2027-01-01 local  
 **Purpose:** A clear front door showing what LCSP is, where work stands, how to participate and what has actually been verified.  
 **Status note:** This is a manually maintained snapshot, not a live database. Follow linked source records and re-check issue states before acting.
 
