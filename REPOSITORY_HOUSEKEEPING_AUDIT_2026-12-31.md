@@ -167,3 +167,16 @@ The README and dashboard previously labelled testing, verification and participa
 All four changed files were fetched back and verified. No substantive research or historical content was deleted; one exact duplicate paragraph was removed and status labels were clarified. This is still a targeted top-level navigation review, not a scan of every root document.
 
 **Structural workflow boundary:** The continuity/navigation workflow [run #53075921264](https://github.com/life-centered-society/a-life-centered-society/actions/runs/53075921264) passed on commit `e32a201e3f401c815d71d597db2db7bcbc0b7e3d`, including relative Markdown links and contribution-record checks. The later README, dashboard, checkpoint and handover wording edits were fetched back and verified, but no subsequent workflow run for the latest commit was available at the time of this audit. Do not describe those final edits as covered by that workflow run.
+
+
+## 11. Top-level historical-status language review — 2026-12-31
+
+A targeted review of `README.md`, `PROJECT_STATUS.md`, `CURRENT_PROJECT_CHECKPOINT.md`, `PROJECT_HANDOVER_AND_AGENT_START_HERE.md`, `PROJECT_DASHBOARD.md`, and the detailed next-phase roadmap found that dated historical research entries and earlier workstream sequences could be mistaken for current assignments if read without the checkpoint.
+
+Clarifications added and fetched back:
+- `PROJECT_STATUS.md` now explicitly says dated research “next work” statements are historical snapshots, not a live task queue; the current checkpoint governs present sequencing.
+- `PROJECT_HANDOVER_AND_AGENT_START_HERE.md` now carries the same rule over its dated research and handover history.
+- `LCSP_NEXT_PHASE_ROADMAP_AND_IMPLEMENTATION_RECORD.md` now labels Phase 1's status as recorded on 2026-12-29, clarifies that independent AI cross-review is a conditional connected workstream, and marks the 2026-12-30 testing/verification shift as historical connected-workstream direction rather than today's lead subject.
+- The current checkpoint and dashboard already point to Issue #49 as the outstanding off-platform backup task; no stale #39 pointer was found in those top-level navigation documents.
+
+All three changed files were fetched back and the additions verified. A repeated-paragraph scan found no exact duplicate paragraphs in the reviewed top-level documents or the detailed roadmap at the time of this pass. The review is still selective: it does not establish that every dated “next step” in every research note or all 210 Markdown files is current or non-duplicative. No distinct history or research content was removed.
