@@ -488,3 +488,9 @@ Added [Protist Dormancy, Drying and Rewetting — Direct Life-History Evidence](
 
 Updated checkpoint, research agenda, evidence register, Atlas register, Earth-system orientation map, decision implementation record and continuity log. Core safeguards: encystment is not active feeding/growth; cyst abundance is not viability; excystment is not sustained population recovery; community abundance is not individual survival. Selected-source synthesis only, not systematic review, raw-data reanalysis, fieldwork, consultation or independent review.
 undefined
+
+## 39. Local persistence, dormant emergence and recolonisation evidence — 2027-01-01
+
+Added [Local Persistence, Dormant-Stage Emergence and Recolonisation After Drying — Selected Evidence Map](LOCAL_PERSISTENCE_DORMANT_EMERGENCE_RECOLONISATION_EVIDENCE_MAP_2027-01-01.md). The selected-source synthesis extends prior protist work to bacterioplankton, temporary-stream macroinvertebrates and wetland plants. It distinguishes active persistence in moist refuges, emergence from local dormant eggs/cysts/seeds, external recolonisation and mixed assembly. It documents limits on source attribution: post-refill community similarity does not prove same-individual survival or identify whether organisms came from a local dormant bank or external sources. Local seed banks can be persistent but finite/depletable; dispersal timing can influence reassembly.
+
+Updated checkpoint, research agenda, evidence register, Atlas register, Earth-system orientation map, decision implementation record and continuity log. This is implementation of the already-agreed water research direction, not a new foundational decision. Selected-source desk synthesis only; no systematic review, field source attribution, raw-data reanalysis, fieldwork, consultation or independent review.
