@@ -349,3 +349,11 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 - **Current project material:** `CROSS_TAXON_REPEATED_DISTURBANCE_AND_NEXT_GENERATION_RENEWAL_2027-01-01.md`, alongside dormant-reserve, next-generation reserve, protist, and freshwater population-renewal notes.
 - **Evidence state:** Targeted selected-source synthesis. Includes field time-series and drought studies, experimental seed-bank depletion, zooplankton dispersal enclosures and soil drying–rewetting experiments. Strong evidence for context-specific persistence/recruitment/activity effects; much weaker evidence for full multi-generation renewal in the same natural populations.
 - **Next bounded action:** Identify long-term field datasets with repeated measures of propagule production, viability, recruitment, adult reproduction and next-bank replenishment, especially for underrepresented fungi, protists, archaea and aquatic plants.
+
+
+### ECOLOGICAL-CAPACITY-01 — Capacities maintaining life across generations
+
+- **Scope:** Population renewal, ecological interactions and functional diversity, material/energy cycles, habitat networks, ecological memory, adaptive variation and disturbance timing.
+- **Current project material:** `ECOLOGICAL_CAPACITIES_MAINTAINING_LIFE_ACROSS_GENERATIONS_2027-01-01.md` and connected recovery, cross-taxon renewal, ecological-relationship and Earth-system notes.
+- **Evidence state:** Targeted selected-source synthesis. Long-term plant biodiversity experiments support delayed effects on soil fertility and plant–soil microbial legacies; meta-analyses provide qualified evidence for biodiversity effects under environmental change and functional redundancy; metacommunity and ecological-memory frameworks identify spatial and historical processes. Taxonomic and ecosystem coverage remains uneven.
+- **Next bounded action:** Examine genetic diversity, effective population size, gene flow, local adaptation and evolutionary capacity alongside demographic persistence, without assuming that genetic metrics alone demonstrate population viability.
