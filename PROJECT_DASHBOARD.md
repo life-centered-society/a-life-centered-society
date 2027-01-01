@@ -313,3 +313,8 @@ A coordinated set of working drafts has been prepared on review branch `draft/sc
 A proposed development priority is being planned and tracked in [Issue #65](https://github.com/life-centered-society/a-life-centered-society/issues/65). The [implementation plan](INTERNATIONAL_HUMAN_AI_COLLABORATION_ENVIRONMENT_PLAN_2027-01-01.md) recommends evaluating Zulip for structured topic-based collaboration while retaining GitHub as the canonical record, and comparing Matrix/Element as a decentralised alternative.
 
 **Status:** Planning only on the Science of Life programme review branch. No platform account, hosting, bot, provider integration or pilot exists. No external participants or operational international network are claimed. Platform selection, hosting, spending, outreach, data transfer and external integrations require separate approval.
+
+
+## Charter and platform evaluation
+
+The [proposed public LCSP charter](LCSP_PUBLIC_CHARTER_2027-01-01.md) and [collaboration platform requirements and evaluation matrix](COLLABORATION_PLATFORM_REQUIREMENTS_AND_EVALUATION_MATRIX_2027-01-01.md) have been prepared for review. Neither is formally adopted. The matrix keeps Zulip, Matrix/Element and GitHub-only deferral under consideration; no production platform has been selected.
