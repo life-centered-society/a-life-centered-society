@@ -922,3 +922,24 @@ The research reinforces that community placement is not sufficient: personal cho
 **Next action:** Examine marine and freshwater primary studies by habitat and function; compare species richness with functional/phylogenetic diversity; and identify studies measuring organism- or population-level survival, reproduction and welfare rather than inferring flourishing from aggregate function.
 
 **Accountability:** Are we learning more about life itself, including cases that contradict the preferred summary? Are we actually helping life flourish, or simply building an increasingly elaborate theory about how it might?
+
+
+## 2026-12-31 — R-09 marine/freshwater habitat-context synthesis
+
+**Status:** User-approved continuation of life-first research; assistant-selected bounded research task, not a new foundational policy decision.
+
+**Purpose:** Extend R-09 from broad ecosystem-level syntheses into habitat-specific marine and freshwater studies and clarify what community/ecosystem measurements can and cannot say about organism-level outcomes.
+
+**Evidence examined:** Hill et al. (2025) Moreton Bay coral reefs; Pérez-Matus et al. (2025) kelp-forest fish meta-analysis; Liang et al. (2024) kelp-forest heatwave and diversity–stability relationships; Presne-Poissant et al. (2025) eelgrass meadow functional redundancy; Tóth et al. (2026) middle Danube zooplankton; Dongting Lake wetland macroinvertebrates (2024); Yangtze floodplain wetland plants (2025).
+
+**Provisional findings:** Context and habitat structure can shape community diversity and ecological processes through separate pathways; functional diversity is useful but not universally predictive; heatwave effects on diversity–stability relationships differed among functional groups; redundancy can maintain a measured process without restoring the original habitat/community; local alpha and regional beta diversity can move in opposite directions; dominance can contribute to a specific measured function.
+
+**Qualifications:** Selected studies differ in taxa, design, spatial/temporal scale and measured outcomes. Community abundance, biomass and process rates do not establish individual survival, reproduction, health or flourishing. This is a targeted desk synthesis, not a systematic review, data reanalysis or independent specialist review.
+
+**Recorded document:** [Marine and Freshwater Biodiversity — Habitat Context and Organism-Level Evidence](MARINE_FRESHWATER_BIODIVERSITY_HABITAT_CONTEXT_2026-12-31.md).
+
+**Implementation:** New research note created; evidence register, decision log, status, crosswalk, checkpoint and continuity log updated. Fetch-back and workflow validation remain outstanding.
+
+**Next:** Find primary studies directly measuring organism/population outcomes and examine underrepresented taxa, especially fungi, microbes, amphibians and less-studied invertebrates. Seek independent marine and freshwater ecology review.
+
+**Accountability:** When a function persists, which organisms maintain it, which organisms are lost, and who benefits or is harmed? Are we actually helping life flourish, or only elaborating theory?
