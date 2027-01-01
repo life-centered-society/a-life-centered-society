@@ -12,6 +12,10 @@ This is an evolving inquiry and body of working material, **not a finished ideol
 
 Humanity is part of the living world, not separate from it. LCSP therefore studies life and Earth systems alongside human societies, institutions, economies, technologies, and everyday life. It aims to connect understanding with practical improvements while respecting rights, freedom, consent, ecological limits, and the diversity of life.
 
+## Learning through questions
+
+LCSP welcomes curiosity at every level of experience. You do not need to arrive with specialist knowledge or a perfectly formed question. Questions, observations and uncertainty can be starting points for shared inquiry: clarify what is being asked, explore what is known, identify gaps and counterevidence, refine the question, and explain honestly what has and has not been learned. AI can help with this process, but its answers must also be questioned and checked. See [Learning Through Questions: An Open Practice for LCSP](LEARNING_THROUGH_QUESTIONS_OPEN_INQUIRY_PRACTICE_2027-01-01.md).
+
 ## Start here
 
 **Returning or new contributors:** after the [Project Dashboard](PROJECT_DASHBOARD.md), read the [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md) for operational state and the [Project Handover](PROJECT_HANDOVER_AND_AGENT_START_HERE.md) for fuller orientation.
