@@ -160,3 +160,8 @@ This is a targeted selected-source desk synthesis, not a systematic review, exha
 - Coccia, C. et al. (2024). Hydroperiod length, not pond age, determines zooplankton taxonomic and functional diversity in temporary ponds. *Ecological Indicators*, 159, 111632. https://doi.org/10.1016/j.ecolind.2024.111632
 - Van Looy, K. et al. (2019). The three Rs of river ecosystem resilience: Resources, recruitment, and refugia. *River Research and Applications*, 35, 107–120. https://doi.org/10.1002/rra.3396
 - Lake, P. S. (2003). Ecological effects of perturbation by drought in flowing waters. *Freshwater Biology*, 48, 1161–1172. https://doi.org/10.1046/j.1365-2427.2003.01086.x
+
+
+## Follow-on: refuge persistence is not yet demographic renewal
+
+See [Freshwater Refuge, Recolonisation and Population Renewal — Comparative Case Study](FRESHWATER_REFUGE_RECOLONISATION_AND_POPULATION_RENEWAL_CASE_STUDY_2027-01-01.md). The Waiau field case gives evidence that a deep channel retained eels and supported rapid redistribution after refill, while smaller fish returned more slowly. It does not individually track fish or measure reproduction and next-generation recruitment. The eight-year intermittent-stream experiment adds a contrasting case where drought and catchment degradation constrained expected restoration pathways; its family-level trait metrics do not constitute individual life-history tracking. The next evidence gap is linking refuge or dormant-bank persistence, source attribution, maturation, reproduction and next-generation recruitment in the same populations.
