@@ -488,3 +488,14 @@ Added [Source Attribution Methods for Post-Disturbance Recovery — Evidence and
 **Key result:** eDNA alone does not prove a living local organism or its source; genetic assignment requires distinguishable and adequately sampled sources; individual tags can separate survival from emigration when detection is modelled; emergence assays establish local propagule potential, not necessarily its contribution to natural recovery. Integrated, taxon-specific, repeated sampling is strongest. No flagship case selected.
 
 **Next:** compare field-tested attribution designs in temporary ponds/intermittent streams; examine dormant-bank replenishment/depletion; assess microbial strain tracking and under-studied fungi, protists and groundwater organisms. Selected-source methods synthesis only; no field attribution, systematic review or independent review.
+ 
+
+## 2027-01-01 — Dormant biological reserves: current research extension
+
+New selected-source note: [Dormant Biological Reserves: Replenishment, Maintenance and Depletion](DORMANT_BIOLOGICAL_RESERVES_REPLENISHMENT_MAINTENANCE_DEPLETION_2027-01-01.md).
+
+This extends the water–life sequence through local persistence, dormant emergence and source attribution. Keep propagule production, deposition, viability/persistence, dormancy release, emergence, establishment, reproduction and next-generation replenishment distinct. Evidence from wetland plant seeds, zooplankton resting eggs and temporary-stream invertebrate sediment banks indicates that reserves can be finite and taxon-specific; prolonged or repeated drying can reduce recruitable richness/abundance. External dispersal can supplement local banks. Microbial reviews indicate that disturbance frequency relative to recovery time matters, but direct taxon-specific field evidence remains uneven.
+
+**Current lead question:** under what disturbance frequency and environmental conditions can populations replace the viable reserve they use while retaining diversity and future recovery capacity?
+
+**Do not infer:** a universal reserve lifetime, drought threshold, safe disturbance interval, or automatic benefit from larger dormant banks. This note is a targeted selected-source synthesis, not a systematic review, field study, consultation or independent review.
