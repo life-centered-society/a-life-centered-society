@@ -538,3 +538,8 @@ Added [CROSS_TAXON_LIFE_CYCLE_DEPENDENCIES_INSECTS_MARINE_LIFE_FUNGI_PROTISTS_20
 ## 2027-01-01 — Partner loss and ecological cascades audit entry
 
 Added [ECOLOGICAL_DEPENDENCY_PARTNER_LOSS_REDUNDANCY_AND_CASCADING_EFFECTS_2027-01-01.md](ECOLOGICAL_DEPENDENCY_PARTNER_LOSS_REDUNDANCY_AND_CASCADING_EFFECTS_2027-01-01.md). Selected-source synthesis covers interaction loss, partner substitution, pollination and seed-dispersal networks, predator identity/phenology, habitat-mediated mutualism disruption and modelled network cascades. Evidence types and limits are stated; simulations are not field observations. Desk synthesis only.
+
+
+## 2027-01-01 — Pollinator replacement research audit entry
+
+Added [POLLINATOR_LOSS_REPLACEMENT_EFFECTIVENESS_AND_PLANT_REPRODUCTION_2027-01-01.md](POLLINATOR_LOSS_REPLACEMENT_EFFECTIVENESS_AND_PLANT_REPRODUCTION_2027-01-01.md). Selected-source note compares pollinator loss, functional complementarity, honeybee substitution limits, plant mating systems, pollen quality and seed/fruit outcomes. It identifies the gap between reproductive measures and multi-generation recruitment. Desk synthesis only.
