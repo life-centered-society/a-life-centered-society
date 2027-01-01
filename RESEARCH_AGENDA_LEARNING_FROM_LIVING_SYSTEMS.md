@@ -141,3 +141,10 @@ The aim is not to extract simplistic lessons from nature. It is to become better
 The first-pass hydrology/water–life source-and-claims synthesis is now recorded in [Water and Life — Hydrology Research Note](WATER_AND_LIFE_HYDROLOGY_RESEARCH_NOTE_2027-01-01.md). It builds on existing LCSP water-protection, aquatic biodiversity and organism/population notes rather than replacing them. It covers water pools and fluxes; quantity, timing, connectivity, quality and biological accessibility; flow-regime effects; groundwater-dependent ecosystems; temporary waters; and selected long-term river-invertebrate evidence.
 
 **Next bounded work:** deepen water quality and organism condition; life-stage dependence; groundwater-dependent life; temporary waters; and marine/coastal linkages. Do not select a flagship biological case prematurely. The selected-source synthesis is not a systematic review, data analysis, field study or independent review.
+
+
+### Water quality and aquatic organism condition — first-pass note completed (2027-01-01)
+
+Added [Water Quality and Aquatic Organism Condition](WATER_QUALITY_AND_AQUATIC_ORGANISM_CONDITION_2027-01-01.md) as a companion to the hydrology note. It examines temperature, dissolved oxygen, salinity, pH, nutrients, contaminants, turbidity and interactions among stressors, with attention to organism-level physiology and performance. It records that combined stressors can be additive, antagonistic or synergistic; water-quality responses to hydroclimatic extremes are often adverse but can be mixed; and reported freshwater deoxygenation trends are not uniform across all rivers.
+
+**Next:** life-stage-specific exposure windows and paired water-chemistry/organism-outcome studies; then groundwater-dependent, temporary-water and marine/coastal systems. Both water notes remain selected-source first passes, not systematic reviews or independent specialist assessments.
