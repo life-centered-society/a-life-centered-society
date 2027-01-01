@@ -167,3 +167,8 @@ Added [Connected Habitats, Refugia and Ecological Support for Recovery](CONNECTE
 ## 2027-01-01 — Earth-system/water research: ecological relationships
 
 Added [Ecological Relationships: Food Webs, Mutualisms and Ecosystem Processes](ECOLOGICAL_RELATIONSHIPS_FOOD_WEBS_MUTUALISMS_AND_ECOSYSTEM_PROCESSES_2027-01-01.md). This connects water/habitat network research to living processes: feeding links, pollination, mutualisms, decomposers, nutrient transformations and ecosystem engineering. Drought can reduce resource/consumer biomass flow and plant-to-soil carbon transfer; changes in pollinator communities can affect plant reproduction; physical habitat engineering can create niches while producing context-dependent local and landscape effects. This is not a universal stability prescription. Ecosystem processes and organism-level flourishing must be assessed separately.
+
+
+## 2027-01-01 — Earth-system/water research: life-cycle dependencies
+
+Added [Life-Cycle Dependencies and Stage-Specific Ecological Requirements](LIFE_CYCLE_DEPENDENCIES_AND_STAGE_SPECIFIC_ECOLOGICAL_REQUIREMENTS_2027-01-01.md). This links hydrological variability to life-stage transitions and recruitment, while extending beyond water to partner and habitat dependencies. A stream salamander study associated discharge variability with lower metamorphic survival and adult recruitment; orchid examples show pollinator and fungal partners can be required at different stages; seed arrival alone does not ensure establishment. Life-cycle requirements vary among taxa and reproductive modes. No universal hydrological threshold or life-cycle template is inferred.
