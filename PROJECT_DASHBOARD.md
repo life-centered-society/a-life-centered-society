@@ -431,3 +431,8 @@ Compared Oregon bivalve exposure observations with controlled freshwater unionid
 ### Host-fish and mussel transformation toxicology — 2027-01-01
 
 Added evidence that contaminants may affect several parts of the mussel–fish relationship. A 2024 partial-life-cycle experiment found treatment- and duration-dependent juvenile transformation in plain pocketbook/ largemouth bass, but co-exposure and small samples prevent clean attribution to fish-mediated effects. A 2018 nitrate experiment reduced juvenile production in one *Lampsilis* species but not a close relative. A 2013 PFOS thesis found juvenile stress tolerance differed after transformation on exposed bass, although immediate metamorphosis counts did not and the one-tank-per-treatment design is weak. These findings support studying brooding, free larvae, host condition, attachment, transformation and juvenile quality separately; they do not establish effects in western pearlshell or Oregon field populations.
+
+
+### Oregon western pearlshell host-fish evidence — 2027-01-01
+
+A 2023 Oregon Coast Range survey analysis found mussel observation probability associated with coho salmon presence, but this does not prove coho carried glochidia at individual sites. Surveys were mainly in summer/early autumn, outside the spring release window. ODFW identifies basin-specific host fish and breeding phenology as data gaps. Site-specific host identity at the 2021 pesticide sampling locations remains unconfirmed in this synthesis.
