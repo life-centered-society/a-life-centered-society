@@ -880,3 +880,43 @@ These priorities are connected. Resources and relationships shape organism condi
 ### Next bounded task
 
 Proceed with **priority 1** using existing material first. Build a compact case crosswalk that distinguishes: (a) direct within-study chains from environmental exposure/condition to organism response and later life-stage or demographic outcome; (b) partial chains assembled across studies; and (c) missing endpoints. Include both cue-mediated responses and direct physiological/resource constraints. Only then decide whether one narrow source search is necessary. No broad survey.
+
+
+## Priority 1 execution — environmental conditions and resources through life-stage transitions (2027-01-01)
+
+**Question:** What do existing LCSP studies show about how environmental conditions and resource context affect an organism's ability to move from exposure and response through survival, development, reproduction, recruitment and population renewal?
+
+**Scope:** This is an integration of already catalogued studies. It does not repeat the general water/hydrology or soil-biodiversity surveys and does not claim every taxon or habitat is represented.
+
+| Environmental condition / context | Existing study examples | Highest endpoint measured | What the comparison supports | Where the chain stops |
+|---|---|---|---|---|
+| **Water deficit and rewatering** | Maize drought/rewatering; buffalo-grass root drought cueing followed by drought or benign conditions. | Maize: leaf water status, hydraulics, gas exchange, damage and recovery by leaf age. Buffalo grass: subsequent survival time, shoot biomass, branches and growth costs under benign conditions. | Water availability is both a direct physiological constraint and, in some plant systems, a context that can be anticipated through neighbour-derived root cues. Developmental state and cue duration alter outcomes. | These studies do not follow whole-plant reproduction, viable offspring or population renewal. ABA-related tests in pea should not be transferred as a proven sole mechanism in buffalo grass. |
+| **Soil moisture, warming and disturbance history** | Soil microbial dormancy/resuscitation/dispersal resilience; high-intensity drought pulse soil microcosms with persistent community shifts. | Community composition, active/dormant states, biomass/function and recovery trajectories. | Return of external moisture or release from stress does not necessarily restore prior community composition or function; dormancy and immigration can contribute to reorganisation. | Community-level microbial recovery is not equivalent to successful reproduction or persistence of every taxon. Resource and disturbance effects vary with intensity, sequence and duration. |
+| **Salinity / conductivity** | Caddisfly larvae from three river basins exposed to conductivity gradients; tidewater goby salinity-related juvenile mortality and reproductive timing. | Caddisfly: individual survival time and behaviour. Goby: juvenile mortality, cohort/reproductive timing and population extinction context. | The same chemical stressor can have different consequences among source populations; temporal spread of reproduction may buffer cohort-level risk in some settings. | Short laboratory survival and selected population histories do not provide a universal salinity tolerance or complete long-term life-cycle account. |
+| **Habitat structure, predation and food context** | Medaka habitat complexity experiment; reef-fish caged-predator settlement experiment; damselfish long-term field demography. | Medaka: estimated age-0+ production, age-1+ survival and population growth. Reef fish: settlement distribution. Damselfish: recruitment, mortality, survival to adulthood, fecundity and population regulation over years. | Habitat structure and predator context can redistribute survival and recruitment among life stages; density and food context can alter the outcome. Recruitment alone is not persistence. | Medaka age-specific rates are model-derived; reef recruits were removed daily so post-settlement survival was not measured; damselfish study is not a cue-receiver experiment and has limited replication for recruitment manipulation. |
+| **Seasonal timing and parental condition** | Three-spined stickleback parental photoperiod; *Streptanthus tortuosus* germination timing/chilling; fairy-shrimp partial hatching under repeated inundations. | Stickleback: parental allocation and offspring growth/survival to 40 days. *Streptanthus*: flowering and fitness. Fairy shrimp: hatching fractions across inundations; long-term growth modelled. | Timing can shape later outcomes; growth and survival can have different optima; spreading commitment across opportunities may reduce risk in unpredictable environments. | Stickleback offspring were not followed to maturity/reproduction; fairy-shrimp population benefit is modelled; plant individual fitness is not the same as population renewal. |
+| **Predation-cue reliability and maternal effects** | *C. elegans* experimental evolution under reliable/unreliable maternal blue-light cues; *Daphnia magna* caged-fish mesocosms; *Daphnia pulex* multi-brood cue study. | Nematode: offspring L1 survival and R0-like proxy after 60 generations of experimental evolution. *D. magna*: density and clonal frequencies over ~4–6 generations. *D. pulex*: defensive traits across three generations/six broods. | Cue reliability, population history and offspring's own environment can affect survival, population density, genetic composition and transgenerational phenotype. | The nematode study uses an artificial cue and laboratory selection; Daphnia cue mechanisms are not receptor-level studies; multigenerational traits do not automatically establish field recruitment or flourishing. |
+
+### Transition-level synthesis
+
+Across these cases, environmental conditions can affect life through several different routes:
+
+1. **Direct constraint:** water deficit, salinity, temperature or low resource availability changes physiological capacity or survival without requiring a predictive cue mechanism.
+2. **Predictive information:** seasonal, neighbour-derived or predator-associated cues can alter preparation, timing, behaviour or developmental allocation.
+3. **Internal state and history:** age, genotype, prior exposure, parental condition, dormancy and reserves modify the response.
+4. **Ecological mediation:** density, predation, competition, food availability, refuges, neighbours and movement alter whether the response can be converted into a later life-stage outcome.
+5. **Stage-specific consequence:** the measured effect may appear in growth, survival, flowering, hatching, settlement, offspring viability, recruitment or population density; it may not persist into the next stage.
+6. **Feedback and renewal:** changes in abundance, composition, resource use and interactions alter the conditions encountered by later individuals and generations.
+
+The evidence does **not** support a single universal chain in which every environmental change is detected as a cue and then processed before affecting life. Direct physiological constraints and non-cue pathways are equally important parts of organism–environment coupling.
+
+### Most important unresolved joins from this pass
+
+- **Whole-life continuity:** few selected plant and soil studies follow environmental exposure through organism-level condition to reproduction and population replacement.
+- **Resource × relationship × life-stage interactions:** resources, social/ecological relationships and later-stage outcomes are often measured in separate experiments rather than together.
+- **Population-level compensation:** some studies measure population density or recruitment, but few connect those changes to individual condition, genetic/compositional effects, later reproduction and repeated disturbance in one realistic system.
+- **Flourishing beyond persistence:** the current cases are stronger on survival, growth, reproduction and population endpoints than on a defensible, species-appropriate account of flourishing. This is not a reason to invent a universal wellbeing score.
+
+### Sequencing judgement
+
+The existing evidence is sufficient to refine the synthesis without another broad search. Next, integrate the Priority 2 question—whether aggregate ecosystem function, compensation or apparent recovery can coexist with organism/population losses and future vulnerability—using the already existing biodiversity, R-09 and resilience records. Only seek additional sources if a specific missing join changes the interpretation.
