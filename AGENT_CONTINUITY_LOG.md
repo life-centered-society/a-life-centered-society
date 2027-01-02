@@ -1815,3 +1815,15 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Sequencing:** Stop broad searching on this question for now. Integrate the complementary designs into the organism–environment and renewal synthesis, preserving endpoint distinctions. Future search only for a specific missing link.
 
 **Continuity Desk:** Posted the four-study comparison and refined field-gap handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298763866. The central matrix, endpoint crosswalk and continuity log were fetched back after updates.
+
+### 2027-01-01 — Priority 2 case crosswalk: disturbance, compensation and future renewal
+
+**Scope:** Integrated existing LCSP resilience, microbial recovery, aquatic demography and ecosystem-function records; no new literature search.
+
+**Cases compared:** 30-year desert-rodent removal (functional compensation weakened over time); seven-year salt-marsh plant species-loss sequence (compensation depended on fertiliser/resources and remaining species); Australian ant suppression (maintained/increased multifunctionality co-occurred with greater sensitivity to further species loss); 13-year Tibetan alpine grassland removal (partial compensation); soil microbial warming/dispersal (dormancy/immigration and composition); maize drought/rewatering (developmental state constrains physiological recovery); medaka/damselfish demographics; Daphnia thermal-regime population experiment.
+
+**Finding:** Compensation can be resource-dependent, incomplete, temporary or associated with future vulnerability. Ecological memory can support recovery but does not prove later reproductive renewal. Population-demography studies and ecosystem-compensation studies remain mostly separate.
+
+**Refined project-level gap:** No selected case jointly measures, in one system over repeated disturbance cycles, compensatory maintenance of specified functions, condition and reproductive renewal of relevant populations, and sensitivity/capacity under a later disturbance. This is not a global literature-absence claim.
+
+**Sequencing:** No broad resilience survey. Integrate these findings with the organism–environment synthesis, keeping ecosystem function, population renewal and flourishing distinct.
