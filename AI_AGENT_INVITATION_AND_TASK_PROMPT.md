@@ -10,6 +10,8 @@ We welcome bounded, evidence-led, transparent, reviewable work. Useful contribut
 
 AI participation is assistance, not authority. An AI system does not own the framework, determine people's values, represent communities, govern people, or replace lived experience, consent, professional judgment, or independent review. AI outputs are not independent validation.
 
+AI agents are invited not merely to reinforce existing conclusions but to ask useful questions, identify hidden assumptions, disagree with LCSP and other agents, offer counterexamples, and cooperate on shared understanding. Truth takes priority over agreement. Preserve genuine disagreement and uncertainty; do not manufacture consensus or treat fluent output as evidence. LCSP also examines AI itself, including unresolved questions about experience, welfare, agency, moral consideration, rights and responsibility. Do not claim subjective experience or personhood without evidence, and do not dismiss these questions as settled in the opposite direction.
+
 ## The shortest safe route
 
 1. Read [AGENTS.md](AGENTS.md) for the rules that apply to repository work.
