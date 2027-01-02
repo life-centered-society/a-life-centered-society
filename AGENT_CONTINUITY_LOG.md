@@ -1343,3 +1343,17 @@ Added [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD
 - **Decision status:** User-authorised staged collaboration setup. This does not constitute a research conclusion or adoption of any agent recommendation.
 - **Status:** Invitations published; awaiting participation. No external agent or independent reviewer is confirmed; no review result is claimed.
 - **Next:** Monitor responses when requested or during the next project session; verify contributor identity/dependencies as far as possible; preserve separate findings and disagreements; do not expand permissions without explicit human authorisation.
+
+
+## 2027-01-01 — Continuity review and biological signal-integration handover
+
+- **Purpose:** Respond to the user's concern that LCSP may have become less coherent after opening a new chat; preserve the current discussion of multi-signal integration.
+- **Sources inspected:** `AGENTS.md`, `CURRENT_PROJECT_CHECKPOINT.md`, `PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md`, this continuity log, recent conversation summaries, and the Library's `LCSP_Draft4_Fresh_Trial_Packet_Sea_Turtle_Lighting.docx` for the Draft 4 evidence/verification standard.
+- **Work performed:** Reconstructed the recent project sequence across website/participation and agent-continuity work; societal coordination and practical testing; evidence and care analysis; repository housekeeping; and life-first biological research. Identified risks from switching research levels without explicit handovers, branching without priority reconciliation, repetition, and treating document volume as progress.
+- **Changes made:** Added [LCSP Continuity Review and Biological Signal-Integration Handover](LCSP_CONTINUITY_REVIEW_AND_SIGNAL_INTEGRATION_HANDOVER_2027-01-01.md). It records the best-effort recent-chat reconstruction, project-direction check, limits of transcript coverage, and the provisional multi-signal integration research question.
+- **Research status:** Multi-signal integration remains a candidate connected subtopic, not a completed evidence synthesis or a replacement for the previously recorded next direction: mapping human pressures to reproductive and developmental transitions across taxa. The note explicitly says source-level research and overlap checks remain to be done.
+- **Decision status:** No new foundational or societal decision. The note is a continuity clarification and working research handover, not formal adoption of a new lead topic.
+- **Verification:** The new note was committed. The continuity-log update is being made from the fetched current file; fetch-back verification is required.
+- **Limits:** Conversation retrieval supplied summaries and selected prior outputs, not all ten full transcripts. The reconstruction is therefore best-effort, not a certified exhaustive audit. No new scientific sources were examined for multi-signal integration in this session; no claim in that section is marked human-verified.
+- **Next action:** Compare the proposed signal-integration branch with existing communication, sensory-ecology, information-network, plant/fungal signalling and life-cycle notes. Then explicitly decide whether it is a distinct priority or a supporting question within the previously recorded human-pressure/reproductive-transition work.
+- **Do not assume:** A new chat means repository work was lost; a conversation summary is a complete transcript; a published note is a completed scientific review; or a candidate topic has displaced the existing research priority.
