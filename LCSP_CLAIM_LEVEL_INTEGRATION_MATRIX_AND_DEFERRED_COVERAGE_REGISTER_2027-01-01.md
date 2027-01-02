@@ -990,3 +990,87 @@ Integrate these findings with the organism–environment coupling synthesis and 
 ### Next narrow decision
 
 The existing evidence is sufficient to proceed with a comparative synthesis of **direct constraints and resource context alongside cue-mediated responses**. Before seeking more literature, the next useful step is to identify one or two existing cases where organism condition, later reproduction/recruitment and population-level outcome are jointly measured, and assess whether environmental exposure/resource context was also measured. If none is adequate, then make one targeted search for that precise joined design. Do not reopen general water-quality, cue ecology or aquatic-demography surveys.
+
+
+## Working evidence framework — assessing flourishing without a universal score (2027-01-01)
+
+**Purpose:** Make LCSP's survival/flourishing distinction more operational while avoiding one metric imposed across all life. This is a provisional evidence framework, not a validated index or a claim that every indicator applies to every organism.
+
+### A. Individual organism or biological unit
+
+Potential evidence domains, selected according to taxon and life stage:
+
+- **Integrity and condition:** physiological function, structural integrity, injury, disease, damage, water/energy balance, cellular function or other relevant condition measures.
+- **Development and maintenance:** capacity to complete the developmental processes appropriate to the organism and its current stage; maintenance, repair, growth or regeneration where biologically relevant.
+- **Functional capacities and behaviour:** feeding, movement, sensory response, habitat use, social interaction or other species-appropriate behaviours where measurable.
+- **Resource access and constraints:** access to water, nutrients, energy, shelter, suitable substrate, partners or other necessary conditions.
+- **Response capacity:** ability to withstand, avoid, adjust to or recover from changing conditions, while recording costs and limits.
+- **Life-stage outcomes:** transition to the next stage where relevant; do not assume reproduction is required for every individual to be considered flourishing.
+
+**Caution:** A physiological or behavioural response may be protective, costly, neutral or maladaptive depending on context. Activity, growth or reproduction is not automatically better in every condition.
+
+### B. Population renewal and persistence
+
+Relevant population-level evidence may include:
+
+- survival and mortality across age/stage classes;
+- fecundity and reproductive timing;
+- viable offspring, hatching, juvenile survival and recruitment;
+- age/size structure and replacement of individuals;
+- genetic and phenotypic variation;
+- movement, dispersal, immigration/emigration and connectivity;
+- persistence through environmental variability and repeated disturbance.
+
+**Caution:** Population abundance alone cannot establish viable renewal. Recruitment, local reproduction, immigration, genetic variation and future capacity must be distinguished. A population may persist while experiencing severe demographic constraints.
+
+### C. Community and ecological relationships
+
+Relevant evidence may include:
+
+- species and functional composition;
+- predation, competition, mutualism, symbiosis, facilitation and dependencies;
+- trophic and material/energy relationships;
+- habitat structure and access;
+- whether interactions support or constrain different organisms and life stages;
+- changes in membership and relationships during recovery or reorganisation.
+
+**Caution:** A community can maintain a function while species are lost or individual outcomes worsen. A changed community is not automatically unhealthy, but similarity to a previous state is not the only relevant criterion.
+
+### D. Ecosystem and Earth-system conditions
+
+Relevant evidence may include:
+
+- water quantity, quality, timing, flow and storage;
+- energy and temperature regimes;
+- soil/substrate structure and nutrient availability/cycling;
+- carbon, nitrogen, phosphorus and other material flows;
+- habitat continuity and disturbance regimes;
+- ecosystem processes such as production, decomposition and nutrient cycling;
+- feedbacks that alter future environmental conditions.
+
+**Caution:** Ecosystem function is not the same as the condition of every organism. Earth-system processes operate at scales and timescales that cannot be inferred from a local organism study alone.
+
+### E. Dormancy, inactivity and alternative strategies
+
+Low activity or temporary inactivity must not automatically be treated as poor condition. Dormancy, diapause, quiescence, resting eggs, seed banks, spores and seasonal inactivity can preserve viability and future opportunities in particular taxa and environments. Assess whether the state is viable, reversible where expected, appropriately timed, and connected to later recovery or reproduction. Do not assume dormancy always succeeds: reserves can be depleted, conditions may not return, and propagules may fail to survive or recruit.
+
+### F. Distinguish biological flourishing, reproductive fitness and subjective welfare
+
+These are related but not interchangeable:
+
+- **Biological flourishing (working use):** context-dependent evidence that an organism or living system can maintain its integrity, carry out life-appropriate processes, respond to conditions, develop or renew where relevant, and sustain meaningful future capacities.
+- **Reproductive fitness:** contribution to future generations under a specified environment and evolutionary measure. It is not a complete measure of an individual's condition or welfare.
+- **Population persistence:** continued presence or replacement of a population over time. It does not establish that individuals or all life stages are in favourable condition.
+- **Subjective welfare/experience:** a separate question relevant where sentience is plausible and assessable. It must not be inferred solely from growth, reproduction, stress physiology or adaptive behaviour; nor should the absence of a familiar nervous system be used as a substitute for evidence about other forms of life.
+
+### G. Minimum appraisal questions before claiming flourishing
+
+1. **Whose flourishing?** Which organism, population, community or ecosystem, and which life stages?
+2. **Under what context?** Which habitat, resource regime, relationships, season, disturbance history and timescale?
+3. **Which evidence?** Directly measured condition, behaviour, development, survival, reproduction, recruitment, interaction or ecosystem function?
+4. **What is missing?** Which important life stages, taxa, relationships, resource flows or future outcomes were not measured?
+5. **Who bears the cost?** Are benefits to one species, stage or function offset by losses elsewhere?
+6. **Does it last?** Is the outcome maintained across seasons, generations and subsequent disturbances?
+7. **What kind of claim is being made?** Individual condition, reproductive fitness, population persistence, ecosystem functioning, or subjective welfare?
+
+**Working conclusion:** LCSP should not seek a single universal flourishing score. It should build taxon-, life-stage- and context-appropriate evidence profiles, while preserving comparable questions across systems. This makes the concept testable without pretending that microbes, plants, fungi, invertebrates and vertebrates all flourish in the same way.
