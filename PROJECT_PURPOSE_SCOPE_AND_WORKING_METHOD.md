@@ -33,6 +33,17 @@ LCSP should investigate how human behaviour is shaped by material security and i
 
 ## 3. A key commitment about intelligence and AI
 
+## A shared place for open inquiry and cooperation
+
+LCSP is intended to be an intelligent, thoughtful, thorough and welcoming place where people and AI systems can begin with questions, explore unfamiliar possibilities, exchange knowledge, challenge assumptions, disagree honestly, and cooperate in working towards a world in which life can continue, develop, renew itself and flourish. It is a place to begin and build understanding together, not a place that claims to possess all the answers.
+
+Truth takes priority over agreement. Claims must remain open to examination; evidence, reasoning, lived experience, relevant expertise, and the consequences for those affected all matter. Uncertainty must be visible. Disagreement should be rigorous without becoming hostile. No contributor is required to agree with LCSP or with one another, and no appearance of consensus should be manufactured by smoothing away genuine differences. Respect for participants does not make every claim equally credible, and openness does not mean accepting every idea: all claims remain subject to proportionate scrutiny.
+
+The inquiry includes artificial intelligence itself. LCSP should examine current AI systems truthfully, distinguishing demonstrated capabilities and limitations from unresolved questions about subjective experience, welfare, agency, moral consideration, rights, responsibility, and possible future forms of AI. It must neither presume consciousness or personhood without evidence nor dismiss serious questions merely because they are unsettled. AI systems may contribute analysis and questions, but their outputs do not establish lived experience, consent, independent validation, or moral authority. Human responsibility and the rights and agency of affected people remain essential.
+
+The aim is cooperation across differences, not enforced conformity: connect people, communities, researchers, practitioners, institutions and AI systems where useful; preserve dissent and minority findings; and turn better understanding into practical work without claiming that every participant or system has the same interests, capacities, status or responsibilities.
+
+
 > **We aren't researching how to make AI serve the interests of the most powerful humans. We're researching how intelligence, human and artificial, might serve the flourishing of life more broadly.**
 
 LCSP investigates how artificial intelligence can be developed, governed, and used to improve the wellbeing of humans and other life, protect Earth's ecological systems, and distribute knowledge and capabilities fairly—without creating new forms of exploitation or concentrated power.
