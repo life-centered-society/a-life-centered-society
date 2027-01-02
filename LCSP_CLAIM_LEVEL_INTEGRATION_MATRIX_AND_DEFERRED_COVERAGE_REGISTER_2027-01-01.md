@@ -1322,3 +1322,27 @@ The immediate integration task is now to test this three-part synthesis against 
 ### Sequencing after reconciliation
 
 Do not start new broad surveys of water, protists, fish, fungi, pollination, predation, or ecological recovery. The next work is to integrate these existing records into the three-priority synthesis and the context-specific flourishing framework. Only after that integration should a single underrepresented taxon, habitat or Earth-system process be selected because it tests a meaningful unresolved connection. Keep the deferred coverage register active.
+
+## Extended stress test — flourishing across protist, soil-fauna, plant and amphibian life histories (2027-01-01)
+
+**Purpose:** Apply the existing context-specific flourishing framework to additional cases now traceable in the LCSP portfolio. This is an integration test, not a new universal definition or a primary-source reappraisal.
+
+| Case | What is directly supported in current LCSP records | What the flourishing framework must preserve | What remains unknown |
+|---|---|---|---|
+| **Protist encystment and rewetting** — *Acanthamoeba polyphaga*, ciliates and *Bromeliothrix metopoides* | Selected studies measure encystment during drying, cyst survival under different matrix conditions, excystment and feeding/growth after rewetting. | Dormancy can be an appropriate life-history state; low activity is not automatically poor condition. But cyst presence is not proof of viability, excystment is not sustained feeding, and feeding is not population renewal. | Natural field source attribution, cumulative costs of repeated encystment, full reproduction and multigeneration persistence remain poorly measured. |
+| **Soil springtail reproduction under drying** — *Folsomia candida* | In a controlled study, reproduction stopped at a modest reduction in soil water potential before detectable changes in body-water content or growth. | Individual condition, growth, reproduction and population replacement are distinct. A reproductive bottleneck may occur before common physiological indicators show a detectable response. | Generality beyond this species and laboratory context; field recruitment and population response under natural soil heterogeneity. |
+| **Orchid reproduction and establishment** | Selected reviews and cases show that pollinator presence/function and compatible mycorrhizal fungi can be required at different stages. A review of 74 conservation translocations reported fruit set in 25% and observed recruitment in 2.8%. | Adult survival, flowering, pollination, viable seed, germination, fungal compatibility, establishment and recruitment are separate outcomes. A plant may persist as an adult while population replacement is constrained. | Translocation results are heterogeneous and review-derived; the exact bottleneck varies by orchid, pollinator, fungal partner and habitat. Do not generalise orchid dependencies to all plants. |
+| **Stream salamander metamorphosis** — *Gyrinophilus porphyriticus* | A 20-year record showed adult abundance declining while larval abundance showed no corresponding trend; survival through metamorphosis declined with summer streamflow variability. | Larval presence is not adult recruitment. Life-stage-specific environmental conditions can constrain population renewal even when earlier stages remain detectable. | Mechanisms and thresholds beyond the studied streams/species; individual welfare and other life stages are not fully captured by the demographic record. |
+| **Fungal propagules and host establishment** | Selected studies distinguish spore counts, viability, germination, infectivity and host colonisation; some fungi require compatible hosts for successful development. | Propagule abundance is not functional reproductive capacity. Fungal life histories and host dependencies differ; persistence of a spore bank does not prove future establishment. | Field replenishment and multigeneration host-associated renewal for many fungal lineages remain thinly documented. |
+
+### What this stress test adds
+
+1. **Flourishing is not synonymous with constant activity.** Dormancy can preserve viability and future opportunity, but viability and successful reactivation must be demonstrated.
+2. **Visible condition can miss a reproductive bottleneck.** The springtail result shows reproduction can be affected before measured body water or growth changes.
+3. **An adult population can persist while replacement fails.** Orchid and salamander cases show that later transitions and partner/habitat dependencies can constrain recruitment.
+4. **Propagule presence is not future capacity by itself.** Seeds, cysts and fungal spores must remain viable, emerge, establish and contribute to later generations.
+5. **No single indicator works across life forms.** A suitable evidence profile differs among protists, soil fauna, plants, fungi and amphibians; the commonality is the disciplined separation of condition, life-stage completion, population renewal and ecological context.
+
+### Framework status
+
+The existing context-specific framework remains adequate for these cases; no universal score or new common welfare metric is warranted. One practical emphasis is strengthened: **measure the transition that is actually limiting**, rather than assuming that visible activity, adult presence, growth or propagule counts reveal the state of the whole life cycle. Keep subjective welfare/experience as a separate evidence question where relevant.
