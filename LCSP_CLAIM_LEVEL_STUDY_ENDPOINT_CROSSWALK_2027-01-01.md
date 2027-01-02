@@ -323,3 +323,12 @@ A central safeguard emerges: **not every relationship is communication.** Chemic
 The central integration matrix now distinguishes direct within-study links, cross-study synthesis, unresolved joins and modelled links across water/hydrology, sensory ecology, mycorrhizal material transfer, biodiversity/ecosystem functioning, disturbance/resilience, population dynamics, distributed processing and Earth-system conditions.
 
 This distinction matters because some connections are measured within one experiment (for example, predator exposure to *Daphnia magna* population density; root drought cueing to later plant survival/performance), while others are assembled from separate strands (for example, soil microbial memory plus organismal recovery, or biodiversity functions plus individual population outcomes). Other links remain unresolved, especially the full route from receiver-side mechanism through later life stages to ecological renewal. See the central matrix for the full claim-level table and evidence-status vocabulary.
+
+
+## Prioritised unresolved joins for the next integration pass
+
+1. **Environmental conditions/resources → life-stage transitions → population renewal.** Highest priority because it links Earth-system conditions with the actual continuation of organisms and populations. Use existing plant, soil, aquatic and life-history evidence; do not repeat general water/soil surveys.
+2. **Ecosystem function/compensation/recovery → organism and population condition, renewal and future vulnerability.** Essential to distinguish aggregate function from life flourishing; integrate biodiversity, aquatic R-09 and resilience records.
+3. **Material transfer/ecological dependencies → recipient fitness and renewal.** Important but more specific; targeted follow-up only if it materially affects the synthesis.
+
+Receiver-side sensing remains an important mechanism within Priority 1, not a separate universal programme: many conditions constrain organisms directly without a demonstrated cue pathway. The central matrix records rationale and bounded next actions.
