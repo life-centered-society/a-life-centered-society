@@ -496,3 +496,13 @@ The 2025 prairie-headwater fish study is one of the clearest existing LCSP cases
 **Limits:** apparent survival may include emigration after hydrological reconnection; young-of-year presence does not establish parentage, survival to maturity, recruitment to the breeding population or next-generation reproduction. The study does not assess community participation, distribution of human benefits/burdens, Indigenous rights, animal-welfare trade-offs or whether upstream water use contributed to drought/refuge conditions.
 
 **Conclusion:** a purposeful conservation intervention with measurable early outcomes is not yet proof of full population renewal or that it is preferable to addressing upstream pressures. Assess human need, alternatives, rights and burdens separately from biological endpoints.
+
+## Human-pressure case: Lower Snake River dams and salmon life cycles
+
+A dedicated case note now integrates the four Lower Snake River dams as a multi-service human–nature system: hydropower/grid services, navigation, irrigation and municipal/industrial water, recreation, salmon/steelhead life cycles, other native fish, and Tribal treaty rights/cultural relationships.
+
+The biological pathways include upstream migration barriers, slower juvenile transit, altered flow/temperature/turbidity/habitat and fish-passage effects. Comparative survival and smolt-to-adult return evidence support concern about dam passage, but ocean conditions, harvest, tributary/estuary habitat, predation, drought and climate also affect populations. The dams are an important factor, not the sole explanation for every population trend.
+
+The December 2026 WSDOT transportation study did not recommend a preferred scenario; its future-condition mitigation scenarios model 21–26% higher annual transport shipping costs relative to the future with-dams baseline, with significant infrastructure investment. The model focuses on wheat, fertilizer and wood products. PNNL's 2025 report analyses existing grid services, not a full replacement plan. Tribal treaty rights and sovereignty are not ordinary stakeholder preferences; LCSP has not conducted Tribal consultation.
+
+**Conclusion:** This is a strong case for tracing human needs and ecological life cycles together, but it does not support a simple retain/remove conclusion. See the dedicated case note for service details, evidence limits, current alternatives and governance status.
