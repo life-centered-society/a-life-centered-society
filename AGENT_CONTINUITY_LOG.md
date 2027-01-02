@@ -1782,3 +1782,12 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Guardrails:** Reproduction is not a required criterion for every individual or life stage; dormancy can preserve viability and future options; population abundance does not prove renewal; ecosystem function does not establish every organism's condition; reproductive fitness is not identical to individual welfare; subjective experience is not inferred from adaptive behaviour or physiology. No universal flourishing score is proposed.
 
 **Next:** Test this working framework against a few contrasting existing cases (for example, dormant propagules, a persistent but demographically constrained fish population, and a community maintaining function through compensation) and identify whether any criteria need revision. No broad new survey.
+
+
+### 2027-01-01 — Stress test of context-specific flourishing framework
+
+**Cases tested:** Fairy-shrimp resting eggs/diversified hatching; Macquarie perch persistence under demographic constraints; 30-year desert rodent community compensation; Gammarus conservation translocation with minimal biological establishment despite a statistical signal.
+
+**Result:** The provisional framework preserves key distinctions: dormancy can preserve future opportunity but does not prove later recruitment; population persistence can coexist with high mortality and constrained growth/longevity; aggregate function can be temporarily compensated while composition/future robustness change; statistical increase is not equivalent to meaningful establishment. This supports a context-specific evidence profile rather than a universal flourishing score.
+
+**Next:** Apply the same questions to selected plant, microbial and animal cases where system-level function is paired with organism-level outcomes. Do not assume identical indicators across taxa.
