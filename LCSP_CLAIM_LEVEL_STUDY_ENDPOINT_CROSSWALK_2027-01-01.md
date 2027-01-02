@@ -308,3 +308,10 @@ Organisms encounter combinations of physical, chemical, biological and temporal 
 Renewal is a feedback process. Responses change future organisms and communities; dormancy, genetic variation, immigration, reserves and ecological reorganisation can preserve or alter future options; disturbance sequence and recovery time shape what is possible. The cue pathway therefore sits within a broader hierarchy: organism–environment coupling → life-cycle/population renewal → ecological renewal → Earth-system conditions, with feedback across levels. This is an analytical aid, not a universal linear sequence.
 
 The current evidence supports context-dependent effects in particular systems, but not a single universal mechanism or a complete natural cue-to-flourishing pathway. Survival, growth, fecundity, offspring viability, settlement, population density, persistence, ecosystem function and flourishing must remain distinct. See the central matrix for evidence boundaries, counterexamples and open questions.
+
+
+## Cross-domain links to existing LCSP research
+
+The organism–environment coupling synthesis has been checked against existing LCSP notes on deep-sea sensory ecology, mycorrhizal relationships, distributed biological processes, biodiversity/ecosystem functioning, aquatic organism/population outcomes and biological resilience. Together they add sensory modalities, material/energy transfer, symbiosis, local and collective processing, community functions, demographic endpoints, disturbance memory and recovery costs.
+
+A central safeguard emerges: **not every relationship is communication.** Chemical cueing, organism-produced signals, nutrient transfer, physiological dependence, symbiosis, predation and competition are different mechanisms. Likewise, a sensory response, offspring phenotype, population-density shift, ecosystem function and flourishing are different endpoints. The central matrix provides the detailed cross-domain table and explains the limits of each existing strand. This pass integrates current records; it does not upgrade their evidence status or claim comprehensive coverage.
