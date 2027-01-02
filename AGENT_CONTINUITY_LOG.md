@@ -1968,4 +1968,4 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 
 **Next:** Identify one case where a real-world human activity, its purpose/beneficiaries and biological outcomes are all documented in existing LCSP sources. No broad human-pressure survey.
 
-**Continuity Desk:** Posted the agricultural-input versus hydrological-attribution comparison on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/issuecomment-8298964785. Fetch-back confirmed the detailed comparison in the central matrix and summaries in the crosswalk/agenda.
+**Continuity Desk:** Posted the agricultural-input versus hydrological-attribution comparison on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298964785. Fetch-back confirmed the detailed comparison in the central matrix and summaries in the crosswalk/agenda.
