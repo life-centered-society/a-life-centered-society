@@ -1945,3 +1945,13 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next:** Select one case with a strong traceable pressure-to-biological-outcome chain and one where human causation remains uncertain. Complete the chain and assess human need, benefits/burdens and alternatives from existing sources first. No broad human-impact survey.
 
 **Continuity Desk:** Posted the human-pressure/life-process bridge on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298935017. Fetch-back checks confirmed the case map and agenda update.
+
+### 2027-01-01 — Pilot test of human-pressure research chain
+
+**Cases:** (1) Brosi & Briggs pollinator species-removal field experiment: removal changed remaining pollinators' floral fidelity and reduced plant reproductive function. This establishes the biological effect of interaction loss in the study system, not the real-world human drivers of pollinator decline. (2) Long-term spring-salamander and juvenile Coho studies: streamflow variability/drought related to metamorphosis survival and juvenile survival/refuge quality. These establish biological effects of hydrological conditions, but the selected studies do not attribute exposure to specific human actions such as abstraction, dam operation or land-use change.
+
+**Method finding:** A biological effect can be causally established while the human driver remains unknown; a field association can be strong while human attribution remains unresolved. Human needs, beneficiaries, burdens and alternatives require separate evidence and affected participation.
+
+**Work added:** Full two-case chain in central matrix; concise endpoint-crosswalk and research-agenda summaries.
+
+**Next:** Choose one case where the human activity itself is directly documented and its biological consequences measured; compare with a case where the activity/driver is inferred. Assess alternatives only after the pressure chain and human need are clear. No broad survey.
