@@ -62,7 +62,7 @@ LCSP is also a public process for questioning assumptions—including assumption
 - Welcome meaningful participation and different forms of knowledge.
 - Be truthful about evidence, uncertainty, limitations, and consequences; correct course when wrong.
 
-The detailed commitments and qualifications are in [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md). The integrated account of LCSP's purpose and working method is in [Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md).
+The detailed commitments and qualifications are in [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md). The shared human–AI inquiry commitment is preserved in [LCSP Foundational Commitment: Open Inquiry and Human–AI Cooperation](LCSP_FOUNDATIONAL_COMMITMENT_OPEN_INQUIRY_HUMAN_AI_COOPERATION_2027-01-01.md). The integrated account of LCSP's purpose and working method is in [Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md).
 
 **A safeguard applies to all of LCSP:** it must never become so attached to its own work that it stops asking whether that work is actually any good. Criticism is not automatically correct, but it must be examined fairly. LCSP must be willing to correct, simplify, replace, pause, or abandon work when evidence warrants.
 
