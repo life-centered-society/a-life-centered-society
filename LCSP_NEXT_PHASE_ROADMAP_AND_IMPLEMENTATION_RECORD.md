@@ -1,5 +1,9 @@
 # LCSP Next-Phase Roadmap and Implementation Record
 
+## Connected system development — 2027-01-02 review proposal
+
+The [Living Knowledge and Collaboration System charter](LIVING_KNOWLEDGE_AND_COLLABORATION_SYSTEM_CHARTER_V0.1.md) encompasses foundation, knowledge platform, collaboration, evolving capabilities, practical application and international network. The [implementation foundation](LIVING_KNOWLEDGE_SYSTEM_IMPLEMENTATION_PLAN_2027-01-02.md) sets explicit gates and connects these stages to the existing roadmap rather than superseding canonical decisions. Prototype 0.1 on a review branch is an initial controlled implementation; no production deployment or external participant is established. The next gate is actual browser testing, independent review, rights-aware source reconciliation and a genuinely accessible contribution route. Preserve life-first integration-before-expansion.
+
 **Status:** Working roadmap for discussion and staged implementation. The five phases are a proposed sequence; they are not all formally adopted, completed, or externally validated. Phase 1 decisions below are recorded as agreed in project discussion on 2026-12-29, but the process is not yet fully designed or operational.
 
 **Document role:** This file is the detailed phase sequence plus dated implementation record. It is not the concise current-state dashboard and does not independently determine today's lead research priority. Use [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md) for current sequencing, and [LCSP Implementation Roadmap](LCSP_IMPLEMENTATION_ROADMAP.md) for the broader workstream map.

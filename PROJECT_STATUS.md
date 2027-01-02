@@ -1,5 +1,9 @@
 # Project Status
 
+## Review branch update — Living Knowledge and Collaboration System (2027-01-02)
+
+The owner directed development of a unified international human–AI inquiry system built on existing LCSP work. The [charter](LIVING_KNOWLEDGE_AND_COLLABORATION_SYSTEM_CHARTER_V0.1.md) and [implementation foundation](LIVING_KNOWLEDGE_SYSTEM_IMPLEMENTATION_PLAN_2027-01-02.md) are on a separate authorised review branch; the foundational research priority and canonical principles remain intact. A local static [prototype](site/knowledge/index.html) indexes all 259 public files at one pinned commit and includes 15 selected linked knowledge records, 10 source entries, and local draft/export/revision logic. Code checks passed; browser tests, real participation, shared storage, authentication, translation, accessibility, security/privacy review and deployment remain outstanding. The full archived corpus has not been content-reviewed or migrated. Existing public site and main branch are unchanged by this work. Next: bounded reconciliation, source checks and usability review before any merge or deployment.
+
 **Status: Active project; life-centred research resumed 2026-12-31 at the project owner's explicit request.**
 
 The owner expressly asked to continue working in the life-first direction. This resumes project research, beginning with verification and deepening of the living-world research portfolio. The first bounded desk synthesis concerns biodiversity, ecosystem functioning and context dependence. This resumption does not authorize external outreach, recruitment, contact with communities or knowledge holders, fieldwork, pilots, spending, or other consequential external actions; those require appropriate specific authorization. This is a research resumption, not a claim of independent validation or real-world benefit.

@@ -5,6 +5,18 @@
 **Provenance rule:** Entries distinguish user-approved commitments from assistant suggestions, working proposals, and verified implementation. Where exact original dates or wording are not available, do not invent them.
 
 
+## 2027-01-02 — Develop LCSP as a living knowledge and collaboration system
+
+**Status:** Owner-confirmed direction to build on all established LCSP work toward an international environment for people and AI to question, learn, cooperate, develop and evaluate ways of living that support the flourishing of all life. The owner provided the [Foundational Charter v0.1](LIVING_KNOWLEDGE_AND_COLLABORATION_SYSTEM_CHARTER_V0.1.md) and requested continuing development; welcomes proactive suggestions with rationale and limitations. The specific authorised repository action is the separate review branch and continuity record; no merge, deployment or new external contact is authorised.
+
+**Purpose / scope:** Integrate existing LCSP research, governance, decisions, knowledge commons, collaboration and practical work rather than replace them. Preserve the life-first direction, integration-before-expansion, the foundational cooperation and essentials commitments, independence, consent, scientific integrity and the distinction between knowledge-system improvement and model retraining.
+
+**Implementation proposal:** A small, lightweight, reversible knowledge and contribution workspace, tied to the existing archive and case-level evidence. The detailed design, roles, release gates and metrics in the [implementation foundation](LIVING_KNOWLEDGE_SYSTEM_IMPLEMENTATION_PLAN_2027-01-02.md) are proposed, not automatically adopted governance. The review prototype indexes a pinned public snapshot of 259 files and demonstrates 15 structured knowledge records and 10 source entries, with local contribution drafts and append-only revision history. Separate working research registers require controlled reconciliation, permissions and source checks; catalogue metadata is not full-content integration.
+
+**Verification:** Prototype/code documentation added in commit bbcf5750f9d93fc7ec21fed67164b034f4955007; five added files fetched back with matching content and blob SHAs. Node mock-DOM and HTML structure checks passed. Browser test blocked by missing Chromium binary; actual rendering, accessibility, security, participant review, outside AI involvement and production functions are not verified. Nothing merged or deployed.
+
+**Next action:** Run browser tests and independent bounded review, reconcile one life-cycle/cross-ecosystem evidence record with its original paper, and assess a shared service with permissions/moderation before any wider deployment. Preserve negative outcomes and dissent.
+
 ## 2027-01-01 — Establish an open human–AI inquiry and cooperation purpose
 
 **Status:** User-confirmed foundational direction; incorporation into core project guidance requested and carried out in the foundational documents listed below. This records the user's intended purpose for LCSP, not a claim that all participation processes are already operational.
