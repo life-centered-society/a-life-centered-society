@@ -1669,3 +1669,14 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next:** Use this hierarchy to assemble a concise organism–environment coupling synthesis from existing evidence, distinguishing direct findings, cross-study synthesis and open questions. Do not begin a new broad survey.
 
 **Continuity Desk:** Posted the broader renewal-dimensions integration on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298656890. Fetch-back verification confirmed the seven-dimension crosswalk and hierarchy in the central matrix and the summary link in the study/endpoint crosswalk.
+
+
+### 2027-01-01 — Working synthesis of organism–environment coupling and biological renewal
+
+**Purpose:** Convert the determinant and endpoint maps into a concise, connected synthesis without expanding into another broad research survey.
+
+**Work added:** Added a working synthesis to the central integration matrix and a concise synthesis to the study/endpoint crosswalk. It connects environmental conditions and biological information; organism-specific capacities; internal state/resources/history; ecological relationships; life-stage transitions; population and ecological renewal; disturbance/memory; and Earth-system conditions.
+
+**Key distinctions preserved:** Conditions vs cues vs organism-produced signals; detection/response vs demonstrated receiver mechanism; within-study findings vs cross-study synthesis; direct observation vs modelling; growth vs survival; fecundity vs viable offspring; settlement vs later recruitment; population density vs persistence; persistence vs flourishing. The synthesis states what evidence supports, what it does not justify, and questions to guide integration.
+
+**Sequencing:** This is a working comparative synthesis, not a validated universal law or complete taxonomic/habitat coverage. Next, use it to integrate existing LCSP research across aquatic, terrestrial, belowground, atmospheric and other systems. New sources only for specific material gaps/contradictions. Deferred coverage register remains active.
