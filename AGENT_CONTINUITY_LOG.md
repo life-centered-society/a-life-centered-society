@@ -1693,3 +1693,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Key correction:** Not every ecological relationship is communication. Chemical cues, evolved signals, nutrient transfer, physiological dependency, symbiosis, predation and competition require different explanations. Similarly, sensory response, offspring phenotype, population density, ecosystem function and flourishing are different evidence endpoints. Existing source-access and maturity limitations remain; no evidence status upgraded.
 
 **Next:** Build a small claim-level crosswalk showing direct connections among existing LCSP domains, cross-study synthesis, and unresolved joins. Avoid new broad surveys of already-studied topics unless a defined missing link materially affects the synthesis.
+
+**Continuity Desk:** Posted the cross-domain integration handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298684521. Fetch-back confirmed the cross-domain table in the central matrix and summary in the endpoint crosswalk.
