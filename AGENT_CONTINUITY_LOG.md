@@ -1565,7 +1565,7 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 - **Interpretation:** Longer-term renewal may depend on predictive fit, timing, internal condition/resources, ecological context, stage-specific costs and completion of later life stages. Comparative working interpretation only, not universal law or validated score.
 - **Not done:** No systematic review, prevalence estimate, meta-analysis, broad survey or universal index. Deferred taxa/habitat register unchanged.
 - **Changes made:** Appended comparative endpoint crosswalk and synthesis to central matrix and study crosswalk.
-- **Verification:** Pending fetch-back.
+- **Verification:** Fetch-back confirmed crosswalk section (blob SHA 1683a17b0a3b3717429e18daf61f2cee71a51b71), central matrix section (blob SHA 0b074279a1b44428c04d905cf95fdb7f0dbef812), and this continuity entry (blob SHA 9c0fad5bf3f2b3b79211b856c79fd04c6f31cb3e).
 - **Decision status:** No strategic change; integration before expansion.
 - **Next action:** Map which determinants (cue reliability, timing, internal state, resources, ecological relationships, stage-specific costs and completion of later stages) are manipulated, measured, modelled or inferred in existing studies. Seek additional literature only if a specific missing determinant materially affects the synthesis.
 - **Duplication warning:** Do not repeat generic life-cycle overview or reintroduce these studies as new discoveries; start from the comparative integration section.
