@@ -1357,3 +1357,28 @@ Added [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD
 - **Limits:** Conversation retrieval supplied summaries and selected prior outputs, not all ten full transcripts. The reconstruction is therefore best-effort, not a certified exhaustive audit. No new scientific sources were examined for multi-signal integration in this session; no claim in that section is marked human-verified.
 - **Next action:** Compare the proposed signal-integration branch with existing communication, sensory-ecology, information-network, plant/fungal signalling and life-cycle notes. Then explicitly decide whether it is a distinct priority or a supporting question within the previously recorded human-pressure/reproductive-transition work.
 - **Do not assume:** A new chat means repository work was lost; a conversation summary is a complete transcript; a published note is a completed scientific review; or a candidate topic has displaced the existing research priority.
+
+
+## 2027-01-01 — Integration-first biological research and cue reliability
+
+**Owner-confirmed immediate priority:** integrate existing biological research before broad expansion. Do not follow older topic-sequence entries as immediate assignments while this priority remains current. Older Earth-system and water research remains relevant evidence and context to integrate, not discard or repeat as a new survey.
+
+**Current working question:** How do environmental conditions and predictive cues, detected and assessed in relation to internal state and other inputs, influence biological responses and life-history transitions, reproductive/offspring outcomes, and population renewal?
+
+**New integration finding:** Cue detection does not guarantee that a cue remains predictive. A stimulus can alter phenotype directly without functioning as a predictive cue. Cue reliability depends on what future condition is being predicted, the spatial/temporal context and lag, and the organism's state. Misleading or degraded cues can produce maladaptive responses; stronger plasticity is not always better. Multiple cues may provide complementary information but can also conflict. Stressor order, overlap and legacy effects matter, and differ across organisms with different generation times.
+
+**Evidence and limits:** Hill, Pfennig & Pfennig (2024, *Development*, DOI 10.1242/dev.203101) review environmental assessment, distinguish stimuli from predictive cues, and discuss internal state and limits of assessment. Schneider (2022, *Annals of Botany*, DOI 10.1093/aob/mcac087) reviews plasticity, cue reliability, costs and mismatch, with a plant focus. Reed et al. (2010, *Proceedings B*, DOI 10.1098/rspb.2010.0771) use a stochastic individual-based model showing cue reliability can change population consequences of plasticity; this is model-based, not direct field proof. Jackson et al. (2021, *Trends Ecol Evol*, DOI 10.1016/j.tree.2021.01.005) synthesize why stressor sequence and temporal overlap affect ecological memory. These sources strengthen the framework but do not demonstrate a universal cross-taxon chain.
+
+**Repository records updated and fetched back:**
+- [Current research priority](LCSP_CURRENT_RESEARCH_PRIORITY_INTEGRATION_BEFORE_EXPANSION_2027-01-01.md)
+- [Claim-level integration matrix and deferred coverage register](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRED_COVERAGE_REGISTER_2027-01-01.md)
+- [AGENTS.md](AGENTS.md) now instructs agents to integrate first and follow the claim-level workflow.
+- [CURRENT_PROJECT_CHECKPOINT.md](CURRENT_PROJECT_CHECKPOINT.md) now states the current sequencing and reconciles the older Earth-system sequence as reference material.
+- [PROJECT_STATUS.md](PROJECT_STATUS.md) now records the current priority and supersession of historical next-step instructions.
+- Continuity Desk [Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46) has a matching handover comment.
+
+**Deferred coverage remains active:** archaea, protists, less-studied animal groups, broader fungal and plant diversity, underrepresented habitats, and missing life-history/process links are retained for later targeted work. A portfolio gap is not automatically a gap in the scientific literature.
+
+**Next bounded task:** inspect existing LCSP studies for direct tests of cue reliability, cue conflict, thresholds, cue-to-outcome lag and stressor sequence. Record study design, organism, cue/stimulus, internal-state variables, life stage, measured reproductive/offspring and demographic outcomes, evidence type and limitations. Seek only the most consequential missing links. Keep direct evidence separate from model outputs and cross-source inference.
+
+**Status:** targeted literature integration in progress; not systematic review, independent specialist validation or completed scientific synthesis. Repository fetch-back was completed for the records listed above; no structural workflow validation is claimed.
