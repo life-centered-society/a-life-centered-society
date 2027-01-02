@@ -1829,3 +1829,13 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Sequencing:** No broad resilience survey. Integrate these findings with the organism–environment synthesis, keeping ecosystem function, population renewal and flourishing distinct.
 
 **Continuity Desk:** Posted the Priority 2 disturbance/compensation handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298775125. Fetch-back checks confirmed the case crosswalk in the central matrix and the summary in the study/endpoint crosswalk.
+
+### 2027-01-01 — Priority 3 case crosswalk: relationship mechanisms and outcomes
+
+**Scope:** Integrated existing LCSP material only: mycorrhizal material exchange; buffalo-grass root drought cueing; Narnia femorata social/resource cues; reef-fish predator-cue settlement; Daphnia pulex alarm cues/genotype/competition; biodiversity and ant community function; distributed processing in octopus, bacteria and social insects.
+
+**Finding:** Relationship mechanisms are diverse and must not be collapsed into cooperation or communication. Material transfer does not prove recipient benefit; cue response does not prove reproductive benefit; egg number is not offspring viability; settlement is not adult recruitment; community function does not establish individual flourishing; coordination does not prove collective benefit. Costs/benefits vary by participant, context and time.
+
+**Refined project-level gap:** The selected portfolio does not consistently trace, within one relational system, the mechanism, costs/benefits to each participant, life-stage survival/reproduction and population/community outcomes over time. This is not a global literature-absence claim.
+
+**Sequencing:** Keep this as a comparative guardrail within the organism–environment synthesis. No broad “cooperation in nature” survey. Future work should be mechanism-specific only when a relationship materially affects a current claim.
