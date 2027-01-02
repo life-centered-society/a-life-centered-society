@@ -315,3 +315,11 @@ The current evidence supports context-dependent effects in particular systems, b
 The organism–environment coupling synthesis has been checked against existing LCSP notes on deep-sea sensory ecology, mycorrhizal relationships, distributed biological processes, biodiversity/ecosystem functioning, aquatic organism/population outcomes and biological resilience. Together they add sensory modalities, material/energy transfer, symbiosis, local and collective processing, community functions, demographic endpoints, disturbance memory and recovery costs.
 
 A central safeguard emerges: **not every relationship is communication.** Chemical cueing, organism-produced signals, nutrient transfer, physiological dependence, symbiosis, predation and competition are different mechanisms. Likewise, a sensory response, offspring phenotype, population-density shift, ecosystem function and flourishing are different endpoints. The central matrix provides the detailed cross-domain table and explains the limits of each existing strand. This pass integrates current records; it does not upgrade their evidence status or claim comprehensive coverage.
+
+
+
+## Cross-domain claim-level crosswalk
+
+The central integration matrix now distinguishes direct within-study links, cross-study synthesis, unresolved joins and modelled links across water/hydrology, sensory ecology, mycorrhizal material transfer, biodiversity/ecosystem functioning, disturbance/resilience, population dynamics, distributed processing and Earth-system conditions.
+
+This distinction matters because some connections are measured within one experiment (for example, predator exposure to *Daphnia magna* population density; root drought cueing to later plant survival/performance), while others are assembled from separate strands (for example, soil microbial memory plus organismal recovery, or biodiversity functions plus individual population outcomes). Other links remain unresolved, especially the full route from receiver-side mechanism through later life stages to ecological renewal. See the central matrix for the full claim-level table and evidence-status vocabulary.
