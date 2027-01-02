@@ -1801,3 +1801,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Revised gap statement:** A direct abiotic-condition → individual life-history → population-dynamics link exists in the wider literature, especially in Adamczuk's controlled *Daphnia* experiment. Kanno et al. add a field bridge from seasonal temperature to condition, growth and survival. The unresolved question is transferability/completeness under realistic resources and ecological relationships, viable offspring/recruitment, multiple genotypes/population histories and longer-term persistence.
 
 **Next:** Compare these studies with existing medaka and damselfish cases by environmental context, life stages, endpoints, ecological realism and direct versus model-estimated outcomes. No new broad search.
+
+**Continuity Desk:** Posted the targeted abiotic-condition/life-history evidence handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298751831. Matrix and endpoint crosswalk additions were fetched back and verified.
