@@ -4,6 +4,18 @@
 
 The owner expressly asked to continue working in the life-first direction. This resumes project research, beginning with verification and deepening of the living-world research portfolio. The first bounded desk synthesis concerns biodiversity, ecosystem functioning and context dependence. This resumption does not authorize external outreach, recruitment, contact with communities or knowledge holders, fieldwork, pilots, spending, or other consequential external actions; those require appropriate specific authorization. This is a research resumption, not a claim of independent validation or real-world benefit.
 
+
+## Current immediate research priority — integration before expansion (2027-01-01)
+
+The owner reaffirmed that LCSP should now integrate and connect existing biological research before broadening the programme with additional topics or disconnected examples. This sequencing decision is recorded in [LCSP Current Research Priority: Integration Before Expansion](LCSP_CURRENT_RESEARCH_PRIORITY_INTEGRATION_BEFORE_EXPANSION_2027-01-01.md), implemented as an agent instruction in [AGENTS.md](AGENTS.md), and developed in the [Claim-Level Integration Matrix and Deferred Coverage Register](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRED_COVERAGE_REGISTER_2027-01-01.md).
+
+**Current bounded focus:** trace the relationship between environmental conditions and predictive cues, organismal detection/assessment and internal state, biological responses and life-history transitions, reproductive/offspring outcomes, and population renewal. Separate direct study findings from cross-source interpretation; investigate cue reliability, misleading cues, multiple/conflicting inputs, timing and stressor sequence, plasticity costs, and downstream demographic consequences. Seek new evidence only for a specific gap or contradiction revealed by integration.
+
+**Sequencing clarification:** Older entries below describe research sequences active when they were written. They remain historical context and useful source material, but must not override the newer owner-confirmed integration-first priority. In particular, the Earth-system and water research remains part of the life-first portfolio and should be integrated, not discarded or repeated as a fresh broad survey.
+
+The [deferred coverage register](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRED_COVERAGE_REGISTER_2027-01-01.md) explicitly retains under-researched taxa, habitats and processes for later targeted work. Deferral does not mean abandonment or imply that the wider scientific literature lacks research; each gap must be verified.
+
+
 **Life-first direction for the next resumption:** Re-check and deepen the living-world research portfolio first: organisms and living systems across the diversity of life, interdependence, Earth-system and ecological conditions, survival and flourishing, threats, and protection/restoration. Then consider how human society can support life. The established societal direction, including universal provision of necessities, cooperation and a money-free, non-profit-driven economy, remains intact; money-free coordination must not become the whole or primary subject of LCSP. See the dated entry in [Decisions and Change Log](PROJECT_DECISIONS_AND_CHANGE_LOG.md) and [Agent Continuity Log](AGENT_CONTINUITY_LOG.md).
 
 **Reading rule:** The dated research entries below preserve the sequence and next questions recorded when each item was completed. They are not all current assignments. For present sequencing, this top-level resume point and the [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md) take precedence. Historical “next work” statements should not override the owner-confirmed life-first priority.
