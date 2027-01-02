@@ -1099,3 +1099,48 @@ The framework handles these cases without forcing a single definition of flouris
 The stress test supports retaining a **profile of context-specific evidence**, not a universal score. It also shows why LCSP should report the level of the claim explicitly: individual condition, life-stage success, population renewal, community function, ecosystem recovery or subjective welfare.
 
 **Next:** Apply the same questions to a small set of contrasting plant, microbial and animal cases, especially where a measured system-level function is paired with organism-level outcomes. Do not assume the same indicators apply across taxa.
+
+## Targeted literature check — direct environmental condition to life history and population dynamics (2027-01-01)
+
+**Reason for search:** Priority 1 exposed a material project-level gap: existing LCSP records had complementary evidence on water/temperature effects, individual condition and demographic outcomes, but did not include a strong same-study bridge from abiotic conditions through individual life history to population dynamics. A narrow search was therefore justified. This is not a systematic review.
+
+### 1. *Daphnia magna* — thermal regime, individual life history and population dynamics in one 24-week experiment
+
+Adamczuk, M. (2020), “Population dynamics and life history traits of *Daphnia magna* across thermal regimes of environments,” *Science of the Total Environment* 723:137963. DOI: 10.1016/j.scitotenv.2020.137963.
+
+- **Design:** Laboratory populations under constant warm (25°C), constant cold (5°C), synchronous warm/cold shifts and stochastic warm/cold shifts. The temperature schedules were repeated over 24 weeks. Three replicate populations per regime, initially 20 individuals each. Descendants of one individual from a temperate wild population were used. Food was supplied in ample, controlled quantities and culture medium renewed regularly.
+- **Population measurements:** Weekly population counts, asexual and sexual reproduction proportions, population growth rate and temporal population-size stability.
+- **Individual measurements:** Daily life-history observations through natural death, including immature mortality, age at first reproduction, number of broods, clutch size and lifespan.
+- **Findings:** Population size differed strongly among thermal regimes; stochastic temperature changes produced the lowest population abundance and persistent population disturbance. Reproductive mode shifted among regimes. Immature mortality differed (lowest in warm treatment, highest in cold treatment); age at first reproduction and number of broods also varied. Stochastic temperature conditions were associated with fewer broods per lifetime than the warm regime. Adult lifespan differences across the four regimes were not statistically significant.
+- **What it adds:** A direct within-study bridge from the pattern of an abiotic condition—not just its average—to individual survival/development/reproduction and population size/dynamics. It is a particularly useful case for integrating environmental timing, life-history trade-offs and population renewal.
+- **Limits:** One species and a single source clone/genetic background; laboratory jars and controlled abundant food; only three population replicates per regime; 24-week horizon; no natural food-web interactions or field population persistence. The study measured production of sexual females/ephippia but did not follow resting eggs through later hatching, recruitment and reproduction. The authors discuss cue detection/seasonal anticipation, but the experiment does not identify a sensory receptor or establish a specific receiver-side detection mechanism. Higher population abundance in one treatment is not proof of greater individual or ecosystem flourishing.
+
+### 2. Three sympatric stream fishes — seasonal temperature, body condition, growth and survival in the field
+
+Kanno, Y., Kim, S. & Pregler, K.C. (2023; first published 22 November 2022), “Sub-seasonal correlation between growth and survival in three sympatric aquatic ectotherms,” *Oikos* 2023(3), e09685. DOI: 10.1111/oik.09685.
+
+- **Design:** 28-month mark–recapture study in one South Carolina stream, with surveys about every two months. Three species were studied: bluehead chub (*Nocomis leptocephalus*), creek chub (*Semotilus atromaculatus*) and mottled sculpin (*Cottus bairdii*). Water temperature was recorded hourly, water level daily; individual length and weight were measured.
+- **Measured/estimated:** Body condition (weight at length), somatic growth and survival probability. Growth and survival were estimated with statistical models using mark–recapture data; water temperature and level were tested as covariates.
+- **Findings:** Water temperature was positively associated with growth in the two eurythermal species; growth in the stenothermal mottled sculpin peaked at intermediate temperatures. Survival probability declined with increasing temperature in all three species. Body condition declined from May through November. The relationship between growth and survival was negative in the two eurythermal species but not statistically significant in mottled sculpin.
+- **What it adds:** A field-based bridge from seasonal abiotic conditions to body condition and two population vital rates, demonstrating species-specific trade-offs. It complements the laboratory *Daphnia* experiment by showing that field responses differ among sympatric taxa.
+- **Limits:** One stream and three species; temperature was observed, not experimentally manipulated; most study fish were immature and the study did not directly measure reproduction, recruitment or full population growth. Water level was measured but did not significantly explain growth or survival in the reported models. The vital rates are model estimates from mark–recapture data, not complete life-cycle tracking.
+
+### Revised assessment of Priority 1
+
+The earlier project-level gap is now narrower. **A direct same-study abiotic-condition → individual life-history → population-dynamics bridge does exist in the wider literature**, demonstrated clearly by Adamczuk's *D. magna* experiment. Kanno et al. add a complementary field study connecting seasonal temperature and body condition with growth and survival across three fish species.
+
+The remaining gap is not absence of any joined study. It is the limited coverage of designs that jointly include:
+- realistic field variation in abiotic conditions and resource availability;
+- organism condition and stage-specific survival/development;
+- reproduction, viable offspring and recruitment into later stages;
+- population trajectory and ecological feedback;
+- more than one genotype or population history; and
+- sufficient duration to assess persistence through repeated environmental variation.
+
+The *D. magna* experiment is strongest for connecting life history and population dynamics under controlled temperature regimes, but weak for ecological realism and genetic breadth. The Kanno field study adds realism and species comparison but stops before reproduction/recruitment. Together they show why laboratory control and field realism are complementary rather than interchangeable.
+
+### Consequence for LCSP sequencing
+
+- Add both studies to the central evidence map; do not describe the abiotic-condition-to-population link as absent.
+- Retain Priority 1, but reframe it as **testing transferability and completeness of the joined chain across realistic resource and ecological contexts**, rather than searching for the first example.
+- The next bounded step is to compare the new *Daphnia* and stream-fish cases with medaka and damselfish, focusing on which life stages and resource/context variables each captures. Search again only if a specific missing endpoint materially changes the synthesis.
