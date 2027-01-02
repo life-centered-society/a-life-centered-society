@@ -1733,3 +1733,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Guardrails:** These are connected joins, not three independent programmes. Earth-system scale links remain important but need separate appraisal. Deferred taxa, habitats and processes remain active; project-level undercoverage is not evidence of global scientific absence.
 
 **Next bounded task:** Map priority 1 using existing material first. Distinguish direct within-study chains, cross-study synthesis and missing endpoints; include both cue-mediated responses and direct physiological/resource constraints. Decide on a narrow source search only after this map. No broad survey.
+
+**Continuity Desk:** Posted the prioritised unresolved-joins handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298706181. Fetch-back confirmed the ranked priorities in the central matrix and concise sequence in the endpoint crosswalk.
