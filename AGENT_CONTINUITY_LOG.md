@@ -1759,3 +1759,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Synthesis:** Aggregate function may persist while composition changes or future vulnerability rises; compensation can be temporary/resource-dependent or fail; population growth can coexist with age-specific costs; persistence can conceal high mortality or poor recruitment; statistical significance is not necessarily biological establishment. Reorganisation is not automatically failure, but function/persistence do not by themselves establish flourishing.
 
 **Next:** Integrate Priority 2 with organism–environment coupling and distinguish paired within-study organism/population/ecosystem measurements from cross-study synthesis. Then define context-specific evidence for flourishing without inventing a universal metric.
+
+**Continuity Desk:** Posted the Priority 2 handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298729385. Fetch-back confirmed the comparative cases in the central matrix and the synthesis in the endpoint crosswalk.
