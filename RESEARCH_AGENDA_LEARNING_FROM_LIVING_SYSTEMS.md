@@ -351,3 +351,11 @@ The [central integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRE
 **Conclusion:** Genetic/evolutionary capacity remains a cross-cutting modifier, not a universal performance score. The selected portfolio rarely measures genetics, organismal performance, reproduction/recruitment, population renewal and ecosystem function together.
 
 **Next bounded integration:** Use the integrated life-first evidence to map human pressures onto specific life-cycle, partner, genetic and ecological processes in a small number of existing cases. Distinguish direct evidence, association, projection and value judgement; do not infer social rules directly from biological patterns.
+
+## 2027-01-01 — Human-pressure bridge to life-cycle and ecological processes
+
+The [central integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRED_COVERAGE_REGISTER_2027-01-01.md) now maps five bounded cases: pollinator loss and plant reproduction; hydrological change/drought and aquatic life stages; agricultural soil management and fungal/soil-organism processes; marine heat stress and coral condition/recruitment; and habitat conversion/fragmentation with stage-specific habitat/partner dependencies.
+
+**Key safeguard:** Several studies directly establish biological effects of conditions or experimental removal but do not identify the human activity causing the exposure. Keep pressure attribution, biological mechanism, life-stage endpoint and population consequence separate. Also identify the human need served, who benefits, who bears costs and plausible less harmful alternatives; biological evidence alone cannot settle social/ethical choices.
+
+**Next bounded task:** Select one case with a strong traceable pressure-to-biological-outcome chain and one where human causation remains uncertain. Complete the chain and assess benefits/burdens/alternatives from existing sources first. No broad human-impact survey.
