@@ -311,3 +311,11 @@ See [Insect and Fungal Reproductive Bottlenecks: Field Demography, Host Dependen
 ## Cross-cutting principle: human activity and life-sustaining processes
 
 Apply [Foundational Research Principle: Human Activity, Life-Sustaining Processes and Living in Balance with Nature](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md) across this agenda. Living-world research remains primary evidence work; it must stay connected to the original human–nature question. For relevant cases, trace human activity through exposure, organism/habitat/interaction, affected life stage or ecological process, measured biological outcome and wider consequences. Then examine the human need served, distribution of benefits and burdens, control of resources/knowledge/decisions, and less harmful alternatives. Seek counterexamples, resilience and mixed outcomes; distinguish field evidence, experiments, association, synthesis and projections. Do not assume all human activity is harmful in the same way or derive social rules directly from biological observations.
+
+## 2027-01-01 — Flourishing framework tested against additional life histories
+
+The [central claim-level integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRED_COVERAGE_REGISTER_2027-01-01.md) now applies the context-specific flourishing evidence framework to protist encystment/rewetting, *Folsomia candida* reproduction under reduced soil water potential, orchid pollinator and mycorrhizal dependencies, stream salamander metamorphosis, and fungal spore viability/host establishment.
+
+**Synthesis:** Dormancy is not automatically poor condition, but propagule presence does not prove viability or renewal. Reproduction can be inhibited before common growth/body-condition measures change. Adult presence does not prove recruitment. Partner and habitat requirements may change across life stages. The existing framework remains adequate; no universal score or common welfare metric is warranted.
+
+**Next bounded integration:** Apply the same evidence distinctions to the existing pollinator, predator and host–symbiont replacement cases, then connect them to the recovery/succession evidence. Do not launch new broad surveys; use existing source records and only target specific missing claims.
