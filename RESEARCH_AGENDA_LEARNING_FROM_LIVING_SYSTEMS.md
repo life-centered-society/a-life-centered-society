@@ -367,3 +367,11 @@ The [central integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRE
 **Method finding:** biological effect and human-driver attribution are separate links. Human needs, beneficiaries, burdens and alternatives require separate evidence and affected participation.
 
 **Next bounded step:** choose one case where the human activity itself is directly documented and its biological consequences are measured; compare with a case where the activity/driver is inferred. Assess alternatives only after the pressure chain and the human need served are clear. No broad survey.
+
+## 2027-01-01 — Human-pressure comparison: agricultural input treatment versus hydrological attribution
+
+The [central integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRED_COVERAGE_REGISTER_2027-01-01.md) now compares the Henning et al. reconstructed-prairie field experiment (nitrogen and fungicide treatments with AMF/plant-community outcomes) against streamflow/drought studies (biological effects measured, specific human cause not identified).
+
+**Finding:** Experimental manipulation of a management-relevant input is not the same as documenting its real-world use, purpose and distribution of costs/benefits. Observing an environmental stressor and its biological consequences does not identify its human cause. The prairie study stops before propagule viability, infectivity, plant reproduction or recruitment; the stream studies stop before attribution to water abstraction, dam operation or land-use decisions.
+
+**Next bounded step:** Identify one case where a real-world human activity, its purpose/beneficiaries and biological outcomes are all documented in existing LCSP sources. No broad human-pressure survey.
