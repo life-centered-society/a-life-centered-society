@@ -1707,3 +1707,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Key finding:** Several local links are directly supported in particular studies, but the integrated chain across mechanisms, life stages, population renewal and ecosystem/Earth-system feedback remains assembled from separate evidence strands or unresolved. The crosswalk prevents these connections being written as though one study demonstrated them. It also records specific guardrails (e.g. material transfer is not automatically communication; ecosystem function is not individual flourishing; collective behaviour is not automatically cognition).
 
 **Next:** Identify the two or three unresolved joins that most materially limit the synthesis, prioritising importance to understanding life and tractability. No broad surveys unless a defined gap materially changes the interpretation.
+
+**Continuity Desk:** Posted the claim-level cross-domain handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298695750. Fetch-back confirmed the full crosswalk in the central matrix and the concise link in the study/endpoint crosswalk.
