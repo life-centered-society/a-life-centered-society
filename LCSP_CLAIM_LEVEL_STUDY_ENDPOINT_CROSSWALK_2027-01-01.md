@@ -262,3 +262,14 @@ This section compares the existing study rows above against six determinants of 
 - **Reef fish (Benkwitt 2017):** Caged-predator field treatments supplied chemical and some visual cues but prevented consumption. Recruits were counted and removed each morning, so the endpoint is settlement distribution, not post-settlement survival or adult recruitment. Effects differed between mahogany snapper and bicolor damselfish; density modified snapper response at high recruitment. Single Bonaire site, three reefs per treatment in blocks, no receptor-level mechanism.
 
 These corrections narrow causal claims. They do not change the integration-first priority.
+
+
+## Focused review context and revised evidence-gap wording (2027-01-01)
+
+Sheriff et al. (2020), *Journal of Animal Ecology* 89:1302–1316, DOI 10.1111/1365-2656.13213, report that their intensive search found 10 studies linking non-consumptive predator-induced prey traits to prey population size. Most were laboratory/mesocosm studies; only three allowed reproduction, mortality and recruitment, and those ended before F1 could produce offspring. This is a historical, scope-limited result from a 2020 review, not a census of all cue ecology or the literature available in 2027.
+
+Reed et al. (2010), *Proceedings of the Royal Society B* 277:3391–3400, DOI 10.1098/rspb.2010.0771, provide a stochastic individual-based model in which cue–optimum correlation and environmental stochasticity jointly determine whether plasticity buffers or harms population size/persistence. This is demographic theory, not field evidence.
+
+**Revised gap:** The question is not whether cues ever connect to population outcomes; they do in particular systems. The narrower unresolved issue is continuity across levels and generations: receiver-side assessment/cue reliability + internal state/resources/context + individual fitness components + population growth + F1 reproduction or later recruitment/persistence, ideally in ecologically realistic systems. The 2020 review indicates historical scarcity within non-consumptive predator-risk studies, but cannot establish present-day prevalence across all taxa/cues.
+
+**Access correction:** *Daphnia mitsukuri* is not strictly abstract-only: publisher preview and indexed section excerpts provide the abstract plus partial methods/results/discussion text. Complete methods/results remain unavailable for full appraisal. Preserve status as partial publisher-preview extraction, not full-text verification.
