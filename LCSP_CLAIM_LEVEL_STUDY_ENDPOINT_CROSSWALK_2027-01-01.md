@@ -1,0 +1,90 @@
+# LCSP Claim-Level Crosswalk: Studies, Endpoints and Missing Links
+
+**Date:** 2027-01-01  
+**Status:** Working crosswalk of selected existing LCSP records. Not a systematic review, complete repository audit or independent reappraisal of every original paper.
+
+## Purpose and starting point
+
+This document continues the owner-confirmed priority to integrate existing work before broad expansion. It builds on [LCSP Claim-Level Integration Matrix and Deferred Coverage Register](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRED_COVERAGE_REGISTER_2027-01-01.md) and the portfolio-level synthesis recorded there. The purpose is to show exactly which stages are measured within individual studies, which connections are assembled across separate studies, and where the current evidence chain stops.
+
+The rows below are drawn from existing LCSP records and handovers. They are not new discoveries. Their source notes have differing access levels; where the original methods/results have not been rechecked in this pass, that limitation is retained.
+
+## 1. Study-level crosswalk
+
+| Existing study/material | Links directly measured within the study (as recorded in LCSP) | Highest supported endpoint | Not established by this study/current record |
+|---|---|---|---|
+| *Streptanthus tortuosus* germination/chilling (2019), DOI [10.1111/1365-2745.13241](https://doi.org/10.1111/1365-2745.13241) | Germination cohort/timing and chilling treatment → flowering timing and later fitness measures | Developmental transition and fitness-related outcome | Complete sensory/receptor mechanism; natural multigeneration population renewal; ecosystem consequences |
+| Three-spined stickleback photoperiod experiment (first published 2020), DOI [10.1002/ece3.7052](https://doi.org/10.1002/ece3.7052) | Parental seasonal photoperiod → sex-specific reproductive investment and offspring growth/survival | Parental allocation and offspring traits/viability | Natural recruitment, long-term population growth, identified receiver-side sensory pathway |
+| Fairy shrimp *Branchipodopsis wolfi* bet-hedging (2021), PMID [34309020](https://pubmed.ncbi.nlm.nih.gov/34309020/) | Inundation/hatching context and clutch hatching fraction; common-garden persistence of population differences; demographic model | Hatching strategy plus modelled long-term population-growth consequence | Direct multigeneration field demonstration of modelled population effect; molecular cue mechanism |
+| *Daphnia mitsukuri* multiple-predator-cue study (2020), DOI [10.1016/j.ecolind.2020.106587](https://doi.org/10.1016/j.ecolind.2020.106587) | Multiple predation-cue treatments → morphological/life-history responses; clone variation in accessible abstract-level record | Trait/life-history response | Full methods/results appraisal in current record; recruitment or long-term population persistence |
+| Pea aphids, Ben-Ari & Inbar (2014), DOI [10.1093/beheco/aru033](https://doi.org/10.1093/beheco/aru033) | Ambiguous air-movement/plant-vibration cues associated with a more reliable cue at different time lags → dropping behaviour | Behavioural response and temporal cue association | Subsequent survival, reproduction, recruitment or population dynamics |
+| *Narnia femorata*, Miller et al. (2013), DOI [10.1371/journal.pone.0070268](https://doi.org/10.1371/journal.pone.0070268) | Cactus resource condition × conspecific/heterospecific juvenile cues → female egg production | Reproductive allocation/egg number | Egg viability, offspring survival, recruitment or population growth |
+| *Daphnia pulex*, Tian et al. (2026), DOI [10.1002/ece3.74356](https://doi.org/10.1002/ece3.74356) | Single/mixed alarm-cue treatments × genotype → multiple life-history traits; subsequent laboratory competition/population-size trajectories | Genotype-specific life-history responses and experimental competitive/population outcomes | Field recruitment, natural multigenerational persistence, broad taxonomic generality |
+| Buffalo grass, Falik et al. (2022), DOI [10.1111/1365-2745.13991](https://doi.org/10.1111/1365-2745.13991) | Neighbour-derived drought cue/relay → later drought or benign context → survival time/performance costs | Cue-dependent preparation, survival and performance trade-off | Population renewal or ecosystem consequence; generality beyond studied plant system |
+| Maize drought/rewatering (comparative resilience matrix) | Drought/rewatering and leaf developmental age → physiological/recovery differences | Physiological recovery conditional on developmental state | Complete cue-assessment pathway; reproduction/recruitment/population renewal |
+| Tree-swallow heatwave experiment (comparative resilience matrix) | Heat exposure and behavioural response → physiological/developmental measures | Behaviour plus organismal physiological/developmental endpoints | Generalised long-term demographic renewal; one integrated cue-to-population mechanism |
+| Soil microbial warming/dispersal mesocosm (comparative resilience matrix) | Warming/disturbance, dormancy/resuscitation and dispersal → community composition/resilience measures | Community-level compositional response | Individual condition or full future renewal across multiple generations |
+| Medaka habitat-complexity study (aquatic outcomes note) | Habitat structure/predation/competition and age-class differences → survival and population-growth measures | Life-stage survival and population dynamics | Receiver-side sensory mechanism; full ecosystem-process/individual-flourishing suite |
+| Eight-year bicolor damselfish habitat manipulation (aquatic outcomes note) | Habitat/refuge structure → recruitment, mortality, survival to adulthood, fecundity and persistence | Multiple demographic stages and population persistence | Broad ecosystem-process pairing and isolated sensory-assessment mechanism |
+| Long-term grassland ecosystem/population studies (R-09 audit) | Community/ecosystem function measures alongside population-level stability in selected systems | Ecosystem processes and population stability | Comprehensive individual condition, all taxa's renewal or context-dependent flourishing |
+
+**Important qualification:** “Highest supported endpoint” describes what the currently inspected LCSP record says was measured. It does not claim every original article was independently reappraised in full in this pass. The *Daphnia mitsukuri* record is particularly provisional because the current LCSP material is abstract/record-level. The fairy-shrimp population-growth consequence is modelled, not a directly observed long-term field outcome.
+
+## 2. Endpoint ladder — portfolio coverage, not one demonstrated chain
+
+| Endpoint | Existing portfolio examples | Evidence relationship |
+|---|---|---|
+| Environmental condition/stimulus/cue | Water-quality/hydrology records; photoperiod, chilling, inundation, predation, drought and heat treatments | Directly measured in several distinct systems; not one common exposure scale |
+| Sensory detection/assessment or cue association | Pea aphid timing; plant neighbour drought cueing; *Narnia* social/resource cues; *Daphnia* alarm cues; deep-sea sensory examples | Direct behavioural/experimental evidence in particular systems; mechanisms and terminology differ |
+| Internal state/genotype/history | Maize leaf age; swallow behavioural buffering; *Daphnia* genotype effects; fairy-shrimp common-garden persistence; microbial dormancy/resuscitation | Direct in particular studies; no universal integrated state variable |
+| Behaviour/physiology | Aphid dropping; plant preparation/performance; swallow behaviour/physiology; maize recovery | Direct within respective studies |
+| Development/life-history transition | *Streptanthus* flowering; stickleback seasonal reproduction; fairy-shrimp hatching; *Daphnia* life-history traits | Direct within respective studies |
+| Resource allocation/reproduction | Stickleback parental investment; *Narnia* egg production; *Daphnia* reproductive traits; damselfish fecundity | Direct in selected studies; endpoints are not equivalent |
+| Offspring traits/viability | Stickleback offspring growth and survival | Direct in that study; underrepresented elsewhere in selected cue studies |
+| Recruitment | Medaka and damselfish demographic studies | Direct in selected aquatic studies, but not experimentally joined to the cue-assessment studies above |
+| Population dynamics/persistence | Fairy-shrimp demographic model; *Daphnia* laboratory competition; medaka/damselfish; grassland population stability | Mix of modelled, controlled-lab and field/longitudinal evidence; not interchangeable |
+| Ecosystem processes | Biodiversity/functioning and R-09 grassland/fungal records; water/ecosystem records | Direct for selected functions; not comprehensively paired with sensory and life-history pathways |
+| Individual flourishing/condition | Scattered organism condition, survival and performance endpoints | No common operational measure; flourishing is context-dependent and cannot be inferred from survival or ecosystem function alone |
+
+## 3. Directly connected versus assembled across studies
+
+### Within-study bridges present in the selected portfolio
+
+- Environmental treatment/cue → behavioural response: pea aphids; buffalo grass; selected predation/alarm-cue experiments.
+- Environmental treatment → developmental/life-history transition: *Streptanthus*, stickleback, fairy shrimp, *Daphnia*.
+- Cue/context → reproductive output: *Narnia* egg number; stickleback reproductive investment.
+- Environmental context → offspring outcomes: stickleback offspring growth/survival.
+- Environmental/habitat structure → recruitment and population outcomes: medaka and bicolor damselfish.
+- Disturbance → community composition/resilience: microbial warming/dispersal and selected fungal network work.
+- Ecosystem processes ↔ population-level stability: selected grassland/R-09 records, with limits on individual-level interpretation.
+
+### Connections assembled across separate studies only
+
+These are coherent integration hypotheses or comparisons, not one experimentally demonstrated causal chain:
+
+- Receiver-side cue assessment → later offspring viability → natural recruitment.
+- Cue reliability/conflicting inputs → long-term population persistence across generations.
+- Internal physiological state/history → cue weighting → life-history transition → demographic renewal.
+- Organism-level response → altered ecological relationships → ecosystem-process feedback → future organism flourishing.
+- Recovery/reorganisation after disturbance → replenished reproductive capacity and resilience to a subsequent disturbance.
+
+## 4. Most consequential missing bridge
+
+The strongest current gap is not simply a shortage of sensory studies or population studies. It is the **link between a defined receiver-side assessment/response and subsequent offspring viability or recruitment under a measured future environmental context**.
+
+The existing portfolio separately covers cue association, reproductive allocation, offspring traits, recruitment and population dynamics. In the selected records, these endpoints are rarely joined in the same study.
+
+### Bounded next task
+
+1. Inspect full text and methods/results of existing stickleback, *Narnia*, *Daphnia pulex*, buffalo-grass and medaka/damselfish records where access is incomplete.
+2. Extract whether cue detection/assessment is manipulated or merely assumed; whether offspring survival or recruitment is measured; and whether the later environment is followed.
+3. Only then search narrowly for one or two studies that bridge cue reliability/conflict to offspring viability or recruitment.
+4. Do not launch a broad sensory-ecology or demographic survey.
+
+## 5. Non-duplication and deferred-work instruction
+
+The study rows above are already represented in the LCSP portfolio and must not be reintroduced as new discoveries. Future agents must start from this crosswalk, trace the relevant original sources, and add only missing methods, endpoints, corrections or genuinely new bridge evidence.
+
+Keep the deferred taxa/habitat/process register in the central integration matrix intact. Deferral means sequencing, not abandonment. Before returning to a deferred area, identify the integration question it can resolve and check whether the apparent gap is in LCSP documentation, source access or the wider scientific literature.
+
+The proposed organism–environment coupling framing remains an analytical refinement for consideration, not a formally adopted replacement for the owner's current priority.
