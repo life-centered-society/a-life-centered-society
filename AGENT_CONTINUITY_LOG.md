@@ -1643,3 +1643,14 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next:** Integrate these studies into the determinant matrix, then compare all population-level examples by experimental scale, generations followed, population endpoint and receiver-side mechanism. Pause broad search unless this comparison reveals a material gap.
 
 **Continuity Desk:** Posted the post-2020 evidence handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298631824. Fetch-back checks confirmed the matrix and crosswalk additions; D. mitsukuri access wording was reconciled to partial publisher-preview extraction.
+
+
+### 2027-01-01 — Comparative endpoint map across population-level and multigenerational evidence
+
+**Task:** Compare current studies by experimental scale, duration/generations, highest measured endpoint and receiver-side cue mechanism after the targeted post-2020 search.
+
+**Work added:** A detailed comparative endpoint table in the central matrix and a compact synthesis in the study/endpoint crosswalk. It includes *C. elegans* (60-generation cue-reliability experimental evolution and offspring survival/R0 proxy), *Daphnia magna* (4–6 generation outdoor mesocosm population density/clonal frequencies), *D. mitsukuri* (cue/trait/grazing/population density in one growing-population study, partial source access), *D. pulex* 2026 (cue experiment plus separate competition data), *D. pulex* 2022 (three generations/six broods of traits), planthopper parent/F1 phenotype and survival, reef-fish settlement, medaka age-structured population estimates, eight-year damselfish demography, fairy-shrimp hatching strategy with modelled growth, and Colorado potato beetle demographic model.
+
+**Synthesis:** The strongest direct cue-to-demography experiment in this selected set is the *D. magna* outdoor mesocosm; the strongest long cue-reliability/evolutionary experiment is the *C. elegans* 60-generation study; the broadest long-term field demography is damselfish but without cue assessment. No single selected study combines explicit cue reliability/conflict, identified receiver-side assessment, internal state/resources/context, individual fitness, population growth and observed F1 reproduction/later recruitment/persistence in a realistic free-living system. This is a bounded portfolio finding, not a claim of global absence.
+
+**Sequencing decision:** Current evidence is sufficient for a coherent qualified synthesis; pause further broad searches. Integrate the endpoint map into the wider organism–environment coupling framework and use targeted research only for a defined missing link. The deferred coverage register remains active and this selected portfolio is not representative of all life.
