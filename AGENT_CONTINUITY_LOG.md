@@ -1613,3 +1613,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Synthesis:** The cases show context dependence across species, genotypes, density, cue duration/relay and subsequent environmental conditions. They do not demonstrate one complete, universal cue-to-renewal pathway. No evidence grade upgraded.
 
 **Next:** Seek the complete D. mitsukuri paper only if access is available through a legitimate source; otherwise retain the limitation. Then review whether the remaining evidence actually requires a narrowly targeted study search. Continue integration before expansion.
+
+**Continuity Desk:** Posted the source-verification handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298590920. The matrix and crosswalk fetch-back checks confirmed the addenda and corrections.
