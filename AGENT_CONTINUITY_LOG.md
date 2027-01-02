@@ -1919,3 +1919,13 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next:** Build a final claim-level crosswalk of existing studies jointly measuring genetic variation/ancestry/Ne, organismal performance, reproduction/recruitment and ecological function/recovery. Target new evidence only if a consequential missing connection remains. No broad genetic survey.
 
 **Continuity Desk:** Posted the genetic/partner/recovery integration handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298903315. Fetch-back confirmed the detailed central-matrix and endpoint-crosswalk additions.
+
+### 2027-01-01 — Final genetic evidence endpoint crosswalk
+
+**Task:** Compare existing studies across genetic variation/ancestry/Ne, organismal performance, reproduction/recruitment and ecosystem function/recovery.
+
+**Work added:** Added a detailed table to the central matrix, concise synthesis to the endpoint crosswalk and a research-agenda update.
+
+**Findings:** The wild Trinidadian guppy study is the strongest selected within-study genetic → individual fitness/reproduction → population-growth link. Kerguelen brown trout provide a counterexample without clear general rescue. The wild-arthropod meta-analysis found a weak, nonsignificant overall neutral-diversity/performance association, with trait-specific variation. Daphnia/AMF genotype-by-context, coral symbiont inheritance, Oenothera seed-bank genetic memory, microbial dormancy and fungal pathogen gene flow each contribute partial links with distinct limits. Genetic/evolutionary capacity remains a cross-cutting modifier, not a universal performance score.
+
+**Next bounded integration:** Use the integrated life-first evidence to map human pressures onto specific life-cycle, partner, genetic and ecological processes in a small number of existing cases. Distinguish direct evidence, association, projection and value judgement; do not infer social rules directly from biological patterns.
