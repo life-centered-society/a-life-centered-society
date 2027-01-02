@@ -1598,3 +1598,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next bounded work:** Verify the full methods/results and causal mediation limits of existing *Daphnia mitsukuri*, *Daphnia pulex*, buffalo-grass and reef-fish studies where source access is incomplete. Then, only if the synthesis materially requires it, search narrowly for a single design joining receiver-side assessment, cue reliability, internal state/resources and offspring viability or later recruitment. No broad survey is warranted.
 
 **Status:** Updated central matrix and endpoint crosswalk. No evidence grade upgraded; no universal model validated; deferred taxa, habitats and processes remain on the register.
+**Continuity handover:** The determinant-level pass was also posted to Agent Continuity Desk Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298545051. Fetch-back verification confirmed the new matrix and crosswalk sections.
+
