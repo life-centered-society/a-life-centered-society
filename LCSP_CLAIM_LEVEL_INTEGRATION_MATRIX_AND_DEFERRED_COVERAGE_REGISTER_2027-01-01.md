@@ -705,3 +705,72 @@ This is an organising hierarchy for synthesis, not a universal biological sequen
 ### Implication for LCSP's life-first scope
 
 The present cue-to-renewal inquiry is one bridge within the larger study of life. It should now be integrated with existing work on water, material/energy flows, soil and aquatic systems, ecological relationships, movement, dormancy, disturbance, restoration and flourishing. It must not displace deferred work on archaea, protists, fungi, plants, less-studied animals, habitats or biological processes. New coverage should be chosen when it improves a defined connection or corrects an important imbalance, not merely because a taxon or subject has not recently appeared.
+
+
+## Working synthesis — organism–environment coupling and biological renewal (2027-01-01)
+
+**Status:** Evidence-grounded comparative synthesis for LCSP's current integration phase. It is not a universal biological law, a validated predictive model, or a claim that all taxa and habitats have been covered.
+
+### 1. Living organisms encounter conditions, not an abstract environment
+
+Organisms experience combinations of physical, chemical, biological and temporal conditions: water, temperature, oxygen, light, nutrients, physical structure, disturbance, competitors, predators, partners and conspecifics. A condition can act directly as a physiological constraint, provide predictive information, or do both depending on organism and context. Not every environmental condition is a cue, and not every cue is an organism-produced signal.
+
+### 2. Information becomes biologically consequential through organism-specific capacities
+
+Where information is detected, the consequences depend on the organism's sensory and regulatory capacities, the cues available, their reliability and timing, and whether they conflict or co-occur. Evidence across plants, invertebrates and vertebrates shows that the same broad category of environmental event need not elicit the same response across species or even genotypes. Observed behaviour or phenotype does not by itself identify the receptor, transduction pathway or internal assessment process.
+
+### 3. Responses are conditioned by internal state, resources and history
+
+Developmental stage, genotype, physiological condition, prior exposure, maternal effects, dormancy, energy reserves and resource availability can alter response and capacity to recover or reproduce. These factors should not be collapsed into a single vague “internal state” variable. Their roles must be measured or manipulated separately where possible. The *Daphnia*, plant, nematode and microbial examples show that present conditions interact with inherited or acquired history; they do not support one common mechanism across life.
+
+### 4. Relationships alter exposure, information, resources and opportunity
+
+Predation, competition, social cues, plant-neighbour interactions, symbiosis, facilitation and movement/connectivity shape what organisms encounter and what responses are possible. Relationships can change the information available, the cost of responding, resource access and vulnerability. A cueing relationship, material transfer, physiological dependency and evolved communication are distinct claims and require distinct evidence. Benefits at one level do not imply benefits to every participant.
+
+### 5. The consequences must be followed through life stages and levels
+
+A response may alter behaviour, growth, morphology, physiology, development, dormancy, reproduction or movement. Whether this contributes to renewal depends on subsequent outcomes: viable offspring, hatching, settlement, juvenile survival, maturation, reproduction, recruitment and population replacement. These are not interchangeable endpoints. Higher growth does not guarantee survival; more eggs do not guarantee viable offspring; settlement does not establish adult recruitment; population density does not establish long-term persistence; and persistence does not by itself establish flourishing.
+
+### 6. Renewal is a feedback process across time
+
+Responses and transitions change the organisms, populations and communities that encounter later conditions. Dormant propagules, genetic variation, immigration, resource reserves and ecological reorganisation can preserve or alter future options. Disturbance sequence, duration, interval and spatial extent matter because organisms and systems need different amounts of time and resources to recover and reproduce. A return in abundance or function does not necessarily restore composition, relationships, adaptive capacity or future resilience.
+
+### 7. A multi-level view is necessary
+
+The current synthesis sits within four nested but interacting levels:
+
+1. **Organism–environment coupling:** how an organism encounters conditions and information, and responds according to its capacities, state and history.
+2. **Life-cycle and population renewal:** whether the response enables the next developmental, survival and reproductive transitions.
+3. **Ecological renewal:** whether interactions, resources, movement, memory, adaptive potential and disturbance timing allow populations and communities to continue and reorganise.
+4. **Earth-system conditions:** whether broader physical and biogeochemical processes sustain the habitats and conditions on which living systems depend.
+
+Feedback operates across all four. This hierarchy is an analytical aid, not a one-way sequence. It links the focused cue studies to LCSP's wider work on water, soils, biodiversity, ecological relationships, material and energy flows, movement, restoration and flourishing.
+
+### What the current evidence supports
+
+- Environmental cues and constraints can influence biological responses and life-history transitions in particular systems.
+- Cue reliability, timing, genotype, developmental state, resources, population density and ecological context can modify the direction or magnitude of responses.
+- Some studies connect these responses to offspring survival, settlement, population density or multi-generation changes; the strongest examples remain bounded by laboratory, mesocosm, model or single-site conditions.
+- Population and ecosystem outcomes cannot be safely inferred from individual traits alone; compensatory feedbacks and costs at later stages matter.
+- Biological flourishing requires context-sensitive, multi-level assessment and cannot be reduced to survival, abundance, productivity or a single ecosystem function.
+
+### What the current evidence does not justify
+
+- A universal linear cue-to-renewal pathway or a single mechanism shared across taxa.
+- Treating all environmental conditions as signals, or all responses as conscious assessment.
+- Assuming more cues, greater sensitivity or greater plasticity is always beneficial.
+- Treating correlations or author-proposed mechanisms as experimentally demonstrated mediation.
+- Equating growth, fecundity, hatching, settlement, population density, persistence, ecosystem function and flourishing.
+- Generalising the selected aquatic invertebrate and plant examples to all life.
+
+### Questions that should guide the next integration, not a new broad programme
+
+- Which environmental factors act as direct constraints, predictive cues, organism-produced signals, or combinations in each system?
+- How do cue reliability, timing and conflicting information interact with genotype, developmental stage, physiological condition and resources?
+- How do ecological relationships alter both the information available and the costs/opportunities of response?
+- Which life-stage transitions are actually measured, and which are inferred or modelled?
+- When do responses propagate into viable offspring, recruitment, population replacement and persistence, and when are they compensated or reversed?
+- How do ecological memory, movement, resource renewal and repeated disturbance alter future opportunities?
+- What evidence would show not merely survival or recovery, but context-dependent flourishing at organism, population and ecosystem levels?
+
+**Next research posture:** Use this synthesis to integrate existing LCSP research across aquatic, terrestrial, belowground, atmospheric and other systems. Search for new sources only when a specific claim, contradiction, underrepresented life process or missing link materially affects the synthesis. Keep the deferred taxa/habitats register active and verify project-level coverage gaps before calling them gaps in scientific knowledge.
