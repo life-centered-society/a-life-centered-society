@@ -1736,3 +1736,12 @@ Extended the existing [Water Systems — Comparative Evidence Map](WATER_SYSTEMS
 **Correction:** In the Oregon bivalve field study, indaziflam detections in five of eight watersheds refer to pooled results across three species. *Margaritifera falcata* tissue samples were positive in 1/14 summer-2017 samples and 0/9 spring-2018 samples. Passive water-sampler results are ng per POCIS device, not direct water concentrations; the water and tissue compound suites did not overlap. No western pearlshell toxicity threshold or time-weighted exposure concentration was established.
 
 **Implication:** Keep detection, uptake, toxicity, reproductive effects and population consequence separate. Do not transfer soft-shell clam results directly to western pearlshell or compare incompatible units. The field-to-effect bridge remains unresolved.
+
+
+## 2027-01-01 — Treat host-fish health and larval transformation as separate, coupled research endpoints
+
+**Status:** Research interpretation added during user-authorised desk research; not a new policy decision.
+
+**Finding:** Selected studies indicate that contaminant exposure can be associated with changes in freshwater mussel juvenile output at the host-fish interface. Results differ by species, compound mixture, exposure duration and endpoint. One study exposed mussels, glochidia and fish together, so it cannot isolate direct fish-mediated effects. Another found a nitrate-related reduction in juvenile production in one *Lampsilis* species but not a close relative. An exploratory PFOS thesis found reduced juvenile stress tolerance after transformation on exposed fish despite no significant immediate attachment/metamorphosis trend; its one-tank-per-treatment design substantially limits inference.
+
+**Implication:** Research should distinguish adult brooding, free-glochidia exposure, host-fish physiology/immune response, attachment, encysted transformation, juvenile condition/robustness and later recruitment. A suitable host species and presence of fish do not guarantee successful transformation. Do not extrapolate to western pearlshell or Oregon without species- and site-specific evidence.
