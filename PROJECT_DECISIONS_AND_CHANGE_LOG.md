@@ -1745,3 +1745,12 @@ Extended the existing [Water Systems — Comparative Evidence Map](WATER_SYSTEMS
 **Finding:** Selected studies indicate that contaminant exposure can be associated with changes in freshwater mussel juvenile output at the host-fish interface. Results differ by species, compound mixture, exposure duration and endpoint. One study exposed mussels, glochidia and fish together, so it cannot isolate direct fish-mediated effects. Another found a nitrate-related reduction in juvenile production in one *Lampsilis* species but not a close relative. An exploratory PFOS thesis found reduced juvenile stress tolerance after transformation on exposed fish despite no significant immediate attachment/metamorphosis trend; its one-tank-per-treatment design substantially limits inference.
 
 **Implication:** Research should distinguish adult brooding, free-glochidia exposure, host-fish physiology/immune response, attachment, encysted transformation, juvenile condition/robustness and later recruitment. A suitable host species and presence of fish do not guarantee successful transformation. Do not extrapolate to western pearlshell or Oregon without species- and site-specific evidence.
+
+
+## 2027-01-01 — Require basin- and season-specific host confirmation in Oregon western pearlshell research
+
+**Status:** Research interpretation added during user-authorised desk research; not a new policy decision.
+
+**Finding:** Oregon Coast Range survey data show a positive association between western pearlshell observations and coho salmon presence, but this is not direct confirmation of host use at each site. The surveys were mainly conducted in summer/early autumn, not during the spring glochidial release period. ODFW's State Wildlife Action Plan explicitly identifies specific host fish and basin-specific breeding phenology as data gaps.
+
+**Implication:** Do not infer the host species at individual contaminant sampling sites from broad salmonid host lists or co-occurrence. Future analysis should align species-level host confirmation, fish movement/availability and glochidial timing with the same catchments and seasons as chemical monitoring.
