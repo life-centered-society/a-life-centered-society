@@ -88,3 +88,27 @@ The study rows above are already represented in the LCSP portfolio and must not 
 Keep the deferred taxa/habitat/process register in the central integration matrix intact. Deferral means sequencing, not abandonment. Before returning to a deferred area, identify the integration question it can resolve and check whether the apparent gap is in LCSP documentation, source access or the wider scientific literature.
 
 The proposed organism–environment coupling framing remains an analytical refinement for consideration, not a formally adopted replacement for the owner's current priority.
+
+
+## Source-check addendum — stickleback, Narnia and Daphnia methods (2027-01-01)
+
+This addendum records a targeted publisher/full-text check of the existing studies. It refines the endpoint map; it does not constitute a broad literature search.
+
+### Three-spined stickleback: offspring survival is directly measured
+
+Publisher full-text methods confirm that the study produced 42 F1 full-sibling families across early/late photoperiod parental treatments. It analysed individual offspring survival from hatching to age 40 days using a Cox proportional hazards model, alongside offspring growth and other traits. Thus, the study directly connects parental photoperiod treatment with offspring survival under the laboratory breeding/rearing design. It does **not** establish natural recruitment or multigenerational population renewal. The crosswalk should retain offspring viability as a measured endpoint, not merely parental allocation. Source: DOI 10.1002/ece3.7052; publisher methods/results access checked through search results.
+
+### Narnia femorata: egg number only, under a short laboratory factorial experiment
+
+The full-text PMC record confirms a factorial manipulation of cactus resource quality (fruit present/absent) and social environment (conspecific juveniles, heterospecific juveniles or none). Male-female pairs were observed for seven days; egg number was counted on day eight. The social × cactus interaction was significant. The paper reports more eggs with heterospecific juveniles, while the resource-quality effect depended on social context. This supports a cue/resource interaction affecting oviposition, but it does not measure egg viability, hatching, offspring survival or recruitment. Subjects were laboratory-reared insects; the study's treatment result should not be described as a population-level outcome. Source: Miller et al. 2013, DOI 10.1371/journal.pone.0070268; full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC3704596/
+
+### Daphnia pulex: distinguish the cue experiment from the competition time series
+
+The publisher methods reveal an important qualification to the earlier summary. The life-history assay directly exposed two clonal genotypes to control, single-genotype alarm-cue or mixed-genotype alarm-cue treatments and measured traits through the third brood. However, the population/competition time series was **not** a continuation of those same cue-treated populations. The authors extracted population-size and genotype-proportion data from a previously published 60-day competition experiment, then compared those data with cue-induced life-history phenotypes. Therefore, the paper links cue responses and competition outcomes analytically across two experiments/datasets; it does not directly manipulate alarm-cue composition in the long-term population competition assay. This weakens any claim that mixed alarm cues themselves were experimentally shown to cause the observed competitive reversal at population scale. The life-history/genotype interaction remains directly tested; the cue-to-competition bridge is cross-experiment association/interpretation. Source: DOI 10.1002/ece3.74356; publisher full-text methods search result.
+
+### Consequence for the crosswalk
+
+- Upgrade the stickleback endpoint description to explicitly include individual offspring survival to 40 days.
+- Keep *Narnia* at egg number/oviposition only.
+- Reclassify the *Daphnia pulex* link from a single experimental cue-to-population sequence to: cue manipulation → life-history traits in one assay; separately, genotype competition dynamics from a previously published experiment; comparison across datasets supports a proposed association, not a direct cue-manipulated population effect.
+- The most consequential gap remains natural recruitment/population renewal following a defined receiver-side cue-assessment response. The stickleback study narrows the offspring-survival portion of that gap, but does not close the recruitment link.
