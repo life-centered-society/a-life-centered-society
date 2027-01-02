@@ -375,3 +375,11 @@ The [central integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRE
 **Finding:** Experimental manipulation of a management-relevant input is not the same as documenting its real-world use, purpose and distribution of costs/benefits. Observing an environmental stressor and its biological consequences does not identify its human cause. The prairie study stops before propagule viability, infectivity, plant reproduction or recruitment; the stream studies stop before attribution to water abstraction, dam operation or land-use decisions.
 
 **Next bounded step:** Identify one case where a real-world human activity, its purpose/beneficiaries and biological outcomes are all documented in existing LCSP sources. No broad human-pressure survey.
+
+## 2027-01-01 — Documented human intervention case: freshwater fish translocation
+
+The [central integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRED_COVERAGE_REGISTER_2027-01-01.md) now records the 2025 translocation of four native small-bodied fish species to prairie headwater refuges after drought. The intervention purpose (conservation) and early biological outcomes (PIT-tag apparent survival and young-of-year observations consistent with reproduction) are documented together.
+
+**Limit:** apparent survival may include emigration; young-of-year observations do not establish parentage, survival to maturity, breeding recruitment or next-generation reproduction. The study does not assess distribution of human benefits/burdens, community participation, Indigenous rights, animal-welfare trade-offs or whether upstream water use contributed to the exposure.
+
+**Finding:** a purposeful intervention with measurable early outcomes is not proof of full population renewal or that it is preferable to addressing upstream pressures. Evaluate need, alternatives, rights and burdens separately from biological endpoints.
