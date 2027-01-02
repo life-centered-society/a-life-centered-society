@@ -1827,3 +1827,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Refined project-level gap:** No selected case jointly measures, in one system over repeated disturbance cycles, compensatory maintenance of specified functions, condition and reproductive renewal of relevant populations, and sensitivity/capacity under a later disturbance. This is not a global literature-absence claim.
 
 **Sequencing:** No broad resilience survey. Integrate these findings with the organism–environment synthesis, keeping ecosystem function, population renewal and flourishing distinct.
+
+**Continuity Desk:** Posted the Priority 2 disturbance/compensation handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298775125. Fetch-back checks confirmed the case crosswalk in the central matrix and the summary in the study/endpoint crosswalk.
