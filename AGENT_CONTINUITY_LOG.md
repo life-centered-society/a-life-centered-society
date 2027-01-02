@@ -1997,3 +1997,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Work added:** Dedicated case note; summary in central matrix, endpoint crosswalk and research agenda.
 
 **Continuity Desk:** Posted the Lower Snake River case handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8299042455. The coverage evidence map was also updated with the dedicated case pointer.
+
+**Continuity Desk:** Posted the updated checkpoint handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8299055156. CURRENT_PROJECT_CHECKPOINT.md was fetched back and verified.
