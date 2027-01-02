@@ -1074,3 +1074,28 @@ These are related but not interchangeable:
 7. **What kind of claim is being made?** Individual condition, reproductive fitness, population persistence, ecosystem functioning, or subjective welfare?
 
 **Working conclusion:** LCSP should not seek a single universal flourishing score. It should build taxon-, life-stage- and context-appropriate evidence profiles, while preserving comparable questions across systems. This makes the concept testable without pretending that microbes, plants, fungi, invertebrates and vertebrates all flourish in the same way.
+
+
+## Stress test of the flourishing evidence framework against contrasting cases (2027-01-01)
+
+**Purpose:** Test whether the provisional evidence framework preserves important distinctions when applied to existing LCSP examples with very different outcomes. This is a conceptual check against current records, not independent reappraisal of every primary paper.
+
+| Case | What can be said from the existing evidence | What must not be concluded | Which framework distinction it tests |
+|---|---|---|---|
+| **Fairy shrimp resting eggs and diversified hatching** | Resting-egg clutches hatch partially across repeated inundations; hatching strategy differs with environmental unpredictability and persisted after two common-garden generations. A demographic model predicts a long-term population-growth advantage for lower hatching fractions in unpredictable habitats. | Do not say every unhatched egg remains viable, that all later hatchlings recruit, or that modelled population growth was directly observed in nature. Do not label dormancy as inactivity or poor condition by default. | Dormancy can be a life-history strategy preserving future opportunity; viability and later recruitment must be measured separately from the presence of dormant propagules. |
+| **Macquarie perch in contrasting freshwater habitats** | A population can persist in a reservoir while fish show reduced growth/longevity and high estimated mortality relative to a stream population; fecundity can be constrained by smaller body size. | Do not infer that continued presence means favourable conditions or flourishing. Do not infer individual subjective welfare from demographic indicators alone. | Population persistence is not equivalent to favourable individual condition, demographic health or subjective welfare. |
+| **Desert rodent community compensation over 30 years** | Community metabolic flux and total biomass were initially buffered by colonisation/compensation after kangaroo-rat removal, but compensation weakened over time as composition and functional overlap changed. | Do not conclude that the original community or relationships were restored, that every remaining species benefited, or that maintained function guaranteed future resilience. | Aggregate ecosystem function can be compensated while composition changes and future vulnerability increases; time horizon changes the interpretation. |
+| **Gammarus conservation translocation** | A statistical density increase relative to controls was detected, but the species was found at only two recipient wetlands at one site; authors judged the biological establishment effect minimal. | Do not treat statistical significance as successful establishment, recruitment or durable population renewal. | Statistical effect, biological significance, local presence, establishment and long-term persistence are separate claims. |
+
+### Result of the stress test
+
+The framework handles these cases without forcing a single definition of flourishing:
+
+- Dormancy can be potentially adaptive but requires viability and later-transition evidence.
+- Population persistence can coexist with serious demographic constraints.
+- Ecosystem function can be maintained temporarily through compensation while composition and future resilience change.
+- Statistical change can occur without meaningful population establishment.
+
+The stress test supports retaining a **profile of context-specific evidence**, not a universal score. It also shows why LCSP should report the level of the claim explicitly: individual condition, life-stage success, population renewal, community function, ecosystem recovery or subjective welfare.
+
+**Next:** Apply the same questions to a small set of contrasting plant, microbial and animal cases, especially where a measured system-level function is paired with organism-level outcomes. Do not assume the same indicators apply across taxa.
