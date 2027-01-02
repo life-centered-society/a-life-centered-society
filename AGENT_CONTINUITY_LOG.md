@@ -1748,3 +1748,14 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next:** Integrate Priority 2: whether aggregate ecosystem function, compensation or apparent recovery can coexist with organism/population losses and future vulnerability, using existing biodiversity, R-09 and resilience records. New sources only if a specific missing join materially changes the interpretation.
 
 **Continuity Desk:** Posted the Priority 1 transition-integration handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298718455. Fetch-back confirmed the transition map in the central matrix and concise synthesis in the endpoint crosswalk.
+
+
+### 2027-01-01 — Priority 2 execution: aggregate function and recovery versus organism/population outcomes
+
+**Scope:** Integrated existing biodiversity/ecosystem-function, compensation, aquatic R-09 and resilience records. No new broad literature search.
+
+**Work added:** Added a comparative table to the central matrix and concise synthesis to the endpoint crosswalk. Cases include 30-year desert rodent compensation, seven-year salt-marsh resource/production compensation, Australian ant functional redundancy and future sensitivity, 13-year Tibetan alpine grassland incomplete compensation, medaka age-specific demographic trade-offs, Gammarus translocation with statistically detectable but biologically minimal establishment, Macquarie perch persistence under demographic constraints, tidewater goby reproductive timing, soil microbial legacy effects and fungal network resource limitations.
+
+**Synthesis:** Aggregate function may persist while composition changes or future vulnerability rises; compensation can be temporary/resource-dependent or fail; population growth can coexist with age-specific costs; persistence can conceal high mortality or poor recruitment; statistical significance is not necessarily biological establishment. Reorganisation is not automatically failure, but function/persistence do not by themselves establish flourishing.
+
+**Next:** Integrate Priority 2 with organism–environment coupling and distinguish paired within-study organism/population/ecosystem measurements from cross-study synthesis. Then define context-specific evidence for flourishing without inventing a universal metric.
