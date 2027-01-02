@@ -1682,3 +1682,14 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Sequencing:** This is a working comparative synthesis, not a validated universal law or complete taxonomic/habitat coverage. Next, use it to integrate existing LCSP research across aquatic, terrestrial, belowground, atmospheric and other systems. New sources only for specific material gaps/contradictions. Deferred coverage register remains active.
 
 **Continuity Desk:** Posted the working synthesis handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298666558. Fetch-back confirmed the working synthesis in the central matrix and concise synthesis in the endpoint crosswalk.
+
+
+### 2027-01-01 — Cross-domain integration with existing LCSP research strands
+
+**Records compared:** Deep-sea sensory ecology/chemical information; mycorrhizal relationships; distributed intelligence/biological processes; biodiversity and ecosystem functioning; aquatic organism/population outcomes (R-09); and comparative biological resilience.
+
+**Work added:** Added a cross-domain integration table and synthesis to the central matrix, plus a concise link in the study/endpoint crosswalk. The comparison connects sensory modalities, environmental gradients, material/energy transfer, symbiosis, local/collective processing, community function, demographic endpoints, disturbance memory and recovery costs.
+
+**Key correction:** Not every ecological relationship is communication. Chemical cues, evolved signals, nutrient transfer, physiological dependency, symbiosis, predation and competition require different explanations. Similarly, sensory response, offspring phenotype, population density, ecosystem function and flourishing are different evidence endpoints. Existing source-access and maturity limitations remain; no evidence status upgraded.
+
+**Next:** Build a small claim-level crosswalk showing direct connections among existing LCSP domains, cross-study synthesis, and unresolved joins. Avoid new broad surveys of already-studied topics unless a defined missing link materially affects the synthesis.
