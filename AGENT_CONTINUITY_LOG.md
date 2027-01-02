@@ -1656,3 +1656,14 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Sequencing decision:** Current evidence is sufficient for a coherent qualified synthesis; pause further broad searches. Integrate the endpoint map into the wider organism–environment coupling framework and use targeted research only for a defined missing link. The deferred coverage register remains active and this selected portfolio is not representative of all life.
 
 **Continuity Desk:** Posted the comparative endpoint-map handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298646907. Fetch-back verification confirmed the endpoint map in the central matrix and study/endpoint crosswalk.
+
+
+### 2027-01-01 — Integrating cue-to-renewal evidence with LCSP's broader renewal dimensions
+
+**Purpose:** Prevent the focused cue/transition research from narrowing LCSP's life-first scope. Connect the new evidence to the seven established living-systems renewal dimensions: population renewal; interaction diversity; material/energy renewal; movement; ecological memory; adaptive potential; and time/disturbance compatibility.
+
+**Work added:** Added a crosswalk to the central matrix and a concise link in the study/endpoint crosswalk. The new section locates organism–environment coupling within life-cycle/population renewal, ecological renewal and Earth-system conditions. It identifies where the selected cue studies are informative and where they are weak (especially mutualism/symbiosis, material cycling, connectivity and repeated disturbance over natural timescales).
+
+**Guardrail:** The seven dimensions are interacting analytical lenses, not independent checklist items or a universal sequence. Cue ecology is one bridge within LCSP, not a new controlling programme. Existing research on water, soils, ecological relationships, movement, dormancy, disturbance, restoration and flourishing remains relevant; deferred taxa, habitats and processes remain active.
+
+**Next:** Use this hierarchy to assemble a concise organism–environment coupling synthesis from existing evidence, distinguishing direct findings, cross-study synthesis and open questions. Do not begin a new broad survey.
