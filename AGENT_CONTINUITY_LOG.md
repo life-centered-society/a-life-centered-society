@@ -1957,3 +1957,13 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next:** Choose one case where the human activity itself is directly documented and its biological consequences measured; compare with a case where the activity/driver is inferred. Assess alternatives only after the pressure chain and human need are clear. No broad survey.
 
 **Continuity Desk:** Posted the human-pressure pilot handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298950120. Fetch-back confirmed the case map and summary pointers.
+
+### 2027-01-01 — Human-pressure comparison: direct management treatment versus field attribution
+
+**Case C:** Henning et al. (2018) reconstructed-prairie field experiment manipulated nitrogen addition and fungicide application; measured AMF fungal richness/sporulation and plant-community measures. This directly tests human-relevant management inputs but does not follow propagule viability/infectivity, plant reproduction or next-generation recruitment; human need/beneficiaries were not assessed.
+
+**Comparison:** Streamflow/drought field studies link hydrological conditions to salamander/Coho life-stage survival but do not identify the specific human activity causing the exposure. Thus direct manipulation of a management-relevant input differs from documentation of real-world use/purpose/distribution; observed environmental stressor effects do not establish human causation.
+
+**Work added:** Comparative case section in central matrix, concise crosswalk pointer and research-agenda update.
+
+**Next:** Identify one case where a real-world human activity, its purpose/beneficiaries and biological outcomes are all documented in existing LCSP sources. No broad human-pressure survey.
