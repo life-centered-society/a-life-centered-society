@@ -1541,3 +1541,24 @@ Select one case with the strongest traceable chain and one case where the human-
 4. Candidate alternatives should not be presented as proven solutions until their ecological outcomes, resource requirements, labour, access, rights and governance consequences are examined.
 
 **Method result:** The human-pressure chain is usable, but its links must be separately evidenced: human activity → exposure/context → organism/relationship → life stage/process → measured outcome → population/ecosystem consequence → human need and alternative. The next case should be selected only where a consequential link can be tested with existing or narrowly targeted evidence.
+
+## Second human-pressure comparison — direct management treatment versus uncertain field attribution (2027-01-01)
+
+### Case C — Nitrogen and fungicide treatments in a reconstructed prairie
+
+- **Human-relevant activity tested:** experimental nitrogen addition and fungicide application in a 4.5-hectare reconstructed prairie (Henning et al. 2018).
+- **Affected organisms/processes:** arbuscular mycorrhizal fungal communities, plant community composition and selected plant/ecosystem measures.
+- **Measured outcomes:** fungal richness, sporulation patterns and plant-community measures changed under treatments. Initial plant-seeding diversity did not significantly determine AMF spore abundance or richness four years after establishment. Fungal richness was only weakly correlated with plant productivity and richness; the authors cautioned that causation could not be determined from those correlations.
+- **Evidence strength:** field manipulation of specific management-relevant inputs with measured biological/community outcomes.
+- **Limits:** spores and community measures are not propagule viability, infectivity, host colonisation, plant reproductive success or next-generation recruitment. The experiment does not quantify a working farm's actual input regime or the human need/benefit motivating the treatment.
+- **Human need / alternatives:** the study does not assess why nitrogen or fungicide would be used in a production system, who benefits or bears costs, or the performance of lower-input/integrated alternatives. Those questions require separate agronomic, economic, labour and ecological evidence.
+
+### Comparison with streamflow variability
+
+The prairie experiment directly manipulated human-relevant management inputs but stopped at fungal/community measures and weakly associated plant outcomes. The salamander/Coho studies measured field hydrological conditions and stage-specific survival, but did not identify the human activity causing the hydrological exposure.
+
+**Method distinction:** direct manipulation of a human-relevant treatment is not the same as documenting the actual activity, scale, purpose and distribution of its costs/benefits in a real production system. Conversely, observing an environmental stressor and its biological consequences does not identify its human cause.
+
+### Next bounded question
+
+The next useful case should link a documented real-world human activity—not only an experimental proxy—to a measured biological endpoint and a clearly identified human need. Candidate areas already present in LCSP include agricultural input use, water allocation/operation and habitat conversion. Choose one only after checking which existing records contain the strongest traceable chain; do not begin a general survey of all human pressures.
