@@ -1879,3 +1879,13 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next bounded integration:** Apply the same distinctions to existing pollinator, predator and host–symbiont replacement cases, then connect them to recovery/succession evidence. No broad survey.
 
 **Continuity Desk:** Posted the extended flourishing-framework stress-test handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298860187. Fetch-back confirmed the new cases in the central matrix, endpoint crosswalk and research agenda.
+
+### 2027-01-01 — Flourishing framework stress test: partner replacement and ecological recovery
+
+**Cases integrated:** Pollinator loss/replacement; predator loss/trophic regulation; host–symbiont switching (orchid–fungal, aphid–Buchnera, coral–Symbiodiniaceae and protist dependencies); ecological recovery/succession across forests, wetlands, marine/coral and soil/microbial systems.
+
+**Finding:** The context-specific flourishing framework remains adequate. Interaction presence is not functional replacement; pollinator visits are not viable seedling recruitment; prey suppression is not downstream flourishing; partner detection or one improved trait is not complete life-cycle support; and return of abundance or one ecosystem function is not full recovery. Assess mechanism, participant-specific costs/benefits, life-cycle completion and future ecological capacity over relevant time horizons. No universal flourishing score, replacement rule or recovery threshold is justified.
+
+**Work added:** Extended the central matrix, added a concise endpoint-crosswalk pointer and recorded the result in the research agenda.
+
+**Next bounded integration:** Connect these relationship/recovery cases to existing genetic/evolutionary persistence evidence, distinguishing genetic variation, plasticity, ecological memory, demographic renewal and ecosystem function. No broad survey.
