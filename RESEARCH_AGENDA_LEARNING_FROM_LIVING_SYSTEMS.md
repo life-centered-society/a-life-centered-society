@@ -383,3 +383,11 @@ The [central integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRE
 **Limit:** apparent survival may include emigration; young-of-year observations do not establish parentage, survival to maturity, breeding recruitment or next-generation reproduction. The study does not assess distribution of human benefits/burdens, community participation, Indigenous rights, animal-welfare trade-offs or whether upstream water use contributed to the exposure.
 
 **Finding:** a purposeful intervention with measurable early outcomes is not proof of full population renewal or that it is preferable to addressing upstream pressures. Evaluate need, alternatives, rights and burdens separately from biological endpoints.
+
+## 2027-01-01 — Lower Snake River dams: integrated human-needs and salmon-life-cycle case
+
+A dedicated case note now links the four Lower Snake River dams' documented services (hydropower/grid services, navigation, irrigation and municipal/industrial water, recreation) with salmon/steelhead life-cycle effects, other native fish, and Tribal treaty rights/cultural relationships.
+
+**Evidence boundaries:** comparative dam-passage survival and smolt-to-adult return evidence support concern, but ocean conditions, harvest, tributary/estuary habitat, predation, drought and climate also influence populations. The December 2026 WSDOT transport study does not recommend a preferred scenario; its future-condition mitigation scenarios model 21–26% higher shipping costs relative to the future with-dams baseline and focus on wheat, fertilizer and wood products. PNNL's 2025 report analyses existing grid services, not a full replacement plan. Tribal treaty rights and sovereignty require direct respect and participation; LCSP has not conducted Tribal consultation.
+
+**Finding:** A strong human–nature case, but no simple retain/remove conclusion follows. Full note: [Human-Pressure Case Study — Lower Snake River Dams, Salmon Life Cycles and Regional Human Needs](HUMAN_PRESSURE_CASE_LOWER_SNAKE_RIVER_DAMS_SALMON_AND_REGIONAL_NEEDS_2027-01-01.md).
