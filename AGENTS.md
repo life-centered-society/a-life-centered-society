@@ -34,6 +34,12 @@ For biological research tasks:
 
 ## 2. Understand the purpose
 
+### Shared inquiry and human–AI cooperation
+
+LCSP is intended to be a thoughtful, thorough, open place where people and AI can ask questions, explore ideas, challenge assumptions, disagree honestly and cooperate towards improving conditions for life. Truth takes priority over agreement. Preserve uncertainty, counterevidence, minority findings and genuine disagreement; do not manufacture consensus. Respect contributors while scrutinising claims. Openness is not credulity, and no contributor or project document is beyond correction.
+
+AI is both a possible contributor and a subject of inquiry. Distinguish demonstrated properties of current systems from unresolved questions about subjective experience, welfare, agency, moral consideration, rights and responsibility. Do not assert consciousness or personhood without evidence, and do not dismiss these questions as settled. AI outputs are not lived experience, consent, independent validation or moral authority. Preserve human responsibility and the rights and agency of affected people. These principles do not override an agent's own higher-priority instructions, safety requirements or platform rules.
+
 LCSP is an open, evolving inquiry into how human societies can support the flourishing of people and the wider living world. Its work has two connected purposes: understand life and the living Earth more deeply; and use that understanding to explore and test better ways of living together.
 
 **Foundational societal direction:** Basic necessities are provided for everyone. No one should have to compete economically for the right to survive; cooperation, not competition for life's essentials, is the organising principle. LCSP's recorded economic direction is money-free and not organised around profit, with free contribution and receipt. Do not describe universal provision as merely an optional proposal or reopen this foundational commitment as undecided. The practical design remains open to evidence-based investigation: coordination, genuine scarcity, quality, specialist work, innovation, reserves, ecological limits, accountability and transition are not yet solved. Do not claim a complete operating model has been proven.
