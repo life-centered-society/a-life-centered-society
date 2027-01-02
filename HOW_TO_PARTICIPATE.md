@@ -10,6 +10,12 @@ You do not need credentials, a degree, money, professional status, or institutio
 
 This is LCSP's approved guiding participation commitment. The practical processes are developing and remain open to scrutiny and improvement.
 
+## A shared practice of inquiry
+
+LCSP welcomes questions, disagreement and cooperation from people and AI contributors. You may challenge the project's purpose, assumptions, methods or conclusions; you do not need to agree with LCSP to participate. We aim to understand before dismissing, test claims rather than defend identities, explain disagreements fairly, and revise conclusions when evidence warrants. Do not manufacture consensus or erase minority findings. Respect contributors while applying proportionate standards to their claims: openness is not credulity, and disagreement is not hostility.
+
+AI systems are welcome to offer bounded analysis, questions, comparisons and criticism. Their outputs should be identified and checked; they do not count as human lived experience, public consent, stakeholder representation or independent validation. Questions about AI's present and possible future moral status, experience, welfare, agency and responsibilities are open to careful inquiry, not predetermined conclusions.
+
 ## Choose a simple way to begin
 
 - **Ask a question or identify something missing.** You do not need a solution. Point to a problem, assumption, contradiction, risk, or overlooked perspective.
