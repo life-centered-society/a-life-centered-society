@@ -197,3 +197,41 @@ The narrower unresolved integration question is: **how often, and under which ec
 - The next useful work is to compare these newly verified bridges with existing LCSP examples and specify exactly which links/endpoints each design omits.
 - Preserve the distinction between settlement recruitment, offspring survival, fecundity, dormant propagule production, population abundance and multigenerational persistence.
 - Do not infer receiver-side molecular/receptor mechanisms from behavioural or demographic responses alone.
+
+
+## Comparative integration — immediate response, later-life success and population renewal (2027-01-01)
+
+**Question:** What determines whether a response to changing conditions leads to successful renewal later in an organism's life cycle, rather than only an immediate survival or reproductive benefit?
+
+**Scope:** Compared existing LCSP stickleback, fairy-shrimp, medaka, bicolor damselfish, tree-swallow, maize and soil-microbial cases. Targeted source checks were made for stickleback, fairy shrimp, medaka, tree swallow and damselfish. This is not a systematic review or prevalence estimate.
+
+### Comparative endpoints and limits
+
+| Study | Directly measured or estimated endpoints | Contribution | Limit |
+|---|---|---|---|
+| Three-spined stickleback, Álvarez-Quintero et al. (2020), DOI 10.1002/ece3.7052 | Parental reproductive allocation/telomere dynamics; offspring growth and survival monitored to 40 days | Parental photoperiod altered reproductive strategy and offspring outcomes. Survival was 93% when both parents experienced early photoperiod and 72% when both experienced late photoperiod; growth was fastest with two late-photoperiod parents. Growth and survival therefore had different optima. | No follow-up to maturity, first reproduction, natural recruitment or population growth; sensory/transduction mechanism not identified. |
+| Fairy shrimp, Branchipodopsis wolfi, 2021, DOI 10.1002/ecy.3496 | Partial resting-egg hatching over repeated inundations; differences persisted after two common-garden generations; demographic model | Spreading hatching across inundations can reduce the risk of committing all propagules to one unreliable opportunity. Model predicted higher long-term growth with lower hatching fractions in unpredictable habitats. | Population-growth benefit is modelled, not a directly observed long-term field trajectory. Later-hatching eggs were not all followed through emergence, reproduction and recruitment. |
+| Japanese medaka, Edeline et al. (2025), DOI 10.24072/pcjournal.558 | Age-0+ production and age-1+ survival estimated with age-structured models; population growth, body size and food context | High habitat complexity increased estimated per-capita age-0+ production from 0.8 to 3.1, while estimated age-1+ survival fell from 0.91 to 0.77. Population growth increased chiefly through young-fish production, while older survival was lower. | Rates are model-derived from population and size-structure data, not full individual tracking. No sensory-cue assessment was tested; food competition and smaller body sizes complicate claims of uniform benefit. |
+| Bicolor damselfish, Hixon et al. (2012), DOI 10.1890/11-1525.1 | Eight-year field data on recruitment, mortality, survival to adulthood, fecundity, density dependence and persistence; recruitment altered at two reefs | Rare long-term field link from recruitment to several later demographic rates and population regulation. Structural complexity/refuges were associated with survival at low density. | Only one reef per recruitment-manipulation treatment, limiting reef-level causal generalisation. Complexity was contextual, not the manipulated treatment. Not a cue-receiver experiment. |
+| Tree swallow, Woodruff et al. (2023), DOI 10.1016/j.scitotenv.2023.164809 | One-week 2.8°C experimental nest heatwave; behaviour, biomarkers, growth and subsequent recruitment | Panting increased and huddling decreased; growth increased; superoxide dismutase expression decreased. Subsequent recruitment was only marginally, not significantly, higher. | No demonstrated recruitment benefit. One species, life stage and short exposure; biomarker null results apply only to measured endpoints. |
+| Soil microbial communities, Sorensen & Shade (2020), DOI 10.1098/rstb.2019.0255 | 45-week warming mesocosm time series; active composition, dormancy/resuscitation and immigration | Recovery may involve local dormant populations and immigration; compositional return and community resilience are distinct. | Community recovery is not equivalent to successful reproduction or renewal for each taxon. |
+| Maize leaves, Liu et al. (2024), DOI 10.1111/pce.15080 | Drought/rewatering; water status, gas exchange, hydraulics, hormones, damage and leaf-stage effects | Leaf age and damage constrain recovery after rewatering; current conditions cannot reverse every prior loss. | Leaf-level physiological recovery, not whole-plant reproduction or population renewal. |
+
+### Cross-case findings
+
+1. **Response quality and timing matter.** Stickleback offspring growth and survival peaked under different parental photoperiod combinations. Tree-swallow behaviour and short-term growth changed, but a significant recruitment benefit was not demonstrated.
+2. **Delayed or distributed commitment can protect future opportunities.** Fairy shrimp spread hatching across inundations. This is risk-spreading under unpredictability; the long-term growth advantage remains model-based.
+3. **Renewal depends on stage transitions and ecological context.** Medaka show increased young-fish production can raise population growth while estimated older-fish survival declines. Damselfish show recruitment alone does not explain persistence; mortality, adult survival, fecundity, density dependence and refuges matter.
+4. **Short-term benefits can be offset or redistributed.** Costs may appear in another sex, age class, life stage or environmental condition. Positive averages can hide losses elsewhere.
+5. **Internal state and history modify what conditions can be used.** Maize leaf age/damage and microbial dormancy/dispersal show prior state changes recovery capacity; fish density, food competition and refuge availability modify demographic outcomes.
+6. **Renewal is not one endpoint.** Viable offspring, hatching, settlement, survival to adulthood, first reproduction, local recruitment, population persistence and community recovery must be kept distinct.
+
+### Refined working interpretation
+
+A response contributes to longer-term renewal only when it preserves or enables the next required transitions under the conditions the organism and its descendants actually encounter. Candidate determinants are: (a) predictive fit between cue and later environment; (b) timing; (c) internal condition, developmental stage and resources; (d) ecological context including density, predation, competition and refuges; (e) stage-specific costs; and (f) completion of later life stages. This is a comparative working interpretation, not a universal law or validated score.
+
+### Next bounded question
+
+**Which combinations of cue reliability, timing, internal condition, resource availability and ecological relationships allow an organism's response to carry through successive life stages into successful reproduction and population renewal—and under what conditions do apparent early benefits fail to do so?**
+
+Next, map which determinants are manipulated, measured, modelled or inferred in the existing studies. Do not launch a broad survey or create a universal index unless a specific gap materially changes the synthesis.
