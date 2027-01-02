@@ -818,3 +818,12 @@ Added three lines of evidence: (1) Richard et al. (2024) exposed brooding *Lamps
 **Interpretation:** Mussel recruitment depends on several coupled stages: brooding, free-glochidia exposure, attachment, host condition/immune response, transformation and juvenile quality. Host abundance alone is insufficient. Keep fish effects, direct larval effects and interaction effects separate.
 
 **Next bounded step:** Identify documented host fish for western pearlshell in Oregon populations, then compare local fish exposure evidence and seasonal movement/release overlap. Prioritise compounds actually detected in relevant catchments, but do not assume Oregon field contaminants match the Great Lakes mixtures or PFOS thesis exposures.
+
+
+### Oregon-specific host-fish identity and phenology (2027-01-01)
+
+Scully-Engelmeyer et al. (2023) analysed 2010–2020 Oregon Coast Range surveys (680 reaches; 1,426 surveys) and found western pearlshell observation probability positively associated with coho salmon presence. This is a spatial association, not proof of coho host use at each site or a causal host effect. Surveys were mainly mid-July–early October, not the spring glochidial release period. ODFW's State Wildlife Action Plan identifies specific host species and basin-specific breeding phenology as outstanding data gaps, along with contaminant effects.
+
+**Implication:** Broad host lists (salmonids) cannot substitute for basin- and season-specific host identification. The Oregon pesticide sampling sites do not yet have confirmed host species/host-use records in this synthesis.
+
+**Next bounded step:** Match the eight bivalve collection sites/seven watersheds from the 2021 pesticide study to local fish survey and movement data during the actual glochidial release window; seek direct glochidia-on-fish or successful juvenile transformation evidence. Do not infer host identity from coho co-occurrence alone.
