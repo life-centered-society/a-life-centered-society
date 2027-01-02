@@ -1695,3 +1695,15 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next:** Build a small claim-level crosswalk showing direct connections among existing LCSP domains, cross-study synthesis, and unresolved joins. Avoid new broad surveys of already-studied topics unless a defined missing link materially affects the synthesis.
 
 **Continuity Desk:** Posted the cross-domain integration handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298684521. Fetch-back confirmed the cross-domain table in the central matrix and summary in the endpoint crosswalk.
+
+
+
+### 2027-01-01 — Claim-level cross-domain crosswalk across existing LCSP research
+
+**Purpose:** Move from a list of related research domains to a claim-level map of which links are directly supported, assembled across studies, modelled or unresolved.
+
+**Work added:** Added a cross-domain crosswalk to the central matrix and a concise pointer in the study/endpoint crosswalk. It covers water/hydrology, sensory ecology, mycorrhizal material transfer, biodiversity/ecosystem functioning, disturbance/resilience, cue-to-population dynamics, distributed processing and Earth-system conditions.
+
+**Key finding:** Several local links are directly supported in particular studies, but the integrated chain across mechanisms, life stages, population renewal and ecosystem/Earth-system feedback remains assembled from separate evidence strands or unresolved. The crosswalk prevents these connections being written as though one study demonstrated them. It also records specific guardrails (e.g. material transfer is not automatically communication; ecosystem function is not individual flourishing; collective behaviour is not automatically cognition).
+
+**Next:** Identify the two or three unresolved joins that most materially limit the synthesis, prioritising importance to understanding life and tractability. No broad surveys unless a defined gap materially changes the interpretation.
