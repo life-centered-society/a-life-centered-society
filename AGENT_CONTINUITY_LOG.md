@@ -1721,3 +1721,15 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Guardrail:** Receiver-side sensing is important but remains a mechanism within Priority 1, not a separate universal programme. Many environmental conditions act directly as constraints and many renewal processes do not require a demonstrated cue pathway. This sequencing does not change the life-first purpose or integration-before-expansion priority.
 
 **Next bounded task:** Start with Priority 1 using existing plant, soil, aquatic and life-history records; compare the transitions and endpoints actually measured. Do not repeat general water/soil overviews or begin broad taxonomic surveys.
+
+### 2027-01-01 — Prioritisation of unresolved cross-domain joins
+
+**Method:** Ranked unresolved joins by importance to understanding life, strength of the existing LCSP evidence base, and tractability of integration. This is a project-priority judgement, not a claim of global literature absence.
+
+**Priorities:** (1) Environmental condition/resource availability → organism condition → successive life-stage transitions → population renewal; (2) disturbance/compensation → recovery of renewal capacity → future vulnerability; (3) ecological relationship mechanism → distribution of costs/benefits → individual and population/ecosystem outcomes.
+
+**Rationale:** Priority 1 is the most central and tractable because water-quality, aquatic demographic, plant, fish and resilience records provide complementary evidence, while the same-system chain is often incomplete. Priority 2 is important because aggregate function can persist while future biological capacity changes. Priority 3 preserves mechanism-specific understanding and prevents assuming relationships are automatically beneficial or communicative.
+
+**Guardrails:** These are connected joins, not three independent programmes. Earth-system scale links remain important but need separate appraisal. Deferred taxa, habitats and processes remain active; project-level undercoverage is not evidence of global scientific absence.
+
+**Next bounded task:** Map priority 1 using existing material first. Distinguish direct within-study chains, cross-study synthesis and missing endpoints; include both cue-mediated responses and direct physiological/resource constraints. Decide on a narrow source search only after this map. No broad survey.
