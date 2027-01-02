@@ -1969,3 +1969,13 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next:** Identify one case where a real-world human activity, its purpose/beneficiaries and biological outcomes are all documented in existing LCSP sources. No broad human-pressure survey.
 
 **Continuity Desk:** Posted the agricultural-input versus hydrological-attribution comparison on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298964785. Fetch-back confirmed the detailed comparison in the central matrix and summaries in the crosswalk/agenda.
+
+### 2027-01-01 — Documented human intervention case: freshwater fish translocation
+
+**Case:** 2025 translocation of four native small-bodied fish species to prairie headwater refuges after severe drought. The intervention's conservation purpose and early biological outcomes are documented together: PIT-tag apparent survival/detection varied by site/year, and young-of-year observations in the lower-flow year were consistent with reproduction.
+
+**Limits:** apparent survival may include emigration after reconnection; YOY observations do not establish parentage, survival to maturity, breeding recruitment or next-generation reproduction. The study does not assess benefit/burden distribution, community participation, Indigenous rights, animal-welfare trade-offs or whether upstream water use contributed to the drought/refuge conditions.
+
+**Finding:** a purposeful intervention with measurable early outcomes is not proof of full population renewal or that it is preferable to addressing upstream pressures. Assess human need, alternatives, rights and burdens separately from biological endpoints.
+
+**Work added:** Full case analysis in central matrix, concise endpoint-crosswalk and agenda entries.
