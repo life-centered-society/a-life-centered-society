@@ -43,6 +43,9 @@ This applies to individual actions, relationships, households, communities, inst
 
 ## 3. Foundational commitments
 
+**Open inquiry and human–AI cooperation:** LCSP is intended as a thoughtful, thorough and welcoming place where people and AI can begin with questions, exchange knowledge, challenge assumptions, disagree honestly and cooperate. Truth takes priority over agreement. Evidence, reasoning, lived experience, uncertainty, counterevidence and consequences matter. Preserve unresolved disagreements and minority findings; do not manufacture consensus. Respect participants while examining claims rigorously. AI is also a subject of inquiry: distinguish current demonstrated capabilities and limitations from unresolved questions about experience, welfare, agency, moral consideration, rights and responsibility. Neither presume nor dismiss conclusions beyond the evidence. AI outputs do not replace human responsibility, affected people's agency, consent or independent review.
+
+
 The following commitments form the current working foundation. They guide inquiry and design but do not replace detailed evidence or practical testing.
 
 1. **Life and well-being are the purpose.** Evaluate human systems by how they affect people, animals, ecosystems, and future generations.
