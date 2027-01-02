@@ -1,0 +1,104 @@
+# LCSP — Claim-Level Integration Matrix and Deferred Coverage Register
+
+**Date:** 2027-01-01  
+**Status:** Working integration record based on the repository documents listed below. This is not a systematic review, independent scientific appraisal, or completed cross-project audit.
+
+## Purpose
+
+Continue the user-approved priority of integrating existing biological research before broadening the research programme. Preserve under-researched taxa, habitats and processes in a visible deferred register so that integration does not make those gaps disappear. Deferral means sequencing the work later, not treating the gaps as unimportant.
+
+## Source base actually examined for this pass
+
+- `WATER_QUALITY_AND_AQUATIC_ORGANISM_CONDITION_2027-01-01.md`
+- `COMPARATIVE_BIOLOGICAL_RESILIENCE_PRIMARY_STUDY_MATRIX.md`
+- `BIODIVERSITY_ECOSYSTEM_FUNCTIONING_AND_CONTEXT_DEPENDENCE_2026-12-31.md`
+- `ORGANISM_POPULATION_OUTCOMES_AQUATIC_SYSTEMS_2026-12-31.md`
+- `R09_INTEGRATED_ECOSYSTEM_AND_POPULATION_MEASUREMENT_AUDIT_2026-12-31.md`
+- `LIVING_WORLD_COVERAGE_EVIDENCE_MAP_2027-01-01.md`
+
+These source notes themselves have stated limitations: several are selected-source desk syntheses or abstract/record-level study matrices, not systematic reviews or full-text critical appraisals. This integration record does not upgrade their evidence status.
+
+## Claim-level integration matrix
+
+| Integrated claim / relationship | Existing material and evidence type | Directly supported within the source material | Cross-source inference or connection | Limits and next check |
+|---|---|---|---|---|
+| **1. Environmental conditions act in combination, and their effects depend on organism and context.** | Water-quality note: selected reviews/meta-analysis and case-study synthesis on temperature, oxygen, salinity, freshwater chemistry, contaminants and hydroclimatic extremes. Biodiversity note: global-change syntheses and long-term forest/grassland reviews. | Water variables interact through energetic and physiological mechanisms; multiple stressors can be additive, antagonistic or synergistic; water-quality responses to extremes can be mixed. Biodiversity and ecosystem-function responses vary with context, taxon, function and duration. | Organismal outcomes cannot be predicted from a single environmental variable or aggregate environmental score. Environmental exposure needs to be linked to organism-specific physiology, life stage, history and measured outcome. | Much of the water note is review-level synthesis. The specific chain from a given combined exposure to an individual outcome and then population renewal is not demonstrated in every cited case. Extract primary methods and stage-specific endpoints where a consequential link depends on them. |
+| **2. The same disturbance can produce different responses because organisms and populations differ in state, history, resources and life stage.** | Comparative resilience matrix: maize drought/rewatering experiment; tree swallow heatwave experiment; fungal network microcosm; soil microbial warming/dispersal mesocosm. Aquatic outcomes note: caddisfly populations of different geographical origin and medaka age-class trade-offs. | Selected experiments report differences by leaf age, behaviour, age class, source population, resource availability, dormancy/resuscitation and dispersal. These are measured in particular systems and under defined conditions. | Internal state and prior context are plausible connecting variables across resilience, environmental stress and life-cycle outcomes. The same external pressure should not be assumed to yield the same response across organisms or populations. | Do not turn the examples into a universal causal formula. Several cases are single-species or mesocosm studies; some methods and full-text details remain to be checked. Separate directly measured state/history effects from explanatory interpretation. |
+| **3. Biological relationships and biodiversity can affect ecological processes, but effects are conditional and are not necessarily positive for every organism.** | Biodiversity note: factorial experiments/meta-analysis across microbes, phytoplankton and plants; plant–soil-biota synthesis; forest biodiversity review. R-09 audit: plant/fungal manipulation and multifunctionality. Aquatic outcomes: habitat complexity, predation, competition and age-specific survival in medaka. | Biodiversity can increase selected ecosystem functions in studied systems; plant and soil-biota responses can diverge; fungal diversity can influence measured multifunctionality; habitat complexity can improve juvenile survival while coinciding with lower survival in older fish and increased competition. | Relationships can produce benefits and costs at different biological levels, taxa and life stages. Ecosystem-function benefits should not be assumed to mean that every member benefits. | Evidence is uneven across taxa and habitats. Manipulation of fungal diversity via fungicide has potential treatment-specific limitations. Need more studies pairing interaction mechanisms with individual and population endpoints. |
+| **4. Disturbance response and recovery may involve reorganisation rather than return to the previous state.** | Comparative resilience matrix: soil microbial dormancy/resuscitation and dispersal; fungal network response; maize rewatering; tree swallow heat exposure. | Selected studies report community changes, resuscitation, immigration, network reorganisation, and differing recovery thresholds or endpoints. Some communities had not returned to measured pre-disturbance composition during the observation window. | “Recovery” must be specified by endpoint: physiology, function, composition, abundance, reproduction, recruitment or persistence. Recovery in one dimension does not establish recovery in all dimensions. | Observation windows and metrics differ. Immigration and compositional change may support some functions without restoring prior community composition. Further longitudinal evidence is needed before generalising across systems. |
+| **5. Ecosystem functioning, population persistence and individual condition are connected but non-equivalent levels of outcome.** | R-09 integrated ecosystem/population audit: selected long-term grassland studies, marine fish demography and fungal multifunctionality. Aquatic outcomes note: direct organism/population endpoints. Biodiversity note: biomass, diversity and belowground responses. | Some studies measure ecosystem processes alongside population stability; others measure survival, reproduction, recruitment or mortality. Selected examples show aggregate metrics can conceal species-, age- or life-stage-specific outcomes. | LCSP should connect levels when evidence allows, but never fill an unmeasured level by inference. A functioning ecosystem proxy cannot by itself establish organismal condition or flourishing. | The literature examples are partial integrations, not a complete model. Population stability is not individual wellbeing; productivity is not biodiversity; multifunctionality is not fungal population persistence. Search for paired multi-level studies only where integration identifies a consequential missing link. |
+| **6. Renewal depends on more than immediate survival or short-term recovery.** | Aquatic outcomes note: reproduction timing, fecundity, recruitment, age structure, population establishment and extinction risk. Resilience matrix: dormancy and dispersal. R-09 audit: multigeneration marine fish demography. | Selected studies directly measure some demographic processes, including recruitment, fecundity, survival and establishment; other studies measure dormancy, resuscitation or dispersal. | Disturbance resilience and future renewal are linked questions: a system may persist or recover a function while losing particular taxa, age classes, reproductive opportunities or local recruitment capacity. | The sources do not yet provide a unified cross-taxon longitudinal account from disturbance through recovery to subsequent reproduction and population renewal. This is an integration gap to specify, not a claim that such studies do not exist. |
+
+## Working synthesis — supported but not a universal law
+
+Across the examined material, biological outcomes emerge in context: environmental conditions and simultaneous pressures interact with organismal state, life stage, resources, biological relationships and time. Responses can include behavioural or physiological adjustment, resistance, dormancy, recovery, reproduction, dispersal and community reorganisation. Outcomes differ across individuals, populations and ecosystems. Consequently, no single proxy—such as biomass, productivity, abundance, community stability or a water-quality variable—can stand in for all the others or establish flourishing.
+
+This is a cautious synthesis across selected sources. It is not evidence that every listed factor is equally important in every organism, nor that all links have been demonstrated within the same study.
+
+## Where the evidence directly bridges levels — and where it does not
+
+**Relatively direct bridges in the current material**
+- The medaka habitat-complexity study connects habitat structure with predation, age-specific survival, competition and population growth.
+- The tree-swallow heatwave experiment connects an environmental treatment with behaviour and several physiological/developmental outcomes, while illustrating that endpoints can diverge.
+- The soil microbial mesocosm experiment connects disturbance, dormancy/resuscitation and dispersal with community compositional resilience.
+- The long-term grassland studies connect ecosystem/community functions with population-level stability, though not with comprehensive individual condition or flourishing.
+- The marine damselfish study connects habitat complexity with recruitment, mortality, survival to adulthood, fecundity and population persistence, but does not pair these with a broad suite of ecosystem-process measurements.
+
+**Connections that remain partly inferential**
+- A general pathway from environmental exposure through sensing/information processing and internal state to life-cycle transition and population renewal.
+- How changes in biological information processing mediate the effects of multiple simultaneous environmental pressures across diverse taxa.
+- How recovery of ecosystem processes translates into future reproductive success and flourishing across multiple organisms.
+- Whether the same relationship mechanisms operate comparably across poorly represented taxa and habitats.
+
+These are promising integration questions, not established universal mechanisms.
+
+## Deferred research register — retain for later work
+
+The following areas are explicitly not to be forgotten. They are recorded as **coverage gaps in the current LCSP portfolio map**, not as proof that the wider scientific literature contains little or no research.
+
+### Taxa and lineages needing later attention
+1. **Archaea:** currently lacking a comparable focused LCSP synthesis across ecology, sensing/information, life history, environmental dependencies and interactions.
+2. **Protists:** many lineages and ecological roles remain thinly represented; later work should avoid treating protists as one uniform group.
+3. **Less-studied animal groups:** broaden beyond currently selected fish, amphibians, birds, insects and marine examples. Identify specific underrepresented phyla/classes only after checking the portfolio and relevant literature.
+4. **Fungal diversity beyond current mycorrhizal/network and selected disturbance cases:** include diverse fungal lineages, aquatic fungi and different life histories.
+5. **Plant lineages and life forms beyond the current forest/grassland/selected crop emphasis:** assess algae and non-vascular/vascular plant diversity separately where appropriate.
+6. **Microbial diversity beyond the currently selected soil, bacterial and phytoplankton examples:** retain taxonomic and habitat breadth as an explicit question.
+
+### Habitats and Earth-system settings needing later attention
+1. Pelagic/open-ocean systems and abyssal/deep-sea habitats beyond the current selected sensory examples.
+2. Cold seeps, hydrothermal systems and other chemically distinctive deep-sea habitats.
+3. Polar, alpine and tundra systems.
+4. Caves, subterranean habitats and groundwater ecosystems.
+5. Tropical systems, islands, drylands and other regions not well represented in the current portfolio.
+6. Wetlands and temporary waters across a wider range of taxa and hydroperiods.
+7. Cross-habitat comparisons and transitions (freshwater–estuary–marine; soil–groundwater–surface water; terrestrial–aquatic life cycles).
+
+### Biological processes and scales needing later integration
+1. A more complete life-history comparison from early development through maturity, reproduction, ageing and death.
+2. Biological sensing and multi-signal integration across underrepresented kingdoms and lineages.
+3. Links between individual transitions, reproduction, recruitment and population renewal.
+4. How biological relationships change under compound stress and across life stages.
+5. Long-term recovery, ecological memory and future renewal after repeated disturbances.
+6. More studies pairing organism-level condition, population outcomes, community structure and ecosystem processes in the same system.
+7. Earth-system processes and biosphere feedbacks, with explicit biological consequences rather than programme scope alone.
+
+### Rules for returning to deferred areas
+- Do not begin a broad survey merely because an area is listed.
+- First identify which specific integration question the area can help resolve.
+- Search the existing repository and coverage map before adding new research.
+- Verify whether the gap is a gap in LCSP documentation, a gap in accessible evidence, or a genuine gap in the scientific literature; do not conflate them.
+- Select representative organisms and studies based on ecological role, evolutionary distinctiveness, life-history strategy and habitat—not novelty alone.
+- Preserve counterexamples, uncertainty, negative results and differences in evidence maturity.
+- Add new evidence only when it closes a defined gap, tests a proposed connection, or materially changes the synthesis.
+
+## Next integration tasks
+
+1. Convert the six claims above into a source-level evidence ledger with exact primary/review source, study design, taxon, endpoint, scale, time horizon, and verification status.
+2. Trace the most consequential proposed bridge: **environmental conditions → sensing/information and internal state → biological response/transition → individual and population outcomes**. Mark which links are directly tested in one study and which are assembled across separate sources.
+3. Check for contradictions and boundary conditions, especially non-additive stressor effects, divergent life-stage outcomes, and recovery without compositional return.
+4. Only after this pass, choose a small number of targeted studies to resolve the highest-impact missing links.
+5. Revisit the deferred research register in a later planned coverage phase; do not let it become an unprioritised list.
+
+## Decision and status
+
+The user reaffirmed on 2027-01-01 that integration of existing biological research should precede broad expansion, and specifically asked that under-researched areas be recorded for later attention. This file records that sequencing instruction and the current first-pass synthesis. It does **not** claim that integration is complete, that all repository materials have been audited, or that the proposed synthesis is independently validated.
