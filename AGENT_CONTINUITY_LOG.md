@@ -1709,3 +1709,15 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next:** Identify the two or three unresolved joins that most materially limit the synthesis, prioritising importance to understanding life and tractability. No broad surveys unless a defined gap materially changes the interpretation.
 
 **Continuity Desk:** Posted the claim-level cross-domain handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298695750. Fetch-back confirmed the full crosswalk in the central matrix and the concise link in the study/endpoint crosswalk.
+
+
+### 2027-01-01 — Prioritised unresolved joins for next integration sequence
+
+**Decision from cross-domain crosswalk:** Three unresolved joins materially limit the current synthesis, ranked by importance and tractability:
+1. Environmental conditions/resources → life-stage transitions → population renewal (highest priority; integrates Earth-system conditions with actual organism/population continuation).
+2. Ecosystem function/compensation/recovery → organism and population condition, renewal and future vulnerability (protects LCSP's distinction between aggregate function and flourishing).
+3. Material transfer/ecological dependencies → recipient fitness and renewal (targeted only if it materially changes the synthesis).
+
+**Guardrail:** Receiver-side sensing is important but remains a mechanism within Priority 1, not a separate universal programme. Many environmental conditions act directly as constraints and many renewal processes do not require a demonstrated cue pathway. This sequencing does not change the life-first purpose or integration-before-expansion priority.
+
+**Next bounded task:** Start with Priority 1 using existing plant, soil, aquatic and life-history records; compare the transitions and endpoints actually measured. Do not repeat general water/soil overviews or begin broad taxonomic surveys.
