@@ -1615,3 +1615,16 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next:** Seek the complete D. mitsukuri paper only if access is available through a legitimate source; otherwise retain the limitation. Then review whether the remaining evidence actually requires a narrowly targeted study search. Continue integration before expansion.
 
 **Continuity Desk:** Posted the source-verification handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298590920. The matrix and crosswalk fetch-back checks confirmed the addenda and corrections.
+
+
+### 2027-01-01 — Focused literature-context check of cue-to-population evidence
+
+**Sources added:** Sheriff et al. (2020), a review of non-consumptive predator effects on prey population size; Reed et al. (2010), a stochastic individual-based model of cue predictability and population viability. This was a narrow scope check, not a broad survey.
+
+**Key context:** Sheriff et al. report only 10 studies in their intensive search linking predator-induced prey traits to prey population size; most were laboratory/mesocosm studies, and three allowed reproduction, mortality and recruitment but ended before F1 could produce offspring. This is a historical 2020 review result under its inclusion criteria, not a current count for all cue ecology. Reed et al. show in a model how cue–optimum correlation and environmental stochasticity affect population size/persistence under plasticity; this is not field evidence.
+
+**Gap wording refined:** Specific cue-to-population links exist. The defensible unresolved issue is how often receiver-side assessment/cue reliability, internal state/resources/context, individual fitness components, population growth and F1 reproduction/later recruitment/persistence are followed together, especially in ecologically realistic systems. This narrows the next search question.
+
+**Access-status correction:** Daphnia mitsukuri is now recorded as partial publisher-preview/indexed-section extraction (abstract plus partial methods/results/discussion snippets), not strictly abstract-only; complete methods/results remain unavailable for full appraisal.
+
+**Next bounded step:** Search only for empirical studies published since the 2020 review that follow non-consumptive predator-cue effects through population growth into F1 reproduction or later recruitment, noting whether they measure receiver-side mechanism or cue reliability. Exclude studies already in the LCSP crosswalk. No broad taxonomic survey.
