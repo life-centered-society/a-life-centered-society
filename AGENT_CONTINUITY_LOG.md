@@ -1903,3 +1903,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Work added:** Detailed comparison in central matrix; concise endpoint-crosswalk summary; research-agenda update.
 
 **Next:** Connect genetic/evolutionary evidence to existing partner-loss, recovery and life-cycle records, asking where genotype/Ne/gene flow changes measured survival, reproduction, recruitment or ecosystem function. No broad genetic survey.
+
+**Continuity Desk:** Posted the genetic/evolutionary persistence integration handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298889965. Fetch-back confirmed the matrix, endpoint-crosswalk and agenda additions.
