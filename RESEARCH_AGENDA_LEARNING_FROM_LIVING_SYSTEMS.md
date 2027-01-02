@@ -343,3 +343,11 @@ The [central integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRE
 **Finding:** Some direct joins exist: Daphnia genotype-by-cue effects; AMF genotype-by-host/phosphorus effects; coral symbiont shuffling represented in eggs; Oenothera seed-bank genetic re-emergence; microbial dormancy/co-evolution; and guppy genetic rescue linked to survival, reproduction and population growth. Many partner/recovery studies measure function or demography without genetics, while genetic studies often stop before full recruitment or ecosystem outcomes.
 
 **Next bounded task:** Build a final claim-level crosswalk of existing studies that jointly measure genetic variation/ancestry/Ne, organismal performance, reproduction/recruitment and ecological function/recovery. Target new evidence only if one consequential missing connection remains. No broad genetic survey.
+
+## 2027-01-01 — Final genetic evidence endpoint crosswalk completed
+
+The [central integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRED_COVERAGE_REGISTER_2027-01-01.md) now compares selected studies across genetic variation/ancestry/Ne, organismal performance, reproduction/recruitment and ecosystem function. The strongest integrated genetic-demographic case is the wild Trinidadian guppy study; Kerguelen brown trout provide a counterexample without clear general rescue. The wild-arthropod meta-analysis found a weak, nonsignificant overall association between neutral diversity and performance. Daphnia/AMF genotype-by-context, coral symbiont inheritance, Oenothera seed-bank memory, microbial dormancy and fungal pathogen gene flow each add partial links with distinct limits.
+
+**Conclusion:** Genetic/evolutionary capacity remains a cross-cutting modifier, not a universal performance score. The selected portfolio rarely measures genetics, organismal performance, reproduction/recruitment, population renewal and ecosystem function together.
+
+**Next bounded integration:** Use the integrated life-first evidence to map human pressures onto specific life-cycle, partner, genetic and ecological processes in a small number of existing cases. Distinguish direct evidence, association, projection and value judgement; do not infer social rules directly from biological patterns.
