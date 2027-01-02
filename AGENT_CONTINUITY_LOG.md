@@ -1839,3 +1839,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Refined project-level gap:** The selected portfolio does not consistently trace, within one relational system, the mechanism, costs/benefits to each participant, life-stage survival/reproduction and population/community outcomes over time. This is not a global literature-absence claim.
 
 **Sequencing:** Keep this as a comparative guardrail within the organism–environment synthesis. No broad “cooperation in nature” survey. Future work should be mechanism-specific only when a relationship materially affects a current claim.
+
+**Continuity Desk:** Posted the Priority 3 relationship-mechanism handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298786954. Fetch-back checks confirmed the detailed matrix and endpoint-crosswalk additions.
