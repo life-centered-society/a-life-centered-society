@@ -351,3 +351,10 @@ The current evidence has been compared across water deficit/rewatering, soil moi
 **Key synthesis:** Environmental conditions can act as direct physiological constraints, predictive information, habitat context or resource limitations. Outcomes are modified by developmental stage, genotype, prior exposure, resources and ecological relationships. The response may stop at an immediate trait or survival effect, or carry into offspring and population outcomes; no single universal pathway applies. Many plant/soil studies do not follow reproduction; some fish studies do not measure receiver-side cues; several population estimates are modelled; and modelled growth is not observed field persistence.
 
 See the central matrix for the study-by-study transition map, where each chain stops, and the remaining whole-life continuity gaps.
+
+
+## Priority 2 execution — function/compensation/recovery versus organism and population outcomes
+
+Existing LCSP biodiversity, compensation, R-09 and resilience records show that ecosystem functions can be maintained by species replacement or resource-supported compensation while composition changes and future vulnerability increases; compensation can also fail over long periods. Aquatic cases show population growth or persistence can coexist with lower survival in particular age classes, severe mortality or poor establishment. Soil microbial and fungal studies show external conditions or network structure can recover/reorganise without proving that all internal processes or reproductive outcomes are restored.
+
+The most important distinction is that **maintained function, population persistence, successful renewal and flourishing are not equivalent**. A credible assessment must ask which functions persist, which organisms and life stages survive/reproduce, what composition/relationships/resource dependencies change, and whether the result persists through later disturbances. The detailed table and caveats are in the central matrix.
