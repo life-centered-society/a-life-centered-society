@@ -673,3 +673,35 @@ The strongest new empirical bridge in this pass is the *D. magna* outdoor mesoco
 ### Sequencing judgement
 
 The current evidence is now sufficient to make a coherent, qualified synthesis without another broad search. The next useful action is to integrate this endpoint map into the overall organism–environment coupling framework and identify which existing biological domains (including aquatic invertebrates, plants, insects, vertebrates and microbial systems) provide complementary links. Any further source gathering should answer a narrowly specified missing link. Keep the deferred taxa/habitat register active; this selected comparison is not representative of all life.
+
+
+## Connecting cue-to-renewal evidence to the broader living-systems renewal dimensions (2027-01-01)
+
+**Why this integration matters:** The six determinants and cue-processing pathway are useful for understanding particular organism–environment responses, but they are not the whole of biological renewal and must not become a narrow substitute for LCSP's life-first scope. The wider renewal dimensions already established in LCSP provide the broader context in which these cue studies belong.
+
+| Broader living-systems dimension | Connection to the current cue/transition evidence | What the current cue studies do not cover adequately |
+|---|---|---|
+| **1. Population renewal** — reproduction, recruitment, regeneration and replacement | Cue/context responses can alter germination, hatching, settlement, offspring viability, fecundity and population density. The endpoint map shows how far each study follows these transitions. | Many studies stop at traits, egg number, early survival or settlement; population replacement across generations remains unevenly measured. |
+| **2. Interaction diversity** — mutualism, competition, predation, cooperation and dependency | Predator cues, social cues, plant-neighbour root cueing, conspecific competition and genotype interactions show relationships can change information, exposure and outcomes. | The selected predator-cue literature is not representative of mutualism, symbiosis, facilitation, microbial partnerships or broader interaction networks. |
+| **3. Material and energy renewal** — essential resources and their cycling | Food, water, energy allocation, grazing, offspring provisioning and body condition constrain the ability to respond and complete later transitions. | Cue studies often use simplified food/water conditions and rarely follow ecosystem-scale material/energy cycling or resource replenishment. |
+| **4. Movement** — dispersal, migration and connectivity | Reef-fish settlement, planthopper wing morphs and aquatic propagule/hatching strategies connect response to movement or spatial opportunity. | Movement between habitat patches, immigration/emigration, landscape connectivity and source–sink dynamics are usually absent from controlled cue experiments. |
+| **5. Ecological memory** — dormancy, seed banks, spores, resting eggs, reserves and prior history | Fairy-shrimp resting eggs, Daphnia dormant-egg production, microbial dormancy, parental effects and historical clone composition show that past conditions can shape future responses and renewal. | Production of dormant propagules is not proof they remain viable, hatch, recruit and reproduce later. The current studies seldom follow reserve pools through repeated disturbances. |
+| **6. Adaptive potential** — genetic and non-genetic capacity to respond | Genotype-specific Daphnia responses, 60-generation nematode experimental evolution, Daphnia clonal sorting, transgenerational plasticity and planthopper parental effects demonstrate different routes of variation and change. | Genetic change, phenotypic plasticity, maternal effects, acclimation and ecological sorting must remain distinct. A changed clone frequency is not automatically evidence of improved adaptation or flourishing. |
+| **7. Time and disturbance compatibility** — whether renewal processes have sufficient time and suitable conditions between disturbances | Cue reliability, cue-to-response lag, seasonal timing, stressor sequence, drought preparation, repeated inundation and multi-generation experiments directly connect to temporal opportunity and disturbance history. | Most selected experiments are short relative to natural life spans and disturbance cycles; they rarely test repeated disturbance and recovery over ecologically meaningful periods. |
+
+### Integrated interpretation
+
+The organism–environment coupling pathway is nested within these wider renewal dimensions. Information and cue responses can influence some transitions, but successful renewal also depends on movement, resource renewal, interaction networks, ecological memory, adaptive potential and whether disturbance leaves sufficient time and conditions for recovery and reproduction. These dimensions interact; they are not independent checklist items and do not imply every organism uses every pathway.
+
+A useful hierarchy for LCSP is therefore:
+
+- **Organism–environment coupling:** how a living individual or unit encounters conditions, detects some information, responds according to state/history, and experiences costs or benefits.
+- **Life-cycle and population renewal:** whether those responses permit the next stages—development, survival, reproduction, recruitment and replacement—to occur.
+- **Ecological renewal:** whether interactions, resources, movement, ecological memory, adaptive potential and disturbance timing allow populations and communities to continue and reorganise.
+- **Earth-system conditions:** whether the broader physical and biogeochemical processes sustain the habitats and conditions on which these living systems depend.
+
+This is an organising hierarchy for synthesis, not a universal biological sequence. Feedback operates across levels: organisms alter their environments and relationships; populations change resource use and interactions; ecological changes alter future cues, constraints and opportunities.
+
+### Implication for LCSP's life-first scope
+
+The present cue-to-renewal inquiry is one bridge within the larger study of life. It should now be integrated with existing work on water, material/energy flows, soil and aquatic systems, ecological relationships, movement, dormancy, disturbance, restoration and flourishing. It must not displace deferred work on archaea, protists, fungi, plants, less-studied animals, habitats or biological processes. New coverage should be chosen when it improves a defined connection or corrects an important imbalance, not merely because a taxon or subject has not recently appeared.
