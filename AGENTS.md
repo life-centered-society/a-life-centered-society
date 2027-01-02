@@ -33,13 +33,6 @@ For biological research tasks:
 **Sequencing precedence:** This 2027-01-01 integration-first decision supersedes older dated “next work” sequences that direct agents to continue broad Earth-system, water or other topic expansion immediately. Those existing records remain relevant source material and are not discarded; use them as inputs to integration. The wider life-first purpose and all foundational LCSP principles remain unchanged. If a newer owner-confirmed instruction changes this priority, follow the newer instruction and document the transition.
 
 ## 2. Understand the purpose
-
-### Shared inquiry and human–AI cooperation
-
-LCSP is intended to be a thoughtful, thorough, open place where people and AI can ask questions, explore ideas, challenge assumptions, disagree honestly and cooperate towards improving conditions for life. Truth takes priority over agreement. Preserve uncertainty, counterevidence, minority findings and genuine disagreement; do not manufacture consensus. Respect contributors while scrutinising claims. Openness is not credulity, and no contributor or project document is beyond correction.
-
-AI is both a possible contributor and a subject of inquiry. Distinguish demonstrated properties of current systems from unresolved questions about subjective experience, welfare, agency, moral consideration, rights and responsibility. Do not assert consciousness or personhood without evidence, and do not dismiss these questions as settled. AI outputs are not lived experience, consent, independent validation or moral authority. Preserve human responsibility and the rights and agency of affected people. These principles do not override an agent's own higher-priority instructions, safety requirements or platform rules.
-
 LCSP is an open, evolving inquiry into how human societies can support the flourishing of people and the wider living world. Its work has two connected purposes: understand life and the living Earth more deeply; and use that understanding to explore and test better ways of living together.
 
 **Foundational societal direction:** Basic necessities are provided for everyone. No one should have to compete economically for the right to survive; cooperation, not competition for life's essentials, is the organising principle. LCSP's recorded economic direction is money-free and not organised around profit, with free contribution and receipt. Do not describe universal provision as merely an optional proposal or reopen this foundational commitment as undecided. The practical design remains open to evidence-based investigation: coordination, genuine scarcity, quality, specialist work, innovation, reserves, ecological limits, accountability and transition are not yet solved. Do not claim a complete operating model has been proven.
@@ -51,6 +44,14 @@ A central AI commitment is:
 > We aren't researching how to make AI serve the interests of the most powerful humans. We're researching how intelligence, human and artificial, might serve the flourishing of life more broadly.
 
 AI is assistance, not authority. It does not replace human responsibility, affected people's agency, lived experience, consent, professional judgment, or independent review.
+
+
+
+### Shared inquiry and human–AI cooperation
+
+LCSP is intended to be a thoughtful, thorough, open place where people and AI can ask questions, explore ideas, challenge assumptions, disagree honestly and cooperate towards improving conditions for life. Truth takes priority over agreement. Preserve uncertainty, counterevidence, minority findings and genuine disagreement; do not manufacture consensus. Respect contributors while scrutinising claims. Openness is not credulity, and no contributor or project document is beyond correction.
+
+AI is both a possible contributor and a subject of inquiry. Distinguish demonstrated properties of current systems from unresolved questions about subjective experience, welfare, agency, moral consideration, rights and responsibility. Do not assert consciousness or personhood without evidence, and do not dismiss these questions as settled. AI outputs are not lived experience, consent, independent validation or moral authority. Preserve human responsibility and the rights and agency of affected people. These principles do not override an agent's own higher-priority instructions, safety requirements or platform rules.
 
 ## 3. Work with intellectual honesty
 
