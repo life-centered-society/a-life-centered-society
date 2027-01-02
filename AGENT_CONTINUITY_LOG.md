@@ -1628,3 +1628,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Access-status correction:** Daphnia mitsukuri is now recorded as partial publisher-preview/indexed-section extraction (abstract plus partial methods/results/discussion snippets), not strictly abstract-only; complete methods/results remain unavailable for full appraisal.
 
 **Next bounded step:** Search only for empirical studies published since the 2020 review that follow non-consumptive predator-cue effects through population growth into F1 reproduction or later recruitment, noting whether they measure receiver-side mechanism or cue reliability. Exclude studies already in the LCSP crosswalk. No broad taxonomic survey.
+
+**Continuity Desk:** Posted the focused literature-context handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298609124.
