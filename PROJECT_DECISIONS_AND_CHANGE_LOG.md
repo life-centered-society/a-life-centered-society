@@ -5,6 +5,20 @@
 **Provenance rule:** Entries distinguish user-approved commitments from assistant suggestions, working proposals, and verified implementation. Where exact original dates or wording are not available, do not invent them.
 
 
+## 2027-01-01 — Establish an open human–AI inquiry and cooperation purpose
+
+**Status:** User-confirmed foundational direction; incorporation into core project guidance requested and carried out in the foundational documents listed below. This records the user's intended purpose for LCSP, not a claim that all participation processes are already operational.
+
+**Commitment:** LCSP should be an intelligent, thoughtful, thorough and open place where people and AI can begin asking questions, explore ideas, disagree honestly, cooperate and work towards making life in the world better for all. The inquiry explicitly includes AI itself.
+
+**Working meaning:** The project is a place to begin and build understanding, not a place claiming to have all answers. Truth takes priority over agreement. Questions, criticism, counterevidence, alternative explanations, uncertainty and revision are welcome. Disagreement should be rigorous without hostility. Cooperation does not require conformity; preserve unresolved differences and minority findings. Respect for participants does not make every claim equally credible, and openness does not mean accepting every idea.
+
+**AI qualification:** Distinguish demonstrated capabilities and limitations of current AI systems from unresolved questions about subjective experience, welfare, agency, moral consideration, rights, responsibility and possible future forms. Do not presume consciousness or personhood without evidence, and do not dismiss serious questions merely because they remain unsettled. AI outputs are not proof of lived experience, consent, independent validation or moral authority. Preserve human responsibility and the rights and agency of affected people.
+
+**Documents updated:** README.md; AGENTS.md; FOUNDATIONAL_PRINCIPLES.md; PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md; ONE_PAGE_INTRODUCTION.md; HOW_TO_PARTICIPATE.md; AI_AGENT_INVITATION_AND_TASK_PROMPT.md; AI_AGENT_COLLABORATION_HUB.md; MASTER_BLUEPRINT.md; CONSOLIDATED_WORKING_FRAMEWORK.md. The standalone charter was created separately.
+
+**Limits:** These are foundational commitments and working standards, not evidence that LCSP has a staffed forum, live AI network, secure intake system, guaranteed response capacity, or completed external participation. Practical access, moderation, accountability, and implementation remain subject to review.
+
 ## 2026-12-30 — Clarify the foundational commitment to universal provision and cooperation
 
 **Status:** User-confirmed foundational societal direction; clarification and alignment of public orientation documents requested and implemented in this session. This is not a newly invented assistant proposal.
