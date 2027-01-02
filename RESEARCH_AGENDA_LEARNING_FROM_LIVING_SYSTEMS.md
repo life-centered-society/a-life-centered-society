@@ -359,3 +359,11 @@ The [central integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRE
 **Key safeguard:** Several studies directly establish biological effects of conditions or experimental removal but do not identify the human activity causing the exposure. Keep pressure attribution, biological mechanism, life-stage endpoint and population consequence separate. Also identify the human need served, who benefits, who bears costs and plausible less harmful alternatives; biological evidence alone cannot settle social/ethical choices.
 
 **Next bounded task:** Select one case with a strong traceable pressure-to-biological-outcome chain and one where human causation remains uncertain. Complete the chain and assess benefits/burdens/alternatives from existing sources first. No broad human-impact survey.
+
+## 2027-01-01 — Pilot test of the human-pressure research chain
+
+The [central integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRED_COVERAGE_REGISTER_2027-01-01.md) now compares two cases. Experimental pollinator removal provides a direct causal link from loss of one pollinator to changed behaviour of remaining pollinators and reduced plant reproductive function, but does not identify the real-world drivers of pollinator decline or follow plants through recruitment. Long-term stream studies link flow variability/drought to salamander metamorphosis and juvenile Coho survival, but the selected studies do not attribute those hydrological exposures to a specific human activity.
+
+**Method finding:** biological effect and human-driver attribution are separate links. Human needs, beneficiaries, burdens and alternatives require separate evidence and affected participation.
+
+**Next bounded step:** choose one case where the human activity itself is directly documented and its biological consequences are measured; compare with a case where the activity/driver is inferred. Assess alternatives only after the pressure chain and the human need served are clear. No broad survey.
