@@ -1667,3 +1667,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Guardrail:** The seven dimensions are interacting analytical lenses, not independent checklist items or a universal sequence. Cue ecology is one bridge within LCSP, not a new controlling programme. Existing research on water, soils, ecological relationships, movement, dormancy, disturbance, restoration and flourishing remains relevant; deferred taxa, habitats and processes remain active.
 
 **Next:** Use this hierarchy to assemble a concise organism–environment coupling synthesis from existing evidence, distinguishing direct findings, cross-study synthesis and open questions. Do not begin a new broad survey.
+
+**Continuity Desk:** Posted the broader renewal-dimensions integration on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298656890. Fetch-back verification confirmed the seven-dimension crosswalk and hierarchy in the central matrix and the summary link in the study/endpoint crosswalk.
