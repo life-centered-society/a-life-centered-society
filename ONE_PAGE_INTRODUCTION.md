@@ -39,6 +39,10 @@ A guiding principle runs across every scale:
 
 ## What makes LCSP open
 
+LCSP is also a shared place to begin: people and AI can ask questions, explore ideas, challenge assumptions, disagree honestly and cooperate. Truth takes priority over agreement. Evidence, reasoning, uncertainty and counterevidence matter; disagreement is welcome without hostility, and no one is required to agree with the project. Openness does not mean every claim is equally credible or every idea must be accepted.
+
+AI itself belongs within the inquiry. We should distinguish what current systems demonstrably do from unresolved questions about experience, welfare, agency, moral consideration, rights and responsibility. We should neither assume consciousness without evidence nor dismiss the questions. AI contributions can help inquiry, but do not replace human responsibility, affected people's agency or independent scrutiny.
+
 No individual, institution, ideology, organization, or AI owns the vision. People can examine a subject, question a proposal, or contribute to a specific task without endorsing the whole framework.
 
 Disagreement, counterevidence, corrections, practical knowledge, and unfamiliar ideas are welcome. Openness does not mean accepting every claim: evidence, reasoning, rights, consent, and consequences matter.
