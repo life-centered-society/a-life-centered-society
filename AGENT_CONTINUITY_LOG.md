@@ -1867,3 +1867,13 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Sequencing:** Preserve integration-before-expansion. Do not start new broad surveys of water, protists, fish, fungi, pollination, predation or recovery. Integrate these records into the existing three-priority and context-specific flourishing synthesis first. Keep archaea, many protist lineages, broader fungal/plant diversity, less-studied animal groups and underrepresented habitats/processes in the deferred register.
 
 **Continuity Desk:** Posted the expanded portfolio-reconciliation handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298845715. Fetch-back checks confirmed the new reconciliation in the central matrix/crosswalk and the coverage-map traceability update.
+
+### 2027-01-01 — Flourishing framework extended across additional life histories
+
+**Cases integrated:** Protist encystment/rewetting (*Acanthamoeba*, ciliates and *Bromeliothrix*); soil springtail (*Folsomia candida*) reproduction under reduced water potential; orchid pollinator and mycorrhizal dependencies; stream salamander metamorphosis; and fungal spore viability, germination and host establishment.
+
+**Finding:** The existing context-specific flourishing framework handles these cases without a universal metric. Dormancy is not automatically poor condition, but propagule presence does not prove viability or renewal; reproduction may be constrained before growth/body-condition measures change; adult presence does not prove recruitment; and partner/habitat requirements can change across life stages. Subjective welfare remains a separate evidence question where relevant.
+
+**Work added:** Extended the central matrix's stress test, added a concise pointer to the study/endpoint crosswalk, and recorded the synthesis in the research agenda.
+
+**Next bounded integration:** Apply the same distinctions to existing pollinator, predator and host–symbiont replacement cases, then connect them to recovery/succession evidence. No broad survey.
