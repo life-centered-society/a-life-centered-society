@@ -1995,3 +1995,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Synthesis:** The case connects real human services with fish life-cycle effects and legal/cultural relationships, but it does not support a simple retain/remove conclusion. Other ecological stressors matter; alternatives and distributional consequences require separate evidence and affected participation.
 
 **Work added:** Dedicated case note; summary in central matrix, endpoint crosswalk and research agenda.
+
+**Continuity Desk:** Posted the Lower Snake River case handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8299042455. The coverage evidence map was also updated with the dedicated case pointer.
