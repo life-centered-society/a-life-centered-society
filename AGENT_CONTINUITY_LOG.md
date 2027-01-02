@@ -1851,3 +1851,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Multi-level outcome safeguard:** Keep individual condition/flourishing, life-stage success, population renewal, community/ecosystem condition and Earth-system context distinct. No single metric can stand in for all levels; positive outcomes at one level may coexist with losses at another.
 
 **Status:** Connected selected evidence map, not systematic review, universal model or complete life coverage. Deferred taxa/habitats remain active. Next: test the synthesis against the wider life-first portfolio, selecting cases for meaningful connections, counterexamples or missing processes rather than broad category-filling.
+
+**Continuity Desk:** Posted the integrated three-priority synthesis on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298796899. Fetch-back checks confirmed the consolidated synthesis in the central matrix and endpoint crosswalk.
