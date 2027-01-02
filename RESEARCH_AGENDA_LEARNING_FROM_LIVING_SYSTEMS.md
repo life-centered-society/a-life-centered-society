@@ -319,3 +319,11 @@ The [central claim-level integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX
 **Synthesis:** Dormancy is not automatically poor condition, but propagule presence does not prove viability or renewal. Reproduction can be inhibited before common growth/body-condition measures change. Adult presence does not prove recruitment. Partner and habitat requirements may change across life stages. The existing framework remains adequate; no universal score or common welfare metric is warranted.
 
 **Next bounded integration:** Apply the same evidence distinctions to the existing pollinator, predator and host–symbiont replacement cases, then connect them to the recovery/succession evidence. Do not launch new broad surveys; use existing source records and only target specific missing claims.
+
+## 2027-01-01 — Flourishing framework stress test: partner replacement and recovery
+
+The [central integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRED_COVERAGE_REGISTER_2027-01-01.md) now applies the context-specific flourishing framework to existing pollinator loss/replacement, predator loss/trophic regulation, host–symbiont switching and ecological recovery/succession records.
+
+**Result:** The framework remains adequate. Interaction presence is not functional replacement; pollinator visits are not viable seedling recruitment; prey suppression is not downstream flourishing; partner detection or one improved trait is not complete life-cycle support; and return of abundance or one ecosystem function is not full recovery. Assess mechanism, participant-specific costs/benefits, life-cycle completion and future ecological capacity over relevant time horizons. No universal flourishing score, replacement rule or recovery threshold is justified.
+
+**Next bounded integration:** Connect these relationship and recovery cases to the existing genetic/evolutionary persistence evidence, distinguishing genetic variation, plasticity, ecological memory, demographic renewal and ecosystem function. Do not start a new broad survey.
