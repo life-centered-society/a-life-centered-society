@@ -155,3 +155,57 @@ The most consequential unresolved bridge is now clearer:
 **When and how does information detected by an organism, together with its internal state and simultaneous environmental conditions, alter a major life-cycle transition or reproductive outcome—and under what circumstances does that individual response affect population renewal?**
 
 This is the next integration question, not an instruction to launch a broad new research programme. First inspect existing LCSP signal-processing and life-cycle records for studies that already measure more than one part of this chain. Seek new evidence only for a clearly identified missing link.
+
+
+## Targeted bridge test — cue/context to life-history and demographic outcomes
+
+**Purpose:** A bounded test of whether selected studies connect environmental cues or conditions with life-history transitions, reproductive outcomes and population renewal. This is gap-closing integration, not a broad new programme.
+
+### Selected studies that bridge multiple stages
+
+| Study | Design and direct findings | Integration value | Limits |
+|---|---|---|---|
+| *Streptanthus tortuosus*, germination timing and chilling (2019), *Journal of Ecology*, DOI https://doi.org/10.1111/1365-2745.13241 | Common-garden experiment manipulated seasonal germination timing and chilling. Cohort and chilling treatment affected flowering and later fitness; early autumn germinants had greater first-year flowering and overall fitness in the study. Spring germinants exposed to chilling could flower in year one. Fitness depended on later survival and fruit production. | An early transition (germination timing) carries forward into later development and reproduction; transition timing matters, not merely whether it occurs. | Does not identify the complete sensory/receptor pathway or demonstrate long-term population renewal in natural populations. |
+| Three-spined stickleback, Álvarez-Quintero et al. (first published 2020), *Ecology and Evolution*, DOI https://doi.org/10.1002/ece3.7052 | Controlled early/late breeding-photoperiod experiment with factorial parental crosses. Delayed photoperiod altered male and female reproductive investment differently. Parental treatment affected offspring: growth was fastest when both parents experienced delayed photoperiod, while survival was highest when both experienced advanced photoperiod. | Connects a seasonal timing cue with reproductive allocation and offspring viability; growth and survival are distinct outcomes. | Does not measure population recruitment or multigeneration population growth; sensory/transduction mechanisms were not resolved. Laboratory photoperiod is a proxy for seasonal timing. |
+| Fairy shrimp *Branchipodopsis wolfi*, diversified bet-hedging (2021), PubMed PMID 34309020 | Resting-egg clutches hatched partially across repeated inundations despite identical hatching cues. Lower hatching fractions were more common in more unpredictable habitats and persisted after two common-garden generations. A demographic model found lower hatching fractions could increase long-term population growth in unpredictable habitats. | Connects cue exposure, timing of transition, risk-spreading, environmental predictability and a modelled population consequence. Not responding all at once can preserve future opportunities. | Population-growth consequence is model-based, not a direct long-term field manipulation. Molecular sensory mechanism is not identified. |
+| *Daphnia mitsukuri*, Gu et al. (2020), *Ecological Indicators*, DOI https://doi.org/10.1016/j.ecolind.2020.106587 | Article abstract reports morphological and life-history responses to multiple predation cues, with cue-induced trait changes altering population dynamics through multiple pathways; responses varied among clones. | Potentially connects ecological information, individual phenotype/life history and population dynamics, while highlighting genetic variation. | Only article preview/abstract was inspected in this pass; keep provisional pending full methods/results review. |
+
+### Connection to existing LCSP evidence
+
+- Maize drought/rewatering and tree-swallow heatwave studies connect exposure with internal/developmental state and physiological or behavioural responses. *Streptanthus* and stickleback extend the chain into flowering, reproductive allocation and offspring outcomes.
+- The medaka habitat-complexity study connects habitat structure, predation/cannibalism, age-specific survival, recruitment and population growth, but does not isolate sensory mechanisms.
+- The eight-year bicolor damselfish field manipulation connects habitat complexity/refuges with recruitment, mortality, survival to adulthood, fecundity and persistence, but does not experimentally isolate receiver-side sensory processing.
+- Fairy-shrimp partial hatching adds a temporal strategy linking dormancy and environmental uncertainty with modelled population-level risk management.
+
+### Updated evidence map
+
+| Proposed link | Evidence | Assessment |
+|---|---|---|
+| Environmental condition/cue → response | Chilling and seasonal timing in *Streptanthus*; photoperiod in stickleback; predation cues in *Daphnia*; inundation/hatching cues in fairy shrimp. | Direct in defined experimental contexts; receptor/transduction mechanisms generally not measured. |
+| Response and internal state/history → transition | Germination cohort/chilling affected flowering; parental treatment and clone affected responses; fairy-shrimp hatching strategies varied with habitat predictability. | Supported in specific systems, not a universal mechanism. |
+| Transition/reproductive allocation → offspring outcome | *Streptanthus* germination timing carried through to flowering/fitness; stickleback parental photoperiod affected offspring growth and survival. | Directly supported in these systems, with differing endpoints and limits. |
+| Cue-linked strategy → population consequence | Fairy-shrimp demographic model; *Daphnia* abstract reports altered dynamics; medaka and damselfish studies measure population outcomes without isolating sensory pathways. | Partial bridge. Keep modelled and observed outcomes distinct. |
+| Full chain from sensing/transduction through integration, transition, reproduction and multigeneration renewal | No single study in this selected set measures every link. | Remains an open integration gap. |
+
+### Integration findings
+
+1. Transition timing can matter as much as whether a transition occurs.
+2. A cue can be predictive without guaranteeing favourable conditions; partial hatching can spread risk when future conditions are uncertain.
+3. Effects can carry across life stages and generations.
+4. Internal state, sex, genotype and population history can produce different responses.
+5. Individual benefit, offspring viability and population growth are distinct endpoints.
+6. Sensory mechanisms and ecological/demographic consequences are often studied separately in the current portfolio.
+
+### Revised working synthesis
+
+Environmental cues and conditions can influence when organisms enter major life-history transitions and how they allocate resources to reproduction. Consequences may persist into later stages and offspring, and may alter population outcomes. Effects depend on cue context and reliability, internal state, genotype or population history, sex, resources and environmental predictability. Delayed or partial transitions may sometimes preserve future opportunities. Several links are supported in particular organisms, but the full pathway from sensory mechanism through multigeneration population renewal has not been demonstrated as a general cross-taxon model.
+
+### Remaining targeted checks
+
+- Inspect full methods/results for the *Daphnia* predation-cue study.
+- Extract sample sizes, effect sizes, uncertainty and exact endpoints from the full *Streptanthus* and stickleback papers.
+- After checking existing LCSP records, seek one or two longitudinal studies explicitly linking a measured sensory/cue-response mechanism to observed survival, reproduction and recruitment across generations.
+- Test counterexamples involving misleading cues, changing cue reliability and responses that help one life stage but impose later costs.
+- Keep the deferred taxa/habitats register intact; these examples do not establish broad taxonomic coverage.
+
+**Status:** This pass strengthens the cue-to-life-history and offspring-outcome bridge and narrows, but does not close, the gap to population renewal. It is a selected-source integration, not a systematic review or independent specialist validation.
