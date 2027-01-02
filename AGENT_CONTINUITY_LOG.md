@@ -1981,3 +1981,17 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Work added:** Full case analysis in central matrix, concise endpoint-crosswalk and agenda entries.
 
 **Continuity Desk:** Posted the freshwater translocation intervention handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298986753. Fetch-back confirmed the case in the central matrix, endpoint crosswalk and agenda.
+
+### 2027-01-01 — Lower Snake River dams: human-needs and salmon-life-cycle case
+
+**Dedicated case note created:** HUMAN_PRESSURE_CASE_LOWER_SNAKE_RIVER_DAMS_SALMON_AND_REGIONAL_NEEDS_2027-01-01.md
+
+**Scope:** Four Lower Snake River dams; hydropower/grid services, navigation, irrigation and municipal/industrial water, recreation; salmon/steelhead life cycles and other native fish; Tribal treaty rights/cultural relationships; biological effects, multiple stressors, service replacement and current governance.
+
+**Evidence:** CRS report updated July 31, 2026; Storch et al. 2022 review; PNNL 2025 grid-services report; WSDOT December 2026 transportation final report; Washington Commerce, Ecology and RCO replacement-study pages.
+
+**Important refinements:** WSDOT's 21–26% modeled transportation cost increase is relative to its future with-dams baseline, not existing current conditions; the report models wheat, fertilizer and wood products and does not recommend a preferred scenario. Energy and recreation replacement reports are due in 2027. Water-replacement final status is unclear from the current public Ecology page and linked draft. Tribal treaty rights/sovereignty are not ordinary stakeholder preferences; LCSP has not conducted Tribal consultation.
+
+**Synthesis:** The case connects real human services with fish life-cycle effects and legal/cultural relationships, but it does not support a simple retain/remove conclusion. Other ecological stressors matter; alternatives and distributional consequences require separate evidence and affected participation.
+
+**Work added:** Dedicated case note; summary in central matrix, endpoint crosswalk and research agenda.
