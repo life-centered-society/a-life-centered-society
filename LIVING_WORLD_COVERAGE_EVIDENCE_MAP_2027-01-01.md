@@ -91,3 +91,9 @@ The first-pass inventory above has since been extended by additional source-trac
 - **Habitats:** temporary waters, wetlands, some coastal/marine and forest systems have additional selected evidence; pelagic/abyssal, cold seep, polar, cave, groundwater and many tropical/island/dryland settings remain thin.
 
 These are statements about the current LCSP portfolio and traceability, not claims that the wider scientific literature lacks studies. Deferral remains sequencing, not abandonment.
+
+## Additional human–nature case coverage — Lower Snake River dams (2027-01-01)
+
+[Human-Pressure Case Study: Lower Snake River Dams, Salmon Life Cycles and Regional Human Needs](HUMAN_PRESSURE_CASE_LOWER_SNAKE_RIVER_DAMS_SALMON_AND_REGIONAL_NEEDS_2027-01-01.md) adds a detailed, source-traceable case linking hydropower/grid services, navigation, irrigation and municipal/industrial water, recreation, salmon/steelhead life cycles, other native fish, and Tribal treaty rights/cultural relationships. It distinguishes biological evidence from human-driver attribution, separates energy/transport/water/recreation replacement questions, and records current legal/planning status as of 1 January 2027.
+
+**Coverage boundary:** This is one case study, not a representative model for all dams or river basins. It does not replace direct engagement with Tribal governments or affected communities, and it does not support a retain/remove recommendation.
