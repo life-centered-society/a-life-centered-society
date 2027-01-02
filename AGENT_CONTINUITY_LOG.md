@@ -1509,3 +1509,24 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 - **Deferred items:** Existing deferred taxa, habitats and life-history/process coverage remain unchanged.
 - **Next action:** Fetch back and verify the crosswalk addendum. Then inspect the existing aquatic outcomes note to identify the exact medaka study citation, and extract the stickleback offspring-survival results. Only then decide whether one narrowly targeted study search is justified.
 - **Do not assume:** Do not claim cue manipulation caused Daphnia population competition outcomes; do not treat egg number as offspring viability; do not treat stickleback 40-day offspring survival as recruitment; do not claim medaka is absent from the literature; do not claim all publisher full texts were fully reviewed.
+
+
+## 2027-01-01 — Verify aquatic demographic study identities and correct treatment descriptions
+
+- **Agent/session:** ChatGPT session; repository and publisher/source checks.
+- **Purpose and boundary:** Continue the bounded crosswalk task by identifying the exact medaka study and checking the bicolor damselfish study's manipulated variable and endpoints. No new broad survey.
+- **Starting point/reconciliation:** Read the existing aquatic outcomes note and the current claim-level crosswalk. Followed the prior handover's explicit instruction not to infer that the medaka study was absent merely because the first targeted web search had not located it.
+- **Sources inspected:** ORGANISM_POPULATION_OUTCOMES_AQUATIC_SYSTEMS_2026-12-31.md; publisher page for Hixon et al. (2012), DOI 10.1890/11-1525.1; exact medaka study citation in R-09 source note, DOI 10.24072/pcjournal.558.
+- **Work performed:** Matched the medaka study to its exact citation and extracted age-specific survival/population-growth findings from the existing source note. Checked the damselfish publisher methods and results to distinguish recruitment manipulation from reef structural complexity.
+- **Findings and evidence status:**
+  1. Medaka: Edeline, Bennevault & Rozen-Rechels (2025), *Peer Community Journal* 5:e54. Outdoor pond populations plus laboratory assays; structural complexity reduced cannibalism and increased age-0+ survival, age-class diversity and population growth, while age-1+ survival was lower in high-complexity ponds (model estimates 0.77 vs 0.91 in low-complexity ponds). Density/competition and smaller/more variable body sizes were also relevant. Strong within-study habitat-context → age-specific outcomes → population-growth bridge, but not a sensory-cue experiment or multigenerational renewal demonstration.
+  2. Bicolor damselfish: Hixon et al. (2012), *Ecological Monographs* 82:467–489. Eight-year multigeneration field study across four reefs; recruitment was experimentally increased at one low-settlement reef and reduced at one high-settlement reef after four baseline years. Measured recruitment, mortality, survival to adulthood, fecundity and population regulation/persistence. **Recruitment was manipulated; habitat complexity was a site-context difference, not the manipulated treatment.** The recruitment manipulation lacked reef-level replication, acknowledged by the authors.
+- **Not done / scope limits:** No independent reappraisal of all R-09 aquatic studies; no new demographic literature survey; no sensory mechanism established by either study.
+- **Changes made:** Corrected the crosswalk medaka citation/endpoints and corrected the bicolor damselfish treatment description. Added source-check addendum. Commit df7a4822f11648cc00d3b3d3876b86f7e97555d7.
+- **Verification:** Crosswalk fetch-back verification still required.
+- **Decision status:** No change to LCSP strategic direction. This is an evidence-record correction and integration refinement.
+- **Unresolved questions/blockers:** The crosswalk still needs full results extraction for some other existing sources. The gap between cue assessment and natural recruitment remains.
+- **Duplication warning:** Both aquatic studies are already in the LCSP R-09 note. Do not add them as new discoveries or repeat the introductory population-outcome survey.
+- **Deferred items:** No change; preserve the existing deferred taxa/habitat/process register.
+- **Next action:** Fetch back the corrected crosswalk and record its verified SHA. Then continue only with source-level extraction of existing studies where an unresolved endpoint or treatment ambiguity remains; do not start a broad search.
+- **Do not assume:** Do not say habitat complexity was manipulated in the bicolor damselfish study; do not equate site differences with experimental treatment; do not infer sensory mechanism from either aquatic demographic study; do not treat medaka population growth as uniformly beneficial across age classes.
