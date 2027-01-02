@@ -14,6 +14,24 @@ These instructions apply to AI assistants, research agents, and automated system
 
 **Task precedence:** The specific task or issue controls its scope, requested output, and constraints. General prompts and templates are aids; they must not silently expand a bounded task. If instructions conflict, explain the conflict and seek clarification rather than guessing.
 
+
+## Current research sequencing — integration before expansion (2027-01-01)
+
+**Current owner-confirmed immediate priority:** Integrate and connect existing biological research before adding broad new topics, examples or disconnected evidence. The controlling record is [LCSP Current Research Priority: Integration Before Expansion](LCSP_CURRENT_RESEARCH_PRIORITY_INTEGRATION_BEFORE_EXPANSION_2027-01-01.md), with the working evidence synthesis in [Claim-Level Integration Matrix and Deferred Coverage Register](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRED_COVERAGE_REGISTER_2027-01-01.md).
+
+For biological research tasks:
+1. Read the current priority record and the relevant sections of the integration matrix before starting new research.
+2. Locate and inspect existing LCSP records first. State which files were actually accessed; do not infer that an indexed or similarly named file was read.
+3. Trace claims and relationships at claim level. Distinguish direct experimental/observational evidence, review synthesis, model-based results, and cross-source interpretation.
+4. Keep environmental stimuli, predictive cues, organism-produced signals, material transfer and communication conceptually distinct. Do not call every environmental condition a signal or every material transfer communication.
+5. Examine cue reliability, internal state, timing/lag, multiple or conflicting inputs, plasticity costs, life-stage outcomes and demographic consequences where relevant. Do not assume plasticity or responsiveness is necessarily adaptive.
+6. Separate measured organismal outcomes, offspring outcomes, population renewal and ecosystem processes. Do not infer an unmeasured level from another.
+7. Seek new sources only to resolve a specific gap, contradiction, uncertainty or missing connection revealed by integration. Do not repeat broad introductory surveys already represented in the repository.
+8. Preserve the deferred coverage register (including archaea, protists, underrepresented animal/fungal/plant lineages, habitats and life-history processes). Deferred means deliberately sequenced for later, not abandoned. Verify the gap before treating it as a gap in the wider scientific literature.
+9. Report what is connected, what remains inferential, counterexamples, source limitations, verification status and the next bounded task. Never describe the integration as complete without a documented audit.
+
+**Sequencing precedence:** This 2027-01-01 integration-first decision supersedes older dated “next work” sequences that direct agents to continue broad Earth-system, water or other topic expansion immediately. Those existing records remain relevant source material and are not discarded; use them as inputs to integration. The wider life-first purpose and all foundational LCSP principles remain unchanged. If a newer owner-confirmed instruction changes this priority, follow the newer instruction and document the transition.
+
 ## 2. Understand the purpose
 
 LCSP is an open, evolving inquiry into how human societies can support the flourishing of people and the wider living world. Its work has two connected purposes: understand life and the living Earth more deeply; and use that understanding to explore and test better ways of living together.
