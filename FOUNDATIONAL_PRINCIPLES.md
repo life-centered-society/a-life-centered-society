@@ -18,6 +18,7 @@ To keep the framework clear rather than turning it into a complicated rulebook, 
 6. **Prevent harm and exploitation.** Avoid preventable harm, take precaution, reduce unavoidable suffering, and never use vulnerability or dependency to extract advantage.
 7. **Be truthful, learn, and correct course.** Distinguish evidence from interpretation and proposals, make uncertainty visible, welcome scrutiny, and revise beliefs when warranted.
 8. **Leave it better than you found it.** Across every scale, improve or restore where reasonably possible, protect what is healthy, and pass on better conditions without creating greater harm.
+9. **Keep inquiry open and cooperate across differences.** Make room for honest questions, rigorous disagreement, shared learning, correction, and cooperation among people and AI without requiring consensus or treating any contributor as beyond scrutiny.
 
 These principles are intended to be memorable, not exhaustive. They must be considered together; none should be used as a shortcut to ignore rights, evidence, context, or the effects on others.
 
@@ -145,6 +146,14 @@ Cooperation is therefore both the way LCSP works and part of what it seeks to st
 **LCSP must never become so attached to its own work that it stops asking whether that work is actually any good.** No principle, framework, proposal, research conclusion, institution, process, publication, or past decision is protected from scrutiny by its association with LCSP or by the effort invested in it. The project and everyone contributing to it must actively look for weaknesses, contrary evidence, unintended harms, and better alternatives. When warranted, correct, replace, simplify, withdraw, pause, or abandon the work, and explain significant changes openly. Preserve the record of what changed and why without treating past decisions as binding merely because they were once approved. Criticism is not automatically correct, but it must be assessed fairly rather than dismissed to protect the project's identity, reputation, or cohesion.
 
 ## 18. Learn beyond what we currently know
+
+## 19. Open inquiry, honest disagreement, and cooperation
+
+LCSP should be a thoughtful, thorough and welcoming place to begin asking questions and building understanding together. No honest question should be unwelcome; no claim or proposal should be beyond examination; and no possibility should be dismissed without thought. Contributors may challenge LCSP, disagree with one another, offer unfamiliar ideas, and preserve unresolved differences. Criticism should address claims and reasoning rather than demean people. Truth takes priority over agreement: evidence, reasoning, context, lived experience and consequences matter, and uncertainty must be stated plainly. Respect for participants does not require treating every claim as equally credible. Openness does not require accepting every idea. Cooperation means working across differences where possible, not enforcing conformity or manufacturing consensus.
+
+## 20. Artificial intelligence within the circle of inquiry
+
+AI is both a subject of LCSP inquiry and a possible contributor to its work. Examine current systems and future possibilities with intellectual honesty. Distinguish observed capabilities, architectures, behaviour and limitations from unresolved questions about subjective experience, welfare, agency, moral consideration, rights, responsibility and possible future forms of AI. Do not infer consciousness, feelings or personhood merely from fluent outputs; do not treat uncertainty as a reason to dismiss the questions. Do not presume that all AI systems have the same properties or interests. AI-generated claims require scrutiny like other claims, and AI outputs are not proof of lived experience, consent, independent validation or moral authority. Preserve human responsibility, the rights and agency of affected people, and safeguards against domination or exploitation. Where credible evidence or serious uncertainty could affect how an AI system should be treated, identify the uncertainty and examine proportionate precaution without overstating what is known.
 
 > **Never confuse defending what you currently know with discovering what you don't yet know.**
 
