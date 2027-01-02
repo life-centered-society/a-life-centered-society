@@ -335,3 +335,11 @@ The [central integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRE
 **Key distinctions:** census size versus effective population size; movement versus gene flow; gene flow versus demographic rescue; genetic rescue versus evolutionary rescue; plasticity versus heritable adaptation; genetic diversity versus immediate fitness/flourishing. Wild guppy genetic rescue provides a strong positive case in two populations; brown trout provide a contrasting case without clear general rescue; dormant plant and microbial reserves can preserve genetic/phenotypic variants; the wild-arthropod meta-analysis found a weak, nonsignificant overall association between neutral diversity and performance, with trait-specific variation.
 
 **Next bounded integration:** connect genetic/evolutionary evidence to the existing partner-loss, recovery and life-cycle records, asking where genotype/Ne/gene flow changes measured survival, reproduction, recruitment or ecosystem function. Do not launch a new broad genetic survey or adopt a universal diversity threshold.
+
+## 2027-01-01 — Genetic evidence connected to partner relationships and ecological recovery
+
+The [central integration matrix](LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRED_COVERAGE_REGISTER_2027-01-01.md) now crosswalks genetic evidence against existing pollinator, predator, host–symbiont, dormant-reserve, recolonisation and ecological-recovery records.
+
+**Finding:** Some direct joins exist: Daphnia genotype-by-cue effects; AMF genotype-by-host/phosphorus effects; coral symbiont shuffling represented in eggs; Oenothera seed-bank genetic re-emergence; microbial dormancy/co-evolution; and guppy genetic rescue linked to survival, reproduction and population growth. Many partner/recovery studies measure function or demography without genetics, while genetic studies often stop before full recruitment or ecosystem outcomes.
+
+**Next bounded task:** Build a final claim-level crosswalk of existing studies that jointly measure genetic variation/ancestry/Ne, organismal performance, reproduction/recruitment and ecological function/recovery. Target new evidence only if one consequential missing connection remains. No broad genetic survey.
