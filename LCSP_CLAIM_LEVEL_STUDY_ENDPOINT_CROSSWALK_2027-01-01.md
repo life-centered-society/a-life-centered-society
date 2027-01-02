@@ -342,3 +342,12 @@ The current cross-domain crosswalk identifies three highest-leverage unresolved 
 3. **Relationship mechanism → distribution of costs/benefits → organism and population outcomes.** Mycorrhizal transfer/dependency, predation, social cues, competition and biodiversity effects show distinct mechanisms; benefits and costs are rarely traced for all participants through full life cycles.
 
 This ranking reflects importance to LCSP, strength of the existing project evidence base and tractability of integration. It does not imply the wider literature lacks relevant studies. Earth-system scale links and deferred taxa/habitats remain important but are not the immediate task. Next, map priority 1 from existing material, distinguishing direct within-study chains, cross-study joins and missing endpoints; include both cue-mediated effects and direct physiological/resource constraints.
+
+
+## Priority 1 execution — environmental conditions/resources through life-stage transitions
+
+The current evidence has been compared across water deficit/rewatering, soil moisture and warming, salinity, habitat structure/predation/food context, seasonal timing/parental condition, and predator-cue reliability/maternal effects. The cases reach different endpoints: leaf physiology; plant survival/growth; microbial community recovery; caddisfly survival/behaviour; fish juvenile mortality/reproductive timing; settlement; age-specific population estimates; offspring survival; and population density/clonal shifts.
+
+**Key synthesis:** Environmental conditions can act as direct physiological constraints, predictive information, habitat context or resource limitations. Outcomes are modified by developmental stage, genotype, prior exposure, resources and ecological relationships. The response may stop at an immediate trait or survival effect, or carry into offspring and population outcomes; no single universal pathway applies. Many plant/soil studies do not follow reproduction; some fish studies do not measure receiver-side cues; several population estimates are modelled; and modelled growth is not observed field persistence.
+
+See the central matrix for the study-by-study transition map, where each chain stops, and the remaining whole-life continuity gaps.
