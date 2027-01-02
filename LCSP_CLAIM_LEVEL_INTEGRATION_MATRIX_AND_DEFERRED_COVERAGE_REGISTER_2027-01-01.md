@@ -1144,3 +1144,29 @@ The *D. magna* experiment is strongest for connecting life history and populatio
 - Add both studies to the central evidence map; do not describe the abiotic-condition-to-population link as absent.
 - Retain Priority 1, but reframe it as **testing transferability and completeness of the joined chain across realistic resource and ecological contexts**, rather than searching for the first example.
 - The next bounded step is to compare the new *Daphnia* and stream-fish cases with medaka and damselfish, focusing on which life stages and resource/context variables each captures. Search again only if a specific missing endpoint materially changes the synthesis.
+
+## Comparative integration — four complementary condition-to-demography designs (2027-01-01)
+
+**Purpose:** Compare the newly added *Daphnia magna* thermal-regime experiment and Kanno et al. field study with existing medaka and damselfish evidence. This is a design comparison, not a ranking of study quality across incomparable systems.
+
+| Study | Environmental/context variables | Individual condition and life-history endpoints | Population endpoints | Main strength | Main limitation |
+|---|---|---|---|---|---|
+| **Adamczuk 2020, *Daphnia magna*** | Water-temperature pattern manipulated (stable, synchronous or stochastic warm/cold); food held ample and controlled. | Immature survival, age at first reproduction, broods per lifetime, clutch size, lifespan; reproductive mode. | Weekly population size, reproduction-mode proportions, growth rate and temporal stability over 24 weeks. | Most complete same-study abiotic condition → individual life history → population dynamics bridge in this selected set. | Laboratory; one source clone; three replicate populations per regime; no natural food-web/resource variation; no follow-through of resting eggs to later recruitment. |
+| **Kanno et al. 2023, three stream fishes** | Field water temperature recorded hourly and water level daily over 28 months; one stream. | Body condition, somatic growth and survival probability. | Two vital rates estimated from mark–recapture; not full population growth or recruitment. | Strong field connection between environmental seasonality, condition and demographic rates across three sympatric species. | Temperature observational, not manipulated; mostly immature fish; no direct reproduction/recruitment endpoint; one stream. |
+| **Edeline et al. 2025, Japanese medaka** | Habitat complexity manipulated in outdoor ponds; food/body-size context relevant. | Body size/population structure measured. | Age-0+ production and age-1+ survival estimated; population growth estimated from age-structured rates. | Connects habitat context to age-specific demographic trade-offs. | Demographic rates are model-derived rather than full individual tracking; physiological condition and direct sensory mechanisms not measured. |
+| **Hixon et al. 2012, bicolor damselfish** | Long-term reef habitat complexity/refuge context; recruitment augmentation/reduction at selected reefs. | Growth, mortality and survival to adulthood; fecundity. | Recruitment, density dependence and population regulation/persistence indicators over eight years. | Broadest field life-stage and demographic coverage among these four cases. | No paired water-quality/resource budget or detailed physiological condition; recruitment manipulation had one reef per treatment, limiting causal generalisation. |
+
+### Integrated conclusion
+
+The four designs are complementary rather than interchangeable:
+
+- Adamczuk joins controlled abiotic exposure, individual life history and population dynamics, but has limited ecological realism and genetic breadth.
+- Kanno et al. join field temperature variation with condition, growth and survival, but stop before reproductive renewal.
+- Medaka join habitat complexity with age-specific production/survival and modelled population growth, but do not directly track individuals or detailed physiology.
+- Damselfish join field recruitment, survival, fecundity and population regulation over a long period, but lack the same-study environmental physiology/resource measurements.
+
+**The project-level gap is therefore now specific:** the selected evidence does not yet jointly track realistic environmental/resource variation, individual condition, reproduction and viable offspring, recruitment through later stages, and population persistence in one sufficiently replicated, long-term field system. This is not a claim that no such study exists in the wider literature; the current work has not systematically searched for every possible integrated design.
+
+### Sequencing decision
+
+The targeted search has supplied enough evidence to refine the synthesis. Stop broad searching on this question for now. Integrate these complementary designs into the broader organism–environment and renewal framework, and preserve the exact endpoint gaps. If future research is needed, target one missing link at a time—for example, reproductive recruitment following measured thermal/body-condition effects, or resource context during compensation after disturbance.
