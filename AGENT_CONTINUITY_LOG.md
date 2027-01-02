@@ -1943,3 +1943,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Work added:** Added the case table to the central matrix, a concise endpoint-crosswalk pointer, and a research-agenda entry.
 
 **Next:** Select one case with a strong traceable pressure-to-biological-outcome chain and one where human causation remains uncertain. Complete the chain and assess human need, benefits/burdens and alternatives from existing sources first. No broad human-impact survey.
+
+**Continuity Desk:** Posted the human-pressure/life-process bridge on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298935017. Fetch-back checks confirmed the case map and agenda update.
