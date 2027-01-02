@@ -373,3 +373,10 @@ The existing material gives complementary but incomplete chains. Water-quality r
 The central matrix now records a provisional, non-numerical framework for assessing flourishing at individual, population, community/ecosystem and Earth-system levels. It distinguishes biological condition and life-appropriate capacities from reproductive fitness, population persistence, ecosystem function and subjective welfare. It also records that dormancy and inactivity can be viable strategies rather than automatic signs of poor condition, while requiring evidence of viability and later outcomes.
 
 **Guardrail:** Do not invent one universal flourishing score. Use taxon-, life-stage- and context-appropriate evidence profiles; identify whose flourishing is being assessed, which outcomes were measured, who bears costs, and whether results persist through later stages and disturbances.
+
+
+## Stress test of context-specific flourishing distinctions
+
+Existing cases test the framework: fairy-shrimp resting eggs show dormancy can preserve future opportunities but do not prove every propagule later recruits; Macquarie perch show population persistence can coexist with high mortality and constrained growth/longevity; the 30-year desert rodent experiment shows aggregate function can be compensated temporarily while composition and future robustness change; and the Gammarus translocation shows statistical increase is not necessarily meaningful establishment.
+
+These cases support keeping dormancy, individual condition, population persistence, ecosystem function, biological establishment and flourishing distinct. No universal score is warranted.
