@@ -582,3 +582,61 @@ The more defensible and important gap is **continuity and ecological realism acr
 ### Sequencing decision
 
 A broad taxonomic survey is still not warranted. The existing evidence justifies a narrowly framed question for any further study search: **Which empirical studies since the 2020 review have followed non-consumptive predator-cue effects through population growth and into F1 reproduction or later recruitment, and do any also measure receiver-side mechanism or cue reliability?** Search should be restricted to that endpoint bridge, with species and ecosystem diversity recorded but not used to imply comprehensiveness. Do not repeat studies already in the LCSP crosswalk.
+
+
+## Targeted post-2020 evidence — multi-generation predator-risk and renewal bridges (2027-01-01)
+
+**Scope:** Narrow search for studies published since the 2020 Sheriff et al. review that extended predator-risk effects into population density, more than one generation, or F1 survival/recruitment-related endpoints. These are selected additions, not a systematic update of the review.
+
+### 1. *Daphnia magna* — rapid evolution of consumptive and non-consumptive predator effects (2024)
+
+“Rapid evolution of consumptive and non-consumptive predator effects on prey population densities, bioenergetics and stoichiometry,” *Journal of Animal Ecology* 93(7):906–917, DOI 10.1111/1365-2656.14110.
+
+- **Design:** Six clones from a pre-fish sediment period and six from a high-fish period in a resurrected natural pond population. Clones were common-garden cultured for three generations to reduce maternal carry-over before the experiment. Outdoor mesocosms compared no-fish controls, caged-fish treatments (non-consumptive risk only), and free-ranging fish (consumption plus risk). Five replicate mesocosms per treatment combination. Six weeks of selection represented approximately four to six Daphnia generations.
+- **Measured:** Population density, body size, bioenergetic/stoichiometric traits and clonal frequencies.
+- **Reported outcomes:** Caged and free-ranging fish reduced body size and population densities, especially in the high-fish-history Daphnia. Predator treatments changed clonal frequencies, indicating clonal sorting/rapid evolutionary change during the mesocosm period. Bioenergetic changes were associated with free-ranging fish, while stoichiometric effects occurred under both caged and free-ranging treatments.
+- **What it adds:** A relatively strong post-2020 bridge from non-consumptive predator exposure to population density and changes in genetic composition over multiple generations in outdoor mesocosms. It also shows prior evolutionary history modifies outcomes.
+- **Limits:** Mesocosm, not free-living field population; caged-fish exposure does not isolate cue modality or receiver mechanism; cue reliability was not experimentally varied; no direct F1 recruitment-to-adult or multigenerational field persistence endpoint. The 4–6 generations are mesocosm population turnover, not proof of stable long-term natural renewal.
+
+### 2. *Daphnia pulex* — predator-risk transmission across three generations and six broods (Zhou et al. 2022)
+
+“Inducible defensive traits of *Daphnia pulex* against predators are mainly determined by the offspring's environment rather than their mother's experience,” *Freshwater Biology* 67(7):1242–1254, DOI 10.1111/fwb.13914.
+
+- **Design and endpoints available from publisher abstract:** Three generations were cultured with or without fish kairomone until six broods of offspring were produced; life-history and morphological defensive traits were measured.
+- **Reported findings:** Offspring defensive traits were determined mainly by the offspring's own environment rather than maternal experience; traits across successive broods increased and then decreased. The study emphasises reversibility and differences across generations/broods.
+- **What it adds:** Demonstrates that maternal exposure does not simply determine offspring phenotype; current offspring environment can dominate, and transgenerational effects can vary across broods.
+- **Limits:** The accessible publisher record provided abstract-level methods/results only in this pass. The reported endpoints are traits, not population density, survival to adulthood, recruitment or persistence. Do not infer population renewal from multigenerational trait transmission alone.
+
+### 3. Small brown planthopper (*Laodelphax striatellus*) — parental risk exposure, F1 phenotype and predation survival (Wen & Ueno 2021)
+
+“Predator cue-induced plasticity of morphology and behavior in planthoppers facilitate the survival from predation,” *Scientific Reports* 11:16760, DOI 10.1038/s41598-021-96005-3.
+
+- **Design:** Parent and F1 generation experiments used caged rove beetle predators (*Paederus fuscipes*) and separated predator odor and visual cue treatments. Parents were exposed during development/adult stages; F1 offspring were reared in cue-free conditions in the transgenerational treatment. Five experimental replicates were used for the morph-proportion experiment; separate predation assays tested survival when macropters were attacked.
+- **Measured:** Wing morph (long-winged macropter vs short-winged brachypter), sex-specific morph proportions, attack behaviour and survival under predator attack.
+- **Reported findings:** Predator risk, especially caged-predator exposure and odor-related treatments, altered the proportion of long-winged females; effects differed between parent and F1 generation and among cue modalities. Previously threatened macropters in both parent and F1 generations had higher survival when attacked than unthreatened controls (approximately 47–50% vs 30–33% in the reported comparisons).
+- **What it adds:** Connects predator-risk exposure to a parental/F1 phenotypic effect and a directly tested survival consequence in an insect, broadening beyond aquatic Daphnia.
+- **Limits:** Small controlled laboratory system; F1 survival is survival during a predation assay, not population recruitment or population growth. It does not demonstrate how many offspring survive to reproduce, nor long-term population persistence.
+
+### 4. Colorado potato beetle — demographic model of risk-induced offspring provisioning (Mutz et al. 2024)
+
+“Predator densities alter the influence of non-consumptive effects on the population dynamics of an agricultural pest,” *Ecological Entomology* 49(3):306–318, DOI 10.1111/een.13303.
+
+- **Evidence type:** Demographic model combining results from mechanistic experiments; not a direct multi-generation population manipulation.
+- **Model inputs:** Predator exposure causes beetles to produce fewer offspring but increase offspring provisioning; provisioned larvae have higher survival when predators are present. The model varied predator density and projected beetle abundance across multiple generations.
+- **Reported result:** At low predator densities, non-consumptive effects strengthened predator suppression by up to 45%; at high predator densities, the additional NCE effect on population suppression was under 5%, likely because beetle density was already low. Effects depend on predator density and interactions between offspring number and provisioning/survival.
+- **What it adds:** Demonstrates theoretically how parental allocation and offspring survival can interact with predator density to affect population trajectories across generations.
+- **Limits:** Model projection rests on mechanistic experiment inputs and assumptions; it is not an observed multi-generation field population. The population consequence is modelled.
+
+### Synthesis of the post-2020 additions
+
+1. **The historical evidence gap is narrowing, not disappearing.** The 2024 *D. magna* mesocosm study directly follows non-consumptive predator effects into population density and clonal composition over approximately four to six generations. This is a meaningful addition beyond short-term phenotype studies.
+2. **Different studies close different parts of the chain.** *D. pulex* tracks defensive traits across generations/broods but not population density; planthoppers connect parental risk exposure to F1 phenotype and survival under attack but not recruitment; the Colorado potato beetle model connects offspring provisioning and survival to multi-generation population trajectories, but only through a model.
+3. **No located post-2020 study in this narrow search closes every link.** The selected additions do not jointly manipulate cue reliability, identify receiver-side detection/assessment, measure internal state and resource context, follow fitness components, and directly observe natural population renewal across multiple generations.
+4. **Population size and composition both matter.** The *D. magna* study shows predator exposure can change density and clonal frequencies. A population may therefore change not only in numbers but in genetic composition, potentially altering future responses. The measured clonal sorting is not itself proof of adaptive improvement or greater flourishing.
+5. **The original Sheriff et al. (2020) review remains useful as a historical baseline, not a current census.** It identified a small and highly controlled evidence base under its own inclusion criteria. Later studies add population-level mesocosm and multigenerational trait evidence, but the overall scope of current literature remains unquantified here.
+
+### Current bounded conclusion
+
+The strongest new empirical bridge in this pass is the *D. magna* outdoor mesocosm: non-consumptive predator exposure changed population density and clonal frequencies over several generations, with effects modified by historical predation regime. The *D. pulex* and planthopper studies add transgenerational phenotype and survival evidence, while the potato beetle study provides a modelled multi-generation demographic pathway. Together they show that the cue-to-renewal question is not empty; rather, its component links are distributed across designs and taxa. The unresolved task is to understand when these changes translate into sustainable recruitment and persistence under realistic ecological feedbacks, without assuming that higher density or a changed clone frequency equals flourishing.
+
+**Next:** Integrate these post-2020 examples into the determinant matrix, then pause expansion and compare all current population-level examples across experimental scale, generations followed, population endpoints, and receiver-side mechanism. No new broad search until that comparison identifies a material gap.
