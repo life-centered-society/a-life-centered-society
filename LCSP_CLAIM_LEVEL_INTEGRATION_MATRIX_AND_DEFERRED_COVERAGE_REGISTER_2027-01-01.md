@@ -1504,3 +1504,40 @@ Genetic/evolutionary capacity remains a cross-cutting modifier of conditions, re
 ### Next bounded step
 
 Select one case with the strongest traceable chain and one case where the human-causation link remains uncertain. For each, complete the full chain from activity/pressure to biological endpoint and record the human need, benefit/burden distribution and plausible alternatives. Prefer existing sources; run a narrow new search only for a clearly missing causal link. No broad human-impact survey.
+
+## Pilot comparison — one experimentally clear relationship-loss pathway and one uncertain human-attribution pathway (2027-01-01)
+
+**Purpose:** Test the human-pressure research chain on two existing cases without opening a broad impact survey.
+
+### Case A — Pollinator species removal: strong experimental link to plant reproductive function, incomplete real-world driver attribution
+
+- **Activity/pressure tested:** experimental removal of one pollinator species from subalpine meadow plots (Brosi & Briggs 2013).
+- **Affected relationship:** remaining pollinators changed floral fidelity and pollen-transfer behaviour.
+- **Life process:** pollen transfer and plant reproduction.
+- **Measured outcome:** plant reproductive function declined despite other potentially effective pollinators remaining.
+- **Evidence strength:** manipulative field experiment for the causal effect of losing that pollinator in the study system; supported by broader syntheses showing plant fertility depends variably on pollinator identity/diversity.
+- **Human-attribution boundary:** the experiment demonstrates the biological consequence of a species loss, not the real-world human cause of pollinator decline. Habitat conversion, pesticide exposure, disease, climate and other drivers require separate evidence.
+- **Human need / distribution:** the study does not assess the human need served by the land use, who benefits or bears costs, or whether alternative land-management practices would maintain both food production and wild pollinator functions.
+- **Candidate alternatives for later evidence review:** habitat and floral-resource continuity, protection of functionally complementary wild pollinators, reduced exposure to harmful chemicals, and agricultural designs that support pollinator habitat. These are research leads, not recommendations validated by this experiment.
+- **Unresolved biological endpoint:** viable seed quality, seedling establishment, adult recruitment and multi-generation plant population effects.
+
+### Case B — Streamflow variability and aquatic life stages: biological effects measured, human cause not established by the selected studies
+
+- **Observed pressure/context:** summer streamflow variability and severe drought in stream systems.
+- **Affected organisms/stages:** spring salamander larvae crossing metamorphosis; juvenile Coho salmon using pools/refuges during summer low flow.
+- **Measured outcomes:** lower survival through salamander metamorphosis with greater streamflow variability; spatially variable juvenile Coho survival and ecological-trap pools during drought.
+- **Evidence strength:** long-term field demographic records and mark–recapture; the biological relationship between hydrological conditions and stage-specific survival is directly supported in these study settings.
+- **Human-attribution boundary:** the selected studies do not establish that a particular dam, water withdrawal, land-use decision or other human activity caused the observed streamflow variability/drought exposure. Natural variability and broader climate drivers remain possible contributors.
+- **Human need / distribution:** water supply, irrigation, hydropower, flood management and other uses may be relevant in a catchment assessment, but these studies do not identify which need or beneficiary is involved.
+- **Evidence needed for attribution:** catchment hydrology and water-use records, dam/withdrawal operation, land-cover and groundwater changes, climate attribution where relevant, and a defensible counterfactual or comparative design.
+- **Candidate alternatives for later assessment:** environmental-flow regimes, demand management, groundwater protection, refuge protection and catchment restoration. Their ecological and social performance must be assessed rather than assumed.
+- **Unresolved biological endpoint:** survival through later life stages, reproduction, offspring survival and multi-generation recruitment after the measured juvenile/larval bottlenecks.
+
+### What the pilot teaches
+
+1. A controlled species-removal experiment can establish a causal biological effect without establishing the human activity responsible for real-world loss.
+2. A field association between environmental variability and survival can be robust without identifying whether the driver was natural, anthropogenic or mixed.
+3. Human needs and benefit/burden distribution are usually outside the scope of ecological experiments; they must be investigated separately and with affected people.
+4. Candidate alternatives should not be presented as proven solutions until their ecological outcomes, resource requirements, labour, access, rights and governance consequences are examined.
+
+**Method result:** The human-pressure chain is usable, but its links must be separately evidenced: human activity → exposure/context → organism/relationship → life stage/process → measured outcome → population/ecosystem consequence → human need and alternative. The next case should be selected only where a consequential link can be tested with existing or narrowly targeted evidence.
