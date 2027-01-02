@@ -480,3 +480,11 @@ The central matrix now traces five bounded pressure pathways: (1) pollinator los
 Two existing cases were used to test the human-pressure chain. **Pollinator species removal** provides a manipulative field experiment linking loss of one pollinator to altered behaviour of remaining pollinators and reduced plant reproductive function; it does not identify the real-world human drivers of pollinator decline or follow plants through recruitment. **Streamflow variability/drought** is linked in long-term field studies to salamander metamorphosis survival and juvenile Coho survival/refuge quality; the selected studies do not attribute the hydrological exposure to a specific human activity such as abstraction, dam operation or land-use change.
 
 **Method finding:** a biological effect can be causally established while the real-world human driver remains unknown; a field association can be strong while human attribution remains unresolved. Human needs, beneficiaries, burdens and alternatives require separate evidence and affected participation. The central matrix contains the full two-case chain and limits.
+
+## Direct management treatment versus uncertain field-pressure attribution
+
+The Henning et al. (2018) reconstructed-prairie field experiment manipulated nitrogen addition and fungicide application and measured changes in AMF fungal richness/sporulation and plant-community measures. It directly tests human-relevant management inputs, but stops before propagule viability, infectivity, plant reproductive success or next-generation recruitment; the study also does not assess the human need or beneficiaries motivating such inputs.
+
+By contrast, spring-salamander and juvenile-Coho field studies link streamflow variability/drought to life-stage survival, but do not identify the specific human activity responsible for the hydrological exposure.
+
+**Method distinction:** experimental manipulation of a management-relevant input is not the same as documenting its real-world use, purpose and distribution of costs/benefits. Observing an environmental stressor and its biological consequences does not identify its human cause.
