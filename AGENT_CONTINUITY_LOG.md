@@ -1803,3 +1803,13 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next:** Compare these studies with existing medaka and damselfish cases by environmental context, life stages, endpoints, ecological realism and direct versus model-estimated outcomes. No new broad search.
 
 **Continuity Desk:** Posted the targeted abiotic-condition/life-history evidence handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298751831. Matrix and endpoint crosswalk additions were fetched back and verified.
+
+### 2027-01-01 — Comparative integration of four condition-to-demography designs
+
+**Compared:** Adamczuk (2020) *Daphnia magna* thermal-regime experiment; Kanno et al. (2023) three stream-fish field mark–recapture study; Edeline et al. (2025) medaka habitat-complexity study; Hixon et al. (2012) bicolor damselfish eight-year demographic study.
+
+**Finding:** The four designs are complementary. Adamczuk joins manipulated temperature, individual life history and population dynamics but is laboratory-based, one clone and food-controlled. Kanno et al. join field temperature with body condition, growth and survival but not reproduction/recruitment. Medaka join habitat context with estimated age-specific production/survival and population growth. Damselfish provide long-term field recruitment, survival, fecundity and population regulation but not detailed physiological/resource measurements.
+
+**Refined project-level gap:** No selected case jointly tracks realistic environmental/resource variation, individual condition, reproduction/viable offspring, recruitment through later stages and population persistence in a sufficiently replicated long-term field system. This is not a global literature-absence claim.
+
+**Sequencing:** Stop broad searching on this question for now. Integrate the complementary designs into the organism–environment and renewal synthesis, preserving endpoint distinctions. Future search only for a specific missing link.
