@@ -1931,3 +1931,15 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next bounded integration:** Use the integrated life-first evidence to map human pressures onto specific life-cycle, partner, genetic and ecological processes in a small number of existing cases. Distinguish direct evidence, association, projection and value judgement; do not infer social rules directly from biological patterns.
 
 **Continuity Desk:** Posted the final genetic endpoint-crosswalk handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298917174. Fetch-back confirmed the detailed genetic endpoint table and summary pointers.
+
+### 2027-01-01 — Human-pressure bridge to life-cycle and ecological processes
+
+**Scope:** Applied the user-confirmed foundational research principle to a small set of existing LCSP cases; no new literature search.
+
+**Cases mapped:** Pollinator loss → pollen transfer/seed quality/plant reproduction; hydrological change/drought → salamander metamorphosis, fish refuge survival and recolonisation; agricultural soil management/nutrient/chemical inputs → fungal propagules, host colonisation, soil-fauna reproduction and microbial/protist responses; marine heat stress → coral symbionts, bleaching, mortality and recruitment; habitat conversion/fragmentation → stage-specific habitat and partner dependencies.
+
+**Main safeguard:** Several studies establish biological effects of conditions or experimental removals but do not identify the human activity causing the exposure. Pressure attribution, biological mechanism, life-stage endpoint and population consequence must remain separate. Human needs, benefit/burden distribution and less harmful alternatives require their own evidence and meaningful participation; biology alone cannot settle social/ethical choices.
+
+**Work added:** Added the case table to the central matrix, a concise endpoint-crosswalk pointer, and a research-agenda entry.
+
+**Next:** Select one case with a strong traceable pressure-to-biological-outcome chain and one where human causation remains uncertain. Complete the chain and assess human need, benefits/burdens and alternatives from existing sources first. No broad human-impact survey.
