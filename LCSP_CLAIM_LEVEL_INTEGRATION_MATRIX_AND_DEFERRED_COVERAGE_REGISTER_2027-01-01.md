@@ -209,3 +209,66 @@ Environmental cues and conditions can influence when organisms enter major life-
 - Keep the deferred taxa/habitats register intact; these examples do not establish broad taxonomic coverage.
 
 **Status:** This pass strengthens the cue-to-life-history and offspring-outcome bridge and narrows, but does not close, the gap to population renewal. It is a selected-source integration, not a systematic review or independent specialist validation.
+
+
+## Cue reliability, environmental assessment and competing information — integration pass
+
+**Research question:** How does an organism assess environmental conditions and cues when they are noisy, conflicting, temporally separated from the conditions they predict, or no longer reliable—and what are the consequences for plasticity, life-history transitions, reproduction and population persistence?
+
+### Core distinctions
+
+- **Environmental stimulus:** a feature or condition that changes an organism's phenotype or physiology, whether or not it provides predictive information.
+- **Environmental cue:** a feature that predicts or signifies some relevant environmental condition and can be used in assessment. A cue's predictive value is context- and timescale-dependent.
+- **Signal:** a feature produced or modified by an organism that can affect a receiver; do not label every environmental cue a signal.
+- **Environmental assessment:** detection and evaluation of cues before a behavioural, developmental or physiological response. This term does not imply conscious thought or a nervous system.
+- **Phenotypic plasticity:** environmentally associated phenotype change; it is not automatically adaptive, beneficial, or unlimited.
+- **Cue reliability:** how well a cue predicts the future condition or selective environment relevant to the response. Reliability can vary across locations, times, populations and cue-to-outcome lags.
+
+Hill, Pfennig & Pfennig (2024), *Development* 151, dev203101, DOI https://doi.org/10.1242/dev.203101, explicitly distinguish environmental stimuli from predictive cues and emphasize that assessment can be difficult to observe even when the phenotype is visible. They note that unreliable cues or limits on detecting reliable cues in noisy environments can produce maladaptive responses or failure to respond when beneficial. The review discusses the potential use of multiple complementary or redundant cues. This is a review and conceptual synthesis, not a single experimental demonstration of a universal assessment mechanism.
+
+### Evidence that sharpens the integration
+
+| Source | Evidence type and finding | What it adds | Limit |
+|---|---|---|---|
+| Schneider (2022), “Characterization, costs, cues and future perspectives of phenotypic plasticity,” *Annals of Botany* 130:131–148, DOI https://doi.org/10.1093/aob/mcac087 | Review. Plant plasticity depends on genotype, trait, environment, interactions and costs; timing, specificity and duration matter. It describes signal-detection/threshold concepts and examples where environmental change degrades cues or breaks cue–selection-environment correlations. | Adds receiver-side assessment, thresholds, noise, costs and ecological/evolutionary traps to the cue → response chain. | Plant-focused review; mechanisms of perception and interpretation remain poorly understood in many cases. Review-level evidence should not be mistaken for direct cross-taxon experimental confirmation. |
+| Reed et al. (2010), “Phenotypic plasticity and population viability: the importance of environmental predictability,” *Proceedings of the Royal Society B* 277:3391–3400, DOI https://doi.org/10.1098/rspb.2010.0771 | Stochastic individual-based population model. When cue and future optimum were tightly correlated, plasticity buffered fitness and population size. With weaker cue correlation and high environmental variability, strong plasticity reduced population size and increased extinction probability. | Directly models the bridge from cue reliability through individual plasticity to population dynamics, demonstrating that stronger responsiveness is not always safer. | Model result, not an empirical population manipulation; conclusions depend on model structure and assumptions. |
+| Jackson, Pawar & Woodward (2021), “The Temporal Dynamics of Multiple Stressor Effects: From Individuals to Ecosystems,” *Trends in Ecology & Evolution* 36:402–410, DOI https://doi.org/10.1016/j.tree.2021.01.005 | Review/opinion synthesis. Multiple stressors rarely overlap perfectly in time; order and temporal overlap affect ecological memory from genes to ecosystems, and organisms with different generation times experience sequences differently. | Shows that “multiple conditions at once” is too narrow: the order, spacing and sequence of stressors can change response and recovery. | Synthesis and conceptual framing; it does not supply one universal temporal interaction rule. |
+| Schneider (2022), same review; and Hill et al. (2024), above | Reviews synthesize examples where degraded cues, altered cue–environment correlations or limited detection can yield maladaptive plasticity; multiple cues may sometimes improve assessment. | Establishes cue mismatch and detection limits as necessary countercases in LCSP's model. | The size and direction of effects remain organism- and context-specific. |
+
+### Integration findings and qualifications
+
+1. **More responsiveness is not always better.** Plasticity can help when cues reliably forecast relevant conditions, but excessive or mistimed responsiveness can reduce fitness and population persistence when cue reliability declines. This is supported by a population model (Reed et al. 2010) and by broader reviews, not a universal empirical rule.
+2. **Cue reliability is relative to the future outcome being predicted.** A cue may predict one environmental variable but not the selective conditions that determine reproductive success. “Accurate cue” must therefore specify what it predicts, for whom, over what time lag and at what spatial scale.
+3. **Time lag matters.** Environmental stochasticity and changes in internal state during the interval between cue detection and response can weaken the value of anticipatory plasticity. This is a proposed constraint discussed in recent review literature; the strength of the effect must be assessed in each system.
+4. **Multiple cues can help, but are not automatically better.** Complementary or redundant information may improve assessment, but cues can conflict, be correlated, share noise, or predict different components of the future environment. A response to one cue may be maladaptive if another unmeasured condition constrains the outcome.
+5. **Stressors have sequences, not only simultaneous combinations.** Exposure order, spacing and overlap can influence ecological memory and subsequent responses. Organisms with different life spans/generation times experience the same external sequence differently.
+6. **Plasticity itself has limits and costs.** Not every genotype is plastic for every trait; traits can respond differently; timing, specificity, duration and resource costs matter. A phenotypic change is not evidence of adaptation without fitness-relevant outcome data.
+7. **An ecological/evolutionary trap is a cue–outcome mismatch.** A formerly predictive cue may persist after the relationship between cue and favourable future conditions has changed. This is particularly relevant under rapid environmental change, pollution, habitat alteration and disrupted seasonal patterns; evaluate each proposed example individually.
+
+### Refined working pathway
+
+Environmental conditions and organism-produced signals → available stimuli/cues and noise → detection and assessment (including thresholds, cue weighting and internal state) → response choice, plasticity or non-response → life-history transition and resource allocation → individual survival/reproduction and offspring outcomes → population dynamics and future renewal.
+
+This is an analytical map, not a universal linear mechanism. Some conditions act directly as physiological constraints without predictive assessment; some responses are automatic; organisms differ in sensory and regulatory architecture; feedback can alter cue reliability itself.
+
+### Questions for the next integration pass
+
+- Which existing LCSP studies measure two or more cues simultaneously, and do they test interaction, weighting or conflict rather than merely apply multiple treatments?
+- Which studies separate predictive cues from direct environmental stimuli?
+- Where is cue reliability experimentally manipulated, rather than inferred from natural correlation?
+- Which studies quantify the time lag between cue detection and the future condition, and test whether the cue–outcome relationship changes?
+- Are response thresholds, false positives, false negatives or non-response measured?
+- Do any studies connect those assessment mechanisms to actual reproductive success, recruitment or multigenerational population persistence?
+- Which stressor-sequence studies connect exposure order and ecological memory to later life-history transitions?
+
+### Evidence status
+
+The distinction between stimulus, cue, assessment and plastic response is supported by peer-reviewed conceptual/review literature. The population consequences of cue reliability are illustrated by a formal demographic model. Temporal sequencing of multiple stressors is supported as an important research framework by review literature. These sources strengthen the conceptual model and identify testable predictions; they do not establish that all organisms use predictive cue assessment, nor that multiple-cue integration is universally beneficial.
+
+**Sources accessed for this pass**
+- Hill, K.A.P., Pfennig, K.S. & Pfennig, D.W. (2024). Assessment and the regulation of adaptive phenotypic plasticity. *Development* 151, dev203101. https://doi.org/10.1242/dev.203101
+- Schneider, H.M. (2022). Characterization, costs, cues and future perspectives of phenotypic plasticity. *Annals of Botany* 130(2):131–148. https://doi.org/10.1093/aob/mcac087
+- Reed, T.E. et al. (2010). Phenotypic plasticity and population viability: the importance of environmental predictability. *Proceedings of the Royal Society B* 277:3391–3400. https://doi.org/10.1098/rspb.2010.0771
+- Jackson, M.C., Pawar, S. & Woodward, G. (2021). The Temporal Dynamics of Multiple Stressor Effects: From Individuals to Ecosystems. *Trends in Ecology & Evolution* 36(5):402–410. https://doi.org/10.1016/j.tree.2021.01.005
+
+**Status:** This integration clarifies cue reliability, assessment, mismatch, plasticity costs and temporal stressor sequences. It adds a modelled bridge to population persistence but does not close the empirical, multigeneration, cross-taxon chain. It is a targeted literature integration, not a systematic review or independent specialist validation.
