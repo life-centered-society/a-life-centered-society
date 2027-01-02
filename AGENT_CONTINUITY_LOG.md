@@ -1841,3 +1841,13 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Sequencing:** Keep this as a comparative guardrail within the organism–environment synthesis. No broad “cooperation in nature” survey. Future work should be mechanism-specific only when a relationship materially affects a current claim.
 
 **Continuity Desk:** Posted the Priority 3 relationship-mechanism handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298786954. Fetch-back checks confirmed the detailed matrix and endpoint-crosswalk additions.
+
+### 2027-01-01 — Integrated synthesis of the three priority joins
+
+**Purpose:** Consolidate Priority 1 (conditions/resources → life stages → population renewal), Priority 2 (disturbance/compensation → future renewal capacity), and Priority 3 (relationship mechanisms → participant-specific costs/benefits → outcomes).
+
+**Synthesis:** These are interacting dimensions, not separate programmes. Conditions/resources shape life-stage transitions; relationships redistribute information, resources, exposure and costs; disturbance/recovery alters future conditions, relationships, reserves and renewal capacity. Feedback connects them. Biological cue detection is one mechanism within the broader organism–environment account, not the whole framework.
+
+**Multi-level outcome safeguard:** Keep individual condition/flourishing, life-stage success, population renewal, community/ecosystem condition and Earth-system context distinct. No single metric can stand in for all levels; positive outcomes at one level may coexist with losses at another.
+
+**Status:** Connected selected evidence map, not systematic review, universal model or complete life coverage. Deferred taxa/habitats remain active. Next: test the synthesis against the wider life-first portfolio, selecting cases for meaningful connections, counterexamples or missing processes rather than broad category-filling.
