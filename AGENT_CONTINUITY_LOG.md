@@ -1600,3 +1600,16 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Status:** Updated central matrix and endpoint crosswalk. No evidence grade upgraded; no universal model validated; deferred taxa, habitats and processes remain on the register.
 **Continuity handover:** The determinant-level pass was also posted to Agent Continuity Desk Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298545051. Fetch-back verification confirmed the new matrix and crosswalk sections.
 
+
+
+### 2027-01-01 — Source-level verification of four cue/context studies
+
+**Scope:** Publisher-hosted full text was examined for Falik et al. (2022) buffalo grass and Benkwitt (2017) reef fish, and for Tian et al. (2026) Daphnia pulex. Gu et al. (2020) Daphnia mitsukuri was accessible only as a ScienceDirect preview/abstract; full methods/results could not be independently checked.
+
+**Important corrections:** (1) Daphnia pulex cue and competition datasets are separate experiments; competition outcomes were linked analytically, and food concentrations differed. Do not call this a single cue-manipulated population experiment or assert demonstrated mediation. (2) Buffalo-grass survival/performance tests used Stenotaphrum secundatum; ABA-deficiency tests used pea, with low replication. Do not transfer the specific ABA mechanism to buffalo grass as established fact. (3) Reef-fish counts measured settlement distribution because recruits were removed daily; they do not measure post-settlement survival or adult recruitment. Chemical and some visual cues were delivered together. (4) Daphnia mitsukuri remains abstract/preview-only; population-density result and trait associations cannot be fully appraised without full methods/results.
+
+**Added:** Source-verification addendum to central integration matrix and compact corrections to study/endpoint crosswalk. The corrections preserve direct findings, authors' interpretations, and LCSP cross-study inferences as separate categories.
+
+**Synthesis:** The cases show context dependence across species, genotypes, density, cue duration/relay and subsequent environmental conditions. They do not demonstrate one complete, universal cue-to-renewal pathway. No evidence grade upgraded.
+
+**Next:** Seek the complete D. mitsukuri paper only if access is available through a legitimate source; otherwise retain the limitation. Then review whether the remaining evidence actually requires a narrowly targeted study search. Continue integration before expansion.
