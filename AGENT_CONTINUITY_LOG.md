@@ -1771,3 +1771,14 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Important trade-offs:** Tree-swallow growth/behaviour did not establish significant recruitment benefit; stickleback offspring growth and survival had different optima; medaka young-fish production and older survival moved in opposite directions; buffalo-grass preparation carried costs under benign conditions. This supports endpoint-specific, stage-aware synthesis.
 
 **Next:** Compare the strongest existing cases for joint measurement of organism condition, later reproduction/recruitment and population outcome, checking whether exposure/resource context is measured in the same study. Only if a material gap remains should one targeted search be run. No broad water-quality, cue ecology or aquatic-demography survey.
+
+
+### 2027-01-01 — Working evidence framework for context-specific flourishing
+
+**Purpose:** Make the life-first survival/flourishing distinction more operational after Priority 2 integration, without imposing one universal metric across all living systems.
+
+**Work added:** Added a provisional evidence framework to the central matrix and a concise pointer in the endpoint crosswalk. It distinguishes individual condition and life-appropriate capacities; population renewal/persistence; community relationships; ecosystem/Earth-system conditions; dormancy/inactivity; reproductive fitness; and subjective welfare/experience where relevant.
+
+**Guardrails:** Reproduction is not a required criterion for every individual or life stage; dormancy can preserve viability and future options; population abundance does not prove renewal; ecosystem function does not establish every organism's condition; reproductive fitness is not identical to individual welfare; subjective experience is not inferred from adaptive behaviour or physiology. No universal flourishing score is proposed.
+
+**Next:** Test this working framework against a few contrasting existing cases (for example, dormant propagules, a persistent but demographically constrained fish population, and a community maintaining function through compensation) and identify whether any criteria need revision. No broad new survey.
