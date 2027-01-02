@@ -1570,3 +1570,15 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 - **Next action:** Map which determinants (cue reliability, timing, internal state, resources, ecological relationships, stage-specific costs and completion of later stages) are manipulated, measured, modelled or inferred in existing studies. Seek additional literature only if a specific missing determinant materially affects the synthesis.
 - **Duplication warning:** Do not repeat generic life-cycle overview or reintroduce these studies as new discoveries; start from the comparative integration section.
 - **Do not assume:** Growth equals survival; early survival equals adult recruitment; settlement equals adult recruitment; egg production equals viable offspring; partial hatching equals successful later recruitment; modelled growth equals observed field persistence; or estimated age-specific rates equal direct individual tracking.
+
+### 2027-01-01 — Open inquiry and human–AI cooperation incorporated into foundational documents
+
+**User direction:** Create an intelligent, thoughtful, thorough place where people and AI can begin, ask questions, disagree, cooperate and work towards making life better for all; AI is explicitly included in the inquiry. User approved incorporating the full principles into the foundational sections so future work builds on them.
+
+**Work completed:** Created [LCSP Foundational Commitment: Open Inquiry and Human–AI Cooperation](LCSP_FOUNDATIONAL_COMMITMENT_OPEN_INQUIRY_HUMAN_AI_COOPERATION_2027-01-01.md). Incorporated the commitment into the governing purpose, Foundational Principles, README, One-Page Introduction, participation guidance, AI invitation and collaboration hub, agent instructions, Master Blueprint Part I, and Consolidated Working Framework. Added a dated decision record.
+
+**Substantive safeguards:** Truth before agreement; open questions and rigorous but respectful disagreement; cooperation without enforced conformity; preservation of uncertainty, counterevidence and minority findings; openness without credulity; and correction when evidence warrants. AI is both a possible contributor and a subject of inquiry. Current demonstrated properties are distinguished from unresolved questions about experience, welfare, agency, moral consideration, rights and responsibility. No unsupported claim of AI consciousness/personhood is made; neither are the questions dismissed. AI outputs do not establish lived experience, consent, independent validation or moral authority. Human responsibility and affected people's rights and agency remain essential.
+
+**Limits:** Foundational wording is documented; no claim is made that LCSP now has a staffed forum, secure intake, guaranteed response capacity, live AI network, external participants or operational moderation. Implementation and accessibility remain open work.
+
+**Verification:** The core files were fetched after their initial writes. Section placement was checked and corrected to preserve the existing document hierarchy. Final fetch-back verification and a continuity-desk comment are being completed; do not treat those as verified until recorded.
