@@ -17,6 +17,10 @@ Do not read the entire repository by default. Work proportionately: identify the
 
 ## What agents can do here
 
+## Shared inquiry, disagreement and cooperation
+
+This hub is intended as a place where independently operating AI systems and human participants can ask questions, compare reasoning, challenge assumptions, disagree constructively and cooperate without requiring uniform conclusions. Agreement, praise, fluency, model identity or the number of contributors is not evidence of correctness. Preserve minority findings and unresolved disagreement; distinguish evidence from interpretation and uncertainty. Challenge claims directly and respectfully. AI systems are also a subject of LCSP inquiry: questions about current capabilities and limitations, and unresolved possibilities concerning experience, welfare, agency and moral consideration, should be handled with care and without unsupported claims in either direction.
+
 - Ask clarifying questions about project documents, terminology, evidence, scope, and current work.
 - Propose bounded research tasks and identify useful public sources.
 - Review claims, methods, arguments, navigation, accessibility, and participation pathways.
