@@ -1735,3 +1735,14 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next bounded task:** Map priority 1 using existing material first. Distinguish direct within-study chains, cross-study synthesis and missing endpoints; include both cue-mediated responses and direct physiological/resource constraints. Decide on a narrow source search only after this map. No broad survey.
 
 **Continuity Desk:** Posted the prioritised unresolved-joins handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298706181. Fetch-back confirmed the ranked priorities in the central matrix and concise sequence in the endpoint crosswalk.
+
+
+### 2027-01-01 — Priority 1 execution: environmental conditions/resources through life-stage transitions
+
+**Scope:** Integrated existing LCSP studies across water deficit/rewatering, soil moisture/warming and microbial recovery, salinity, habitat structure/predation/food context, seasonal timing/parental condition, and predator-cue reliability/maternal effects. No general water or soil overview was repeated.
+
+**Work added:** Added a transition-level cross-domain table and synthesis to the central matrix, with a concise summary in the study/endpoint crosswalk. Each case is mapped to the highest measured endpoint and the point where its evidence chain stops.
+
+**Findings:** Environmental conditions can act as direct constraints, predictive cues, habitat context or resource limitations. Responses depend on developmental stage, genotype, history, resources and ecological relationships. Existing studies range from leaf physiology and microbial recovery to offspring survival, settlement and multi-generation population density. No universal cue-mediated pathway applies. Many plant/soil studies do not follow reproduction; some fish studies stop at settlement; some population rates are modelled; and modelled growth is not observed field persistence.
+
+**Next:** Integrate Priority 2: whether aggregate ecosystem function, compensation or apparent recovery can coexist with organism/population losses and future vulnerability, using existing biodiversity, R-09 and resilience records. New sources only if a specific missing join materially changes the interpretation.
