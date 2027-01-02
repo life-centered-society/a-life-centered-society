@@ -1346,3 +1346,25 @@ Do not start new broad surveys of water, protists, fish, fungi, pollination, pre
 ### Framework status
 
 The existing context-specific framework remains adequate for these cases; no universal score or new common welfare metric is warranted. One practical emphasis is strengthened: **measure the transition that is actually limiting**, rather than assuming that visible activity, adult presence, growth or propagule counts reveal the state of the whole life cycle. Keep subjective welfare/experience as a separate evidence question where relevant.
+
+## Extended flourishing stress test — partner replacement and ecological recovery (2027-01-01)
+
+**Purpose:** Apply the context-specific flourishing framework to existing pollinator, predator, host–symbiont and ecological-recovery evidence. This is a conceptual integration of current LCSP records, not independent reappraisal of every source.
+
+| Case | What the existing evidence measures | What it demonstrates for flourishing and renewal | What must not be inferred |
+|---|---|---|---|
+| **Pollinator loss and replacement** | Pollinator identity/behaviour, single-visit effectiveness, pollen transfer, fruit/seed set, seed mass/quality, and selected plant fertility outcomes. | A plant may receive visits while compatible pollen transfer, seed quality or later recruitment remains inadequate. Remaining pollinators may change behaviour after a partner is lost; complementarity can matter more than species count. | Visitation, pollinator presence or seed number alone does not establish viable offspring, seedling establishment, adult recruitment or population persistence. Honeybees are not universal substitutes for wild pollinators. |
+| **Predator loss, replacement and trophic regulation** | Predator identity/diversity, prey abundance/survival/behaviour, plant damage/biomass, and selected long-term kelp/willow outcomes. | Predator effects depend on identity, phenology, functional traits, intraguild interactions and physical context. Behavioural risk effects can matter without prey being killed. Predator return may not restore a system if hydrology or other feedbacks have changed. | Predator richness is not always better; a trophic cascade is not universal; prey suppression does not prove downstream recruitment or flourishing; restoration is not simply the reverse of removal. |
+| **Host–symbiont switching** | Orchid germination/development with different fungi; experimental aphid symbiont replacement; coral symbiont shuffling and inheritance in selected systems. | A partner may be required at one stage but not another; replacement can be possible yet highly specific. Changes in symbiont composition may persist into offspring in some corals, but the adaptive or demographic value must be measured. | Partner presence, molecular detection, one improved trait or transgenerational inheritance does not prove full development, survival, reproduction, offspring recruitment or population recovery. |
+| **Ecological recovery and succession** | Recovery debt, abundance/biomass/diversity/composition, wetland structure and function, forest succession, long-lived plant population structure, coral physiology/recruitment, soil bacterial succession. | Recovery is multidimensional and asynchronous. Abundance, biomass, composition, organismal condition, population renewal and ecosystem processes can recover at different rates. Some systems reorganise into persistent alternative states. | Return of one metric or a visually similar community does not establish full recovery or flourishing. A changed state is not automatically unhealthy, but persistence/function alone does not prove all organisms and life stages are doing well. |
+
+### Result of this stress test
+
+The context-specific flourishing framework remains adequate. These cases reinforce four requirements:
+
+1. Assess the actual mechanism and its effectiveness, not merely the presence of a partner or interaction.
+2. Trace consequences through the relevant life stages, including offspring quality and recruitment where population renewal is the claim.
+3. Identify who benefits, who bears costs and which functions or participants are omitted.
+4. Evaluate persistence across realistic time horizons and subsequent disturbances, while allowing for viable alternative ecological trajectories.
+
+No universal flourishing score, partner-replacement rule or recovery threshold is justified. The practical outcome is a more explicit requirement to assess the full chain from relationship or restoration intervention to participant-specific condition, life-cycle completion and future ecological capacity.
