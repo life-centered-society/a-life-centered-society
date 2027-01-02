@@ -1793,3 +1793,11 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next:** Apply the same questions to selected plant, microbial and animal cases where system-level function is paired with organism-level outcomes. Do not assume identical indicators across taxa.
 
 **Continuity Desk:** Posted the flourishing-framework stress-test handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298746049. Fetch-back confirmed the four contrasting cases in the central matrix and the summary in the endpoint crosswalk.
+
+### 2027-01-01 — Targeted evidence added: abiotic conditions, life history and population dynamics
+
+**Studies added:** (1) Adamczuk (2020), *Daphnia magna*, DOI 10.1016/j.scitotenv.2020.137963: 24-week laboratory manipulation of stable/synchronous/stochastic warm-cold water temperature; weekly population size and reproductive mode plus individual immature mortality, age at first reproduction, brood frequency, clutch size and lifespan. One source clone, three replicate populations per regime, ample controlled food; no field food-web context or later resting-egg recruitment. (2) Kanno, Kim & Pregler (2023), *Oikos*, DOI 10.1111/oik.09685: 28-month field mark–recapture study of three stream fishes; hourly temperature and daily water level, body condition, growth and survival estimates. Temperature effects were species-specific; survival declined with temperature in all three, growth differed. No reproduction/recruitment endpoint; one stream and model-estimated vital rates.
+
+**Revised gap statement:** A direct abiotic-condition → individual life-history → population-dynamics link exists in the wider literature, especially in Adamczuk's controlled *Daphnia* experiment. Kanno et al. add a field bridge from seasonal temperature to condition, growth and survival. The unresolved question is transferability/completeness under realistic resources and ecological relationships, viable offspring/recruitment, multiple genotypes/population histories and longer-term persistence.
+
+**Next:** Compare these studies with existing medaka and damselfish cases by environmental context, life stages, endpoints, ecological realism and direct versus model-estimated outcomes. No new broad search.
