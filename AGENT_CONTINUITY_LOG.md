@@ -1905,3 +1905,15 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next:** Connect genetic/evolutionary evidence to existing partner-loss, recovery and life-cycle records, asking where genotype/Ne/gene flow changes measured survival, reproduction, recruitment or ecosystem function. No broad genetic survey.
 
 **Continuity Desk:** Posted the genetic/evolutionary persistence integration handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298889965. Fetch-back confirmed the matrix, endpoint-crosswalk and agenda additions.
+
+### 2027-01-01 — Genetic evidence connected to partner relationships and ecological recovery
+
+**Task:** Test whether current genetic/evolutionary evidence is connected to partner-loss/replacement, dormant reserves, recolonisation and recovery/succession records.
+
+**Work added:** Added a cross-domain table to the central matrix and a concise summary to the endpoint crosswalk; updated the research agenda.
+
+**Direct joins found:** Daphnia genotype × alarm-cue effects on life-history/competition; AMF genotype × host/phosphorus effects; coral symbiont shuffling represented in eggs; Oenothera seed-bank genetic re-emergence; microbial dormancy/co-evolution; and wild guppy genetic rescue linked to survival, reproduction and population growth.
+
+**Remaining gap:** Many partner/recovery studies measure function or demography without genetic variation, Ne or ancestry; genetic studies often stop before full recruitment or ecosystem outcomes. The guppy study is strong but narrow. Dormant genetic memory or genotype-by-context response does not itself prove improved fitness or evolutionary change.
+
+**Next:** Build a final claim-level crosswalk of existing studies jointly measuring genetic variation/ancestry/Ne, organismal performance, reproduction/recruitment and ecological function/recovery. Target new evidence only if a consequential missing connection remains. No broad genetic survey.
