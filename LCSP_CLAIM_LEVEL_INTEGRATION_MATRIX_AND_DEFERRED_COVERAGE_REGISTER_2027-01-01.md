@@ -552,3 +552,33 @@ In the currently mapped studies, successful renewal is most plausibly shaped by 
 4. The earlier crosswalk should retain *D. mitsukuri* as **abstract/preview-only**, *D. pulex* as **two linked but separate datasets**, buffalo grass as **grass ecological experiment plus pea mechanism experiment**, and reef fish as **settlement rather than post-settlement survival**.
 
 **Status:** Source-access and causal-boundary corrections added. No universal mechanism or general taxonomic claim established.
+
+
+## Focused literature-context check — how often cue effects reach population outcomes? (2027-01-01)
+
+**Purpose:** Check whether the apparent mechanism-to-demography gap in the selected LCSP studies is merely an artefact of our small sample, using a directly relevant review and one established demographic model. This is a narrow literature-context check, not a new systematic review.
+
+### Sheriff, Peacor, Hawlena & Thaker (2020), “Non-consumptive predator effects on prey population size: A dearth of evidence,” *Journal of Animal Ecology* 89:1302–1316, DOI 10.1111/1365-2656.13213
+
+- The review reports that an intensive literature search found only 10 studies that examined how predator-induced prey trait changes translated into prey population size at the time of its search.
+- It reports that this small set was largely drawn from controlled laboratory or mesocosm systems, which do not reproduce the full complexity and feedbacks of natural settings.
+- Of those studies, three allowed reproduction, mortality and recruitment to occur, but ended before the F1 generation could produce offspring.
+- The authors explicitly argue that effects at one level (phenotype or individual fitness components) cannot be assumed to propagate to the next (population growth or population size); environmental context and compensatory feedbacks can weaken or redirect those transitions.
+- **Scope qualification:** This is a 2020 review of non-consumptive predator-risk effects, not all environmental cues, all taxa, or the complete literature available in 2027. The count of 10 is the review's result for its search and inclusion criteria, not a current global census. The 2026 *Daphnia pulex* paper and the 2020 *D. mitsukuri* study in the LCSP set illustrate later/other work, but neither establishes a complete natural multigenerational pathway.
+
+### Reed et al. (2010), “Phenotypic plasticity and population viability: the importance of environmental predictability,” *Proceedings of the Royal Society B* 277:3391–3400, DOI 10.1098/rspb.2010.0771
+
+- This is a stochastic individual-based population model, not a field experiment.
+- It explicitly varied the correlation between an environmental cue and the future phenotypic optimum, alongside environmental stochasticity and strength of plastic response.
+- When cue and optimum were tightly correlated, plasticity buffered absolute fitness and population size. When correlation weakened under high environmental variability, strong plasticity reduced population size and increased extinction probability.
+- **Contribution:** Provides a clear demographic-theory bridge between cue reliability, plastic response and population viability. It is a model result; it does not demonstrate that a particular wild population followed this pathway.
+
+### Revised gap assessment
+
+The gap is no longer appropriately described as merely “the selected studies do not connect cues to population outcomes.” Several studies do make partial links: *D. mitsukuri* links multiple predation-cue treatments, individual traits/grazing and laboratory population abundance within a growing-population experiment (the accessible publisher record provides abstract and partial section excerpts, not a fully appraisable complete text); reef fish connect predator exposure to field settlement distribution; buffalo grass connects neighbour root cueing to subsequent survival time and growth/performance; and *D. pulex* links an individual cue experiment analytically to a separate competition dataset.
+
+The more defensible and important gap is **continuity and ecological realism across levels**: how often do studies independently manipulate cue identity/reliability or timing, identify or measure receiver-side assessment, measure internal state/resources and ecological context, follow the resulting fitness components and population growth, and continue long enough to observe offspring of the next generation or natural recruitment/persistence? Sheriff et al. (2020) provide a published historical indication that direct predator-risk-to-population studies were scarce under their search criteria, but the review cannot establish current prevalence across all cue ecology.
+
+### Sequencing decision
+
+A broad taxonomic survey is still not warranted. The existing evidence justifies a narrowly framed question for any further study search: **Which empirical studies since the 2020 review have followed non-consumptive predator-cue effects through population growth and into F1 reproduction or later recruitment, and do any also measure receiver-side mechanism or cue reliability?** Search should be restricted to that endpoint bridge, with species and ecosystem diversity recorded but not used to imply comprehensiveness. Do not repeat studies already in the LCSP crosswalk.
