@@ -1813,3 +1813,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Refined project-level gap:** No selected case jointly tracks realistic environmental/resource variation, individual condition, reproduction/viable offspring, recruitment through later stages and population persistence in a sufficiently replicated long-term field system. This is not a global literature-absence claim.
 
 **Sequencing:** Stop broad searching on this question for now. Integrate the complementary designs into the organism–environment and renewal synthesis, preserving endpoint distinctions. Future search only for a specific missing link.
+
+**Continuity Desk:** Posted the four-study comparison and refined field-gap handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298763866. The central matrix, endpoint crosswalk and continuity log were fetched back after updates.
