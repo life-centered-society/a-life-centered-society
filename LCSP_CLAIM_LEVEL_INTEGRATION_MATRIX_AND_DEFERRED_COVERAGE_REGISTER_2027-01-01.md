@@ -447,3 +447,21 @@ A narrow check of the wider literature corrected the earlier assumption that the
 **Endpoint discipline:** Settlement recruitment is not survival to adulthood; offspring survival is not recruitment; dormant-egg production is not successful later hatching; maximum laboratory abundance is not natural multigenerational persistence; an R0 proxy is not a field population time series. Preserve these distinctions in all future synthesis.
 
 No change to the owner-approved integration-before-expansion priority. Next work should compare these bridge studies against existing LCSP cases and refine the claim-level map; do not launch a broad survey without a newly justified question.
+
+
+## Comparative integration — immediate response, later-life success and population renewal (2027-01-01)
+
+The stickleback, fairy-shrimp, medaka, bicolor damselfish, tree-swallow, maize and soil-microbial cases show that immediate response, survival through one stage, later reproduction and population renewal are distinct endpoints.
+
+- **Stickleback:** parental photoperiod affected reproductive allocation and offspring growth/survival to 40 days. Survival was 93% with two early-photoperiod parents and 72% with two late-photoperiod parents; growth was fastest with two late-photoperiod parents. No maturity or natural recruitment was followed.
+- **Fairy shrimp:** partial hatching across repeated inundations persisted after two common-garden generations. The long-term population-growth benefit was modelled, not directly observed as a field population trajectory.
+- **Medaka:** high habitat complexity increased estimated age-0+ production (0.8 to 3.1) while estimated age-1+ survival fell (0.91 to 0.77). Population growth increased, chiefly through young-fish production, but age-specific rates were model-derived and food competition/body-size costs remained relevant.
+- **Bicolor damselfish:** eight-year field study measured recruitment, mortality, survival to adulthood, fecundity and population regulation. Recruitment was manipulated at one low-settlement and one high-settlement reef; lack of reef-level replication limits causal generalisation. Structural complexity was contextual, not the manipulated treatment.
+- **Tree swallow:** one-week experimental heatwave altered behaviour and increased growth, but subsequent recruitment was only marginally and not significantly higher; superoxide dismutase expression was lower.
+- **Maize and soil microbes:** leaf age/damage constrain recovery after rewatering; dormancy/resuscitation and dispersal affect community recovery. Neither is direct evidence of whole-organism reproductive renewal.
+
+**Synthesis:** A response carries through to renewal only if it preserves or enables the next required transitions under the conditions the organism and descendants actually encounter. Candidate determinants include predictive fit, timing, internal condition/resources, ecological context, stage-specific costs and successful completion of later life stages. This is a comparative hypothesis map, not a universal law or validated index.
+
+**Next bounded question:** Which combinations of cue reliability, timing, internal condition, resource availability and ecological relationships allow an organism's response to carry through successive life stages into successful reproduction and population renewal—and under what conditions do apparent early benefits fail to do so?
+
+Next, map which determinants are manipulated, measured, modelled or inferred in existing studies. No broad survey is warranted now.
