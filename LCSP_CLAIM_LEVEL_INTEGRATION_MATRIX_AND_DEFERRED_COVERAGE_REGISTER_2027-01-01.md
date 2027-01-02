@@ -1562,3 +1562,20 @@ The prairie experiment directly manipulated human-relevant management inputs but
 ### Next bounded question
 
 The next useful case should link a documented real-world human activity—not only an experimental proxy—to a measured biological endpoint and a clearly identified human need. Candidate areas already present in LCSP include agricultural input use, water allocation/operation and habitat conversion. Choose one only after checking which existing records contain the strongest traceable chain; do not begin a general survey of all human pressures.
+
+## Human intervention case — freshwater fish translocation after drought (2027-01-01)
+
+**Why this case was selected:** It is one of the clearest existing LCSP examples where a real human intervention, its conservation purpose and biological outcomes are documented in the same case record.
+
+- **Human action and stated purpose:** translocation of four native small-bodied fish species to prairie headwater spring refuges in 2022 and 2023 after severe drought, intended as a conservation response to population risk.
+- **Organisms and context:** native fish populations at headwater refuge sites with differing flow and hydrological connectivity.
+- **Measured outcomes:** PIT-tag mark–recapture estimates of apparent survival and detection; survival varied strongly by site/year. Young-of-year fish were captured during longer-term sampling in the lower-flow year, providing evidence consistent with reproduction.
+- **Evidence boundary:** apparent survival may include emigration as flow reconnects habitats; YOY presence does not establish parentage, survival to maturity, recruitment into the breeding population or successful reproduction by the next generation. This was a translocation intervention, not unmanipulated natural recolonisation.
+- **Human purpose and beneficiaries:** the documented purpose is conservation of native fish following drought. The study does not assess the distribution of human benefits/burdens, local community participation, Indigenous rights, animal-welfare trade-offs or whether upstream water use contributed to the drought/refuge conditions.
+- **Alternatives and complements:** habitat/refuge protection, flow/connectivity management, water-use changes and catchment restoration are possible avenues for separate evaluation, not proven substitutes or recommendations from this study. The appropriate choice depends on site-specific ecological, legal, welfare and community evidence.
+
+### What this adds to the human-pressure method
+
+This case documents a human intervention and biological endpoints more directly than the pollinator-removal or streamflow-attribution examples. It also shows why intervention success must be assessed beyond the initial intended outcome: survival and young-of-year observations are encouraging but do not yet demonstrate full population renewal. The study does not answer whether the intervention was preferable to addressing upstream causes, whether all translocated species benefited, or how benefits and burdens were distributed.
+
+**Method conclusion:** A human intervention can be purposeful and evidence-informed without its long-term ecological success being established. Assess the intended need, alternatives, rights and burdens separately from the biological outcome chain.
