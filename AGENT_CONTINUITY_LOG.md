@@ -1917,3 +1917,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Remaining gap:** Many partner/recovery studies measure function or demography without genetic variation, Ne or ancestry; genetic studies often stop before full recruitment or ecosystem outcomes. The guppy study is strong but narrow. Dormant genetic memory or genotype-by-context response does not itself prove improved fitness or evolutionary change.
 
 **Next:** Build a final claim-level crosswalk of existing studies jointly measuring genetic variation/ancestry/Ne, organismal performance, reproduction/recruitment and ecological function/recovery. Target new evidence only if a consequential missing connection remains. No broad genetic survey.
+
+**Continuity Desk:** Posted the genetic/partner/recovery integration handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298903315. Fetch-back confirmed the detailed central-matrix and endpoint-crosswalk additions.
