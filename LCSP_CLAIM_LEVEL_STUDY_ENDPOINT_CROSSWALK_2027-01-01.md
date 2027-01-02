@@ -129,3 +129,71 @@ The exact study is Hixon et al. (2012), “Density dependence and population reg
 ### Consequence
 
 The crosswalk row has been corrected so it no longer implies that the damselfish study experimentally manipulated habitat complexity. Medaka is now identified by its exact citation and its opposing age-class survival effects are made explicit. These studies extend the demographic endpoint map but remain separate from the receiver-side cue-assessment experiments.
+
+
+## Targeted wider-literature check — cue responses, offspring viability, recruitment and population outcomes (2027-01-01)
+
+**Purpose and scope:** Test whether the previously identified gap between receiver-side cue response and offspring viability/recruitment is genuinely absent from the wider literature. This was a narrow source-led check, not a systematic search or prevalence estimate. Four studies were examined at abstract/full-text-methods level where accessible. They are additions to the evidence map, not proof of a universal pathway.
+
+### 1. *Caenorhabditis elegans*: experimentally evolved maternal cue reliability and offspring survival
+
+Teotónio & Proulx (2026), “Cue reliability and the evolution of adaptive plasticity in maternal traits,” *Evolution Letters* 10(6):631–642. DOI: https://doi.org/10.1093/evlett/qrag037.
+
+- Experimental evolution over 60 generations in fluctuating oxygen environments. Maternal blue-light exposure during oogenesis/ovulation either reliably or unreliably predicted offspring anoxia; reliable prediction was perfect, unreliable prediction probability was 0.5.
+- After evolution, common-garden assays measured the number of live offspring L1 larvae after anoxia relative to the number seeded in the maternal generation (reported as R0, a discrete-time population growth multiplier/fitness proxy), and separately measured fecundity.
+- Populations evolved under reliable cues showed a cue-dependent increase in offspring survival in anoxia after maternal light exposure. Unreliable-cue populations showed evidence of maladaptation, including reduced fecundity and survival in anoxia under some conditions.
+- **Direct bridge:** experimentally manipulated maternal cue reliability → evolved maternal effects → offspring survival under the predicted stress; the R0 measure also relates survival to a per-capita population-growth proxy.
+- **Limits:** controlled laboratory evolution in one nematode species and a deliberately imposed blue-light cue, not a naturally evolved sensory cue in a field population. R0 here is based on surviving L1 offspring under assay conditions, not observed natural recruitment or long-term field population persistence. Survival in normoxia was not measured, so trade-offs cannot be excluded.
+- **Evidence status:** strong within-study experimental bridge for cue reliability, maternal effects and offspring viability; not a field-demography demonstration.
+
+### 2. Reef fish: predator cues and actual settlement recruitment
+
+Benkwitt (2017), “Predator effects on reef fish settlement depend on predator origin and recruit density,” *Ecology* 98:893–902. DOI: https://doi.org/10.1002/ecy.1732.
+
+- Two Caribbean field experiments placed caged predators beside patch reefs; cages allowed chemical and some visual predator cues to reach settling fish while preventing predators from consuming recruits. Predator identity and, in a second experiment, predator diet were manipulated. Newly settled fish were counted and removed daily.
+- Mahogany snapper recruitment was lower to reefs with native piscivores than to reefs with invasive lionfish or predator-free controls (approximately 52–53% fewer recruits in the reported comparisons). Bicolor damselfish recruitment did not differ among predator treatments.
+- At high snapper recruit densities, the predator-treatment effect weakened, consistent with density-dependent modification of settlement patterns.
+- **Direct bridge:** manipulated predator exposure/cues → species- and density-dependent settlement recruitment in the field.
+- **Limits:** recruitment here means settlement/new recruits counted on patch reefs, not demonstrated survival to adulthood or entry into the breeding population. Chemical and visual cues were not isolated from one another, and the sensory receptor or receiver-side processing mechanism was not directly measured. The study's two focal species responded differently.
+- **Evidence status:** strong field experimental evidence for cue-context effects on settlement recruitment; not a complete recruitment-to-adult-persistence chain.
+
+### 3. *Daphnia mitsukuri*: predation cues, individual traits and population dynamics in one experiment
+
+Gu et al. (2020), “Daphnia mitsukuri traits responding to predation cues alter its population dynamics,” *Ecological Indicators* 117:106587. DOI: https://doi.org/10.1016/j.ecolind.2020.106587.
+
+- Two clones were reared under alarm-signal, fish-kairomone and combined-cue treatments until populations reached maximum abundance. Researchers recorded inducible individual traits, grazing rates and population parameters.
+- Under combined cues, smaller individual size was associated with increased grazing rate at high density and a maximum population density 75% higher than the control. Links between individual traits and population dynamics differed among clones, especially for dormant-egg production.
+- **Direct bridge:** manipulated predation-related chemical cues → individual morphological/life-history traits and grazing → population abundance/dynamics in the same growing-population experiment.
+- **Limits:** laboratory populations, two clones and one species. The reported trait–population relationships include correlations/mechanistic interpretations; do not treat every intermediate link as independently established mediation. Dormant-egg production indicates a potential persistence/renewal pathway, but the study did not follow those eggs through hatching and recruitment in a later generation.
+- **Evidence status:** important within-study cue-to-population bridge; not natural multigenerational recruitment or ecosystem-level outcome.
+
+### 4. *Arabidopsis thaliana*: parental and offspring neighbour cues, germination timing and later fitness
+
+Leverett, Schieder & Donohue (2018), “The fitness benefits of germinating later than neighbors,” *American Journal of Botany* 105(1):20–30. DOI: https://doi.org/10.1002/ajb2.1004.
+
+- Manipulated/quantified neighbour environments experienced by parents and offspring seeds, then used outdoor experiments with neighbours of different sizes to examine consequences of germination timing.
+- Parental neighbour presence increased seed germination probability, while an offspring canopy cue reduced immediate germination; dormancy loss over time allowed later germination under canopy conditions.
+- Neighbour size mattered: neighbours reduced growth, survival to reproduction, fecundity and total fitness overall, but large neighbours increased seedling survival, whereas smaller neighbours did not and had stronger negative effects.
+- **Direct bridge:** parental and offspring environmental context/cues → germination timing → later survival, reproduction and total individual fitness in an outdoor experiment.
+- **Limits:** neighbour canopy is a physical/competitive environmental cue, not a fully identified receiver-side sensory mechanism. The study did not measure population recruitment or long-term population growth.
+- **Evidence status:** within-study developmental-timing-to-fitness bridge in a plant; not population-demographic closure.
+
+### Revised assessment of the apparent gap
+
+The earlier wording that the selected portfolio lacked a link from cue response to offspring viability or recruitment was too broad when applied to the wider literature. The targeted check identifies distinct examples:
+- Maternal cue reliability → offspring survival (nematode experimental evolution).
+- Predator exposure/cues → field settlement recruitment (reef fish).
+- Predation cues → individual traits and population abundance (water flea).
+- Parent/offspring neighbour context → germination timing and later individual fitness (annual plant).
+
+Therefore, **the broad cue-to-offspring/population connection is not absent from the scientific literature**. It is present in specific systems and experimental designs.
+
+The narrower unresolved integration question is: **how often, and under which ecological conditions, are receiver-side cue detection/assessment mechanisms, internal state and cue reliability, post-transition offspring survival, recruitment into later life stages, reproduction and population trajectories measured together in the same system over sufficient time?** This check does not estimate prevalence and does not establish that no such integrated studies exist. A more comprehensive answer would require a defined systematic review, which is not justified yet.
+
+### Consequence for LCSP sequencing
+
+- Correct the prior gap statement; do not repeat it as a general absence claim.
+- Retain the integration-first direction. No new broad research programme is warranted.
+- The next useful work is to compare these newly verified bridges with existing LCSP examples and specify exactly which links/endpoints each design omits.
+- Preserve the distinction between settlement recruitment, offspring survival, fecundity, dormant propagule production, population abundance and multigenerational persistence.
+- Do not infer receiver-side molecular/receptor mechanisms from behavioural or demographic responses alone.
