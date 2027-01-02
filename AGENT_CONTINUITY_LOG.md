@@ -1641,3 +1641,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Main finding:** The post-2020 evidence adds a direct multi-generation outdoor-mesocosm population-density/clonal-composition bridge and separate F1 phenotype/survival examples. It does not close every link from cue reliability and receiver-side assessment through state/resources/context to natural multi-generation recruitment/persistence. Population density, clonal sorting, F1 survival and modelled abundance are distinct endpoints; none alone establishes flourishing.
 
 **Next:** Integrate these studies into the determinant matrix, then compare all population-level examples by experimental scale, generations followed, population endpoint and receiver-side mechanism. Pause broad search unless this comparison reveals a material gap.
+
+**Continuity Desk:** Posted the post-2020 evidence handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298631824. Fetch-back checks confirmed the matrix and crosswalk additions; D. mitsukuri access wording was reconciled to partial publisher-preview extraction.
