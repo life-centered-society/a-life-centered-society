@@ -1582,3 +1582,19 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Limits:** Foundational wording is documented; no claim is made that LCSP now has a staffed forum, secure intake, guaranteed response capacity, live AI network, external participants or operational moderation. Implementation and accessibility remain open work.
 
 **Verification:** Final fetch-back confirmed the charter, README, AGENTS.md, Foundational Principles, governing purpose, One-Page Introduction, participation guide, AI invitation, AI collaboration hub, Master Blueprint Part I, Consolidated Working Framework, decision log and continuity log. Section placement was corrected to preserve document hierarchy, and the Foundational Principles count was updated from eight to nine. Continuity Desk Issue #46 comment posted: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8296070841. This verifies documentation and handover only, not operational participation or AI status claims.
+
+### 2027-01-01 — Determinant-level map of renewal evidence
+
+**Task:** Continue the owner-approved integration-first programme by mapping the six determinants of life-stage progression and renewal: cue reliability, timing, internal condition/history, resources, ecological relationships/context, and costs across successive life stages.
+
+**Records examined:** Current research-priority document, claim-level study/endpoint crosswalk and central integration matrix. This pass uses the studies already catalogued there; it is not a broad literature search or a complete source reappraisal.
+
+**Work added:** Added a determinant-level evidence map to the central matrix and a compact crosswalk table to the study/endpoint crosswalk. Each determinant is separated into what existing studies manipulated, measured, modelled or inferred. Explicit cautions distinguish a manipulated exposure from a proven receiver mechanism, measured association from causal mediation, modelled outcome from observed field trajectory, and cross-study inference from within-study evidence.
+
+**Synthesis:** Existing studies support partial pathways and interactions among determinants. Especially informative examples include *C. elegans* maternal cue-reliability evolution and offspring survival/R0 proxy; buffalo-grass cue preparation under drought versus benign future conditions; stickleback parental photoperiod with distinct offspring growth and survival outcomes; *Narnia* social/resource cue interaction and egg production; *Daphnia* genotype-specific cue responses; medaka habitat context and age-specific demographic estimates; and long-term damselfish demographic rates. These are bounded examples, not a universal chain.
+
+**Main finding:** No determinant acts alone in the selected evidence. Timing, cue–future fit, internal state/history, resource availability and ecological context can shape response; costs may emerge in later life stages. The complete combined pathway has not been demonstrated as a general cross-taxon rule. Population growth or persistence is not automatically individual or ecosystem flourishing.
+
+**Next bounded work:** Verify the full methods/results and causal mediation limits of existing *Daphnia mitsukuri*, *Daphnia pulex*, buffalo-grass and reef-fish studies where source access is incomplete. Then, only if the synthesis materially requires it, search narrowly for a single design joining receiver-side assessment, cue reliability, internal state/resources and offspring viability or later recruitment. No broad survey is warranted.
+
+**Status:** Updated central matrix and endpoint crosswalk. No evidence grade upgraded; no universal model validated; deferred taxa, habitats and processes remain on the register.
