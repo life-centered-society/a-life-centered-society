@@ -1630,3 +1630,14 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next bounded step:** Search only for empirical studies published since the 2020 review that follow non-consumptive predator-cue effects through population growth into F1 reproduction or later recruitment, noting whether they measure receiver-side mechanism or cue reliability. Exclude studies already in the LCSP crosswalk. No broad taxonomic survey.
 
 **Continuity Desk:** Posted the focused literature-context handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298609124.
+
+
+### 2027-01-01 — Targeted post-2020 search for population and multigenerational predator-risk bridges
+
+**Scope:** Narrow search following the Sheriff et al. (2020) review, focused on population density, multiple generations, F1 phenotype/survival and demographic models. Not a systematic update or taxonomic survey.
+
+**New studies added:** (1) *Daphnia magna* outdoor mesocosm study (2024, DOI 10.1111/1365-2656.14110): caged-fish non-consumptive and free-ranging-fish treatments over six weeks/about four to six generations; measured population density, body size, energetic/stoichiometric traits and clonal frequencies; predation treatments reduced density/body size and shifted clonal frequencies, with historical predation regime modifying effects. (2) *Daphnia pulex* (Zhou et al. 2022, DOI 10.1111/fwb.13914): three generations/six broods under fish kairomone presence/absence; offspring environment mattered more than maternal experience for defensive traits; no population density endpoint. (3) Small brown planthopper (Wen & Ueno 2021, DOI 10.1038/s41598-021-96005-3): parent/F1 cue exposure, wing morph and survival under predation assay; F1 survival/phenotype, not population recruitment. (4) Colorado potato beetle (Mutz et al. 2024, DOI 10.1111/een.13303): modelled multi-generation population effects from risk-induced offspring provisioning and larval survival; not direct population observation.
+
+**Main finding:** The post-2020 evidence adds a direct multi-generation outdoor-mesocosm population-density/clonal-composition bridge and separate F1 phenotype/survival examples. It does not close every link from cue reliability and receiver-side assessment through state/resources/context to natural multi-generation recruitment/persistence. Population density, clonal sorting, F1 survival and modelled abundance are distinct endpoints; none alone establishes flourishing.
+
+**Next:** Integrate these studies into the determinant matrix, then compare all population-level examples by experimental scale, generations followed, population endpoint and receiver-side mechanism. Pause broad search unless this comparison reveals a material gap.
