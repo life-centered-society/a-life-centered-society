@@ -440,3 +440,9 @@ The central matrix now incorporates additional existing records that were not re
 The context-specific flourishing framework has now been tested against additional existing cases: protist encystment/rewetting; *Folsomia candida* reproduction under reduced soil water potential; orchid pollinator and mycorrhizal dependencies; stream salamander metamorphosis; and fungal spore viability/host establishment.
 
 These cases reinforce that dormancy is not automatically poor condition, but propagule presence does not prove viability or renewal; reproduction can fail before common growth/body-condition measures change; adult presence does not prove successful recruitment; and partner or habitat requirements may change across life stages. The existing framework remains adequate; no universal score or common welfare metric is warranted. The matrix contains the case-specific evidence and limits.
+
+## Flourishing framework stress test — partner replacement and recovery
+
+The existing pollinator, predator, host–symbiont and ecological-recovery records have now been compared against the context-specific flourishing framework. They reinforce that interaction presence is not functional replacement; pollinator visits are not viable seedling recruitment; prey suppression is not proof of downstream flourishing; partner detection or one improved trait is not complete life-cycle support; and return of abundance or one ecosystem function is not full recovery.
+
+The framework remains adequate. Its practical requirements are to identify the actual mechanism and its effectiveness, trace participant-specific costs/benefits through relevant life stages, and assess persistence/future capacity across realistic time horizons and subsequent disturbances. No universal flourishing score, partner-replacement rule or recovery threshold is justified. See the central matrix for the case-specific comparison.
