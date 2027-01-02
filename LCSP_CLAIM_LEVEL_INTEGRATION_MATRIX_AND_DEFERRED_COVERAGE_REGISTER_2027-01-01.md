@@ -1368,3 +1368,55 @@ The context-specific flourishing framework remains adequate. These cases reinfor
 4. Evaluate persistence across realistic time horizons and subsequent disturbances, while allowing for viable alternative ecological trajectories.
 
 No universal flourishing score, partner-replacement rule or recovery threshold is justified. The practical outcome is a more explicit requirement to assess the full chain from relationship or restoration intervention to participant-specific condition, life-cycle completion and future ecological capacity.
+
+## Genetic and evolutionary persistence as a cross-cutting modifier (2027-01-01)
+
+**Purpose:** Integrate the existing genetic-persistence records with the three priority joins and the context-specific flourishing framework. Genetic variation is not a fourth disconnected programme; it modifies how populations respond to conditions, relationships and disturbance across generations.
+
+### Distinctions that must remain separate
+
+- **Census abundance (Nc):** number of organisms counted or estimated under a stated definition and time.
+- **Effective population size (Ne):** an idealised genetic quantity linked to a specified process such as drift or inbreeding; it is not a simple headcount or universal fraction of census size.
+- **Genetic diversity:** variation within or among populations; not every variant has a known function or immediate fitness effect.
+- **Gene flow:** genetic contribution through successful reproduction by migrants or descendants; movement alone is not gene flow.
+- **Demographic rescue:** immigration increases numbers or reduces demographic risk; it need not produce genetic change.
+- **Genetic rescue:** gene flow improves fitness in a population, often through reduced inbreeding or introduced variation.
+- **Evolutionary rescue:** adaptive evolutionary change enables positive population growth under environmental stress.
+- **Phenotypic plasticity:** one genotype produces different phenotypes in different environments; it is not itself heritable evolutionary change.
+- **Dormant genetic reserve:** seeds, spores, cysts or other dormant stages may preserve genotypes absent from the active population; emergence does not guarantee improved fitness or population renewal.
+
+### Existing cross-taxon evidence
+
+| System | Genetic/evolutionary mechanism | Direct endpoint | Integration value and limit |
+|---|---|---|---|
+| **Wild Trinidadian guppies** — Fitzpatrick et al. (2020) | Deliberate gene flow into two isolated wild populations with contrasting predation/flow/resource histories. | Individual mark–recapture, pedigrees, genomic data, survival, reproduction and population size; population size increased tenfold and hybrids had higher mean longevity/reproduction in the reported comparison. | Strong within-study genetic + fitness + demographic bridge. Two populations of one species; not a universal gene-flow prescription or proof of indefinite multigeneration benefit. |
+| **Kerguelen brown trout** — Labonne et al. (2021) | Reciprocal transplants and genetic assignment across two newly founded populations. | Mating success, survival and F1 hybrid fitness across two generations. No clear general genetic-rescue effect; outcomes differed between populations. | Important counterweight: genetic mixing does not automatically improve fitness; mating success and survival can differ. |
+| **Evening primrose, *Oenothera biennis*** — Franks et al. (2021) | Five generations of field evolution under herbivory treatments; dormant seed bank sampled after more than five years. | Genotyping of more than 3,000 seed-bank-derived colonisers showed restored genetic diversity and changed selection/phenotypic trajectories. | Dormant seed banks can preserve genetic variants missing from active samples; restored diversity is not itself proof of higher fitness or long-term viability. |
+| **Bacillus subtilis** — 2022 experimental evolution | Endospore-forming vs non-dormancy populations followed for more than 700 days. | Molecular diversity and mutation trajectories differed with dormancy capacity. | Dormancy can affect evolutionary dynamics, not only short-term survival; controlled single-species experiment. |
+| **Bacillus–phage system** — 2023 | Factorial host–phage experiment with/without dormant endospore bank. | Dormant reserves stabilised host populations; minimum host density reported about 30-fold higher than in non-dormancy populations; variants retained under selection. | Demonstrates dormancy can alter biotic interactions and coevolution; one controlled system, not a universal population benefit. |
+| **North-temperate lake bacterioplankton** — Wisnoski & Lennon (2021) | Seasonal microbial seed-bank dynamics and differing responses among taxa. | Multi-year community time series consistent with maintenance of diversity and coexistence. | Field context for microbial dormancy; community-level inference, not individual lineage or genetic-demographic tracking. |
+| **Fungal pathogen, *Teratosphaeria nubilosa*** — Pérez et al. (2010) | Mixed mating strategies and extensive gene flow across spatial scales. | Population genetic structure and genotypic diversity. | Shows fungal population boundaries and gene flow can be complex; this is a pathogen, so persistence is not inherently a positive ecological outcome. |
+| **Wild arthropods** — Ho et al. (2024) meta-analysis | Neutral genetic diversity compared with organism-level performance across 14 species and 286 populations. | Overall association weak and not statistically distinguishable from zero; longevity showed a positive association, reproduction was not statistically conclusive. | Strong warning against using neutral diversity as a stand-alone performance/flourishing proxy; taxonomic and trait coverage were limited. |
+| **Mutualistic arbuscular mycorrhizal fungi** — Koch et al. (2009) | Fungal genotype × host species × phosphorus environment. | Fitness-related fungal traits varied by host and nutrient conditions; genotype-by-environment effects. | Partner genotype can alter symbiotic outcomes; one fungal species and experimental context, not field multi-generation plant fitness. |
+
+### Integration across the three priority joins
+
+1. **Conditions/resources:** environmental conditions alter selection, plasticity and which genotypes reproduce; nutrient and host context can change mutualist performance. A genetic metric without environmental context is incomplete.
+2. **Relationships:** mating, host/symbiont compatibility, predation, competition and dispersal determine which organisms contribute genes and how variants affect other participants. Gene flow may support or undermine local adaptation; pathogen gene flow can spread harmful variants.
+3. **Disturbance/recovery:** bottlenecks, dormancy, seed banks, spores and recolonisation can preserve or alter genetic composition. A dormant reserve may reintroduce variants, but repeated disturbance can also deplete it or select different traits.
+4. **Population renewal:** genetic variation matters through reproductive contribution, offspring viability, recruitment and later reproduction. A rise in heterozygosity, diversity or migrant numbers is not enough without demographic outcomes.
+5. **Ecosystem function:** genetic differences can alter organism traits and interactions, but the chain to ecosystem processes must be measured rather than assumed.
+
+### Consequences for the flourishing framework
+
+- Genetic diversity can contribute to future adaptive options, but it does not establish that current individuals are healthy, that reproduction succeeds, or that the population is secure.
+- A small census population is not automatically devoid of adaptive potential; conversely, measured heritability or genetic diversity does not guarantee persistence.
+- Genetic rescue can improve outcomes in particular cases, but mixing populations can also create maladaptation or disrupt local genetic combinations.
+- Dormant reserves may preserve genetic memory while active populations decline; their value depends on viability, emergence, environmental fit and successful reproduction.
+- Genetic persistence can support pathogens as well as mutualists or free-living organisms. The ecological consequences must be evaluated, not morally assigned to persistence itself.
+
+**No universal genetic diversity target, Ne threshold, or gene-flow prescription is adopted.** Genetic evidence must be interpreted alongside demography, life history, ecological relationships and actual environmental conditions.
+
+### Remaining evidence gaps
+
+The selected portfolio still needs stronger field evidence linking genetic metrics and adaptive change to complete life-cycle outcomes across fungi, protists, archaea, plants and less-studied animal groups. The 2024 arthropod meta-analysis is especially useful because it found weak overall neutral-diversity/performance association, while its small eligible evidence base limits generalisation. Future work should connect genotype/Ne/gene flow to survival, reproduction, offspring viability, recruitment and multi-generation persistence, not simply add more marker surveys.
