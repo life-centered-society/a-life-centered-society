@@ -1955,3 +1955,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Work added:** Full two-case chain in central matrix; concise endpoint-crosswalk and research-agenda summaries.
 
 **Next:** Choose one case where the human activity itself is directly documented and its biological consequences measured; compare with a case where the activity/driver is inferred. Assess alternatives only after the pressure chain and human need are clear. No broad survey.
+
+**Continuity Desk:** Posted the human-pressure pilot handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298950120. Fetch-back confirmed the case map and summary pointers.
