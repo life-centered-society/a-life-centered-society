@@ -354,3 +354,80 @@ This remains an analytical comparison, not a universal linear pathway. In partic
 - *Daphnia pulex* mixed alarm-cue study, 2026: https://doi.org/10.1002/ece3.74356
 - Falik et al. 2022: https://doi.org/10.1111/1365-2745.13991
 
+
+
+## Portfolio-level integration — organism–environment coupling and renewal (2027-01-01)
+
+**Purpose:** Assess whether the existing LCSP portfolio, taken together, warrants a change in course. This is a synthesis of selected existing records, not a systematic review or complete repository audit.
+
+### Existing material brought into relation
+
+This pass fetched and considered the current integration matrix, `AGENTS.md`, `CURRENT_PROJECT_CHECKPOINT.md`, `RESEARCH_NOTE_DISTRIBUTED_INTELLIGENCE_LIVING_SYSTEMS.md`, `RESEARCH_NOTE_DEEP_SEA_SENSORY_ECOLOGY_AND_CHEMICAL_INFORMATION.md`, `RESEARCH_NOTE_MYCORRHIZAL_NETWORKS.md`, `COMPARATIVE_BIOLOGICAL_RESILIENCE_PRIMARY_STUDY_MATRIX.md`, `BIODIVERSITY_ECOSYSTEM_FUNCTIONING_AND_CONTEXT_DEPENDENCE_2026-12-31.md`, `ORGANISM_POPULATION_OUTCOMES_AQUATIC_SYSTEMS_2026-12-31.md`, `R09_INTEGRATED_ECOSYSTEM_AND_POPULATION_MEASUREMENT_AUDIT_2026-12-31.md`, and `LIVING_WORLD_COVERAGE_EVIDENCE_MAP_2027-01-01.md`. These materials have differing maturity and source-access limits; no evidence status is upgraded here.
+
+### 1. Environmental conditions are both context and constraint
+
+Existing water-quality, hydrology, biodiversity and resilience work shows organisms experience combinations of temperature, water availability, oxygen, salinity, chemistry, resource supply, physical structure and disturbance. Some conditions can be detected as cues; others act directly as physiological constraints; some can do both depending on organism and context.
+
+**Connection:** Do not describe every environmental condition as a signal. Low oxygen may directly constrain metabolism; a temperature gradient may provide orientation information to a particular organism. The biological role must be established case by case.
+
+### 2. Sensing and information processing are diverse
+
+The deep-sea note contrasts candidate chemosensory/thermal molecular repertoires in vent shrimp with behavioural evidence where attraction to warm emissions was observed but significant attraction to tested food odours/vent-fluid cues was not. It also distinguishes demonstrated from proposed bioluminescent functions and notes gaps in marine invertebrate sound/particle-motion research. The distributed-processing note describes octopus local arm sensory-motor processing alongside central coordination. Plant VOC research records unresolved perception mechanisms.
+
+**Connection:** There is no single biological information-processing architecture. Sensory capacity, observed response, communication function and cognition are different claims. Molecular candidates alone do not establish natural cue detection or behavioural meaning.
+
+### 3. Cue assessment depends on relationships among inputs, internal state and time
+
+The existing review and selected cases add detail: pea aphids changed defensive dropping according to temporal proximity between ambiguous and more reliable cues; social cues interacted with resource quality and egg production in `Narnia femorata`; mixed-genotype alarm cues in `Daphnia pulex` produced genotype-specific life-history effects and changing outcomes in laboratory competition; and neighbour-derived drought cues in buffalo grass improved later drought survival but reduced performance under benign conditions.
+
+**Connection:** Organisms do not necessarily sum inputs. Cue weighting can be context-dependent, time-sensitive, genotype-dependent and costly. The *Daphnia* article's full publisher results were checked in this pass: two genotypes showed substantial genotype-by-treatment effects across life-history traits, and competition outcomes varied over time. This remains a controlled two-genotype study, not evidence of natural field recruitment or multigenerational persistence.
+
+### 4. Internal state and history mediate outcomes
+
+Maize drought/rewatering work shows developmental stage and damage constrain recovery; the tree-swallow heat study shows behavioural buffering and physiological/developmental endpoints can diverge; microbial dormancy/resuscitation and dispersal work shows prior state and immigration influence community trajectories. Cue-assessment literature also treats internal state as part of assessment.
+
+**Connection:** An external condition or cue does not determine an outcome by itself. Organismal condition, developmental stage, genotype, resources, previous exposure and behavioural options can modify responses. These factors are distinct and unevenly measured in the current portfolio.
+
+### 5. Relationships alter opportunities, information and costs
+
+Mycorrhizal work supports important plant–fungus dependencies and some material-transfer findings, while limiting claims about universal forest-wide communication or directed resource sharing. Fungal grazing research shows resource limitation constraining network growth and reorganisation. Biodiversity and aquatic studies show context-dependent ecosystem effects, predation, competition and life-stage-specific outcomes.
+
+**Connection:** Relationships are not background decoration: they can affect resource access, exposure, information, vulnerability and recovery. But material transfer, physiological dependence, environmental cueing and evolved communication remain separate mechanisms. Community-level benefits do not imply that every individual benefits.
+
+### 6. Responses connect to transitions, reproduction and renewal, but the chain is incomplete
+
+Existing studies reach different points: germination timing/chilling and later flowering/fitness in `Streptanthus tortuosus`; seasonal photoperiod and parental investment/offspring outcomes in sticklebacks; partial hatching and risk-spreading in fairy shrimp (with a modelled population-growth consequence); social/resource cues and egg number in `Narnia femorata`; alarm-cue treatments and life-history/competition outcomes in `Daphnia`; habitat structure, age-specific survival, recruitment and population dynamics in medaka and damselfish; and grassland community functions alongside population-level stability.
+
+**Connection:** LCSP already has genuine bridges from environmental conditions and responses into life-history and demographic outcomes. It does not yet have a demonstrated general chain from identified sensory mechanism through cue assessment and internal state to natural multigenerational population renewal and ecosystem consequences.
+
+### 7. Disturbance and ecological memory make this a temporal loop
+
+Resilience work shows recovery may involve dormancy, resuscitation, dispersal, network reorganisation and altered community composition. Recovery is endpoint-specific and may be incomplete; resources and prior conditions matter. Stressor sequence can alter later response.
+
+**Connection:** Responses change the organism or community that encounters the next condition. Ecological memory can affect future sensitivity, relationships, life-stage opportunities and renewal. This connects sensory ecology, resilience and population dynamics, although no one study in the current set measures the whole loop.
+
+### Integrated working interpretation
+
+The most coherent synthesis is a **dynamic organism–environment relationship across time and levels of organisation**. Environmental conditions and ecological relationships shape exposure and resource availability. Organisms detect some features as cues or signals while other conditions act directly as constraints. Detection and assessment interact with internal state, genotype, developmental stage and history. Responses alter physiology, behaviour, resource allocation or the timing of life-history transitions. These effects can alter survival, reproduction, offspring outcomes and interactions, with possible consequences for recruitment, population renewal and ecosystem processes. Resulting changes feed back into future conditions and opportunities.
+
+This is a comparative organising framework, not a universal sequence. Some links are direct within particular studies; many others are assembled across separate studies; some remain hypotheses.
+
+### Does this change LCSP's course?
+
+**Strategic direction: no change is warranted by the current evidence.** Maintain the life-first purpose and integration-before-expansion priority. The material does not justify a new large programme, a universal biological information theory, or premature movement to human institutional design.
+
+**Immediate analytical refinement recommended:** Do not treat signal processing or cue integration as a self-contained research branch. Place biological information within the wider study of **organism–environment coupling**: environmental conditions and constraints; sensing and assessment; internal state and history; ecological relationships; life-history transitions; survival, reproduction and population renewal; disturbance and feedback over time.
+
+Proposed focal question for owner consideration:
+
+**How do living organisms, in their particular environments and relationships, detect or otherwise encounter changing conditions, respond according to their internal state and history, and sustain the transitions and renewal processes on which their continued lives depend?**
+
+### Consequence for sequencing
+
+1. Continue integrating existing evidence under the organism–environment coupling question.
+2. Build a claim-level crosswalk distinguishing links directly tested within one study from connections assembled across studies.
+3. Prioritise the missing bridge from receiver-side assessment/response to offspring viability, recruitment or population growth.
+4. Integrate already-collected water, ecological relationship, disturbance and life-history work rather than opening new broad surveys.
+5. Preserve the deferred taxa, habitats and processes register. Revisit it when a defined integration question requires it.
+
+**Decision status:** Proposed analytical refinement only. It does not change the owner's established strategic direction or formally replace the current research priority. Owner confirmation is required before adopting the refined focal question as the controlling wording.
