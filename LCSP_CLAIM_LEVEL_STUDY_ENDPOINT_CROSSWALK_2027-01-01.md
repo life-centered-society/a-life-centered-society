@@ -332,3 +332,13 @@ This distinction matters because some connections are measured within one experi
 3. **Material transfer/ecological dependencies → recipient fitness and renewal.** Important but more specific; targeted follow-up only if it materially affects the synthesis.
 
 Receiver-side sensing remains an important mechanism within Priority 1, not a separate universal programme: many conditions constrain organisms directly without a demonstrated cue pathway. The central matrix records rationale and bounded next actions.
+
+## Prioritised unresolved joins — next integration sequence
+
+The current cross-domain crosswalk identifies three highest-leverage unresolved joins:
+
+1. **Condition/resources → organism condition → successive life stages → population renewal (next).** Existing water-quality, aquatic demography, plant, fish and resilience records provide complementary evidence, but few selected examples jointly trace exposure timing/duration, internal condition/resources, stage-specific outcomes, reproduction and later recruitment in one system.
+2. **Disturbance/compensation → renewal capacity → future vulnerability.** Long-term rodent, salt-marsh, ant and alpine-grassland cases measure compensation or function; microbial and aquatic records add memory and demographic outcomes. The connection between compensation and later life-cycle renewal is often split across studies.
+3. **Relationship mechanism → distribution of costs/benefits → organism and population outcomes.** Mycorrhizal transfer/dependency, predation, social cues, competition and biodiversity effects show distinct mechanisms; benefits and costs are rarely traced for all participants through full life cycles.
+
+This ranking reflects importance to LCSP, strength of the existing project evidence base and tractability of integration. It does not imply the wider literature lacks relevant studies. Earth-system scale links and deferred taxa/habitats remain important but are not the immediate task. Next, map priority 1 from existing material, distinguishing direct within-study chains, cross-study joins and missing endpoints; include both cue-mediated effects and direct physiological/resource constraints.
