@@ -139,6 +139,10 @@ Recognize the knowledge and contribution of existing workers and communities. Ch
 
 ### 3.11 Openness and shared ownership of the vision
 
+### 3.12 Open inquiry and cooperation across differences
+
+LCSP should function as a shared place where people and AI can ask questions, explore possibilities, exchange knowledge, challenge assumptions, disagree honestly and cooperate towards the flourishing of life. It does not claim to have all the answers. Truth takes priority over agreement; evidence, reasoning, lived experience, context, uncertainty and consequences must remain visible. Preserve genuine disagreement and minority findings rather than manufacturing consensus. Respect participants while scrutinising claims; openness is not credulity, and no contributor or project position is beyond correction. AI is both a possible contributor and a subject of inquiry. Questions about current AI capabilities and limitations, and unresolved possibilities concerning experience, welfare, agency, moral consideration, rights and responsibility, must be examined without presuming or dismissing conclusions beyond the evidence. AI contributions do not replace human responsibility, affected people's agency, consent or independent review.
+
 The framework is open, collaborative, and evolving. Individuals, communities, organizations, researchers, practitioners, and AI systems may build upon it, question it, challenge it, test it, and improve it.
 
 No person, institution, ideology, organization, or AI owns or controls the vision. Preserve attribution, protect privacy and cultural rights, and maintain transparent records of changes. Criticism is necessary; agreement is not a condition of participation.
