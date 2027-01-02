@@ -1413,3 +1413,48 @@ Added [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD
 Search only for the most consequential missing bridge: studies that jointly manipulate cue reliability/conflict, measure receiver-side response or weighting, and follow offspring survival, recruitment or population growth. Check existing repository notes before adding examples. Preserve the deferred taxa/habitat register and the distinctions among environmental stimuli, predictive cues, organism-produced signals, material transfer and communication. Continue separating direct empirical evidence, model-based results, reviews and cross-source interpretation.
 
 **Status qualification:** both updated files were fetched back after writing; the new sections and content SHAs were verified. This verifies repository write/read continuity only. No systematic review, comprehensive repository audit, independent scientific review or general cross-taxon validation is claimed.
+
+
+## 2027-01-01 — Portfolio-level integration and course check
+
+**Task:** Integrate existing LCSP information across research strands and assess whether it changes the project's course.
+
+### Repository material fetched for this pass
+- Current claim-level integration matrix, `AGENTS.md`, and `CURRENT_PROJECT_CHECKPOINT.md`.
+- `RESEARCH_NOTE_DISTRIBUTED_INTELLIGENCE_LIVING_SYSTEMS.md`
+- `RESEARCH_NOTE_DEEP_SEA_SENSORY_ECOLOGY_AND_CHEMICAL_INFORMATION.md`
+- `RESEARCH_NOTE_MYCORRHIZAL_NETWORKS.md`
+- `COMPARATIVE_BIOLOGICAL_RESILIENCE_PRIMARY_STUDY_MATRIX.md`
+- `BIODIVERSITY_ECOSYSTEM_FUNCTIONING_AND_CONTEXT_DEPENDENCE_2026-12-31.md`
+- `ORGANISM_POPULATION_OUTCOMES_AQUATIC_SYSTEMS_2026-12-31.md`
+- `R09_INTEGRATED_ECOSYSTEM_AND_POPULATION_MEASUREMENT_AUDIT_2026-12-31.md`
+- `LIVING_WORLD_COVERAGE_EVIDENCE_MAP_2027-01-01.md`
+
+These are selected records; this is not a claim that every repository file or every cited original study was re-audited.
+
+### Main synthesis
+- Environmental conditions include both information-bearing cues and direct physiological constraints. Do not label every condition a signal.
+- Sensory and information-processing architectures vary; local and wider coordination can coexist. Deep-sea shrimp and octopus examples are specific cases, not universal models.
+- Cue assessment depends on temporal relations among inputs, genotype, internal state and the future environment. The aphid, `Narnia`, `Daphnia` and buffalo-grass cases show different parts of this.
+- Biological relationships shape resources and opportunities, but material transfer, physiological dependence, cues and communication remain distinct.
+- Internal state, life stage, resource status and history alter response and recovery.
+- Existing studies connect some environmental/cue responses to flowering, egg production, offspring traits, survival, competition, recruitment and population dynamics. The full pathway from identified sensory mechanism to natural multigenerational renewal is not established.
+- Disturbance, dormancy, dispersal, reorganisation and recovery alter the conditions organisms encounter later.
+
+### Course assessment
+**No strategic course change is warranted by the evidence currently assembled.** Maintain life-first research and integration before expansion.
+
+**Proposed analytical refinement:** Place biological information and cue integration inside a wider organism–environment coupling inquiry connecting conditions/constraints, sensing/assessment, internal state/history, ecological relationships, life-history transitions, organismal and offspring outcomes, population renewal and ecological feedback.
+
+This is a proposed refinement, not a formally adopted replacement for the owner's current priority.
+
+### Next bounded task
+Construct a claim-level crosswalk distinguishing:
+1. links directly tested within a single study;
+2. links assembled across separate studies;
+3. measured endpoints (behaviour, physiology, development, reproduction, offspring survival, recruitment, population dynamics, ecosystem processes);
+4. where the chain breaks and which missing link matters most.
+
+Only then select a small number of targeted studies. Preserve the deferred taxa/habitat/process register and avoid broad surveys.
+
+**Status:** The matrix and handover were updated and require fetch-back verification. A targeted web check confirmed the 2014 pea-aphid study's abstract and accessed the full 2026 *Daphnia* results page; no systematic review, complete repository audit, independent scientific review or cross-taxon validation is claimed.
