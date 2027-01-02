@@ -1232,3 +1232,58 @@ The selected portfolio does not yet consistently trace, within the same relation
 ### Sequencing decision
 
 Keep this as a comparative guardrail within the organism–environment synthesis. Do not launch a broad relationship/cooperation programme. Where an ecological relationship materially affects a current claim, trace the mechanism and outcomes for the relevant participants; otherwise preserve it as an unresolved join.
+
+## Integrated synthesis of the three priority joins (2027-01-01)
+
+**Purpose:** Bring the three priority crosswalks back together so that they strengthen one life-centred synthesis rather than becoming separate research programmes.
+
+### Three interacting dimensions of biological renewal
+
+**1. Conditions and resources shape the possibility of completing life stages.**  
+Water, temperature, oxygen, chemistry, food, energy and habitat structure can constrain physiology directly or provide information about future conditions. Their effects depend on duration, timing, combinations, developmental stage, genotype and prior history. Responses must be followed beyond an immediate physiological or behavioural change into development, survival, reproduction, offspring viability, recruitment and population replacement. Adamczuk's *Daphnia* experiment provides a controlled same-study bridge; Kanno et al. provide a field link from temperature to body condition, growth and survival; medaka and damselfish add different demographic endpoints.
+
+**2. Relationships redistribute information, resources, opportunities and costs.**  
+Predation, competition, social information, neighbour cueing, symbiosis, material transfer and collective processing are distinct mechanisms. They can change exposure, access to resources, reproductive allocation, survival and future options. Their effects may differ among participants and life stages. A relationship cannot be called beneficial, cooperative or communicative solely because transfer, response or aggregate function was observed; participant-specific costs and outcomes must be measured.
+
+**3. Disturbance and recovery alter future renewal capacity.**  
+Dormancy, reserves, immigration, functional compensation and community reorganisation can preserve some processes after disturbance. But compensation can be resource-dependent, temporary or associated with increased future vulnerability. Recovery of one function or abundance does not establish restored composition, reproductive capacity, resilience to another disturbance or flourishing. Repeated disturbance and sufficient time for renewal matter.
+
+### How the three dimensions connect
+
+The three are coupled through organism condition and ecological context:
+
+- Conditions and resources influence which relationships are possible and what they cost.
+- Relationships change access to resources, exposure to stressors and the information available.
+- Disturbance changes conditions, relationships, reserves, community composition and cue reliability.
+- Those changes alter organism condition and the capacity to complete later life stages.
+- Reproduction, movement, dormancy and community reorganisation shape the organisms and relationships present during the next environmental period.
+
+This is a feedback framework, not a universal sequence. Some environmental constraints act without sensory detection; some relationships involve material transfer rather than information; some organisms renew through dormancy, fragmentation, clonal reproduction or other life histories that do not fit one animal-centred template.
+
+### What this changes in LCSP's synthesis
+
+The organism–environment coupling framework should not be reduced to cue detection or signal integration. Its core is broader: **how living systems encounter changing conditions, obtain or lack essential resources, participate in ecological relationships, and retain the capacity to complete life processes and renew across time.** Biological information is one important mechanism within that wider account.
+
+Likewise, ecosystem function, population renewal and flourishing must be assessed separately and then related where evidence allows:
+- **Individual condition/flourishing:** organism-appropriate physiological, developmental, behavioural, health and reproductive indicators.
+- **Life-stage success:** survival and transition among stages, including viable offspring where relevant.
+- **Population renewal:** reproduction, recruitment, replacement, genetic variation and persistence.
+- **Community/ecosystem condition:** composition, interactions, material/energy processes, functional capacity, recovery and future vulnerability.
+- **Earth-system context:** the physical and biogeochemical conditions sustaining habitats and altering future opportunities.
+
+No single measure or universal score can safely stand in for all these levels. Positive outcomes at one level may coexist with costs or losses at another.
+
+### Evidence status and remaining limits
+
+The current portfolio contains:
+- Direct within-study links for some condition → physiology/life-history → population outcomes.
+- Field studies that measure condition and selected demographic rates without the full reproductive chain.
+- Long-term demographic studies without detailed physiological/resource measurements.
+- Disturbance studies that measure ecosystem compensation or future vulnerability without individual reproductive renewal.
+- Relationship studies that measure transfer, cues or selected outcomes without tracing all participants through full life cycles.
+
+The synthesis is therefore connected and useful, but remains a selected evidence map, not a systematic review, validated universal model or complete coverage of life.
+
+### Next research posture
+
+The immediate integration task is now to test this three-part synthesis against the wider life-first portfolio: plants, fungi, microbes, protists, archaea, animals and the habitats that connect them. Use the deferred coverage register to prevent taxonomic and habitat blind spots, but do not launch a broad survey simply to fill categories. Select the next case only where it can test a meaningful connection, counterexample or missing life process. Preserve the distinction between survival, recovery, renewal and context-dependent flourishing throughout.
