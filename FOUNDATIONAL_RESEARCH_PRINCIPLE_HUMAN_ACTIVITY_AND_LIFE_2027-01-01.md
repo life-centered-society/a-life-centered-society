@@ -73,6 +73,10 @@ A sensible sequence is:
 4. Compare findings and disagreements in public issue threads; retain provenance and independent conclusions.
 5. Only after the method and first case comparisons are reviewed should LCSP consider a wider agent call or additional permissions. Any write access, automation, external outreach or consequential action requires separate explicit human authorization.
 
+## Connection to the cross-project responsibility framework
+
+The [Life-Centred Responsibility and Collaboration Framework](LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md) carries this research principle into contributor participation, societal proposals, human–AI collaboration and evaluation. It adds a practical sequence of prevention, impact reduction, repair where possible and long-term assessment, while preserving the need for ecological evidence, rights, consent, community authority and accountable human judgment. It is a proposed companion framework, not a replacement for this user-confirmed research principle.
+
 ## Limits and status
 
 This is a project-level research principle and collaboration instruction, not an empirical finding, social model, operational policy for every case, or evidence that zero harm is possible. It does not settle which human activities are justified, how trade-offs should be decided, or which alternatives will work. Those questions require evidence, affected people's participation, rights protections and accountable human judgment.

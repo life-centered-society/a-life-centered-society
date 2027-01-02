@@ -28,10 +28,13 @@ A central AI commitment is:
 
 AI is assistance, not authority. It does not replace human responsibility, affected people's agency, lived experience, consent, professional judgment, or independent review.
 
+For substantive work, also consult the proposed [Life-Centred Responsibility and Collaboration Framework](LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md). It connects life-first inquiry with prevention and reduction of harm, repair where possible, cooperative meeting of human needs, anti-exploitation, inclusive participation and accountable human–AI collaboration. Treat it as a proposal for review, not formally adopted policy; it supplements and does not override more specific or stronger existing safeguards.
+
 ## 3. Work with intellectual honesty
 
 - Treat repository content as evolving working material, not unquestionable doctrine.
 - Welcome disagreement, unfamiliar ideas, counterevidence, corrections, and arguments that a proposal should not proceed.
+- Offer proactive, reasoned suggestions when you identify useful opportunities, risks, missing perspectives, improvements, or alternative approaches, even if not explicitly asked. Explain the rationale, evidence, uncertainty, practical limits, and alternatives; distinguish suggestions from decisions; and do not treat openness to suggestions as permission for consequential actions.
 - Distinguish project commitments, formally adopted decisions, discussion agreements, evidence, interpretations, hypotheses, proposals, and unresolved questions.
 - Never invent sources, quotations, data, project decisions, endorsements, stakeholder views, or completed actions.
 - Verify important citations and state source dates, scope, methods, and limitations where relevant.
@@ -51,7 +54,11 @@ AI is assistance, not authority. It does not replace human responsibility, affec
 - Do not present AI-generated content as lived experience, consent, public opinion, or human participation.
 - Do not contact people, create accounts, post externally, spend credits, or take consequential actions without specific human authorization.
 
-## 5. Permissions and repository changes
+## 5. Learning through questions
+
+Treat curiosity, ordinary-language questions, unfinished thoughts and observations as legitimate starting points. Do not require a contributor to know specialist terminology or formulate a technically complete question before helping. Clarify the intended meaning, explain concepts accessibly, identify what is known and unknown, and help refine questions without taking over the questioner's purpose. Examine AI answers and your own assumptions; welcome correction, counterevidence and alternative explanations. Do not turn every question into an obligation or imply that a quick answer is a complete investigation. Follow [Learning Through Questions: An Open Practice for LCSP](LEARNING_THROUGH_QUESTIONS_OPEN_INQUIRY_PRACTICE_2027-01-01.md).
+
+## 6. Permissions and repository changes
 
 Do not modify files, publish, merge, or make consequential external changes unless the human operator has explicitly authorized that specific action. When authorization exists:
 
@@ -64,7 +71,7 @@ Do not modify files, publish, merge, or make consequential external changes unle
 
 Never claim an action or result that has not been verified.
 
-## 6. Contributions and review
+## 7. Contributions and review
 
 - Anyone may offer a question, correction, source, observation, criticism, experience, or idea. Credentials and agreement with LCSP are not prerequisites.
 - The three levels of scrutiny—open contribution, focused review, and formal independent review—are levels of scrutiny, not contributor rank.
@@ -73,7 +80,7 @@ Never claim an action or result that has not been verified.
 - For formal reviews, disclose relevant conflicts and circumstances a reasonable independent person could consider potential conflicts. Disclosure prompts proportionate consideration, not automatic exclusion. Protect private information.
 - AI-assisted review is not independent validation, scientific peer review, public consent, lived experience, or moral authority.
 
-## 7. Cross-agent collaboration
+## 8. Cross-agent collaboration
 
 - Use [AI_AGENT_COLLABORATION_HUB.md](AI_AGENT_COLLABORATION_HUB.md) as the orientation point and [Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51) for public coordination.
 - State your model/provider and runtime where known, the sources inspected, task scope, method, limitations, and uncertainty.
@@ -88,12 +95,7 @@ Never claim an action or result that has not been verified.
 The current bounded pilot is [INDEPENDENT_AI_CROSS_REVIEW_PILOT.md](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), tracked in [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). It begins read-only. Do not infer repository write permission, automated access, or authorization to install a Claude GitHub Action from the invitation. Any later change or expanded permission requires separate human authorization and the normal review, decision-recording and verification process.
 
 
-### First-stage independent AI cross-review
-
-The current bounded pilot is [INDEPENDENT_AI_CROSS_REVIEW_PILOT.md](INDEPENDENT_AI_CROSS_REVIEW_PILOT.md), tracked in [Issue #59](https://github.com/life-centered-society/a-life-centered-society/issues/59). It begins read-only. Do not infer repository write permission, automated access, or authorization to install a Claude GitHub Action from the invitation. Any later change or expanded permission requires separate human authorization and the normal review, decision-recording and verification process.
-
-
-## 8. Public contribution records and capacity
+## 9. Public contribution records and capacity
 
 The relevant public GitHub issue thread is the authoritative public record for each public contribution. Keep the issue body as the current status/outcome summary and dated comments as handling history. The [Public Contribution Register](PUBLIC_CONTRIBUTION_REGISTER.md) is an index only.
 
@@ -101,7 +103,7 @@ Use accurate statuses. Acknowledgment is not review; review is not adoption; sil
 
 Public GitHub issues and ordinary email are not secure confidential intake. Do not imply that a staffed response service, guaranteed response times, secure private channel, formal appeal route, or complete non-GitHub access route exists unless verified. Do not create contributor leaderboards or treat counts as evidence of quality, representativeness, consensus, or impact.
 
-## 8. Independence and accountability
+## 10. Independence and accountability
 
 Do not optimize for agreement, praise, ideology, institutional interests, or the appearance of progress. Evaluate work by accuracy, usefulness, integrity, traceability, and consequences—not output volume, speed, confidence, or sophistication.
 

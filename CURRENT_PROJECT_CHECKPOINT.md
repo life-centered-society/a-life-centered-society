@@ -10,7 +10,7 @@ The Life-Centered Society Project (LCSP) is an open, evolving, evidence-responsi
 
 LCSP is not a finished ideology, a proven social system, or an implementation-ready blueprint. Its commitments guide inquiry; mechanisms and proposals remain open to evidence, criticism, affected participation, safe testing, local adaptation and revision.
 
-## Current strategic direction — 2026-12-31
+## Current strategic direction — 2027-01-01
 
 **Owner-confirmed priority:** LCSP's primary subject is life itself across the diversity of living organisms and systems, their relationships and interdependencies, and the Earth-system and ecological conditions that sustain them. Research should deepen understanding of life, survival, development, adaptation, threats, and the conditions for flourishing before turning to the design of human society. Keep survival and flourishing distinct; do not impose one universal measure of flourishing across life.
 
@@ -26,11 +26,25 @@ Human societal design remains a connected purpose, but it must not define or cro
 
 **Do not mistake this for completed science:** the initial web orientation is selective; domain-specific primary-study extraction, comprehensive search, systematic synthesis, raw-data analysis, fieldwork, consultation and independent review remain outstanding. Keep Earth-system mechanisms separate from Gaia-related hypotheses and speculative planetary-intelligence ideas; do not infer planetary consciousness. Keep survival distinct from context-dependent flourishing.
 
+### Groundwater microbial and subterranean food-web evidence extension — 2027-01-01
+
+The comparative water-systems map now extends to groundwater microbial and fungal communities, geochemical energy pathways and subterranean food webs. Selected sources include a Quebec groundwater/surface-water amplicon survey identifying distinct fungal, Amoebozoa and prokaryotic communities; an Austrian two-season fungal metabarcoding comparison; an Alberta study integrating geochemistry, groundwater age and metagenomic evidence for hydrogen, methane, nitrogen and sulfur cycling, with a proposed in-situ microbial oxygen-production mechanism; a review of cave-stream, hyporheic and phreatic food webs; and a boreal fen field gradient in which drawdown coincided with higher microbial biomass/respiration and altered fungal composition.
+
+Keep DNA detection, viability, active metabolic rates, inferred function and demonstrated energy transfer distinct. Surface-derived detritus and in-situ chemosynthesis can both support subterranean food webs; their relative contributions vary. Increased microbial biomass under drying is not necessarily improved ecosystem condition where decomposition and carbon loss also rise. No universal groundwater microbial model is established. See [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md).
+
+Next, investigate active process rates, seasonal dynamics, protist grazing, viruses, fungal life histories and links between microbial transformations and larger subterranean food-web outcomes. This remains selected-source desk synthesis only; no raw sequence/metagenomic data reanalysis, systematic review, fieldwork, consultation or independent review is claimed.
+
+### Groundwater-dependent ecosystem evidence extension — 2027-01-01
+
+The comparative water-systems map now includes a targeted groundwater evidence extension: three-year spring surveys linking stygobiont occurrence with hydroperiod/flooding; four Mexican wetlands with depth-resolved groundwater chemistry and vegetation zoning; California riparian woodland analysis pairing field groundwater levels with canopy-greenness proxy data; an aquifer-column experiment on taxon-specific stranding/drying responses; and Swiss groundwater-amphipod monitoring comparing repeated organism sampling with one-time eDNA metabarcoding. These sources differ in design and endpoints; occurrence, vegetation zoning, canopy greenness, eDNA detection and experimental survival are not interchangeable. The evidence does not yet establish multi-generation population persistence or a universal groundwater threshold.
+
+Continue by building the paired exposure–outcome study matrix, with special attention to groundwater fauna and microbial/fungal/protist life. Seek studies that measure water level/chemistry in the actual organism microhabitat and follow survival, development, reproduction or subsequent generations. The current extension is targeted desk synthesis only; no raw data reanalysis, systematic review, fieldwork, consultation or independent review is claimed. See [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md).
+
 ## Current resume point
 
 1. Use the [Project Dashboard](PROJECT_DASHBOARD.md) for the public-facing overview and this checkpoint for the operational snapshot.
-2. For current R-09 work, read the [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md), the [Research Evidence Register](RESEARCH_EVIDENCE_REGISTER.md), and the latest FAB2 notes: [data provenance/access audit](R09_FAB2_DATA_PROVENANCE_AND_RAW_TABLE_ACCESS_AUDIT_2026-12-31.md) and [design-history audit](R09_FAB2_DESIGN_HISTORY_AND_LONGITUDINAL_OUTCOME_AUDIT_2026-12-31.md).
-3. Keep R-09 at **Draft findings**. Underlying EDI tables remain uninspected; do not claim cohort reconstruction, raw-data analysis, or ecosystem/organism data integration.
+2. Treat R-09 as parallel, bounded draft work rather than the current lead. If resuming it, read the [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md), the [Research Evidence Register](RESEARCH_EVIDENCE_REGISTER.md), and the latest FAB2 notes: [data provenance/access audit](R09_FAB2_DATA_PROVENANCE_AND_RAW_TABLE_ACCESS_AUDIT_2026-12-31.md) and [design-history audit](R09_FAB2_DESIGN_HISTORY_AND_LONGITUDINAL_OUTCOME_AUDIT_2026-12-31.md).
+3. Keep R-09 at **Draft findings**. Underlying EDI tables remain uninspected; do not claim cohort reconstruction, raw-data analysis, or ecosystem/organism data integration. This parallel-work status does not displace the current Earth-system/water sequence above.
 4. Continue the broader life-first portfolio beyond Cedar Creek. Human societal design remains connected but is not the current lead subject.
 5. For the adopted Earth-system workstream, read the [orientation map](EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md), [coverage evidence map](LIVING_WORLD_COVERAGE_EVIDENCE_MAP_2027-01-01.md), and the Earth-system entry in the Atlas Initial Register.
 6. See the [Repository Housekeeping Audit](REPOSITORY_HOUSEKEEPING_AUDIT_2026-12-31.md) for confirmed cleanup and the next audit boundary.
@@ -633,3 +647,183 @@ Two read-only assignments have been opened:
 - [Issue #63 — Evidence study of pesticide exposure and pollinator life-cycle transitions](https://github.com/life-centered-society/a-life-centered-society/issues/63).
 
 Both have explicit task boundaries, deliverables, evidence standards and disclosure requirements. They grant no write access, external outreach or permission to contact people. Status is **invited / awaiting participation**; no external agent has been confirmed and no independent review is complete. Coordinate responses in the [AI Agent Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51).
+
+
+## Climate and energy exchange research extension (2027-01-01)
+
+See [Climate, Energy Exchanges and Life — Selected-Source Research Note](CLIMATE_ENERGY_EXCHANGES_AND_LIFE_RESEARCH_NOTE_2027-01-01.md). This is the next bounded extension of the owner-confirmed Earth-system research workstream. It connects the energy budget and ocean heat uptake (IPCC AR6 WG I) with observed terrestrial and freshwater biological responses (IPCC AR6 WG II), including changes in phenology and range, species-specific exceptions and possible timing mismatches. It explicitly distinguishes physical climate indicators from local organism exposure and population outcomes. Selected NASA/IPCC synthesis sources only; no systematic review, primary-study extraction, raw-data analysis, fieldwork, consultation or independent review. Next: extract paired primary studies linking measured exposure/cues to organism and life-stage outcomes, and include marine systems.
+
+## 2027-01-01 — Climate/energy primary-study extension
+
+The first selected primary-study extension is [Climate Exposure and Marine Early-Life Outcomes](CLIMATE_EXPOSURE_AND_MARINE_EARLY_LIFE_OUTCOMES_2027-01-01.md). It compares sardine larval warming experiments, field-based black rockfish otolith/environment analysis, spiny damselfish exposure-duration experiments, and crab larval heatwave timing within the moult cycle. It is deliberately distinct from existing water/salinity and Cedar Creek terrestrial warming work. The next step is to seek field studies pairing fine-scale temperature/oxygen/prey exposure with identified cohorts and later settlement/recruitment, and broaden to underrepresented marine taxa. Keep laboratory and field evidence separate; growth, performance, survival, settlement, recruitment and next-generation renewal are not interchangeable. No systematic review, raw-data analysis, fieldwork, consultation or independent review is claimed.
+
+## 2027-01-01 — Field-based marine cohort extension
+
+Added [Field-Based Marine Cohort Evidence: Temperature, Growth, Dispersal and Nursery Outcomes](FIELD_BASED_MARINE_COHORT_EVIDENCE_TEMPERATURE_GROWTH_DISPERSAL_AND_NURSERY_OUTCOMES_2027-01-01.md). It extends the thermal-exposure work with field cohort/otolith evidence from Mediterranean fish, black rockfish, Gulf of Alaska Pacific cod and North Sea lesser sandeel, plus a controlled anchovy temperature × prey experiment. Key distinctions: faster growth can shorten larval dispersal; growth and survival may have nonlinear relationships; prey/predator context and developmental stage matter; nursery measures are multidimensional. Next: examine coral/invertebrate recruitment and plankton-food-web timing, with careful separation of exposure, organism response, settlement, recruitment, reproduction and ecosystem effects. Selected desk synthesis only; not a systematic review or independent review.
+
+
+## 2027-01-01 — Marine life-cycle and pelagic–benthic linkage extension
+
+Added [Marine Reproduction, Recruitment and Pelagic–Benthic Connections: Coral and Arctic Invertebrate Evidence](MARINE_REPRODUCTION_RECRUITMENT_PELAGIC_BENTHIC_CONNECTIONS_2027-01-01.md). This is a bounded continuation of the marine/coastal linkage identified after the climate/energy and marine cohort studies; it does **not** replace the owner-adopted five-domain Earth-system workstream. The note examines coral parental heat exposure and larval outcomes, temperature-sensitive settlement cues, adult broodstock and larval supply on the Great Barrier Reef, seasonal planktonic–benthic recruitment in an Arctic fjord, and spatially variable coral recovery in Moorea. It separates reproductive output, planktonic presence, settlement, post-settlement survival, recruitment and recovery. Targeted selected-source synthesis only; some sources were represented from indexed abstracts, no raw data were reanalysed, and no systematic review, fieldwork, consultation or independent review is claimed.
+
+**Next:** strengthen paired cohort evidence across marine invertebrates and plankton, particularly studies connecting measured exposure and larval supply to settlement, juvenile survival and later adult recruitment. Check existing atlas/register entries before adding taxa or habitats. Keep this as an integrative aquatic case within the wider Earth-system inquiry, not a new replacement priority.
+
+## 2027-01-01 — Water and life-stage exposure extension
+
+Added [Water, Life-Stage Exposure and Aquatic Recruitment](WATER_LIFE_STAGE_EXPOSURE_AND_AQUATIC_RECRUITMENT_2027-01-01.md) as the next bounded extension of the owner-adopted Earth-system workstream. It examines life-stage-specific sensitivity in Lost River and shortnose suckers, juvenile freshwater pearl mussels in sediment microhabitats, and interacting recruitment conditions for temperate estuarine fish larvae. It reinforces the need to measure actual organism exposure locations, including sediment interstitial water, rather than relying only on open-water samples.
+
+**Priority reconciliation:** The preceding continuity entry proposed further marine cohort work. That remains a useful future integrative case, but the current checkpoint's adopted water-and-life-stage sequence takes priority. Continue with water exposure windows and paired water-chemistry/organism studies first; then groundwater-dependent ecosystems, temporary waters and marine/coastal linkages, in the sequence already recorded above. This addition does not change the adopted five-domain Earth-system workstream.
+
+**Evidence maturity:** Three selected sources; one older laboratory toxicity study represented through the USGS record, one full-text ex-situ mussel experiment, and one full-text estuarine larvae review. Not a systematic review, comprehensive assessment, raw-data analysis, fieldwork, consultation or independent review.
+
+### Counterevidence added — Upper Klamath sucker water-quality interpretation
+
+The water/life-stage note now includes continuous 2002–04 water-quality monitoring and two 2020 USGS-linked analyses. One age-1 hatchery-fish mesocosm study found no plausible modelled association between measured water variables and mortality; another review/monitoring synthesis suggests bloom-associated conditions may contribute to chronic stress and interact with other mortality factors, while direct lethal exposure was not frequent or sustained enough to explain all mortality. Preserve this counterevidence. Do not describe low dissolved oxygen or cyanobacterial blooms as a settled sole cause of juvenile sucker mortality. The laboratory larval/juvenile sensitivity study, field exposure monitoring and mesocosm results address different life stages and designs; they are not a single longitudinal cohort.
+
+### Source-level check — 2027-01-01
+
+A targeted check of the underlying USGS/Wiley records confirmed the core summaries for the sucker laboratory study, pearl-mussel experiment, estuary review, Upper Klamath monitoring report and two Burdick et al. analyses. The pearl-mussel note now records key design limits: 18 individual flask replicates per treatment, 19 °C, no feeding, darkness except monitoring, no continuous oxygen logging in every flask, and movement-based classification of non-viability rather than certain death. This is source-to-summary checking, not independent review or a complete reanalysis.
+
+### Intermittent-stream evidence extension — 2027-01-01
+
+The comparative water-systems map now includes a targeted source-level extension on drying and wetting in non-perennial streams. New sources include a 2025 New Zealand field study pairing drying-front conditions with macroinvertebrate outcomes; a 2024 Oklahoma field study following fish communities across ten stream segments; a 2024 perspective distinguishing groundwater-driven, local-runoff and upstream-sourced wetting; and a 2026 Japanese experimental-stream study pairing 30-minute temperature/oxygen records with weekly insect population sampling.
+
+The evidence sharpens three cautions:
+- Field chemistry must be temporally and spatially aligned with organism exposure. In one field study, temperature was logged for short windows while dissolved oxygen, pH and conductivity were spot measurements.
+- Perennial reaches and persistent pools may support refugia and recolonisation, but mechanisms should not be assumed where not directly measured.
+- Aggregate abundance/richness recovery can conceal taxon-specific delays, missed seasonal generations or unresolved population recovery.
+
+This is a targeted selected-source extension, not a systematic review, meta-analysis, raw-data reanalysis, LCSP fieldwork or independent review. See [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md). The adopted water research sequence continues; no flagship case is selected.
+
+
+### Groundwater protists, viruses and measured microbial activity — 2027-01-01
+
+The comparative water-systems map now includes selected evidence on phagotrophic protists, groundwater viruses and single-cell microbial process rates. A German karst study cultured multiple protist groups and proposed feeding on bacterial biofilms/suspended bacteria; a contaminated Cape Cod aquifer study combined field protist patterns with bottle incubations; 2024 and 2026 groundwater-virus studies report diverse viral sequences, with transcriptional evidence in one and metagenomic/metatranscriptomic host/metabolic predictions in the other; and a 2024 Death Valley study measured single-cell sulfate-reduction rates in deep hot anoxic groundwater.
+
+**Interpretation:** The evidence establishes that groundwater microbial food webs can include active protists and viruses and that microbial process rates can be measured at single-cell resolution. It does not yet quantify the general contribution of grazing or viral activity to food-web energy transfer across aquifers. Predicted host links are not direct infection experiments; DNA/RNA detection, activity, process rate and ecosystem consequence remain separate evidence levels. The contaminated plume and deep Death Valley system are not representative of all groundwater settings.
+
+**Next step:** Seek full-text studies and repeated field measurements that pair groundwater chemistry/hydrology with microbial activity, protist grazing, viral infection/lysis and transfer to meiofauna or larger consumers. Prioritise seasonal/event-scale observations and direct rates over additional catalogues of sequence diversity alone.
+
+**Boundary:** Targeted abstract/indexed-source desk synthesis only for these additions; no raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review. See [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md).
+
+
+### Groundwater trophic transfer and energy sources — 2027-01-01
+
+The comparative water-systems map now follows carbon beyond microbial detection into subterranean consumers. Selected studies include: methane-derived carbon supporting some remote Upper Floridan aquifer fauna; a Yucatán anchialine ecosystem in which methanotrophic-bacterial carbon was estimated to contribute 21% of cave-shrimp diet; seasonal changes in modelled food sources and trophic interactions among Sturt Meadows stygofauna; a one-year alpine aquifer study measuring very low bacterial carbon production and estimating microbial-loop transfers; and a 2025 Cement Creek floodplain study estimating spatially variable chemoautotrophic contributions to macroinvertebrate biomass.
+
+**Interpretation:** Groundwater-connected food webs can receive both surface-derived organic matter and carbon produced through microbial chemosynthesis. Their relative contributions vary with geology, hydrology, location and season. The alpine study's estimated nanoflagellate grazing and viral-lysis contributions were not direct rate measurements; the Cement Creek and Sturt Meadows dietary proportions are conditional mixing-model estimates. These examples are not directly comparable and do not establish universal percentages or a single dominant energy source.
+
+**Next step:** Seek studies that combine microbial process rates, stable-isotope tracing and consumer sampling in the same microhabitats and seasons; distinguish carbon input, microbial production, trophic transfer, respiration, recycling and export. See [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md).
+
+**Boundary:** Targeted selected-source desk synthesis; no raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review. Full text inspected for the 2019, 2022 and 2025 sources; abstract/article-record evidence for the 2006 and 2017 sources.
+
+
+### Hydrological disturbance, refuges and recovery — 2027-01-01
+
+The water-systems comparison now includes selected evidence on how drying, declining discharge and groundwater-level change affect hyporheic microbial activity, groundwater-dependent refuges, benthic/hyporheic/phreatic fauna, decomposer communities and ecosystem processes. A 2026 study across 120 reaches in six European river networks associated drying events of six days or fewer with decomposition reductions of up to 50%; decomposer-community shifts persisted for months after flow resumed. Other studies show that refuges may retain selected taxa or microbial activity, while river discharge, groundwater levels, community composition and ecological functions recover on different schedules.
+
+**Current next step:** build a paired disturbance–exposure–recovery matrix. For each study, record disturbance type (natural drought, experimental drying, abstraction/pumping where measured), groundwater/surface-water levels and connectivity, actual organism microhabitat, microbial and consumer endpoints, process rates, duration of follow-up, taxon/cohort persistence, reproduction and evidence for functional recovery. Prioritise studies that follow the same sites and taxa across disturbance and multiple recovery seasons. Do not treat community similarity, DNA detection, abundance return or restored surface flow as proof of full ecological recovery.
+
+**Evidence boundary:** targeted selected-source desk synthesis; full texts inspected for Durkota et al. (2020), del Campo et al. (2026) and Truchy et al. (2020); abstract/article-record evidence for Harjung et al. (2019) and Korbel et al. (2022); article record/abstract for Burk & Kennedy (2013). No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review. See [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md).
+
+
+### Paired disturbance–exposure–recovery matrix — 2027-01-01
+
+A structured comparison has now been added to the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md). It compares selected evidence on post-drying recolonisation pathways, groundwater/hyporheic refuges, source populations in remaining perennial streams, long-term metapopulation risk, and recovery of ecological processes.
+
+**Important refinement:** A refuge can retain locally endemic species without significantly contributing to wider community recovery; a remaining perennial stream may instead be the main source of recolonists. Conversely, hyporheic organisms that survive locally may later disperse downstream and contribute to recovery elsewhere. Long-term modelling indicates that contraction of flowing habitat across a network can synchronise drought effects and increase quasi-extinction risk for vulnerable taxa. These findings rule out simple assumptions that refuge presence or local community return guarantees landscape-scale persistence.
+
+**Next step:** Prioritise paired, repeated studies that follow identified taxa/cohorts from refuge/source habitat through rewetting, growth, reproduction and recruitment over multiple seasons, while measuring water level, temperature, dissolved oxygen and relevant chemistry in occupied microhabitats. Pair organism endpoints with ecological process rates where available. Compare historically intermittent systems with formerly perennial systems newly affected by drying, pumping or fragmentation.
+
+**Boundary:** Structured selected-study comparison, not systematic review or meta-analysis. Full texts inspected for Fournier et al. (2023), Carey et al. (2024), del Campo et al. (2026) and Truchy et al. (2020); abstract/article records for Sarremejane et al. (2021) and Doretto et al. (2020). No raw data reanalysis, formal quality appraisal, fieldwork, consultation or independent review.
+
+
+## Next research priority — demographic and life-cycle recovery after disturbance (2027-01-01)
+
+A targeted cohort/life-stage extension has been added to the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md). The selected evidence now includes insect seasonal trajectories, delayed macroinvertebrate recruitment after drought, brassy minnow larval cohorts, ten-year Columbia spotted frog metamorph recruitment, and the multi-stage reproductive pathway of freshwater mussels.
+
+**Current interpretation:** Water or aggregate abundance can return before demographic recovery. Some taxa may not regain their seasonal trajectory until a subsequent generation; recruitment may remain depressed despite flow recovery; and habitat mosaics can buffer year-to-year recruitment variability. Life-cycle bottlenecks may occur at stages not visible in adult counts.
+
+**Next bounded step:** Seek repeated field studies that follow identified cohorts or age/size classes through growth, maturation, reproduction and juvenile recruitment over multiple seasons, with hydrology and chemistry measured at occupied microhabitats. Prioritise taxa with complex life cycles (amphibians, fish and freshwater mussels), taxa with aerial adult stages, and groundwater/subterranean organisms with restricted dispersal. Separate direct tracking from abundance inference and modelled population projections.
+
+**Boundary:** Targeted selected-source synthesis only. Full texts inspected for Nakagawa & Mori (2026) and Cushway et al. (2025); article summaries/abstracts for Boulton (2003), Falke et al. (2010) and McCaffery et al. (2014). No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review.
+
+
+## Next research priority — timing of interactions across species and ecosystem boundaries (2027-01-01)
+
+A targeted extension has been added to the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md). It compares long-term plant–pollinator timing and seed-set evidence; community-level partner-overlap trends in drought-affected Mediterranean scrublands; asymmetric pollinator/flowering timing effects; drought effects on aquatic insect emergence and resource subsidies; a mesocosm test that found no detectable terrestrial food-web cascade; and flow–recruitment relationships for fish, mussels and trees.
+
+**Main refinement:** A shift in timing or partner overlap is not by itself proof of ecological harm. The evidence includes both reproductive associations and null/counterexamples. Measure the interaction itself, organism performance, reproductive output and subsequent recruitment rather than inferring consequences from calendar dates, abundance or overlap indices alone.
+
+**Next bounded step:** Identify studies pairing environmental cues/hydrology with both interacting partners' phenology, actual interaction/host/prey availability, condition/performance, reproductive output and later recruitment. Prioritise host-dependent mussels, pollination networks, aquatic insect emergence and terrestrial consumers, and aquatic–terrestrial resource transfers. Separate field observation, experiment, model and proxy evidence.
+
+**Boundary:** Targeted selected-source synthesis only. Full texts inspected for Montes-Perez et al. (2025), Kripp et al. (2026) and Winemiller et al. (2024); abstracts/records for Kudo & Ida (2013), Wang et al. (2024) and Siders et al. (2025). No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review.
+
+
+## Next research priority — host-dependent mussel reproduction and recruitment (2027-01-01)
+
+A targeted case study has been added to the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md), following western pearlshell (*Margaritifera falcata*) and comparative freshwater mussel evidence through adult reproduction, larval release, host-fish encounter, parasitic development, juvenile settlement and growth.
+
+**Main refinement:** The host fish is part of the mussel's life cycle and dispersal pathway. Regional co-occurrence does not demonstrate host compatibility, temporal overlap, larval attachment or juvenile recruitment. Long-lived adult mussels may persist while recruitment is declining. Species with different life-history strategies show different hydrological associations, so no universal flow prescription follows.
+
+**Next bounded step:** Retrieve and examine Allard et al. (2017) in full; seek direct field evidence pairing seasonal glochidial release, host-fish species/age structure and movement, actual infestation, juvenile settlement and later age/size recruitment at the same reaches. Prioritise microhabitat discharge, temperature, dissolved oxygen, substrate/interstitial conditions and connectivity. Distinguish co-occurrence, host compatibility, successful infestation and recruited juveniles.
+
+**Boundary:** Targeted selected-source synthesis only. Full articles inspected for Scully-Engelmeyer et al. (2023), Lane et al. (2021), Mitchell & Schwalb (2026), Gates et al. (2015) and Cushway et al. (2025); Allard et al. (2017) bibliographic record only. No raw data reanalysis, systematic review, formal quality appraisal, fieldwork, consultation or independent review.
+
+
+### Source-level refinement — western pearlshell timing and host identity (2027-01-01)
+
+The mussel case study has been refined with O’Brien et al. (2013) and Allard et al. (2017). In the Middle Fork John Day River, *M. falcata* were gravid in early May, but no glochidia were found on wild-caught fish. Salmonids were deliberately excluded from field and laboratory host tests to avoid potential impacts on listed native fish; therefore the study did not resolve local host identity. In Merrill Creek, Allard et al. examined 1,389 mussels, tagged 415, detected glochidia from April to mid-June in relation to daily temperature conditions, and reported very slow growth and low recapture numbers. Its abstract was inspected, not full text.
+
+**Important refinement:** Do not present local salmonid host use or successful fish infestation as directly demonstrated by these Oregon studies. The 2023 coho association is observational co-occurrence; local host identity, temporal overlap at the encounter scale, attachment and juvenile recruitment remain unresolved. O’Brien's non-detection on sampled fish is not proof that host attachment never occurs.
+
+**Next:** Examine direct host compatibility and infection evidence from other populations/species without transferring host identity across regions; seek repeat field sampling pairing release timing, fish age/size classes, actual glochidial attachment, juvenile settlement and later recruitment.
+
+
+### Next mussel research refinement — post-host settlement and juvenile survival (2027-01-01)
+
+The comparative water-systems map now adds evidence that recruitment bottlenecks can occur after host-fish attachment. Selected studies cover *Margaritifera falcata* age structure and discharge in two California rivers; a 14-site New York study where *Elliptio complanata* recruitment failure was associated with elevated interstitial un-ionized ammonia but not eel presence or low interstitial oxygen; Japanese floodplain water bodies where young/rejuvenated habitats contained small mussels; and a review showing field evidence on juvenile settlement/hydrodynamic mechanisms remains limited.
+
+**Main refinement:** Do not assume host availability is the limiting factor. Juvenile settlement, interstitial chemistry, substrate stability, shear/scour, inundation frequency and long buried development can be equally important. Different sites and taxa show different limiting pathways.
+
+**Next bounded step:** Seek direct field studies sampling post-parasitic juveniles and age/size structure alongside interstitial ammonia, oxygen, temperature, substrate fines/stability, shear and floodplain connectivity. Record detection limits and avoid equating non-detection with absence. Keep any management proposal site-specific and evidence-qualified.
+
+**Boundary:** Howard & Cuffey abstract only; Strayer & Malcom PubMed abstract; Nagayama et al. full article; Lopez & Vaughn full review. Targeted synthesis only; no systematic review, raw-data reanalysis, fieldwork, consultation or independent review.
+
+
+### Human land-use exposure during the western pearlshell reproductive window (2027-01-01)
+
+Added Scully-Engelmeyer et al. (2021) to the mussel case study. In eight Oregon coastal watersheds, tissue samples from three bivalve species (including *Margaritifera falcata*) contained 12 detected pesticides overall, with at least one pesticide in 38% of samples; passive water samplers at 16 locations detected four current-use herbicides during the spring sampling window. Water and tissue detections did not overlap, reflecting different transport/uptake pathways. The authors note that spring herbicide runoff may overlap with Oregon western pearlshell glochidial release (April–mid-June), but say exact timing and resulting toxicity remain speculative.
+
+**Interpretation:** This links upstream land use to downstream exposure during a potentially sensitive life stage, but does not establish reproductive harm, larval mortality or recruitment effects. Sampling years differed, exact spray timing and time-weighted water concentrations were unavailable, and contaminant sources are not exclusively forestry.
+
+**Next bounded step:** Seek paired studies that measure application/runoff timing, water and tissue chemistry, actual glochidial release/viability, host-fish exposure/attachment and later juvenile recruitment in the same catchments and seasons. Keep exposure, toxic effect and population consequence distinct.
+
+
+### Toxicity evidence check — distinguish exposure from effect (2027-01-01)
+
+The mussel case now compares Oregon field exposure evidence with controlled toxicology. Selected unionid experiments show that response depends on chemical and formulation: some technical-grade herbicides/insecticides showed little acute toxicity in tested species; three fungicides were highly toxic to *Lampsilis siliquoidea* early stages; a surfactant used in a glyphosate formulation was highly toxic to glochidia; and the atrazine formulation Aatrex was more toxic than technical-grade atrazine in chronic juvenile tests. A 90-day study in estuarine soft-shell clams (*Mya arenaria*) found mortality/condition/feeding effects for indaziflam and other pesticides at concentrations the authors described as environmentally relevant, but this species is not a freshwater unionid and the findings cannot be directly transferred to western pearlshell.
+
+**Correction to Oregon exposure interpretation:** The “indaziflam in five of eight watersheds” result is pooled across three bivalve species. In *Margaritifera falcata* specifically, Table 3 reports 1/14 summer-2017 tissue samples positive (maximum 26.6 ng/g dry weight) and 0/9 spring-2018 samples positive. Passive sampler results are ng per POCIS device, not direct water concentrations, and water/tissue compound suites did not overlap. No *M. falcata* effect threshold or time-weighted water concentration was established.
+
+**Main conclusion:** Exposure is documented; direct toxic effect on western pearlshell reproduction or recruitment is not. Lab toxicology supports compound-, formulation-, species- and duration-specific concern but does not close the field-to-effect gap.
+
+**Next bounded step:** Identify the compounds actually detected in *M. falcata* tissue and water at relevant sites; retrieve their product/formulation and use context; seek freshwater unionid toxicity data for those specific compounds and mixtures; then compare measured environmental exposure using compatible units and duration. Prioritise glochidial viability, host-fish effects/infestation, juvenile survival and growth. Do not compare ng/g tissue or ng/POCIS directly with mg/L or μg/L water thresholds.
+
+
+### Host-fish exposure and contaminant effects across mussel transformation (2027-01-01)
+
+Added three lines of evidence: (1) Richard et al. (2024) exposed brooding *Lampsilis cardium*, largemouth bass and glochidia to agricultural/urban contaminant mixtures for 40/100 days; juvenile transformation varied by treatment and duration, with no fully transformed juveniles in the 100-day urban-mixture treatment. The study's low sample sizes, solvent control, variability between nominal and measured concentrations, and simultaneous mussel/fish exposure mean the host-mediated pathway is not isolated. (2) Moore & Bringolf (2018) found a 35% reduction in *L. siliquoidea* juvenile production after 24-hour exposure of free glochidia to 56 mg NO3-N/L before bass infestation, but no effect in *L. fasciola*—a species-specific result, not a western pearlshell threshold. (3) Hazelton (2013) PFOS thesis found altered bass liver-somatic index and lower stress tolerance of juveniles produced on exposed fish, despite no significant treatment trend in immediate attachment/metamorphosis/mortality; one tank per treatment makes inference exploratory and statistically non-independent.
+
+**Interpretation:** Mussel recruitment depends on several coupled stages: brooding, free-glochidia exposure, attachment, host condition/immune response, transformation and juvenile quality. Host abundance alone is insufficient. Keep fish effects, direct larval effects and interaction effects separate.
+
+**Next bounded step:** Identify documented host fish for western pearlshell in Oregon populations, then compare local fish exposure evidence and seasonal movement/release overlap. Prioritise compounds actually detected in relevant catchments, but do not assume Oregon field contaminants match the Great Lakes mixtures or PFOS thesis exposures.
+
+
+### Oregon-specific host-fish identity and phenology (2027-01-01)
+
+Scully-Engelmeyer et al. (2023) analysed 2010–2020 Oregon Coast Range surveys (680 reaches; 1,426 surveys) and found western pearlshell observation probability positively associated with coho salmon presence. This is a spatial association, not proof of coho host use at each site or a causal host effect. Surveys were mainly mid-July–early October, not the spring glochidial release period. ODFW's State Wildlife Action Plan identifies specific host species and basin-specific breeding phenology as outstanding data gaps, along with contaminant effects.
+
+**Implication:** Broad host lists (salmonids) cannot substitute for basin- and season-specific host identification. The Oregon pesticide sampling sites do not yet have confirmed host species/host-use records in this synthesis.
+
+**Next bounded step:** Match the eight bivalve collection sites/seven watersheds from the 2021 pesticide study to local fish survey and movement data during the actual glochidial release window; seek direct glochidia-on-fish or successful juvenile transformation evidence. Do not infer host identity from coho co-occurrence alone.

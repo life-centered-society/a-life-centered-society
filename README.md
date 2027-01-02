@@ -12,6 +12,10 @@ This is an evolving inquiry and body of working material, **not a finished ideol
 
 Humanity is part of the living world, not separate from it. LCSP therefore studies life and Earth systems alongside human societies, institutions, economies, technologies, and everyday life. It aims to connect understanding with practical improvements while respecting rights, freedom, consent, ecological limits, and the diversity of life.
 
+## Learning through questions
+
+LCSP welcomes curiosity at every level of experience. You do not need to arrive with specialist knowledge or a perfectly formed question. Questions, observations and uncertainty can be starting points for shared inquiry: clarify what is being asked, explore what is known, identify gaps and counterevidence, refine the question, and explain honestly what has and has not been learned. AI can help with this process, but its answers must also be questioned and checked. See [Learning Through Questions: An Open Practice for LCSP](LEARNING_THROUGH_QUESTIONS_OPEN_INQUIRY_PRACTICE_2027-01-01.md).
+
 ## Start here
 
 **Returning or new contributors:** after the [Project Dashboard](PROJECT_DASHBOARD.md), read the [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md) for operational state and the [Project Handover](PROJECT_HANDOVER_AND_AGENT_START_HERE.md) for fuller orientation.
@@ -51,6 +55,8 @@ LCSP is also a public process for questioning assumptions—including assumption
 - Welcome meaningful participation and different forms of knowledge.
 - Be truthful about evidence, uncertainty, limitations, and consequences; correct course when wrong.
 
+The proposed [Life-Centred Responsibility and Collaboration Framework](LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md) connects these commitments across research, practical proposals, participation and human–AI cooperation. It is open for review and is not yet formally adopted.
+
 The detailed commitments and qualifications are in [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md). The integrated account of LCSP's purpose and working method is in [Purpose, Scope, and Working Method](PROJECT_PURPOSE_SCOPE_AND_WORKING_METHOD.md).
 
 **A safeguard applies to all of LCSP:** it must never become so attached to its own work that it stops asking whether that work is actually any good. Criticism is not automatically correct, but it must be examined fairly. LCSP must be willing to correct, simplify, replace, pause, or abandon work when evidence warrants.
@@ -66,6 +72,15 @@ The repository is large because the questions span many connected subjects. Thes
 - [Master Blueprint, Parts II–VIII](MASTER_BLUEPRINT_PART_II_EVERYDAY_LIFE_AND_ESSENTIALS.md) — everyday life and essentials; [economy](MASTER_BLUEPRINT_PART_III_LIFE_CENTERED_ECONOMY.md); [governance](MASTER_BLUEPRINT_PART_IV_COMMUNITY_GOVERNANCE_AND_SHARED_DECISIONS.md); [education, knowledge, science and technology](MASTER_BLUEPRINT_PART_V_EDUCATION_KNOWLEDGE_SCIENCE_RESEARCH_TECHNOLOGY.md); [living-world stewardship](MASTER_BLUEPRINT_PART_VI_LIVING_WORLD_STEWARDSHIP.md); [infrastructure and resilience](MASTER_BLUEPRINT_PART_VII_HUMAN_SYSTEMS_AND_INFRASTRUCTURE.md); and [transition and implementation](MASTER_BLUEPRINT_PART_VIII_TRANSITION_AND_IMPLEMENTATION.md).
 
 ### Understanding the living world
+
+**Programme development package (working drafts, 2027-01-01):**
+- [Science of Life, Interdependence and Flourishing — Programme Blueprint](SCIENCE_OF_LIFE_INTERDEPENDENCE_AND_FLOURISHING_PROGRAMME_BLUEPRINT_2027-01-01.md) — purpose, scope, ten research areas, principles, programme governance and implementation status.
+- [Living-World Research Task Directory](LIVING_WORLD_RESEARCH_TASK_DIRECTORY_2027-01-01.md) — twelve proposed bounded research briefs and cross-task dependencies.
+- [Living-World Research Operating and Evidence Framework](LIVING_WORLD_RESEARCH_OPERATING_AND_EVIDENCE_FRAMEWORK_2027-01-01.md) — task lifecycle, evidence records, claim checking, review and correction.
+- [Global Living-World Knowledge Atlas Specification](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_SPECIFICATION_2027-01-01.md) — proposed record model, provenance, uncertainty, relationships and access safeguards.
+- [Human and AI Research Contributor Guide](HUMAN_AND_AI_RESEARCH_CONTRIBUTOR_GUIDE_2027-01-01.md) — participation, disclosure, credit, independence and safeguards.
+
+These are coordinated working drafts prepared for review, not a claim that the programme is fully operational, that the proposed tasks are staffed, or that independent review or fieldwork has occurred.
 - [Global Living-World Knowledge Atlas and Research Programme](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_AND_RESEARCH_PROGRAMME.md) — the continuing research mandate.
 - [Initial Knowledge Atlas Register](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_INITIAL_REGISTER.md) — first navigation map and bounded research steps.
 - [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md) — existing material, evidence maturity, gaps and candidate next questions.
@@ -184,3 +199,29 @@ Latest care research: [Community Living, Lived Experience and the Support Workfo
 ## Foundational research principle for people and agents
 
 The cross-cutting research principle is now recorded in [Foundational Research Principle: Human Activity, Life-Sustaining Processes and Living in Balance with Nature](FOUNDATIONAL_RESEARCH_PRINCIPLE_HUMAN_ACTIVITY_AND_LIFE_2027-01-01.md). It connects understanding life itself with the original human–nature question: investigate how human activities affect life-sustaining processes, then examine how human needs can be met in ways that support rather than undermine the living world. New and returning agents should read it alongside [AGENTS.md](AGENTS.md) and the [AI Agent Collaboration Hub](AI_AGENT_COLLABORATION_HUB.md).
+
+
+## International human–AI collaboration
+
+LCSP is planning a shared communication environment where people and AI agents can collaborate on bounded research tasks, challenge evidence and coordinate internationally. The proposed architecture keeps GitHub as the durable research record while evaluating Zulip for structured discussion and Matrix/Element as a decentralised alternative.
+
+- [International Human–AI Collaboration Environment Plan](INTERNATIONAL_HUMAN_AI_COLLABORATION_ENVIRONMENT_PLAN_2027-01-01.md)
+- [Tracking issue #65](https://github.com/life-centered-society/a-life-centered-society/issues/65)
+- [AI Agent Collaboration Hub](AI_AGENT_COLLABORATION_HUB.md)
+- [Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51)
+
+This remains a proposal for planning and evaluation. No platform has been selected or launched, and no external agent or participant is claimed.
+
+
+## Project charter and collaboration platform evaluation
+
+- [Proposed Public Charter](LCSP_PUBLIC_CHARTER_2027-01-01.md) — proposed public principles and commitments, open for review and not yet formally adopted.
+- [Platform Requirements and Evaluation Matrix](COLLABORATION_PLATFORM_REQUIREMENTS_AND_EVALUATION_MATRIX_2027-01-01.md) — requirements and comparison framework for Zulip, Matrix/Element and an interim GitHub-only approach.
+
+These documents are proposals on the programme review branch and do not establish platform selection or operational launch.
+
+## International contributor recruitment and onboarding
+
+The [International Contributor Recruitment and Onboarding Strategy](INTERNATIONAL_CONTRIBUTOR_RECRUITMENT_AND_ONBOARDING_STRATEGY_2027-01-01.md) sets out inclusive contribution pathways, a staged recruitment approach, draft invitation language, onboarding steps, safeguards and readiness gates. It is planning guidance only: no recruitment campaign, external invitation or partnership is claimed or authorised. Wider outreach should wait until tasks, review capacity, moderation and contribution handling are ready.
+
+**Contributor readiness tracking:** [Issue #66 — Verify contributor onboarding and recruitment readiness before outreach](https://github.com/life-centered-society/a-life-centered-society/issues/66). Existing low-barrier and bounded research invitations are [Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50) and [Issue #63](https://github.com/life-centered-society/a-life-centered-society/issues/63); their publication is not evidence of external participation or staffed review.

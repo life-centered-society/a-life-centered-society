@@ -300,3 +300,18 @@ The project owner confirmed the Earth-system direction on 2027-01-01. It is now 
 The reason for selection is the coverage gap documented in Sections 16–17 and the file-traceable coverage map: Earth-system processes are prominent in LCSP's programme scope but comparatively thin in traceable project evidence. The active research sequence is life-first and is not a pivot to human societal design. Once the source map is stronger, choose an integrative biological case linking a specific Earth-system process to organism and population outcomes, prioritising underrepresented taxa, habitats, life stages or regions.
 
 Apply the claim-level evidence rules in the orientation map. Keep established Earth-system science distinct from Gaia-related hypotheses and speculative planetary-intelligence proposals. No comprehensive literature review, systematic search, raw-data analysis, fieldwork, community consultation or independent review is claimed.
+
+
+## 19. Marine reproduction, recruitment and pelagic–benthic linkage extension — 2027-01-01
+
+Added [Marine Reproduction, Recruitment and Pelagic–Benthic Connections: Coral and Arctic Invertebrate Evidence](MARINE_REPRODUCTION_RECRUITMENT_PELAGIC_BENTHIC_CONNECTIONS_2027-01-01.md). This adds selected evidence on coral parental heat exposure and larval traits, temperature-related settlement-cue preference, adult broodstock/larval supply, Arctic seasonal planktonic–benthic recruitment and spatially variable coral recovery. It extends existing marine fish larval and reef sensory-ecology materials by tracing invertebrate reproductive and settlement stages. It does not establish comprehensive coral/invertebrate coverage. The note is targeted desk synthesis; some studies are represented from indexed abstracts, and no systematic review, raw-data analysis or independent review is claimed.
+
+**Interpretive safeguard:** keep propagule production, planktonic abundance, settlement, post-settlement survival, recruitment, population renewal and ecosystem recovery distinct. A favourable response at one stage does not establish benefit across the full life cycle. Temperature effects are taxon-, endpoint- and context-dependent. This marine case is an integrative aquatic linkage within the owner-adopted Earth-system workstream, not a replacement for its five-domain sequence.
+
+## 20. Water quality, microhabitat and life-stage-specific aquatic exposure — 2027-01-01
+
+Added [Water, Life-Stage Exposure and Aquatic Recruitment](WATER_LIFE_STAGE_EXPOSURE_AND_AQUATIC_RECRUITMENT_2027-01-01.md). The note connects a sucker larvae/juvenile toxicity study, an ex-situ juvenile freshwater pearl mussel oxygen experiment and a review of temperate estuarine fish larvae. It identifies a practical evidence gap: environmental measurements must correspond to the locations and developmental stages organisms actually experience, including sediment interstitial water as distinct from open-channel water.
+
+**Maturity:** Targeted selected-source desk synthesis, not systematic review or independent assessment. It complements the existing hydrology and water-quality orientations; it does not close the broader aquatic evidence gap.
+
+**Priority:** Continue the owner-adopted Earth-system water sequence: life-stage dependence and exposure windows; paired water-chemistry/organism studies; groundwater-dependent ecosystems; temporary waters; then marine/coastal linkages. The recently proposed marine cohort pathway remains relevant but should not displace this established sequence.

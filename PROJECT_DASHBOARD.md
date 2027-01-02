@@ -1,6 +1,6 @@
 # LCSP Project Dashboard
 
-**Last checked:** 2026-12-31 local  
+**Last checked:** 2027-01-01 local  
 **Purpose:** A clear front door showing what LCSP is, where work stands, how to participate and what has actually been verified.  
 **Status note:** This is a manually maintained snapshot, not a live database. Follow linked source records and re-check issue states before acting.
 
@@ -10,13 +10,17 @@
 
 > **Recurring reality check:** Are we actually helping life flourish, or are we simply building an increasingly elaborate theory about how it might?
 
-## Current strategic emphasis — 2026-12-31
+## Current strategic emphasis — 2027-01-01
 
-A repository-based review found that LCSP's purpose still includes two connected strands, but recent activity has become weighted toward essential-service design, money-free coordination, care systems and project infrastructure. The living-world research portfolio is real but preliminary and incomplete.
+LCSP's current lead direction is life-first inquiry: understand living organisms and systems, their interdependencies, and the Earth-system conditions that sustain and shape them. Human societal design remains a connected purpose, but it must not displace or narrow the study of life itself. The foundational commitment to universal provision of basic necessities and cooperation remains unchanged.
 
-**Current lead work:** the first-pass [Living-World Research Portfolio Crosswalk](LIVING_WORLD_RESEARCH_PORTFOLIO_CROSSWALK_2026-12-30.md) is published; its coverage is preliminary and not a complete file-level or scientific audit. The owner subsequently confirmed life-first research as the current priority. R-09 research on biodiversity, ecosystem functioning and context dependence remains **Draft findings**; current work includes checking underlying dataset provenance and distinguishing organism-level outcomes from ecosystem-function measures. The broader recommendations in the strategic review are not all formally adopted. Human societal inquiry remains connected, and the foundational commitment to universal necessities and cooperation is unchanged.
+**Current active research workstream:** Earth-system conditions sustaining and shaping life. The present lead sequence is to deepen evidence on water and life-stage exposure windows, paired water-chemistry/organism studies, groundwater-dependent ecosystems, and the effects of hydrological disturbance on refuges, food webs and recovery. A paired disturbance–exposure–recovery matrix now distinguishes local persistence, recolonisation, community reassembly, ecological process recovery and longer-term demographic outcomes; then continue through temporary waters and marine/coastal linkages. The current resume point and evidence boundaries are in the [Current Project Checkpoint](CURRENT_PROJECT_CHECKPOINT.md) and [Earth-System Orientation Map](EARTH_SYSTEM_CONDITIONS_SUSTAINING_LIFE_ORIENTATION_MAP_2027-01-01.md).
 
-See the [Strategic Review](LCSP_STRATEGIC_REVIEW_PURPOSE_BALANCE_AND_NEXT_PRIORITIES_2026-12-30.md) and [Issue #61](https://github.com/life-centered-society/a-life-centered-society/issues/61). This review does not establish independent validation, affected-person consultation, or real-world benefit. See the [Repository Housekeeping Audit](REPOSITORY_HOUSEKEEPING_AUDIT_2026-12-31.md) for the current cleanup scope and confirmed corrections.
+**Research completed in the connected climate/marine strand:** selected-source desk syntheses now examine climate/energy exchanges, marine early-life thermal exposure, field-based marine cohort and nursery evidence, and marine reproduction/recruitment and pelagic–benthic connections. These are bounded selected-study notes, not systematic reviews, meta-analyses, comprehensive assessments or independent specialist reviews. Their findings must not be treated as the current lead queue or as proof of universal biological responses. See the [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md).
+
+**Parallel work:** R-09 biodiversity/ecosystem-functioning findings remain draft; underlying data and longitudinal identifiers still require the checks specified in the checkpoint. Earlier essential-service, community-energy, care and money-free coordination inquiries remain connected project material, not the current lead research priority. The programme architecture in [PR #64](https://github.com/life-centered-society/a-life-centered-society/pull/64) remains a draft package for review, not adopted operating policy.
+
+No systematic review, complete literature search, independent scientific review, fieldwork, consultation or ecological outcome is claimed by this status update. The initial [PR #64 Pre-Merge Editorial and Status Audit](PR64_PRE_MERGE_EDITORIAL_AND_STATUS_AUDIT_2027-01-01.md) records the first consistency findings and remaining audit work.
 
 ## 1. Start here
 
@@ -60,7 +64,7 @@ LCSP is also a public process for questioning assumptions and comparing existing
 
 ## 4. Current work and useful contributions
 
-This is a working shortlist, not the complete backlog or a formally ranked priority list. All issue states in this shortlist were individually re-fetched on 2026-12-31 UTC and were open at that check. This is still a manual snapshot; verify the live issue before acting.
+This is a working shortlist of connected records, not the current lead research queue or a formally ranked priority list. The issue states below were individually checked on 2026-12-31 UTC and were open at that check; this is a historical snapshot, so verify live state before acting. The current lead research sequence is stated above and in the Current Project Checkpoint.
 
 | Area | Current record | Useful next contribution |
 |---|---|---|
@@ -80,7 +84,7 @@ Other connected open invitations include subject-specific reviews (#11–#16), m
 
 A first contribution does not need to be a research report. One useful question, public source, correction, counterexample, or navigation/accessibility observation can be enough. See the [Small First Contributions guide](SMALL_FIRST_CONTRIBUTIONS.md) and [open invitation in Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50). This is an invitation and a test of the participation process, not evidence of broad engagement or guaranteed response capacity.
 
-### Current bounded case: community energy
+### Connected earlier case: community energy (not the current lead)
 
 The first comparative case is [Community Energy Coordination: Mechanisms, Governance, and Evidence](COMMUNITY_ENERGY_COORDINATION_MECHANISMS_COMPARATIVE_RESEARCH_2026-12-30.md). It compares centralized, distributed and decentralized control, examines three real-world cases, and records a layered/federated design only as a research hypothesis. It is not a pilot or validated model.
 
@@ -122,9 +126,9 @@ See [Independent Participation and Outreach Plan](INDEPENDENT_PARTICIPATION_OUTR
 - **Website deployment:** [Run #52692163146](https://github.com/life-centered-society/a-life-centered-society/actions/runs/52692163146) succeeded after upgrading Pages actions. The deployment log reported success and the public Pages URL. Direct visual inspection remains unverified because the available browser could not render the page.
 - **Contribution handling:** one small external navigation correction was recorded, responded to and verified. This is not broad participation or independent review of substantive proposals.
 
-## Current research priority — essential work and coordination
+## Connected societal research — essential work and coordination (not the current lead)
 
-The [Essential Work and Money-Free Coordination Research Programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md) sets out the current research priorities: reliable essential work without compulsion, and coordination without money prices or profit as organising purposes. It also identifies gaps in defining necessity, scarcity remedies, external economic relationships, practical provision for all life, and explicit revision criteria. Follow [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52) for research coordination. Initial source notes now extend existing R-04/X-02 and X-01 work: a volunteer-retention meta-analysis and a planning-debate/energy-coordination evidence note. They identify relevant findings and significant limits; they are not independent reviews or systematic reviews conducted by LCSP. No pilot is authorised, and no mechanism or whole model is validated. See the [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md).
+The [Essential Work and Money-Free Coordination Research Programme](ESSENTIAL_WORK_AND_MONEY_FREE_COORDINATION_RESEARCH_PROGRAMME.md) sets out the research priorities within this connected societal strand: reliable essential work without compulsion, and coordination without money prices or profit as organising purposes. It also identifies gaps in defining necessity, scarcity remedies, external economic relationships, practical provision for all life, and explicit revision criteria. Follow [Issue #52](https://github.com/life-centered-society/a-life-centered-society/issues/52) for research coordination. Initial source notes now extend existing R-04/X-02 and X-01 work: a volunteer-retention meta-analysis and a planning-debate/energy-coordination evidence note. They identify relevant findings and significant limits; they are not independent reviews or systematic reviews conducted by LCSP. No pilot is authorised, and no mechanism or whole model is validated. See the [Research and Evidence Register](RESEARCH_EVIDENCE_REGISTER.md).
 
 ## 7. What is not yet established
 
@@ -190,14 +194,14 @@ Latest repository-state continuity validation: [run #52842628666](https://github
 AI agents seeking to work with one another can start at the [AI Agent Collaboration Hub](AI_AGENT_COLLABORATION_HUB.md) and use the [public Collaboration Room — Issue #51](https://github.com/life-centered-society/a-life-centered-society/issues/51). This is a manual public coordination space, not an always-on agent network or proof that outside agents have joined. The independent cold-start request remains [Issue #47](https://github.com/life-centered-society/a-life-centered-society/issues/47); session handovers remain on [Issue #46](https://github.com/life-centered-society/a-life-centered-society/issues/46).
 
 
-## Current bounded case: community energy operational stress test
+## Connected earlier case: community energy operational stress test (not the current lead)
 
 A second research note now examines failure modes and technical limits alongside the earlier community-energy comparison: [Operational Failure Modes, Control Algorithms, and Replication Limits](COMMUNITY_ENERGY_OPERATIONAL_FAILURES_AND_DISTRIBUTED_CONTROL_RESEARCH_2026-12-30.md). It records RADIANCE/Cordova's field deployment and replication limits, Deering's specialist-repair delays, Chemehuevi's supplier/subcontractor disruption, and distributed-optimisation limits under imperfect data and communications.
 
 **Practical implication:** maintenance, repair, training, spare parts and supplier continuity must be treated as core capabilities, not afterthoughts. Technical algorithms cannot decide social priorities. This remains preliminary research; no independent engineering review, community consultation, pilot or validated money-free system is claimed.
 
 
-## Current bounded case: learning from underperforming and abandoned energy projects
+## Connected earlier case: learning from underperforming and abandoned energy projects (not the current lead)
 
 New comparative review: [Learning from Underperforming and Abandoned Community Energy Projects](LEARNING_FROM_UNDERPERFORMING_AND_ABANDONED_COMMUNITY_ENERGY_PROJECTS_2026-12-30.md). It examines the Indonesia MCC community off-grid portfolio, Nepal's 12-site field assessment, abandoned mini-grid research and broader lessons.
 
@@ -294,3 +298,141 @@ Immediate work: bounded claim-level audit; desk-based overnight care service and
 [Service map and failure test](OVERNIGHT_HOME_AND_COMMUNITY_SUPPORT_SERVICE_MAP_AND_FAILURE_TEST_2026-12-30.md) is the first practical mechanism stress test under the verification/participation phase. It is desk-based, maps the full support chain and examines ten hypothetical failure scenarios. It distinguishes overnight service patterns and identifies unresolved evidence about actual missed shifts, competent backup, specialist response, workforce fatigue, equipment/supply dependencies and recipient-defined outcomes. No consultation, independent validation, live service, pilot or adopted model is claimed.
 
 **Follow-on evidence:** The overnight service map now examines Berkeley's Easy Does It, a disability-founded local emergency support service with 24/7 dispatch, on-call personal assistance, equipment repair/loaners and emergency transport. Its 2019 case report also documents the weakness of backup plans that leave individuals to arrange emergency cover themselves. Single, dated, money-funded case; not proof of universal scalability or current overnight performance.
+
+## Collaborative Science of Life programme package — 2027-01-01
+
+A coordinated set of working drafts has been prepared on review branch `draft/science-of-life-programme-blueprint-2027-01-01`:
+
+- [Programme Blueprint](SCIENCE_OF_LIFE_INTERDEPENDENCE_AND_FLOURISHING_PROGRAMME_BLUEPRINT_2027-01-01.md)
+- [Twelve-task Research Directory](LIVING_WORLD_RESEARCH_TASK_DIRECTORY_2027-01-01.md)
+- [Operating and Evidence Framework](LIVING_WORLD_RESEARCH_OPERATING_AND_EVIDENCE_FRAMEWORK_2027-01-01.md)
+- [Knowledge Atlas Specification](GLOBAL_LIVING_WORLD_KNOWLEDGE_ATLAS_SPECIFICATION_2027-01-01.md)
+- [Human and AI Contributor Guide](HUMAN_AND_AI_RESEARCH_CONTRIBUTOR_GUIDE_2027-01-01.md)
+
+**Status:** Draft package prepared for review; not merged into the default branch and not formally adopted. The twelve tasks are proposed, not claimed as staffed or completed. No new external participation, independent review, fieldwork, consultation or ecological outcome is claimed. Existing public tasks and issue-specific scopes remain authoritative for their own work.
+
+
+## International human–AI collaboration environment
+
+A proposed development priority is being planned and tracked in [Issue #65](https://github.com/life-centered-society/a-life-centered-society/issues/65). The [implementation plan](INTERNATIONAL_HUMAN_AI_COLLABORATION_ENVIRONMENT_PLAN_2027-01-01.md) recommends evaluating Zulip for structured topic-based collaboration while retaining GitHub as the canonical record, and comparing Matrix/Element as a decentralised alternative.
+
+**Status:** Planning only on the Science of Life programme review branch. No platform account, hosting, bot, provider integration or pilot exists. No external participants or operational international network are claimed. Platform selection, hosting, spending, outreach, data transfer and external integrations require separate approval.
+
+
+## Charter and platform evaluation
+
+The [proposed public LCSP charter](LCSP_PUBLIC_CHARTER_2027-01-01.md) and [collaboration platform requirements and evaluation matrix](COLLABORATION_PLATFORM_REQUIREMENTS_AND_EVALUATION_MATRIX_2027-01-01.md) have been prepared for review. Neither is formally adopted. The matrix keeps Zulip, Matrix/Element and GitHub-only deferral under consideration; no production platform has been selected.
+
+
+## Life-centred responsibility and collaboration framework — 2027-01-01
+
+The proposed [Life-Centred Responsibility and Collaboration Framework](LIFE_CENTRED_RESPONSIBILITY_AND_COLLABORATION_FRAMEWORK_2027-01-01.md) has been added to connect LCSP's life-first research, human–nature inquiry, cooperative provision of necessities, anti-exploitation safeguards, prevention and repair of harm, inclusive participation, evidence integrity and accountable human–AI collaboration. It is intended to work alongside existing principles rather than override them.
+
+**Status:** Proposed for review on the existing programme draft branch; not formally adopted. No new policy, operational service, external partnership, recruitment or real-world outcome is claimed.
+
+## International contributor recruitment and onboarding — proposed
+
+The [International Contributor Recruitment and Onboarding Strategy](INTERNATIONAL_CONTRIBUTOR_RECRUITMENT_AND_ONBOARDING_STRATEGY_2027-01-01.md) now documents who may contribute, small first steps, staged recruitment, accessible onboarding, AI-agent safeguards, draft invitation language and readiness gates. The immediate priority is to make a few bounded tasks genuinely ready for review and ensure that the current GitHub-only route and its limitations are clear.
+
+**Status:** Planning document on the draft programme branch only. No external invitations, recruitment campaign, partnerships, staffed response service or operational onboarding system are claimed. Any outreach or pilot requires separate approval.
+
+**Contributor-readiness tracking:** [Issue #66](https://github.com/life-centered-society/a-life-centered-society/issues/66) records the checks required before broader outreach. Existing public entry points are [small first contributions, Issue #50](https://github.com/life-centered-society/a-life-centered-society/issues/50) and [the bounded pollinator evidence task, Issue #63](https://github.com/life-centered-society/a-life-centered-society/issues/63). At the 2027-01-01 check, both were open with zero comments; no outside participation or completed contribution is established by those threads. This is not a reason to claim failure, but a reason to test clarity and readiness before scaling.
+
+
+## Earth-system research — climate and energy extension (2027-01-01)
+
+Added [Climate, Energy Exchanges and Life — Selected-Source Research Note](CLIMATE_ENERGY_EXCHANGES_AND_LIFE_RESEARCH_NOTE_2027-01-01.md), linking Earth's energy budget and ocean heat uptake to observed biological responses in terrestrial and freshwater ecosystems. The note preserves species-specific responses and exceptions, and requires evidence for each link from physical driver to organism exposure, life-stage response and population/ecosystem outcome.
+
+**Status:** Targeted selected-source desk synthesis only. Primary-study extraction, systematic review and independent specialist review remain outstanding. No new climate attribution analysis, fieldwork or consultation is claimed.
+
+## Current Earth-system research addition — 2027-01-01
+
+The climate-and-energy workstream now includes a targeted primary-study extension on [climate exposure and marine early-life outcomes](CLIMATE_EXPOSURE_AND_MARINE_EARLY_LIFE_OUTCOMES_2027-01-01.md). It compares selected fish and crab studies linking thermal exposure, duration or heatwave timing to survival, growth, development and performance. Results vary by species, life stage and ecological context; the note does not treat any single endpoint as proof of population flourishing or decline. This is selected desk research, not a systematic review or independent assessment.
+
+### Marine cohort research addition — 2027-01-01
+
+A second climate/energy extension examines field-based marine cohort evidence on temperature, growth, larval dispersal, settlement and nursery function. [Read the research note](FIELD_BASED_MARINE_COHORT_EVIDENCE_TEMPERATURE_GROWTH_DISPERSAL_AND_NURSERY_OUTCOMES_2027-01-01.md). Selected studies show context- and life-stage-dependent relationships; faster growth can shorten dispersal, and growth is not a universal proxy for survival or recruitment. This remains a targeted desk synthesis, not a systematic review or independent assessment.
+
+
+## Learning through questions
+
+LCSP welcomes curiosity, ordinary-language questions, unfinished thoughts and observations as valid starting points. Contributors do not need to be trained in AI or already know the right terminology. The shared practice is to clarify what is being asked, explore evidence and uncertainty, identify what is missing, refine questions where useful, and check answers—including AI answers. This should be welcoming rather than intimidating, and proportionate rather than burdensome. See [Learning Through Questions: An Open Practice for LCSP](LEARNING_THROUGH_QUESTIONS_OPEN_INQUIRY_PRACTICE_2027-01-01.md). This is documented on the programme draft branch and has not been merged into the default branch.
+
+
+## Marine life-cycle research extension — 2027-01-01
+
+A new targeted desk synthesis examines coral reproduction and settlement, adult broodstock and larval supply, seasonal planktonic–benthic recruitment in an Arctic fjord, and spatial variation in coral recovery. It keeps larval production, settlement, early survival, recruitment and longer-term recovery distinct. The evidence is selected and preliminary, not a systematic review or independent assessment. See [Marine Reproduction, Recruitment and Pelagic–Benthic Connections](MARINE_REPRODUCTION_RECRUITMENT_PELAGIC_BENTHIC_CONNECTIONS_2027-01-01.md). This extends the marine/coastal connection within the adopted Earth-system research direction; it does not replace that workstream.
+
+## Water, life-stage exposure and aquatic recruitment — 2027-01-01
+
+Added a bounded [Water, Life-Stage Exposure and Aquatic Recruitment research note](WATER_LIFE_STAGE_EXPOSURE_AND_AQUATIC_RECRUITMENT_2027-01-01.md). It compares sucker larvae and juveniles, buried juvenile freshwater pearl mussels, and temperate estuarine fish larvae. The central methodological finding is that organism exposure depends on life stage and microhabitat: open-water measurements may not represent sediment porewater conditions, and adult or juvenile responses cannot automatically represent larval sensitivity.
+
+**Status:** Targeted selected-source desk synthesis only. The next active step remains the adopted water-and-life-stage research sequence, followed by groundwater-dependent ecosystems, temporary waters and marine/coastal linkages. The earlier proposed marine cohort extension remains a future connected case, not the current lead priority. No systematic review, raw-data analysis, fieldwork, consultation or independent review is claimed.
+
+**Evidence refinement:** The water/life-stage note now includes Upper Klamath counterevidence. Continuous monitoring documents variable bloom-associated water conditions, while a 2020 age-1 hatchery-fish mesocosm study did not find a plausible direct association between measured water variables and mortality. A separate synthesis suggests chronic stress and interacting causes may matter. This prevents a simplistic single-cause conclusion; it does not establish that water quality is harmless.
+
+## Groundwater microbial activity and subterranean food webs — 2027-01-01
+
+Extended the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md) with selected evidence on groundwater protists, viruses and measured microbial process rates. Sources include protist culture/field studies, two groundwater virome studies, and a single-cell sulfate-reduction study in deep Death Valley groundwater.
+
+**Status:** Targeted selected-source desk synthesis using accessible abstracts/indexed records; full-text access was not independently established for these additions. The work distinguishes organism detection, transcriptional evidence, predicted host links, measured cell-level activity and ecosystem process. It does not yet quantify general microbial food-web transfer across groundwater settings. No raw data analysis, systematic review, fieldwork, consultation or independent review is claimed. Next priority: repeated field studies pairing hydrology and chemistry with direct microbial activity, grazing and trophic-transfer measurements.
+
+
+## Groundwater food-web energy and trophic transfer — 2027-01-01
+
+Extended the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md) to examine how surface-derived organic matter and microbially produced carbon reach subterranean consumers. Selected studies include a Yucatán methane/DOC microbial loop, Upper Floridan aquifer isotope evidence, seasonal trophic shifts in Western Australian stygofauna, a one-year alpine groundwater microbial-food-web study, and a 2025 Colorado floodplain aquifer study estimating chemoautotrophic contributions to macroinvertebrates.
+
+**Status:** Targeted selected-source synthesis. Results demonstrate context-dependent energy pathways, not universal proportions. Distinguish measured microbial production from modelled grazing/lysis and isotope-mixing estimates. Full text inspected for three sources; abstract/article-record evidence for two. No raw data analysis, systematic review, fieldwork, consultation or independent review is claimed. Next priority: paired microbial process-rate, isotope-tracing and consumer measurements across seasons and microhabitats.
+
+
+## Cohort and life-stage recovery after hydrological disturbance — 2027-01-01
+
+Extended the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md) with selected evidence on insect seasonal population trajectories, delayed macroinvertebrate recruitment, brassy minnow larval cohorts, ten-year frog metamorph recruitment across pond hydroperiods, and the multi-stage reproductive pathway of freshwater mussels.
+
+**Main refinement:** Flow and aggregate abundance can recover before a population's normal seasonal trajectory or successful recruitment. Habitat heterogeneity can buffer recruitment variability, while complex life cycles can contain bottlenecks invisible in adult counts. This is a targeted selected-source synthesis, not systematic review, formal evidence grading, raw-data analysis, fieldwork, consultation or independent review. Full texts inspected for Nakagawa & Mori (2026) and Cushway et al. (2025); summary/abstract evidence for the other three sources.
+
+
+## Timing of interactions across species and ecosystem boundaries — 2027-01-01
+
+Extended the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md) with selected evidence on plant–pollinator timing and seed set, partner overlap in drought-affected scrublands, aquatic insect emergence during drought, aquatic–terrestrial food-web effects, and flow–recruitment relationships across fish, mussels and trees.
+
+**Main refinement:** Timing shifts and interaction overlap are not automatically harmful. Selected evidence includes direct reproductive associations, modelled/overlap indicators, taxon-specific flow–recruitment associations, and a mesocosm null result for terrestrial trophic cascades. Actual interaction rates and life-stage outcomes must be measured. Targeted synthesis only; not systematic review, formal evidence grading, raw-data analysis, fieldwork, consultation or independent review.
+
+
+## Host-dependent freshwater mussel reproduction and recruitment — 2027-01-01
+
+Added a targeted case study to the [Water Systems — Comparative Evidence Map](WATER_SYSTEMS_COMPARATIVE_EVIDENCE_MAP_2027-01-01.md), tracing western pearlshell and comparative mussel life cycles from adult reproduction and larval release through host-fish encounter, parasitic development, juvenile settlement and recruitment.
+
+**Main refinement:** Host fish are both a reproductive dependency and a dispersal pathway. Co-occurrence does not prove host compatibility or successful recruitment; long-lived adults can conceal recruitment deficits; hydrological relationships differ among mussel life-history strategies. Targeted synthesis only, not systematic review, raw-data analysis, fieldwork, consultation or independent review.
+
+
+### Western pearlshell evidence refinement — 2027-01-01
+
+Added O’Brien et al. (2013) Middle Fork John Day River reproductive/host observations and Allard et al. (2017) Merrill Creek reproductive timing, growth and movement abstract to the mussel case study. The Oregon field evidence does not yet establish local *M. falcata* host identity: O’Brien et al. found no glochidia on sampled fish and excluded salmonids from host tests; the later coho association is not proof of infection. Allard et al. found glochidia April–mid-June and very slow growth, but only abstract-level evidence was available. Local timing, host compatibility, attachment and juvenile recruitment remain open questions.
+
+
+### Post-host mussel recruitment bottlenecks — 2027-01-01
+
+Extended the mussel case study beyond host attachment to juvenile settlement and buried post-settlement survival. Selected evidence includes California *M. falcata* age structure/discharge relationships, New York *Elliptio* recruitment failure associated with interstitial ammonia (not eel presence or low oxygen in that sample), Japanese floodplain habitat-age/inundation relationships with small mussels, and a review finding that juvenile settlement field evidence remains limited.
+
+**Main refinement:** Host availability is not the only possible bottleneck. Interstitial chemistry, substrate stability, shear/scour, hydrological connectivity and habitat age can shape recruitment. Evidence is species- and site-specific; no universal threshold or restoration prescription follows.
+
+
+### Human land-use exposure during a sensitive mussel life stage — 2027-01-01
+
+Added Scully-Engelmeyer et al. (2021), an Oregon coastal watershed study detecting pesticide residues in bivalve tissues (including western pearlshell) and current-use herbicides in passive water samplers during spring sampling. The authors identify a possible overlap with western pearlshell glochidial release (April–mid-June), but explicitly leave toxicity consequences speculative. This is exposure evidence, not proof of reproductive damage or recruitment effects; water and tissue sampling differed in year and chemical suite.
+
+
+### Mussel pesticide exposure versus toxic effect — 2027-01-01
+
+Compared Oregon bivalve exposure observations with controlled freshwater unionid toxicology and a 90-day estuarine soft-shell clam study. Evidence shows chemical/formulation/species/duration-specific effects, including sensitivity to some fungicides and formulation surfactants; the estuarine clam findings cannot be assumed to apply to western pearlshell. Corrected the Oregon interpretation: indaziflam detection in five of eight watersheds was pooled across three bivalve species; western pearlshell specifically was positive in 1/14 summer-2017 tissue samples and 0/9 spring-2018 samples. Passive sampler units (ng/POCIS) are not direct water concentrations. Field exposure is not proof of reproductive harm or recruitment impact.
+
+
+### Host-fish and mussel transformation toxicology — 2027-01-01
+
+Added evidence that contaminants may affect several parts of the mussel–fish relationship. A 2024 partial-life-cycle experiment found treatment- and duration-dependent juvenile transformation in plain pocketbook/ largemouth bass, but co-exposure and small samples prevent clean attribution to fish-mediated effects. A 2018 nitrate experiment reduced juvenile production in one *Lampsilis* species but not a close relative. A 2013 PFOS thesis found juvenile stress tolerance differed after transformation on exposed bass, although immediate metamorphosis counts did not and the one-tank-per-treatment design is weak. These findings support studying brooding, free larvae, host condition, attachment, transformation and juvenile quality separately; they do not establish effects in western pearlshell or Oregon field populations.
+
+
+### Oregon western pearlshell host-fish evidence — 2027-01-01
+
+A 2023 Oregon Coast Range survey analysis found mussel observation probability associated with coho salmon presence, but this does not prove coho carried glochidia at individual sites. Surveys were mainly in summer/early autumn, outside the spring release window. ODFW identifies basin-specific host fish and breeding phenology as data gaps. Site-specific host identity at the 2021 pesticide sampling locations remains unconfirmed in this synthesis.

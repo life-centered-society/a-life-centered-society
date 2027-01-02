@@ -202,3 +202,18 @@ See [Ecological Capacities That Maintain Life Across Generations](ECOLOGICAL_CAP
 ## Population genetic and evolutionary dimensions
 
 See [Genetic Diversity, Effective Population Size and Adaptive Persistence](GENETIC_DIVERSITY_EFFECTIVE_POPULATION_SIZE_AND_ADAPTIVE_PERSISTENCE_2027-01-01.md). Environmental change alters selection pressures, while habitat fragmentation and altered movement can change gene flow and effective population size. Genetic effects must be interpreted alongside physical habitat, ecological interactions, demographic rates and disturbance history; genomic metrics alone do not establish ecological persistence.
+
+
+### 2027-01-01 — Climate and energy exchanges connected to biological outcomes
+
+Added [Climate, Energy Exchanges and Life — Selected-Source Research Note](CLIMATE_ENERGY_EXCHANGES_AND_LIFE_RESEARCH_NOTE_2027-01-01.md). It links the Earth energy budget and ocean heat storage (IPCC AR6 WG1) to assessed terrestrial and freshwater biological responses (IPCC AR6 WGII), including phenology, range shifts, life-stage timing and species-specific exceptions. It emphasises that physical climate indicators do not directly establish organism exposure or demographic outcomes, and that phenological mismatch is a plausible pathway requiring case-specific evidence rather than an automatic inference of population decline.
+
+This is a targeted synthesis of NASA and IPCC orientation/assessment sources, not a systematic review, primary-data analysis or independent review. Next: select primary studies pairing measured exposure or environmental cues with organism-level life-history endpoints, including marine examples and interacting stressors. Link this with the existing water/hydrology and water-life-stage notes rather than treating climate and hydrology as separate silos.
+
+## Climate and energy: selected primary-study extension
+
+The broad assessment-level orientation is supplemented by [Climate Exposure and Marine Early-Life Outcomes — Targeted Primary-Study Extension](CLIMATE_EXPOSURE_AND_MARINE_EARLY_LIFE_OUTCOMES_2027-01-01.md). The selected cases connect thermal treatment or marine heatwave timing/duration with direct early-life endpoints in sardines, black rockfish, spiny damselfish and a Chilean crab. They demonstrate why climate-to-life inference must retain developmental stage, duration, prey/predator context and endpoint distinctions. They do not establish a uniform response or a general population trend. This is selected primary-study extraction, not a systematic review, field programme or independent review.
+
+## Climate and energy: field-based marine cohort evidence
+
+The targeted field-based extension [Field-Based Marine Cohort Evidence: Temperature, Growth, Dispersal and Nursery Outcomes](FIELD_BASED_MARINE_COHORT_EVIDENCE_TEMPERATURE_GROWTH_DISPERSAL_AND_NURSERY_OUTCOMES_2027-01-01.md) connects marine environmental conditions with otolith-derived larval histories, dispersal duration, settlement and nursery outcomes. Selected systems include Mediterranean temperate fish, black rockfish, Gulf of Alaska Pacific cod and North Sea lesser sandeel. A controlled Peruvian anchovy temperature × prey experiment complements the field studies. These studies reinforce that growth, survival, dispersal, settlement, recruitment and population renewal are distinct and context-dependent. Selected-study synthesis only; no universal warming response is inferred.
