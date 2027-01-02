@@ -488,3 +488,11 @@ The Henning et al. (2018) reconstructed-prairie field experiment manipulated nit
 By contrast, spring-salamander and juvenile-Coho field studies link streamflow variability/drought to life-stage survival, but do not identify the specific human activity responsible for the hydrological exposure.
 
 **Method distinction:** experimental manipulation of a management-relevant input is not the same as documenting its real-world use, purpose and distribution of costs/benefits. Observing an environmental stressor and its biological consequences does not identify its human cause.
+
+## Documented human intervention — freshwater fish translocation after drought
+
+The 2025 prairie-headwater fish study is one of the clearest existing LCSP cases where a human intervention, its conservation purpose and biological outcomes are documented together. Four native small-bodied fish species were translocated to headwater refuges after severe drought; PIT-tag mark–recapture measured apparent survival/detection, and young-of-year fish were observed in the lower-flow year, consistent with reproduction.
+
+**Limits:** apparent survival may include emigration after hydrological reconnection; young-of-year presence does not establish parentage, survival to maturity, recruitment to the breeding population or next-generation reproduction. The study does not assess community participation, distribution of human benefits/burdens, Indigenous rights, animal-welfare trade-offs or whether upstream water use contributed to drought/refuge conditions.
+
+**Conclusion:** a purposeful conservation intervention with measurable early outcomes is not yet proof of full population renewal or that it is preferable to addressing upstream pressures. Assess human need, alternatives, rights and burdens separately from biological endpoints.
