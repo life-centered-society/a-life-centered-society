@@ -102,3 +102,56 @@ The following areas are explicitly not to be forgotten. They are recorded as **c
 ## Decision and status
 
 The user reaffirmed on 2027-01-01 that integration of existing biological research should precede broad expansion, and specifically asked that under-researched areas be recorded for later attention. This file records that sequencing instruction and the current first-pass synthesis. It does **not** claim that integration is complete, that all repository materials have been audited, or that the proposed synthesis is independently validated.
+
+
+## Additional integration pass — sensing, information and ecological relationships
+
+The following three existing notes were examined after the initial matrix was written:
+
+- `RESEARCH_NOTE_DISTRIBUTED_INTELLIGENCE_LIVING_SYSTEMS.md`
+- `RESEARCH_NOTE_DEEP_SEA_SENSORY_ECOLOGY_AND_CHEMICAL_INFORMATION.md`
+- `RESEARCH_NOTE_MYCORRHIZAL_NETWORKS.md`
+
+They add a useful bridge, but also expose a distinction LCSP must preserve.
+
+### 1. Detecting a condition is not the same as receiving a communication
+
+The deep-sea shrimp note describes a behavioural study in which two hydrothermal-vent shrimp species did not show significant attraction to the tested food odours or vent-fluid cues, but did show attraction to warm emissions in that experimental context. A later molecular study identified candidate sensory receptor/channel repertoires, but candidate molecular mechanisms do not by themselves establish which cues animals detect in nature or what behaviours follow.
+
+**Integration:** A physical or chemical feature can function as an orientation cue in a particular organism and context. The existence of sensory machinery or a measurable response does not automatically establish communication between organisms. The receiver, cue, conditions and behavioural consequence must be demonstrated.
+
+### 2. Information processing can be distributed without being uncoordinated
+
+The octopus note describes local sensory and motor processing in arm nerve cords alongside central coordination. A 2020 study in the note reports central use of peripheral information during learned, directed arm movement; a 2023 study describes contact-based search behaviour emerging from local sucker coordination in visually occluded spaces.
+
+**Integration:** Local processing and whole-organism coordination are not opposites. Biological systems can combine local sensing/action with wider integration. This connects to the internal-state and multi-level response work, but it is a specialised example from cephalopods, not a universal model for organisms.
+
+### 3. Material transfer, signalling and communication must remain separate claims
+
+The mycorrhizal note supports the broad importance of plant–fungus symbioses and describes evidence for material transfer in some systems. It also records important uncertainty about the frequency, scale, direction, ecological significance and recipient benefit of transfers through common mycorrhizal networks. The note explicitly cautions against treating the popular “wood wide web” metaphor as proof of forest-wide communication or intentional resource sharing.
+
+**Integration:** A network can transport materials and influence organismal condition without thereby being a communication network in the stronger sense. To claim signalling or communication, evidence must identify a cue or signal, a receiver, a response mechanism and a biologically meaningful outcome. To claim adaptive or beneficial transfer, the direction, magnitude, pathway and fitness/ecological consequences need separate evidence.
+
+### Updated bridge map
+
+| Link | Current evidence in LCSP material | Status of the connection |
+|---|---|---|
+| Environmental feature → sensory detection or orientation | Deep-sea shrimp behavioural response to warm emissions in a defined experiment; selected cephalopod tactile/peripheral sensing studies. | Direct in the cited experimental contexts; not generalisable to all cues or taxa. |
+| Peripheral/local information → integrated organismal action | Octopus arm sensory-motor evidence with central coordination. | Supported in selected cephalopod studies; broader comparative generalisation remains open. |
+| Symbiotic association → material exchange / organismal effects | Mycorrhizal partnerships and selected transfer studies; evidence varies by system and pathway. | Broad symbiosis is well supported; particular common-network transfer and recipient-benefit claims remain context-dependent or contested. |
+| Material exchange → communication | No automatic implication. | Not established by material transfer alone. Requires distinct signal/receiver evidence. |
+| Sensory detection → life-cycle transition → population renewal | Current source set contains separate examples of sensing, stress responses, reproduction and recruitment. | Important cross-source hypothesis, but not yet demonstrated as a continuous causal chain in the examined records. |
+
+### Revised integration insight
+
+Living systems encounter environmental conditions through organism-specific sensory and physiological mechanisms. Some conditions are detected as cues; some act as constraints; some are signals produced by other organisms; and some may be both contextually. Organisms integrate such inputs with internal state, resources and history, and their responses can be local, distributed or centrally coordinated depending on the organism. Those responses may affect interactions, development, survival and reproduction—but the path from sensing to population renewal remains only partly connected in the current LCSP evidence.
+
+This wording is deliberately more precise than saying that “everything is information” or that ecological networks are communication systems. The distinctions between environmental constraint, cue, signal, material transfer and communication are necessary to keep the synthesis scientifically defensible.
+
+### New highest-value integration gap
+
+The most consequential unresolved bridge is now clearer:
+
+**When and how does information detected by an organism, together with its internal state and simultaneous environmental conditions, alter a major life-cycle transition or reproductive outcome—and under what circumstances does that individual response affect population renewal?**
+
+This is the next integration question, not an instruction to launch a broad new research programme. First inspect existing LCSP signal-processing and life-cycle records for studies that already measure more than one part of this chain. Seek new evidence only for a clearly identified missing link.
