@@ -1761,3 +1761,13 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next:** Integrate Priority 2 with organism–environment coupling and distinguish paired within-study organism/population/ecosystem measurements from cross-study synthesis. Then define context-specific evidence for flourishing without inventing a universal metric.
 
 **Continuity Desk:** Posted the Priority 2 handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298729385. Fetch-back confirmed the comparative cases in the central matrix and the synthesis in the endpoint crosswalk.
+
+### 2027-01-01 — Priority 1 case crosswalk: conditions/resources to life-stage and population renewal
+
+**Scope:** Reorganised existing LCSP material only; no new literature search. Cases include aquatic-insect energetics and freshwater-chemistry reviews, multiple-stressor and river-water-quality syntheses, maize drought/rewatering, buffalo-grass drought cueing, tree-swallow heatwave, stickleback photoperiod, Streptanthus germination/chilling, fairy-shrimp hatching, C. elegans maternal cue reliability, medaka habitat complexity, bicolor damselfish demography and Daphnia magna predator-risk mesocosms.
+
+**Finding:** Strong partial links exist at different stages, but the selected portfolio does not contain one complete chain. Water/chemistry reviews connect conditions to physiology/energy budgets; individual studies reach recovery, performance, flowering, offspring survival or recruitment; medaka, damselfish and Daphnia reach population rates/density. Direct environmental constraints/resources are not yet jointly traced through full life-stage transitions into population renewal in the same selected system.
+
+**Important trade-offs:** Tree-swallow growth/behaviour did not establish significant recruitment benefit; stickleback offspring growth and survival had different optima; medaka young-fish production and older survival moved in opposite directions; buffalo-grass preparation carried costs under benign conditions. This supports endpoint-specific, stage-aware synthesis.
+
+**Next:** Compare the strongest existing cases for joint measurement of organism condition, later reproduction/recruitment and population outcome, checking whether exposure/resource context is measured in the same study. Only if a material gap remains should one targeted search be run. No broad water-quality, cue ecology or aquatic-demography survey.
