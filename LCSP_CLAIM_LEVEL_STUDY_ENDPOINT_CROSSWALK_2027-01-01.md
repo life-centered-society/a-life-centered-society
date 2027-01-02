@@ -366,3 +366,10 @@ The existing material gives complementary but incomplete chains. Water-quality r
 **Main result:** The portfolio has strong separate links, not one complete chain. In particular, direct water/chemical constraints and resource budgets are not yet jointly traced through full life-stage transitions into population renewal in the same selected system. Early growth, physiology, egg production, offspring survival, settlement, age-specific production, population density and long-term persistence must remain distinct. The central matrix contains the case-by-case table and limitations.
 
 **Next:** Compare the strongest existing cases for joint measurement of organism condition, later reproduction/recruitment and population outcome, and check whether exposure/resource context is measured in the same study. Only if this reveals a material gap should one targeted search be run.
+
+
+## Working evidence framework for context-specific flourishing
+
+The central matrix now records a provisional, non-numerical framework for assessing flourishing at individual, population, community/ecosystem and Earth-system levels. It distinguishes biological condition and life-appropriate capacities from reproductive fitness, population persistence, ecosystem function and subjective welfare. It also records that dormancy and inactivity can be viable strategies rather than automatic signs of poor condition, while requiring evidence of viability and later outcomes.
+
+**Guardrail:** Do not invent one universal flourishing score. Use taxon-, life-stage- and context-appropriate evidence profiles; identify whose flourishing is being assessed, which outcomes were measured, who bears costs, and whether results persist through later stages and disturbances.
