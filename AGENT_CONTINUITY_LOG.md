@@ -1891,3 +1891,15 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Next bounded integration:** Connect these relationship/recovery cases to existing genetic/evolutionary persistence evidence, distinguishing genetic variation, plasticity, ecological memory, demographic renewal and ecosystem function. No broad survey.
 
 **Continuity Desk:** Posted the partner-replacement/recovery flourishing stress-test handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298873286. Fetch-back checks confirmed the updated matrix, endpoint crosswalk and agenda.
+
+### 2027-01-01 — Genetic/evolutionary persistence integrated with the three priority joins
+
+**Records integrated:** Genetic Diversity, Effective Population Size and Adaptive Persistence; Cross-Taxon Genetic Persistence, Dormancy and Population Renewal; Arthropod Genetic Performance and Mutualistic Fungal Variation; Ecological Capacities That Maintain Life Across Generations.
+
+**Evidence compared:** Wild Trinidadian guppy genetic rescue (fitness and population growth in two populations); contrasting Kerguelen brown-trout reciprocal transplants without clear general rescue; *Oenothera* seed-bank genetic memory; *Bacillus* endospore/dormancy evolution and bacteria–phage coevolution; lake bacterioplankton seed banks; fungal pathogen mixed mating/gene flow; wild-arthropod neutral diversity/performance meta-analysis (weak, nonsignificant overall association; trait-specific longevity signal; reproduction inconclusive); mutualistic AMF genotype-by-host/phosphorus effects.
+
+**Synthesis:** Genetic/evolutionary capacity modifies all three priorities—conditions/resources, ecological relationships and disturbance/recovery—but is not a separate programme. Preserve distinctions among census size and Ne; movement and gene flow; gene flow and demographic rescue; genetic rescue and evolutionary rescue; plasticity and heritable adaptation; genetic diversity and immediate fitness/flourishing. No universal genetic target, Ne threshold or gene-flow prescription.
+
+**Work added:** Detailed comparison in central matrix; concise endpoint-crosswalk summary; research-agenda update.
+
+**Next:** Connect genetic/evolutionary evidence to existing partner-loss, recovery and life-cycle records, asking where genotype/Ne/gene flow changes measured survival, reproduction, recruitment or ecosystem function. No broad genetic survey.
