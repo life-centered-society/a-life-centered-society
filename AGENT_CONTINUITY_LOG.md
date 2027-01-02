@@ -1877,3 +1877,5 @@ Only then select a small number of targeted studies. Preserve the deferred taxa/
 **Work added:** Extended the central matrix's stress test, added a concise pointer to the study/endpoint crosswalk, and recorded the synthesis in the research agenda.
 
 **Next bounded integration:** Apply the same distinctions to existing pollinator, predator and host–symbiont replacement cases, then connect them to recovery/succession evidence. No broad survey.
+
+**Continuity Desk:** Posted the extended flourishing-framework stress-test handover on Issue #46: https://github.com/life-centered-society/a-life-centered-society/issues/46#issuecomment-8298860187. Fetch-back confirmed the new cases in the central matrix, endpoint crosswalk and research agenda.
