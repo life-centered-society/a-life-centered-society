@@ -1382,3 +1382,34 @@ Added [Arthropod Genetic Performance and Mutualistic Fungal Variation](ARTHROPOD
 **Next bounded task:** inspect existing LCSP studies for direct tests of cue reliability, cue conflict, thresholds, cue-to-outcome lag and stressor sequence. Record study design, organism, cue/stimulus, internal-state variables, life stage, measured reproductive/offspring and demographic outcomes, evidence type and limitations. Seek only the most consequential missing links. Keep direct evidence separate from model outputs and cross-source inference.
 
 **Status:** targeted literature integration in progress; not systematic review, independent specialist validation or completed scientific synthesis. Repository fetch-back was completed for the records listed above; no structural workflow validation is claimed.
+
+
+## 2027-01-01 — Competing cues, cue timing and context-dependent response costs
+
+**Current owner-confirmed priority remains integration before expansion.** This pass was a bounded search for actual tests of multiple/ambiguous cues, temporal association, social versus non-social information, and the later context in which cue-driven responses are expressed.
+
+### Work performed
+- Re-fetched and read the current claim-level integration matrix, AGENTS.md, and CURRENT_PROJECT_CHECKPOINT.md before research.
+- Searched the repository for cue reliability, multiple/conflicting cues, stressor sequence and signal-detection terms. The GitHub code-search queries returned no matching results; this is not proof that no relevant content exists because repository search/indexing may be incomplete.
+- Targeted web research identified and appraised selected primary-study material:
+  - Ben-Ari & Inbar (2014), pea aphids: temporal linking of an ambiguous cue with a more reliable cue changes dropping behaviour.
+  - Miller et al. (2013), Narnia femorata: social cues interact with resource quality and alter egg production.
+  - 2026 Daphnia pulex mixed alarm-cue study: genotype-specific life-history changes and altered laboratory competition outcomes.
+  - Falik et al. (2022), Stenotaphrum secundatum: neighbour-derived drought cues, including relay cueing, alter subsequent drought survival and have costs under benign conditions.
+- The Daphnia study's accessible abstract and results excerpts were inspected, but a complete full-text appraisal remains outstanding. The aphid article was available as a text reproduction; publisher-hosted full-text access was not confirmed. The other sources were accessible through article text or publisher search results as noted in the matrix.
+
+### Main integration findings
+1. Cue meaning can depend on temporal proximity and association with another sensory cue.
+2. Social information can override or remove an otherwise measurable response to resource quality; the result can extend to reproductive allocation (egg number).
+3. Mixed alarm cues can produce genotype-specific, non-additive life-history responses and change experimental competitive outcomes.
+4. A preparatory response can improve survival under the predicted stress while reducing performance if that stress does not occur.
+5. These studies reach different endpoints; do not treat behaviour, egg number, survival time, competitive performance and natural population renewal as interchangeable.
+
+### Records updated
+- LCSP_CLAIM_LEVEL_INTEGRATION_MATRIX_AND_DEFERRED_COVERAGE_REGISTER_2027-01-01.md: added a new targeted integration section with study design, outcomes, limitations, cross-case synthesis, updated bridge map and remaining gaps.
+- AGENT_CONTINUITY_LOG.md: this handover.
+
+### Next bounded task
+Search only for the most consequential missing bridge: studies that jointly manipulate cue reliability/conflict, measure receiver-side response or weighting, and follow offspring survival, recruitment or population growth. Check existing repository notes before adding examples. Preserve the deferred taxa/habitat register and the distinctions among environmental stimuli, predictive cues, organism-produced signals, material transfer and communication. Continue separating direct empirical evidence, model-based results, reviews and cross-source interpretation.
+
+**Status qualification:** repository file contents were fetched before editing. The update still requires fetch-back verification. No systematic review, comprehensive repository audit, independent scientific review or general cross-taxon validation is claimed.
