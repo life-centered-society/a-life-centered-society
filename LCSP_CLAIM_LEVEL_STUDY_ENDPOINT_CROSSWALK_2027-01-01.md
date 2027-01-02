@@ -409,3 +409,13 @@ Existing evidence spans mycorrhizal material exchange, plant-neighbour drought c
 **Key distinction:** These are different mechanisms, not one general category of cooperation or communication. Material transfer does not itself prove recipient benefit or communication; cue responses do not establish reproductive benefit; egg number is not offspring viability; settlement is not adult recruitment; community function does not establish individual flourishing; coordination does not prove collective benefit.
 
 **Refined project-level gap:** The selected portfolio does not consistently trace, within the same relational system, the mechanism, costs and benefits to each relevant participant, life-stage survival/reproduction, and population/community outcomes over time. This is not a global literature-absence claim. Keep the issue as a comparative guardrail; future work should be mechanism-specific rather than a broad survey of “cooperation in nature.”
+
+## Integrated synthesis of the three priority joins
+
+The three priority joins now converge on one broader question: how living systems encounter changing conditions, obtain or lack essential resources, participate in ecological relationships, and retain the capacity to complete life processes and renew across time.
+
+Conditions/resources shape life-stage transitions; ecological relationships redistribute information, resources, exposure and costs; disturbance and recovery alter future conditions, relationships, reserves and renewal capacity. Feedback connects them. Cue detection is one mechanism within this wider organism–environment account, not the whole framework.
+
+Assess outcomes at distinct levels: individual condition/flourishing; life-stage success; population renewal; community/ecosystem condition; and Earth-system context. No single metric can stand in for all levels. Positive ecosystem function may coexist with individual or population losses; population persistence may conceal poor condition; recovery of abundance may not restore composition or future resilience.
+
+The portfolio now has direct within-study links for some parts of the chain, plus field demographic studies, compensation studies and relationship studies that supply complementary but incomplete evidence. It remains a selected evidence map, not a systematic review or universal model. Next, test the synthesis against the wider life-first portfolio and use the deferred coverage register to prevent taxonomic/habitat blind spots without launching a broad survey for its own sake.
