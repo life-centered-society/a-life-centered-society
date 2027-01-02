@@ -272,3 +272,85 @@ The distinction between stimulus, cue, assessment and plastic response is suppor
 - Jackson, M.C., Pawar, S. & Woodward, G. (2021). The Temporal Dynamics of Multiple Stressor Effects: From Individuals to Ecosystems. *Trends in Ecology & Evolution* 36(5):402–410. https://doi.org/10.1016/j.tree.2021.01.005
 
 **Status:** This integration clarifies cue reliability, assessment, mismatch, plasticity costs and temporal stressor sequences. It adds a modelled bridge to population persistence but does not close the empirical, multigeneration, cross-taxon chain. It is a targeted literature integration, not a systematic review or independent specialist validation.
+
+
+## Additional integration pass — competing cues, cue timing and context-dependent costs (2027-01-01)
+
+**Scope:** A targeted search for studies that actually manipulate or compare multiple cues, cue conflict, temporal association, or the later context in which a cue-driven response is expressed. This is not a systematic review. These sources were selected because they test a specific link in the current integration pathway rather than merely exposing organisms to several stressors.
+
+### 1. Pea aphids — temporal linking changes interpretation of an ambiguous cue
+
+Ben-Ari & Inbar (2014), “Aphids link different sensory modalities to accurately interpret ambiguous cues,” *Behavioral Ecology* 25(3):627–632. DOI: https://doi.org/10.1093/beheco/aru033
+
+- Pea aphids were exposed to ambiguous air movement/plant vibration cues that could indicate either a mammalian herbivore or adverse abiotic conditions, together with a more reliable cue associated with mammalian presence.
+- The aphids dropped more readily when the cues occurred close together; dropping declined as the time lag increased.
+- The authors interpret temporal proximity as a way of linking cues and increasing the ambiguous cue's reliability.
+- **Directly tested:** multimodal cue association, cue timing/time lag and behavioural response.
+- **Not tested:** subsequent survival, reproduction, recruitment or population persistence. The accessible source was a full article text reproduction, not the publisher-hosted version; record as a targeted primary-study appraisal with that access qualification.
+- **Integration value:** cue reliability is not simply an intrinsic property of one stimulus. The relation between cues, including temporal proximity, can change how an organism interprets the first cue.
+
+### 2. Cactus-feeding insect — social cues can override a resource-quality response
+
+Miller, Fletcher & Gillespie (2013), “Conspecific and Heterospecific Cues Override Resource Quality to Influence Offspring Production,” *PLOS ONE* 8(7):e70268. DOI: https://doi.org/10.1371/journal.pone.0070268
+
+- The experiment manipulated cactus fruit availability (resource quality) and social cues (conspecific juveniles, heterospecific juveniles, or no juveniles) for the cactus-feeding insect *Narnia femorata*.
+- Females laid 56% more eggs when cactus fruit was present than when it was absent if considered across the resource treatment. However, when conspecific or heterospecific juveniles were present, the effect of resource quality on egg number disappeared.
+- Overall egg laying was approximately twice as high in the presence of heterospecific juveniles as when females were alone or with conspecific juveniles.
+- **Directly tested:** interaction between a non-social resource cue/condition and social information, with egg production as a reproductive allocation endpoint.
+- **Limit:** egg number is not equivalent to offspring survival, recruitment or population growth. The experiment shows that social cues can alter or override a response to resource quality, but does not by itself establish whether the resulting allocation is adaptive in nature.
+- **Integration value:** organisms may weight social and non-social information differently; one cue can dominate or modify another rather than simply add to it.
+
+### 3. Water flea — mixed alarm cues alter genotype-specific life histories and competition
+
+“What the Dying are Saying to the Living: Mixed Conspecific Alarm Cues Reverse Competitive Hierarchies by Reshaping Genotype-Specific Life Histories” (first published 13 September 2026), *Ecology and Evolution* 16, e74356. DOI: https://doi.org/10.1002/ece3.74356
+
+- The study compared single-genotype and mixed-genotype conspecific alarm-cue treatments in two *Daphnia pulex* genotypes, then linked cue-associated life-history changes to longer competition experiments.
+- The accessible abstract and results report genotype-by-cue-treatment interactions across multiple traits. Mixed cues did not simply amplify the single-cue response; growth and reproductive traits were suppressed to different degrees in the two genotypes.
+- Competition outcomes changed over time and differed between genotypes, including a late competitive reversal for one genotype.
+- **Directly tested:** mixed versus single alarm-cue treatments, genotype-specific life-history responses and subsequent competitive outcomes.
+- **Limit:** this is a two-genotype experimental system. Competitive performance in laboratory cultures is not equivalent to field recruitment or long-term population persistence. The full article's accessible results text was inspected through publisher search excerpts; direct full-text line-by-line appraisal remains outstanding. The title's “chemical interference” is the authors' proposed interpretation, not a general mechanism established across taxa.
+- **Integration value:** conflicting or mixed information can produce non-additive and genotype-dependent life-history responses, and those differences may alter the outcome of competition. This is a strong bridge from cue mixture to reproduction and population interaction, but not yet a general cross-taxon conclusion.
+
+### 4. Buffalo grass — the future environment determines whether a warning response pays
+
+Falik, Mauda & Novoplansky (2022), “The ecological implications of interplant drought cuing,” *Journal of Ecology* 111(1):23–32. DOI: https://doi.org/10.1111/1365-2745.13991
+
+- In *Stenotaphrum secundatum*, root-associated drought cues from a stressed neighbour, including cues relayed through an intermediate plant, were followed by either drought or benign conditions.
+- Five days of cue exposure increased subsequent drought survival time in directly cued and relayed-cued target plants by 14% and 28%, respectively. The cue-driven preparation also lowered performance under benign conditions.
+- Additional experiments using ABA-deficient pea plants and ABA-biosynthesis inhibition supported a role for abscisic-acid-related processes in the cue pathway; this does not establish that ABA is the sole cue or mechanism in all plants.
+- **Directly tested:** a predictive neighbour-derived cue, relay through a further plant, cue duration, later environmental context, survival and performance costs.
+- **Important classification:** this is a cue-to-future-context test and evidence of context-dependent cost, not a clean test of two independent sensory modalities being integrated by the receiver. It is also evidence for root-mediated interplant cueing in this experimental system; avoid generalising to broad forest communication claims.
+- **Integration value:** a preparatory response can improve survival when the predicted stress arrives but impose costs when it does not. Cue duration and the match between cue and subsequent conditions matter.
+
+### 5. Cross-case synthesis and evidence boundaries
+
+These cases sharpen the integration model in five ways:
+
+1. **Cue weighting is relational and context-dependent.** The response can depend on which cues co-occur, their temporal proximity, the organism's genotype, and the future condition in which the response is expressed.
+2. **Multiple inputs do not necessarily combine additively.** Social information can suppress or erase a response to resource quality; mixed alarm cues can alter genotype-specific life-history responses rather than simply intensify them.
+3. **Temporal structure can improve or degrade interpretation.** Aphid responses depended on cue timing. A cue's meaning therefore cannot always be assessed without the time relationship among inputs.
+4. **Preparation has opportunity costs.** Drought cuing increased survival under drought but reduced performance under benign conditions. An anticipatory response must be evaluated against both the predicted and alternative futures.
+5. **Evidence must be followed to the measured endpoint.** Aphid evidence stops at behaviour; the cactus insect study reaches egg production; the buffalo-grass study reaches survival/performance; the *Daphnia* study reaches life-history traits and experimental competitive outcomes. None alone establishes a complete general chain from sensory mechanism to natural population renewal and flourishing.
+
+### 6. Updated bridge map
+
+Environmental condition or event → available physical/chemical/social cues → detection and temporal/contextual association → cue weighting or response threshold (potentially modified by genotype, internal state and prior experience) → behavioural/physiological/developmental response → resource allocation and life-history traits → survival, egg/offspring production or competitive outcomes → possible population consequences.
+
+This remains an analytical comparison, not a universal linear pathway. In particular, some studies measure cue association behaviour without physiological mechanism; some measure downstream life-history consequences without identifying sensory receptors or neural/cellular integration. Keep these links visibly separate.
+
+### 7. Current evidence gaps made more specific
+
+- Few inspected examples in the present LCSP source base measure cue reliability experimentally while also following natural population renewal over multiple generations.
+- The aphid study tests temporal linking but does not quantify later demographic outcomes.
+- The cactus insect study links social/non-social cue interaction to egg number but not offspring viability or recruitment.
+- The *Daphnia* study links mixed cues to life-history and laboratory competition, but field persistence and broader genotype/taxon generality remain untested.
+- The buffalo-grass study links a neighbour-derived cue to later survival and performance under alternative conditions, but is not a multi-modal cue-conflict experiment.
+- A further targeted search should identify studies that combine (a) explicit cue reliability or conflict manipulation, (b) measured receiver mechanism or response weighting, and (c) offspring survival/recruitment or population growth. Do not broaden into a general survey unless integration shows that is necessary.
+
+### Sources checked in this pass
+
+- Ben-Ari & Inbar 2014: https://doi.org/10.1093/beheco/aru033
+- Miller et al. 2013: https://doi.org/10.1371/journal.pone.0070268
+- *Daphnia pulex* mixed alarm-cue study, 2026: https://doi.org/10.1002/ece3.74356
+- Falik et al. 2022: https://doi.org/10.1111/1365-2745.13991
+
